@@ -139,3 +139,13 @@ main{position:fixed;inset:0;bottom:calc(64px + var(--safe-b))}
   text-align:left;background:#0b1020e6;color:var(--ink);border:1px solid var(--line);border-left:6px solid var(--hw);border-radius:12px;padding:8px 12px;cursor:pointer;min-height:44px}
 .lotbar .ly{font:italic 800 20px/1.1 "Saira Condensed",sans-serif}
 .lotbar .ld{font-size:13px;color:var(--mute)}
+
+/* strat AR: cartonașul se colorează după ce a fost citit */
+.hl{position:absolute;border-radius:14px;border:3px solid;transition:all .25s;pointer-events:none}
+.hl-no{border-color:#ff3b30;background:#ff3b3033}
+.hl-ok{border-color:#34c759;background:#34c75938;box-shadow:0 0 24px #34c759aa;animation:pulse 1.2s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 6px #34c75955}}
+@media (prefers-reduced-motion:reduce){.hl-ok{animation:none}}
+.hl.stale,.chip-no.stale{opacity:.4}
+.chip-no{position:absolute;pointer-events:auto;cursor:pointer;max-width:45vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  background:#ff3b30;color:#fff;font:italic 800 14px/1 "Saira Condensed",sans-serif;padding:5px 8px;border-radius:8px}

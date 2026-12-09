@@ -231,20 +231,45 @@ function updateTracks(dets, toScreen, live) {
   renderTags();
 }
 
+// Zona cartonașului pe ecran, estimată din poziția textului citit (ca un strat AR).
+// Din poza reală RD-06: numărul „N/250” are ~1/18 din lățimea cartonașului și stă în colțul dreapta-sus.
+function cardRegion(t, W, H) {
+  const b = t.box;
+  let r;
+  if (t.det.how === "nume") {
+    const w = b.x1 - b.x0, h = b.y1 - b.y0, cx = (b.x0 + b.x1) / 2;
+    const cw = Math.max(w * 2.2, h * 14);
+    r = { x0: cx - cw / 2, x1: cx + cw / 2, y0: b.y1 - cw * 1.05, y1: b.y1 + h * 0.8 };
+  } else {
+    const w = b.x1 - b.x0;
+    r = { x0: b.x1 - 17.7 * w, x1: b.x1 + 0.4 * w, y0: b.y0 - 3.5 * w, y1: b.y0 + 14.8 * w };
+  }
+  return { x0: Math.max(0, r.x0), y0: Math.max(0, r.y0), x1: Math.min(W, r.x1), y1: Math.min(H, r.y1) };
+}
+
 function renderTags() {
   const ov = $("#overlay");
   const W = ov.clientWidth, H = ov.clientHeight;
+  const top = $("#lotBar").hidden ? 70 : 124;
   const placed = [];
   const html = [];
   const list = [...state.tracks.entries()].sort((a, b) => a[1].box.y0 - b[1].box.y0);
   for (const [key, t] of list) {
     const d = t.det, c = d.casting;
     const dl = displayLabel(d);
-    const cls = dl.label ? "l-" + LABEL_CLASS[dl.label] : "";
-    // eticheta stă sub numărul din colț, aliniată la dreapta lui
-    // ancorată cu marginea dreaptă la marginea dreaptă a numărului, ca să nu iasă din ecran
+    const hot = !!dl.label; // verde = de interes (STH, TH, căutat, sau posibil rar); roșu = nu
+    const reg = cardRegion(t, W, H);
+    html.push(`<div class="hl ${hot ? "hl-ok" : "hl-no"} ${t.stale ? "stale" : ""}" style="left:${reg.x0}px;top:${reg.y0}px;width:${reg.x1 - reg.x0}px;height:${reg.y1 - reg.y0}px"></div>`);
+
+    if (!hot) {
+      // mașină fără interes: doar un cip mic în colțul zonei roșii
+      html.push(`<div class="chip-no ${t.stale ? "stale" : ""}" data-key="${esc(key)}" style="left:${Math.max(4, reg.x0 + 6)}px;top:${Math.max(top, reg.y0 + 6)}px">#${c.n} ${esc(c.name)}${d.sure ? "" : "?"}</div>`);
+      continue;
+    }
+    const cls = "l-" + LABEL_CLASS[dl.label];
+    // eticheta mare, ancorată cu marginea dreaptă la marginea dreaptă a numărului, ca să nu iasă din ecran
     const x = Math.max(8, W - t.box.x1);
-    let y = Math.min(Math.max($("#lotBar").hidden ? 70 : 124, t.box.y1 + 8), H - 70);
+    let y = Math.min(Math.max(top, t.box.y1 + 8), H - 70);
     for (const p of placed) if (Math.abs(p.x - x) < 200 && Math.abs(p.y - y) < 70) y = p.y + 72;
     placed.push({ x, y });
     const alts = d.alternatives.length ? `<div class="t2 maybe">sau: ${esc(d.alternatives.slice(0, 2).map((a) => a.name + " (" + a.y + ")").join(", "))}</div>` : "";
@@ -254,14 +279,14 @@ function renderTags() {
         <div class="t1">${esc(c.name)}${d.sure ? "" : "?"}</div>
         <div class="t2">${c.y} · #${c.n}/250 · ${esc(c.s)} ${c.sn ? c.sn + "/" + c.st : ""}</div>
         ${alts}
-        ${dl.label ? `<span class="b ${dl.maybe ? "b-maybe" : "b-" + LABEL_CLASS[dl.label]}">${dl.maybe ? "Posibil " : ""}${esc(LABEL_SHORT[dl.label])}</span>` : ""}
+        <span class="b ${dl.maybe ? "b-maybe" : "b-" + LABEL_CLASS[dl.label]}">${dl.maybe ? "Posibil " : ""}${esc(LABEL_SHORT[dl.label])}</span>
       </div></div>`);
   }
   ov.innerHTML = html.join("");
 }
 
 $("#overlay").addEventListener("click", (e) => {
-  const tag = e.target.closest(".tag");
+  const tag = e.target.closest(".tag, .chip-no");
   if (!tag) return;
   const t = state.tracks.get(tag.dataset.key);
   if (t) openSheet(t.det.casting, t.det.alternatives);

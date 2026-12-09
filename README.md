@@ -49,6 +49,7 @@ Aplicație web pentru iPhone/Android: deschizi linkul în Safari, apoi „Partaj
 
 - **Scanare**: cameră live sau „Poză”. Citește numărul „N/250”, seria „n/m” și numele, apoi lipește pe fiecare cartonaș o etichetă: SUPER TH (auriu; apare și pe varianta clasică a unui STH, verifici tu), TREASURE HUNT (verde), Căutat (albastru). La mașinile rare scoate un sunet (pe iPhone, doar dacă nu e pe silențios) și face ecranul să clipească.
 - Când a citit doar numărul și acesta corespunde mai multor mașini, arată „Posibil …” și te lasă să alegi mașina corectă.
+- **Strat AR**: fiecare cartonaș citit se colorează pe ecran: **roșu** = nu e de interes, **verde** (pulsează) = STH / TH / căutat sau posibil rar.
 - **Sesiunea de hunt (lotul)**: fiecare mașină recunoscută sigur votează pentru anul ei. Când un an are majoritatea, aplicația anunță „Lotul e din 2026!” (sunet + voce) și îți arată lista cu TH și STH din colecția acelui an, cu cele deja văzute bifate. Anul lotului ajută și la citirile nesigure (doar număr). „Începe un lot nou” resetează.
 - **Vânătoare**: lista TH/STH pentru anii aleși + căutare după număr sau nume.
 - **Găsite**: istoricul mașinilor rare găsite (salvat pe telefon).
