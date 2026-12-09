@@ -56,6 +56,12 @@ Aplicație web pentru iPhone/Android: deschizi linkul în Safari, apoi „Partaj
 
 Citirea textului (OCR) se face pe telefon cu Tesseract.js, deci baza și pozele nu pleacă nicăieri. La prima pornire se descarcă ~10 MB, apoi aplicația merge și offline.
 
+Publicare (GitHub Pages, branch-ul `gh-pages` = conținutul folderului app/), după ce faci commit:
+
+```powershell
+git subtree push --prefix app origin gh-pages
+```
+
 Rulare locală pe PC:
 
 ```powershell
