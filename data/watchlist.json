@@ -1,0 +1,14 @@
+{
+  "_info": "Listă editabilă cu modele căutate de colecționari (nu sunt rare oficial, dar dispar repede de pe raft și se revând peste prețul de 1x). 'pattern' este o expresie regulată aplicată pe numele modelului; cu \"series\": true se aplică și pe numele seriei. Modifică/adaugă după gustul tău și rulează din nou: node tools/build-db.mjs",
+  "rules": [
+    { "pattern": "Skyline|GT-R|R34|R33|R32|Hakosuka|Kenmeri", "reason": "Nissan Skyline / GT-R: JDM foarte căutat" },
+    { "pattern": "Silvia|S13|S14|S15|180SX|Datsun|Fairlady|240Z|510", "reason": "Nissan/Datsun clasic: JDM căutat" },
+    { "pattern": "Supra|AE86|Corolla Levin|Sprinter Trueno|Celica", "reason": "Toyota JDM: foarte căutat" },
+    { "pattern": "RX-7|RX7|RX-3|Savanna|Cosmo|Mazda 787", "reason": "Mazda rotativ: JDM căutat" },
+    { "pattern": "Honda Civic|Civic Type R|NSX|Integra|\\bS2000\\b|City Turbo", "reason": "Honda JDM: căutat" },
+    { "pattern": "Lancer Evolution|Evo |Impreza|WRX|22B", "reason": "Rally JDM (Mitsubishi/Subaru): căutat" },
+    { "pattern": "Porsche|\\b911\\b|\\b930\\b|\\b964\\b|\\b993\\b|RWB", "reason": "Porsche: foarte căutat" },
+    { "pattern": "Volkswagen|VW |Kombi|\\bT[123]\\b|Beetle|Golf|Drag Bus|Bay Window", "reason": "VW (Bus/Beetle/Golf): căutat" },
+    { "pattern": "Countach|Miura|Ferrari F40|Lancia|Stratos|Delta Integrale|BMW M3|E30|Audi Sport quattro", "reason": "Exotic/rally clasic european: căutat" }
+  ]
+}
