@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<title>HW Scanner</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1020">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="HW Scanner">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:ital,wght@0,600;0,800;1,800&family=Saira:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="flame" aria-hidden="true"></span>HW Scanner</div>
+  <button id="yearsBtn" class="chip" aria-haspopup="true">Ani: …</button>
+</header>
+
+<div id="yearsPop" class="pop" hidden>
+  <p class="pop-title">Ce ani sunt acum pe raft?</p>
+  <div id="yearsList" class="years"></div>
+  <label class="toggle"><input type="checkbox" id="soundOn" checked> Sunet la mașini rare</label>
+  <p class="hint">Mai puțini ani = mai puține confuzii între mașini cu același număr.</p>
+  <button class="btn ghost" id="yearsClose">Gata</button>
+</div>
+
+<main>
+  <!-- SCANARE -->
+  <section id="tab-scan" class="tab active">
+    <div id="stage" class="stage">
+      <video id="video" playsinline muted autoplay></video>
+      <img id="photo" alt="" hidden>
+      <div id="overlay" class="overlay"></div>
+      <div id="flash" class="flash"></div>
+      <button id="lotBar" class="lotbar" hidden></button>
+
+      <div id="intro" class="intro">
+        <div class="card-art" aria-hidden="true">
+          <div class="ca-num">6/250</div>
+          <div class="ca-car"></div>
+          <div class="ca-name">RD-06</div>
+          <div class="ca-ring r1"></div><div class="ca-ring r2"></div>
+        </div>
+        <h1>Ține camera pe cartonașe</h1>
+        <p>Citesc numărul din colț (ex. <b>6/250</b>) și numele de sub mașină, apoi îți arăt pe ecran ce e rar.</p>
+        <button id="startBtn" class="btn primary">Pornește camera</button>
+        <label class="btn ghost" for="photoInput">Fă o poză raftului</label>
+        <input id="photoInput" type="file" accept="image/*" capture="environment" hidden>
+        <p class="legend">
+          <span class="b b-sth">SUPER TH</span>
+          <span class="b b-th">TREASURE HUNT</span>
+          <span class="b b-want">Căutat</span>
+        </p>
+      </div>
+    </div>
+    <div class="scanbar">
+      <span id="status" class="status">Pregătit</span>
+      <label class="mini" for="photoInput2">Poză</label>
+      <input id="photoInput2" type="file" accept="image/*" capture="environment" hidden>
+      <button id="stopBtn" class="mini" hidden>Stop</button>
+    </div>
+    <div id="recent" class="recent"></div>
+  </section>
+
+  <!-- VÂNĂTOARE -->
+  <section id="tab-hunt" class="tab">
+    <div class="pad">
+      <input id="q" class="search" type="search" placeholder="Caută: număr (ex. 6) sau nume (ex. Skyline)" autocomplete="off">
+      <div id="huntList" class="list"></div>
+    </div>
+  </section>
+
+  <!-- GĂSITE -->
+  <section id="tab-found" class="tab">
+    <div class="pad">
+      <div class="found-head">
+        <h2>Găsite</h2>
+        <button id="clearFound" class="mini">Șterge lista</button>
+      </div>
+      <div id="foundList" class="list"></div>
+    </div>
+  </section>
+</main>
+
+<nav class="tabs">
+  <button data-tab="scan" class="on">Scanare</button>
+  <button data-tab="hunt">Vânătoare</button>
+  <button data-tab="found">Găsite <span id="foundCount" class="count"></span></button>
+</nav>
+
+<div id="sheet" class="sheet" hidden>
+  <div class="sheet-body" role="dialog" aria-modal="true">
+    <button class="sheet-x" id="sheetClose" aria-label="Închide">×</button>
+    <div id="sheetContent"></div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+// Recunoaștere: din cuvintele citite de OCR (text + poziție) găsește mașinile din baza de date.
+// Modul folosit și în browser, și în testele din Node.
+
+export function normName(s) {
+  return String(s)
+    .normalize("NFKD")
+    .replace(/[̀-ͯ]/g, "")
+    .toUpperCase()
+    .replace(/[’‘`´]/g, "'")
+    .replace(/[^A-Z0-9']+/g, " ")
+    .trim();
+}
+
+// Comparație fără spații și apostroafe: OCR-ul le pierde des.
+const squash = (s) => s.replace(/[\s']/g, "");
+
+export function similarity(a, b) {
+  a = squash(a); b = squash(b);
+  if (!a || !b) return 0;
+  if (a === b) return 1;
+  const m = a.length, n = b.length;
+  let prev = Array.from({ length: n + 1 }, (_, j) => j);
+  for (let i = 1; i <= m; i++) {
+    const cur = [i];
+    for (let j = 1; j <= n; j++) {
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    }
+    prev = cur;
+  }
+  return 1 - prev[n] / Math.max(m, n);
+}
+
+// Litere confundate des de OCR în cifre.
+function digitize(s) {
+  return s.toUpperCase().replace(/[OQD]/g, "0").replace(/[IL|!\]\[]/g, "1").replace(/S/g, "5").replace(/B/g, "8").replace(/Z/g, "2");
+}
+
+// „6/250” (sau „6/25O”, „6 / 250”...) -> 6
+export function readCollectionNumber(text) {
+  const t = digitize(text.replace(/\s+/g, ""));
+  // bara „/” e citită uneori ca 1 sau 7 („91250” = 9/250)
+  const m = t.match(/(?:^|[^0-9])(\d{1,3})[/\\]250/) || t.match(/^(\d{1,3})[17]250$/);
+  if (!m) return null;
+  const n = parseInt(m[1], 10);
+  return n >= 1 && n <= 250 ? n : null;
+}
+
+// „1/5”, „8/10” -> {num, total}
+export function readSeriesNumber(text) {
+  const t = digitize(text.replace(/\s+/g, ""));
+  // „1/10” e citit des ca „110”
+  const m = t.match(/^(\d{1,2})[/\\](\d{1,2})$/) || t.match(/^([1-9])(10)$/);
+  if (!m) return null;
+  const num = +m[1], total = +m[2];
+  return total >= 2 && total <= 20 && num >= 1 && num <= total ? { num, total } : null;
+}
+
+export function createMatcher(cars) {
+  const byNum = new Map();
+  const byKey = new Map();
+  for (const c of cars) {
+    if (!byNum.has(c.n)) byNum.set(c.n, []);
+    byNum.get(c.n).push(c);
+    if (!byKey.has(c.k)) byKey.set(c.k, []);
+    byKey.get(c.k).push(c);
+  }
+  return { cars, byNum, byKey, keys: [...byKey.keys()] };
+}
+
+// O „turnare” = același an + număr + nume (toate culorile împreună, fără STH-ul ascuns).
+export function castingOf(cars) {
+  const regular = cars.filter((c) => !c.sth);
+  const base = regular.length ? regular : cars;
+  const first = base[0];
+  const hasTH = base.some((c) => c.l === "TREASURE HUNT");
+  const hasSTH = cars.some((c) => c.l === "SUPER TREASURE HUNT");
+  const wanted = base.find((c) => c.l === "Căutat");
+  // Un număr cu variantă STH e anunțat direct ca SUPER TH; verificarea (STH sau clasică) o face omul.
+  const label = hasTH ? "TREASURE HUNT" : hasSTH ? "SUPER TREASURE HUNT" : wanted ? "Căutat" : null;
+  return {
+    key: `${first.y}-${first.n}-${first.k}`,
+    y: first.y, n: first.n, name: first.name, k: first.k,
+    s: first.s, sn: first.sn, st: first.st,
+    img: (base.find((c) => c.img) || first).img,
+    label,
+    why: wanted ? wanted.why : null,
+    cars,
+  };
+}
+
+const center = (b) => ({ x: (b.x0 + b.x1) / 2, y: (b.y0 + b.y1) / 2 });
+
+/**
+ * words: [{text, bbox:{x0,y0,x1,y1}}], lines: same shape (rânduri întregi).
+ * years: Set de ani activi.
+ * yearBonus(y): preferință pentru un an (ex. anul lotului din sesiunea curentă); implicit ușor spre anii noi.
+ * Întoarce detecții: [{casting, alternatives, box, how, score, sure, confirmed}]
+ *   sure      = alegerea e clară (poate și datorită preferinței de an)
+ *   confirmed = clară doar pe baza textului citit (nume/serie), fără preferința de an
+ */
+export function analyze({ words = [], lines = [] }, matcher, years, yearBonus = (y) => (y - 2024) * 0.01) {
+  const inYears = (c) => years.has(c.y);
+  const texts = [];
+  const pushText = (text, bbox) => {
+    const k = normName(text);
+    if (squash(k).length >= 3 && /[A-Z]/.test(k)) texts.push({ k, bbox });
+  };
+  for (const l of lines) pushText(l.text, l.bbox);
+  for (let i = 0; i < words.length; i++) {
+    pushText(words[i].text, words[i].bbox);
+    const nx = words[i + 1];
+    if (nx && Math.abs(center(nx.bbox).y - center(words[i].bbox).y) < (words[i].bbox.y1 - words[i].bbox.y0)) {
+      pushText(words[i].text + " " + nx.text, {
+        x0: Math.min(words[i].bbox.x0, nx.bbox.x0), y0: Math.min(words[i].bbox.y0, nx.bbox.y0),
+        x1: Math.max(words[i].bbox.x1, nx.bbox.x1), y1: Math.max(words[i].bbox.y1, nx.bbox.y1),
+      });
+    }
+  }
+
+  // 1) numerele de colecție „N/250” = colțul dreapta-sus al fiecărui cartonaș
+  const nums = [];
+  const series = [];
+  for (const w of words) {
+    const n = readCollectionNumber(w.text);
+    if (n) nums.push({ n, bbox: w.bbox });
+    const s = readSeriesNumber(w.text);
+    if (s) series.push({ ...s, bbox: w.bbox });
+  }
+
+  const detections = [];
+  const usedTexts = new Set();
+
+  for (const num of nums) {
+    const cands = (matcher.byNum.get(num.n) || []).filter(inYears);
+    if (!cands.length) continue;
+    const w = Math.max(num.bbox.x1 - num.bbox.x0, 8);
+    // Zona cartonașului, estimată din poziția și mărimea numărului.
+    const region = { x0: num.bbox.x1 - 18 * w, x1: num.bbox.x1 + 2 * w, y0: num.bbox.y0 - 3 * w, y1: num.bbox.y0 + 22 * w };
+    const inside = (b) => { const c = center(b); return c.x >= region.x0 && c.x <= region.x1 && c.y >= region.y0 && c.y <= region.y1; };
+
+    const groups = new Map();
+    for (const c of cands) {
+      const g = `${c.y}|${c.k}`;
+      if (!groups.has(g)) groups.set(g, []);
+      groups.get(g).push(c);
+    }
+    const scored = [...groups.values()].map((cars) => {
+      const k = cars[0].k;
+      let nameScore = 0, nameText = null;
+      for (const t of texts) {
+        if (!inside(t.bbox)) continue;
+        const s = similarity(t.k, k);
+        if (s > nameScore) { nameScore = s; nameText = t; }
+      }
+      const ser = series.some((s) => inside(s.bbox) && s.num === cars[0].sn && s.total === cars[0].st) ? 0.35 : 0;
+      const evidence = (nameScore >= 0.5 ? nameScore : 0) + ser;
+      return { cars, nameScore, nameText, evidence, score: evidence + yearBonus(cars[0].y) };
+    }).sort((a, b) => b.score - a.score);
+
+    const best = scored[0];
+    const second = scored[1];
+    const sure = !second || best.score - second.score >= 0.2;
+    const byEvidence = [...scored].sort((a, b) => b.evidence - a.evidence);
+    const confirmed = byEvidence[0] === best && (!second || (best.evidence >= 0.35 && best.evidence - byEvidence[1].evidence >= 0.2));
+    if (best.nameText) usedTexts.add(best.nameText);
+    detections.push({
+      casting: castingOf(best.cars),
+      alternatives: sure ? [] : scored.slice(1, 4).map((s) => castingOf(s.cars)),
+      box: num.bbox,
+      how: best.nameScore >= 0.6 ? "număr + nume" : "număr",
+      score: best.score,
+      sure,
+      confirmed,
+    });
+  }
+
+  // 2) nume citit fără număr (ex. numărul e acoperit de etichetă de preț)
+  const taken = new Set(detections.map((d) => d.casting.k));
+  for (const t of texts) {
+    if (usedTexts.has(t) || squash(t.k).length < 5) continue;
+    let best = null, bestS = 0;
+    for (const k of matcher.keys) {
+      if (Math.abs(squash(k).length - squash(t.k).length) > 3) continue;
+      const s = similarity(t.k, k);
+      if (s > bestS) { bestS = s; best = k; }
+    }
+    if (!best || bestS < 0.84 || taken.has(best)) continue;
+    const cars = matcher.byKey.get(best).filter(inYears);
+    if (!cars.length) continue;
+    // pe ani diferiți pot fi mașini diferite; grupăm pe an + număr
+    const byYear = new Map();
+    for (const c of cars) {
+      const g = `${c.y}|${c.n}`;
+      if (!byYear.has(g)) byYear.set(g, []);
+      byYear.get(g).push(c);
+    }
+    const castings = [...byYear.values()].map(castingOf).sort((a, b) => yearBonus(b.y) - yearBonus(a.y));
+    const sureByYear = castings.length > 1 && yearBonus(castings[0].y) - yearBonus(castings[1].y) >= 0.2;
+    taken.add(best);
+    detections.push({
+      casting: castings[0],
+      alternatives: castings.length === 1 || sureByYear ? [] : castings.slice(1),
+      box: t.bbox,
+      how: "nume",
+      score: bestS,
+      sure: castings.length === 1 || sureByYear,
+      confirmed: castings.length === 1,
+    });
+  }
+  return detections;
+}
