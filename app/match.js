@@ -154,14 +154,15 @@ export function analyze({ words = [], lines = [] }, matcher, years, yearBonus = 
     if (squash(k).length >= 3 && /[A-Z]/.test(k)) texts.push({ k, bbox });
   };
   for (const l of lines) pushText(l.text, l.bbox);
+  // cuvinte single + grupuri de 2-3 cuvinte vecine pe același rând (numele lungi ies rupte)
+  const sameRow = (a, b) => Math.abs(center(a.bbox).y - center(b.bbox).y) < (a.bbox.y1 - a.bbox.y0) && b.bbox.x0 > a.bbox.x0;
   for (let i = 0; i < words.length; i++) {
     pushText(words[i].text, words[i].bbox);
-    const nx = words[i + 1];
-    if (nx && Math.abs(center(nx.bbox).y - center(words[i].bbox).y) < (words[i].bbox.y1 - words[i].bbox.y0)) {
-      pushText(words[i].text + " " + nx.text, {
-        x0: Math.min(words[i].bbox.x0, nx.bbox.x0), y0: Math.min(words[i].bbox.y0, nx.bbox.y0),
-        x1: Math.max(words[i].bbox.x1, nx.bbox.x1), y1: Math.max(words[i].bbox.y1, nx.bbox.y1),
-      });
+    let text = words[i].text, box = { ...words[i].bbox };
+    for (let j = i + 1; j <= i + 2 && j < words.length && sameRow(words[j - 1], words[j]); j++) {
+      text += " " + words[j].text;
+      box = { x0: Math.min(box.x0, words[j].bbox.x0), y0: Math.min(box.y0, words[j].bbox.y0), x1: Math.max(box.x1, words[j].bbox.x1), y1: Math.max(box.y1, words[j].bbox.y1) };
+      pushText(text, box);
     }
   }
 
