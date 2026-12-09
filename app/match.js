@@ -64,7 +64,55 @@ export function createMatcher(cars) {
     if (!byKey.has(c.k)) byKey.set(c.k, []);
     byKey.get(c.k).push(c);
   }
-  return { cars, byNum, byKey, keys: [...byKey.keys()] };
+  const keys = [...byKey.keys()];
+  // index de 4-grame pe numele „strivite”, pentru potrivirea pe bucăți de nume
+  const grams = new Map();
+  for (const k of keys) {
+    const q = squash(k);
+    for (let i = 0; i + 4 <= q.length; i++) {
+      const g = q.slice(i, i + 4);
+      if (!grams.has(g)) grams.set(g, new Set());
+      grams.get(g).add(k);
+    }
+  }
+  return { cars, byNum, byKey, keys, grams };
+}
+
+// Cât de bine se potrivește o bucată de nume citită (ex. „GAS MON”, „WISSAN SKYLINE”) cu un nume complet.
+// Numele de pe cartonaș e des acoperit parțial (degete, etichete de preț, ambalajul din față).
+function partialScore(tq, kq) {
+  if (kq.includes(tq)) return 1;
+  if (tq.length < 8) return 0;
+  let best = 0;
+  for (let i = 0; i + tq.length - 1 <= kq.length; i++) {
+    const s = similarity(tq, kq.slice(i, i + tq.length));
+    if (s > best) best = s;
+  }
+  return best;
+}
+
+function nameCandidates(t, matcher, inYearKeys) {
+  const tq = squash(t.k);
+  const out = new Map();
+  // a) numele întreg
+  for (const k of matcher.keys) {
+    if (!inYearKeys.has(k) || Math.abs(squash(k).length - tq.length) > 3) continue;
+    const sc = similarity(t.k, k);
+    if (sc >= 0.84) out.set(k, sc);
+  }
+  // b) bucată de nume (minim 6 litere): doar printre numele care au un 4-gram comun
+  if (tq.length >= 6) {
+    const pool = new Set();
+    for (let i = 0; i + 4 <= tq.length; i++) for (const k of matcher.grams.get(tq.slice(i, i + 4)) || []) pool.add(k);
+    for (const k of pool) {
+      if (!inYearKeys.has(k)) continue;
+      const kq = squash(k);
+      if (tq.length >= kq.length - 3) continue; // deja tratat la (a)
+      const sc = partialScore(tq, kq);
+      if (sc >= (tq.length < 8 ? 1 : 0.85)) out.set(k, Math.max(out.get(k) || 0, sc * 0.95));
+    }
+  }
+  return [...out.entries()].sort((a, b) => b[1] - a[1]);
 }
 
 // O „turnare” = același an + număr + nume (toate culorile împreună, fără STH-ul ascuns).
@@ -174,37 +222,38 @@ export function analyze({ words = [], lines = [] }, matcher, years, yearBonus = 
     });
   }
 
-  // 2) nume citit fără număr (ex. numărul e acoperit de etichetă de preț)
+  // 2) nume citit fără număr (ex. numărul e acoperit de etichetă de preț sau de degete)
   const taken = new Set(detections.map((d) => d.casting.k));
+  const inYearKeys = new Set(matcher.cars.filter(inYears).map((c) => c.k));
   for (const t of texts) {
     if (usedTexts.has(t) || squash(t.k).length < 5) continue;
-    let best = null, bestS = 0;
-    for (const k of matcher.keys) {
-      if (Math.abs(squash(k).length - squash(t.k).length) > 3) continue;
-      const s = similarity(t.k, k);
-      if (s > bestS) { bestS = s; best = k; }
+    const cands = nameCandidates(t, matcher, inYearKeys).filter(([k]) => !taken.has(k));
+    if (!cands.length) continue;
+    const [bestK, bestS] = cands[0];
+    // toate castingurile posibile: ale numelui cel mai bun (pe ani) + alte nume aproape la fel de bune
+    const closeKeys = cands.filter(([, sc]) => bestS - sc < 0.05).map(([k]) => k);
+    const castings = [];
+    for (const k of closeKeys) {
+      const byYear = new Map();
+      for (const c of matcher.byKey.get(k).filter(inYears)) {
+        const g = `${c.y}|${c.n}`;
+        if (!byYear.has(g)) byYear.set(g, []);
+        byYear.get(g).push(c);
+      }
+      castings.push(...[...byYear.values()].map(castingOf));
     }
-    if (!best || bestS < 0.84 || taken.has(best)) continue;
-    const cars = matcher.byKey.get(best).filter(inYears);
-    if (!cars.length) continue;
-    // pe ani diferiți pot fi mașini diferite; grupăm pe an + număr
-    const byYear = new Map();
-    for (const c of cars) {
-      const g = `${c.y}|${c.n}`;
-      if (!byYear.has(g)) byYear.set(g, []);
-      byYear.get(g).push(c);
-    }
-    const castings = [...byYear.values()].map(castingOf).sort((a, b) => yearBonus(b.y) - yearBonus(a.y));
-    const sureByYear = castings.length > 1 && yearBonus(castings[0].y) - yearBonus(castings[1].y) >= 0.2;
-    taken.add(best);
+    castings.sort((a, b) => (b.k === bestK) - (a.k === bestK) || yearBonus(b.y) - yearBonus(a.y));
+    const sureByYear = castings.length > 1 && closeKeys.length === 1 && yearBonus(castings[0].y) - yearBonus(castings[1].y) >= 0.2;
+    const single = castings.length === 1;
+    for (const k of closeKeys) taken.add(k);
     detections.push({
       casting: castings[0],
-      alternatives: castings.length === 1 || sureByYear ? [] : castings.slice(1),
+      alternatives: single || sureByYear ? [] : castings.slice(1, 4),
       box: t.bbox,
       how: "nume",
       score: bestS,
-      sure: castings.length === 1 || sureByYear,
-      confirmed: castings.length === 1,
+      sure: single || sureByYear,
+      confirmed: single && bestS >= 0.9,
     });
   }
   return detections;
