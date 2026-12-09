@@ -55,10 +55,12 @@ function ensureWorker() {
 // OCR-ul e sensibil la mărimea textului și la contrast, așa că facem mai multe treceri
 // (în modul live câte una pe cadru, pe rând): binarizare standard pentru „N/250”,
 // binarizare adaptivă (Sauvola) pentru numele scris închis pe fond deschis.
+// Filmarea se face de obicei de jos, deci numele de sub mașină e sursa principală:
+// două din trei treceri folosesc binarizarea adaptivă, care citește cel mai bine numele.
 const OCR_PASSES = [
-  { side: 1700, tm: "0" },
+  { side: 1700, tm: "2" },
+  { side: 2200, tm: "0" },
   { side: 1300, tm: "2" },
-  { side: 2400, tm: "0" },
 ];
 function prepCanvas(src, sx, sy, sw, sh, side) {
   const k = Math.min(3, side / Math.max(sw, sh));
@@ -237,9 +239,11 @@ function cardRegion(t, W, H) {
   const b = t.box;
   let r;
   if (t.det.how === "nume") {
+    // din poze reale: cartonașul are ~30-45 înălțimi de literă în lățime; numele poate fi citit doar parțial,
+    // deci ne luăm după înălțimea textului, nu după lățimea lui
     const w = b.x1 - b.x0, h = b.y1 - b.y0, cx = (b.x0 + b.x1) / 2;
-    const cw = Math.max(w * 2.2, h * 14);
-    r = { x0: cx - cw / 2, x1: cx + cw / 2, y0: b.y1 - cw * 1.05, y1: b.y1 + h * 0.8 };
+    const cw = Math.max(w * 1.4, h * 30);
+    r = { x0: cx - cw / 2, x1: cx + cw / 2, y0: b.y1 - cw * 0.75, y1: b.y1 + h * 0.8 }; // doar mașina + numele: pe stand partea de sus e acoperită de cartonașul din față
   } else {
     const w = b.x1 - b.x0;
     r = { x0: b.x1 - 17.7 * w, x1: b.x1 + 0.4 * w, y0: b.y0 - 3.5 * w, y1: b.y0 + 14.8 * w };
@@ -268,8 +272,10 @@ function renderTags() {
     }
     const cls = "l-" + LABEL_CLASS[dl.label];
     // eticheta mare, ancorată cu marginea dreaptă la marginea dreaptă a numărului, ca să nu iasă din ecran
-    const x = Math.max(8, W - t.box.x1);
-    let y = Math.min(Math.max(top, t.box.y1 + 8), H - 70);
+    // număr citit: eticheta sub numărul din colț; nume citit: eticheta deasupra numelui (peste mașină)
+    const byName = d.how === "nume";
+    const x = byName ? Math.max(8, W - Math.min(W, (t.box.x0 + t.box.x1) / 2 + 140)) : Math.max(8, W - t.box.x1);
+    let y = Math.min(Math.max(top, byName ? t.box.y0 - 78 : t.box.y1 + 8), H - 70);
     for (const p of placed) if (Math.abs(p.x - x) < 200 && Math.abs(p.y - y) < 70) y = p.y + 72;
     placed.push({ x, y });
     const alts = d.alternatives.length ? `<div class="t2 maybe">sau: ${esc(d.alternatives.slice(0, 2).map((a) => a.name + " (" + a.y + ")").join(", "))}</div>` : "";
