@@ -11,7 +11,7 @@ Clipurile **nu fac parte din proiect** și nu se publică: rămân local, pe cal
 node tools/test-match.mjs
 ```
 
-36 de verificări pe **texte citite real de OCR** din filmări, cu greșelile lor
+39 de verificări pe **texte citite real de OCR** din filmări, cu greșelile lor
 („SALT STREAXER”, „PRIFT BOX”, „79 CHEVY CNEVETTE”...). Verifică și:
 - alarmele false de evitat: „1970 Pontiac Firebird” obișnuit nu e anunțat ca STH-ul „'67 Pontiac Firebird 400”;
 - alegerea anului după serie („10/10”) și după ecusonul de an („2026”);
@@ -77,6 +77,19 @@ Niciun clip nu conține un TH sau STH. Clipurile 2690, 2691 și 2697 arată ca u
    cu aceleași litere e deja recunoscut în cadru, citirea parțială e ignorată.
 10. **Un număr „N/250” citit singur**, fără nume sau serie, e des greșit (ex. „Night Shifter #12”
    dintr-un cadru neclar, întors). E afișat doar dacă apare în cel puțin 2 cadre.
+
+## Alerta pentru TH/STH posibil (regulă stabilită cu utilizatorul)
+
+Orice mașină care **poate** fi TH sau STH primește alerta completă: sunet, vibrație, chenar verde,
+eticheta „SUPER TH” / „TREASURE HUNT” (cu „· verifică” când citirea e nesigură) și anunț vocal
+cu numele („Super Treasure Hunt: Drift-Ender. Verifică!”). Asta include:
+- numărul are o variantă STH (mașina poate fi cea obișnuită, adică un „dud”);
+- numele există în mai mulți ani și doar unul are TH/STH. Exemplu: Drift-Ender e STH în 2026 (#13),
+  dar obișnuit în 2027 (#7); eticheta arată varianta rară, cu „sau: Drift-Ender (2027)”.
+
+Verificarea „e TH/STH sau dud” o face omul. Drift-Ender filmat în magazin a fost un dud; în
+cadrele extrase (1-2 pe secundă) nu l-am găsit, deci nu a putut fi testat pe imagine reală.
+E acoperit de testele din `tools/test-match.mjs`.
 
 ## Limitări cunoscute
 

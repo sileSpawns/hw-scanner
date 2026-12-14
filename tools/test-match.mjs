@@ -78,6 +78,17 @@ const datsun = [{ text: "1972", bbox: box(300, 400, 340, 420) }, { text: "DATSUN
   check("Datsun + ecusonul „2026” -> 2026 #211", r[0]?.casting.n === 211, first(r));
 }
 
+// Drift-Ender: 2026 #13 are variantă STH (filmat de utilizator, a fost „dud”). Trebuie anunțat mereu ca posibil STH.
+{
+  const r = analyze(line("DRIFT-ENDER"), M, Y, lot26);
+  check("Drift-Ender cu lot 2026 -> SUPER TREASURE HUNT", r[0]?.casting.n === 13 && r[0].casting.label === "SUPER TREASURE HUNT", first(r));
+  const r2 = analyze(line("DRIFT ENDER"), M, Y);
+  const rare = r2[0] && (r2[0].casting.label === "SUPER TREASURE HUNT" || r2[0].alternatives.some((a) => a.label === "SUPER TREASURE HUNT"));
+  check("Drift-Ender fără lot: varianta STH 2026 e printre opțiuni", rare, first(r2));
+  const r3 = analyze({ words: [{ text: "13/250", bbox: box(500, 0, 560, 20) }], lines: [] }, M, Y, lot26);
+  check("numărul 13/250 (lot 2026) -> Drift-Ender STH", r3[0]?.casting.label === "SUPER TREASURE HUNT", first(r3));
+}
+
 // 4) numere și serii
 check("„91250” = 9/250", readCollectionNumber("91250") === 9);
 check("„80/250” = 80", readCollectionNumber("80/250") === 80);

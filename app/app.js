@@ -279,6 +279,11 @@ function renderTags() {
       continue;
     }
     const cls = "l-" + LABEL_CLASS[dl.label];
+    // TH/STH posibil doar într-un alt an al aceluiași nume (ex. Drift-Ender 2027 obișnuit / 2026 STH):
+    // arătăm direct varianta rară, cu „sau” mașina obișnuită
+    const rareAlt = dl.alt && dl.label !== "Căutat";
+    const shown = rareAlt ? dl.alt : c;
+    const others = rareAlt ? [c, ...d.alternatives.filter((a) => a !== dl.alt)] : d.alternatives;
     // eticheta mare, ancorată cu marginea dreaptă la marginea dreaptă a numărului, ca să nu iasă din ecran
     // număr citit: eticheta sub numărul din colț; nume citit: eticheta deasupra numelui (peste mașină)
     const byName = d.how.startsWith("nume");
@@ -286,14 +291,14 @@ function renderTags() {
     let y = Math.min(Math.max(top, byName ? t.box.y0 - 78 : t.box.y1 + 8), H - 70);
     for (const p of placed) if (Math.abs(p.x - x) < 200 && Math.abs(p.y - y) < 70) y = p.y + 72;
     placed.push({ x, y });
-    const alts = d.alternatives.length ? `<div class="t2 maybe">sau: ${esc(d.alternatives.slice(0, 2).map((a) => a.name + " (" + a.y + ")").join(", "))}</div>` : "";
+    const alts = others.length ? `<div class="t2 maybe">sau: ${esc(others.slice(0, 2).map((a) => a.name + " (" + a.y + ")").join(", "))}</div>` : "";
     html.push(`<div class="tag ${cls} ${t.stale ? "stale" : ""}" data-key="${esc(key)}" style="right:${x}px;top:${y}px">
-      ${c.img ? `<img src="${esc(c.img)}" alt="" loading="lazy">` : `<div class="noimg"></div>`}
+      ${shown.img ? `<img src="${esc(shown.img)}" alt="" loading="lazy">` : `<div class="noimg"></div>`}
       <div>
-        <div class="t1">${esc(c.name)}${d.sure ? "" : "?"}</div>
-        <div class="t2">${c.y} · #${c.n}/250 · ${esc(c.s)} ${c.sn ? c.sn + "/" + c.st : ""}</div>
+        <div class="t1">${esc(shown.name)}${d.sure ? "" : "?"}</div>
+        <div class="t2">${shown.y} · #${shown.n}/250 · ${esc(shown.s)} ${shown.sn ? shown.sn + "/" + shown.st : ""}</div>
         ${alts}
-        <span class="b ${dl.maybe ? "b-maybe" : "b-" + LABEL_CLASS[dl.label]}">${dl.maybe ? "Posibil " : ""}${esc(LABEL_SHORT[dl.label])}</span>
+        ${(() => { const rare = dl.label !== "Căutat"; const m = dl.maybe && !rare; return `<span class="b ${m ? "b-maybe" : "b-" + LABEL_CLASS[dl.label]}">${m ? "Posibil " : ""}${esc(LABEL_SHORT[dl.label])}${dl.maybe && rare ? " · verifică" : ""}</span>`; })()}
       </div></div>`);
   }
   ov.innerHTML = html.join("");
@@ -323,6 +328,10 @@ function beep(freqs, dur = 0.12) {
     t += dur + 0.04;
   }
 }
+function say(text) {
+  if (!soundOn || !window.speechSynthesis) return;
+  try { const u = new SpeechSynthesisUtterance(text); u.lang = "ro-RO"; speechSynthesis.speak(u); } catch {}
+}
 function maybeAlert(d) {
   const dl = displayLabel(d);
   if (!dl.label) return;
@@ -335,8 +344,12 @@ function maybeAlert(d) {
   fl.style.borderColor = color; fl.classList.add("go");
   setTimeout(() => fl.classList.remove("go"), 700);
   const tones = { sth: [880, 1175, 1568, 2093], th: [784, 1047, 1319], want: [700] }[kind];
-  beep(dl.maybe ? tones.slice(0, 2) : tones);
+  // TH/STH: alertă completă de fiecare dată, și când citirea e nesigură sau poate fi mașina obișnuită
+  // (verificarea „dud sau nu” o face omul). Doar „Căutat” nesigur primește alertă scurtă.
+  const rare = kind === "sth" || kind === "th";
+  beep(dl.maybe && !rare ? tones.slice(0, 2) : tones);
   navigator.vibrate?.(kind === "want" ? 80 : [120, 60, 120]);
+  if (rare) say(`${kind === "sth" ? "Super Treasure Hunt" : "Treasure Hunt"}: ${(dl.alt || d.casting).name}. Verifică!`);
   if (!dl.maybe) addFound(d.casting, dl.label);
   else pushRecent(dl.alt || d.casting, dl); // la citire nesigură arătăm varianta rară posibilă
 }
@@ -344,7 +357,7 @@ function maybeAlert(d) {
 function pushRecent(c, dl) {
   const r = $("#recent");
   const el = document.createElement("span");
-  el.className = "b " + (dl.maybe ? "b-maybe" : "b-" + LABEL_CLASS[dl.label]);
+  el.className = "b " + (dl.maybe && dl.label === "Căutat" ? "b-maybe" : "b-" + LABEL_CLASS[dl.label]);
   el.textContent = `#${c.n} ${c.name}`;
   r.prepend(el);
   while (r.children.length > 8) r.lastChild.remove();
