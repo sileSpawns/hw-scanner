@@ -1,4 +1,5 @@
-import { createMatcher, analyze, castingOf, normName, similarity } from "./match.js";
+import { createMatcher, analyze, castingOf, normName, similarity, lotYear } from "./match.js";
+import { estimateSkew, prepCanvas } from "./vision.js";
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -50,30 +51,21 @@ function ensureWorker() {
   return state.workerReady;
 }
 
-// Pregătește imaginea pentru OCR: o aduce la latura lungă dată și o face alb-negru.
-// Testat pe cartonașe: textul alb pe albastru („6/250”) se citește doar după conversia în gri,
-// OCR-ul e sensibil la mărimea textului și la contrast, așa că facem mai multe treceri
-// (în modul live câte una pe cadru, pe rând): binarizare standard pentru „N/250”,
-// binarizare adaptivă (Sauvola) pentru numele scris închis pe fond deschis.
-// Filmarea se face de obicei de jos, deci numele de sub mașină e sursa principală:
-// două din trei treceri folosesc binarizarea adaptivă, care citește cel mai bine numele.
+// Treceri OCR (în modul live câte una pe cadru, pe rând). Din filmările de la raft:
+// - imaginea se îndreaptă mereu după unghiul liniilor (estimateSkew): fără asta textul înclinat nu se citește deloc;
+// - binarizarea standard (Otsu) a citit cel mai bine numele albastre pe alb;
+// - canalul roșu dă cel mai mult contrast pentru albastru pe alb (cele mai multe nume citite în teste);
+// - din când în când încercăm și textul vertical (cartonașe întoarse cu 90°; în teste -90° a adus nume noi).
 const OCR_PASSES = [
-  { side: 1700, tm: "2" },
-  { side: 2200, tm: "0" },
-  { side: 1300, tm: "2" },
+  { side: 1600, mode: "red", tm: "0", turn: 0 },
+  { side: 2000, mode: "gray", tm: "0", turn: 0 },
+  { side: 2000, mode: "red", tm: "0", turn: -90 },
+  { side: 1600, mode: "red", tm: "0", turn: 0 },
+  { side: 2000, mode: "gray", tm: "0", turn: 0 },
+  { side: 2000, mode: "red", tm: "0", turn: -90 },
+  { side: 1600, mode: "red", tm: "0", turn: 0 },
+  { side: 2000, mode: "red", tm: "0", turn: 90 },
 ];
-function prepCanvas(src, sx, sy, sw, sh, side) {
-  const k = Math.min(3, side / Math.max(sw, sh));
-  const c = document.createElement("canvas");
-  c.width = Math.round(sw * k); c.height = Math.round(sh * k);
-  const x = c.getContext("2d", { willReadFrequently: true });
-  x.imageSmoothingQuality = "high";
-  x.drawImage(src, sx, sy, sw, sh, 0, 0, c.width, c.height);
-  const d = x.getImageData(0, 0, c.width, c.height), p = d.data;
-  for (let i = 0; i < p.length; i += 4) p[i] = p[i + 1] = p[i + 2] = 0.299 * p[i] + 0.587 * p[i + 1] + 0.114 * p[i + 2];
-  x.putImageData(d, 0, 0);
-  return c;
-}
 
 async function ocr(canvas, tm = "0") {
   const w = await ensureWorker();
@@ -129,9 +121,10 @@ function grabFrame() {
   const cx = (vw - cw) / 2, cy = (vh - ch) / 2;
   state.pass = (state.pass + 1) % OCR_PASSES.length;
   const pass = OCR_PASSES[state.pass];
-  const c = prepCanvas(v, cx, cy, cw, ch, pass.side);
-  const toScreen = (b) => ({ x0: b.x0 / c.width * sw, x1: b.x1 / c.width * sw, y0: b.y0 / c.height * sh, y1: b.y1 / c.height * sh });
-  return { canvas: c, toScreen, tm: pass.tm };
+  const skew = estimateSkew(v, cx, cy, cw, ch);
+  const { canvas, backBox } = prepCanvas(v, cx, cy, cw, ch, pass.side, -skew + pass.turn, pass.mode);
+  const toScreen = (b) => { const q = backBox(b); return { x0: q.x0 * scale, x1: q.x1 * scale, y0: q.y0 * scale, y1: q.y1 * scale }; };
+  return { canvas, toScreen, tm: pass.tm };
 }
 
 async function loop() {
@@ -183,11 +176,12 @@ async function scanPhoto(fileOrUrl) {
   window.__lastOCR = [];
   state.tracks.clear();
   let total = 0;
-  for (const [i, pass] of OCR_PASSES.entries()) {
-    setStatus(`Citesc poza… ${i + 1}/${OCR_PASSES.length}`);
-    const c = prepCanvas(img, 0, 0, iw, ih, pass.side);
-    const r = iw / c.width;
-    const toScreen = (b) => ({ x0: ox + b.x0 * r * s, x1: ox + b.x1 * r * s, y0: oy + b.y0 * r * s, y1: oy + b.y1 * r * s });
+  const skew = estimateSkew(img, 0, 0, iw, ih);
+  const passes = OCR_PASSES.filter((p, i) => OCR_PASSES.findIndex((q) => q.side === p.side && q.mode === p.mode && q.turn === p.turn) === i);
+  for (const [i, pass] of passes.entries()) {
+    setStatus(`Citesc poza… ${i + 1}/${passes.length}`);
+    const { canvas: c, backBox } = prepCanvas(img, 0, 0, iw, ih, pass.side, -skew + pass.turn, pass.mode);
+    const toScreen = (b) => { const q = backBox(b); return { x0: ox + q.x0 * s, x1: ox + q.x1 * s, y0: oy + q.y0 * s, y1: oy + q.y1 * s }; };
     const res = await ocr(c, pass.tm);
     window.__lastOCR.push(res); // pentru depanare
     updateTracks(analyze(res, M, years, yearBonus), toScreen, false);
@@ -452,33 +446,53 @@ function openSheet(c, alternatives) {
 function closeSheet() { $("#sheet").hidden = true; }
 
 // ---------------- sesiunea de hunt (lotul) ----------------
-// Fiecare mașină recunoscută sigur (după nume/serie, nu doar după număr) votează pentru anul ei.
-// Când un an are majoritatea, îl anunțăm și arătăm ce TH/STH are colecția acelui an.
+// Fiecare nume citit sigur votează pentru toți anii în care există mașina cu acel nume
+// (citit împreună cu numărul „N/250”: doar pentru anul acela). Pe un stand, mașinile sunt
+// aproape toate din același an, deci anul comun iese repede în față, chiar dacă fiecare nume
+// luat separat ar putea fi din 2-3 ani. Ne uităm doar la ultimele LOT_WINDOW nume, ca la
+// trecerea la alt stand (alt an) lotul să se schimbe singur.
+const LOT_WINDOW = 15;
 let session = store.get("hw.session", null);
-if (!session || Date.now() - session.t > 12 * 3600 * 1000) session = newSession();
-function newSession() { return { t: Date.now(), counts: {}, seen: [], year: null }; }
+if (!session || !session.names || Date.now() - session.t > 12 * 3600 * 1000) session = newSession();
+function newSession() { return { t: Date.now(), names: [], seen: [], rare: [], year: null }; }
+// „Dud” = lot fără niciun TH/STH. Dacă am citit destule mașini și niciuna nu e TH/STH, îl semnalăm.
+const DUD_MIN = 10;
+function isDud() { return !!session.year && session.names.length >= DUD_MIN && !(session.rare || []).length; }
 function saveSession() { session.t = Date.now(); store.set("hw.session", session); }
+function lotState() { return lotYear(session.names.slice(-LOT_WINDOW), M); }
 
-function sessionTotal() { return Object.values(session.counts).reduce((a, b) => a + b, 0); }
 function yearBonus(y) {
-  const tot = sessionTotal();
   const recency = (y - 2024) * 0.01;
-  return tot ? recency + 0.35 * (session.counts[y] || 0) / tot : recency;
+  if (session.year) return recency + (y === session.year ? 0.4 : 0);
+  const { ranked, total } = lotState();
+  const r = ranked.find((x) => x.y === y);
+  return total ? recency + 0.3 * (r ? r.n : 0) / total : recency;
 }
 
 function addToSession(d) {
-  if (!d.confirmed) return;
   const c = d.casting;
-  if (session.seen.includes(c.key)) return;
-  session.seen.push(c.key);
-  session.counts[c.y] = (session.counts[c.y] || 0) + 1;
-  const tot = sessionTotal();
-  const [topY, topN] = Object.entries(session.counts).sort((a, b) => b[1] - a[1])[0];
-  if (topN >= 2 && topN / tot >= 0.6 && session.year !== +topY) {
-    session.year = +topY;
+  let entry = null;
+  if (d.how !== "nume" && d.confirmed) entry = { k: c.k, y: c.y };
+  else if (d.how === "nume" && d.nameClear) entry = { k: c.k };
+  if (!entry) return;
+  if (session.names.some((e) => e.k === entry.k)) {
+    // același nume citit iar: dacă acum avem și anul exact, îl actualizăm
+    if (entry.y) session.names.find((e) => e.k === entry.k).y = entry.y;
+  } else session.names.push(entry);
+  if (!session.seen.includes(c.key) && (entry.y || d.sure)) session.seen.push(c.key);
+  const lbl = displayLabel(d).label;
+  if ((lbl === "TREASURE HUNT" || lbl === "SUPER TREASURE HUNT") && !(session.rare ||= []).includes(c.key)) session.rare.push(c.key);
+  const wasDud = isDud();
+  const st = lotState();
+  if (st.year && st.year !== session.year) {
+    session.year = st.year;
     saveSession();
     announceLot(session.year);
   } else saveSession();
+  if (!wasDud && isDud()) {
+    beep([392, 330], 0.15);
+    setStatus(`Posibil DUD: niciun TH/STH printre ${session.names.length} mașini citite`);
+  }
   renderLotBar();
 }
 
@@ -489,6 +503,7 @@ function lotLists(y) {
 }
 
 function announceLot(y) {
+  if (!years.has(y)) { years.add(y); store.set("hw.years", [...years]); renderYears(); renderHunt(); } // recunoaștem și mașinile anului lotului
   const { sth, th } = lotLists(y);
   beep([523, 659, 784, 1047], 0.1);
   if (soundOn && window.speechSynthesis) {
@@ -503,24 +518,29 @@ function announceLot(y) {
 
 function renderLotBar() {
   const bar = $("#lotBar");
-  const tot = sessionTotal();
-  if (!tot) { bar.hidden = true; return; }
+  const { ranked, total } = lotState();
+  if (!total) { bar.hidden = true; return; }
   bar.hidden = false;
-  const dist = Object.entries(session.counts).sort((a, b) => b[1] - a[1]).map(([y, n]) => `${y}: ${n}`).join(" · ");
-  bar.innerHTML = session.year
-    ? `<span class="ly">Lot ${session.year}</span><span class="ld">${esc(dist)} · vezi TH/STH ›</span>`
-    : `<span class="ly">Lot: aflu anul…</span><span class="ld">${esc(dist)}</span>`;
+  const dist = `${total} nume · ` + ranked.slice(0, 3).map((r) => `${r.y}: ${r.n}`).join(" · ");
+  if (session.year) {
+    const { sth, th } = lotLists(session.year);
+    const found = (session.rare || []).length;
+    const tail = found ? `<b>${found} TH/STH găsite</b> · ` : isDud() ? `<b>posibil DUD</b> (0 TH/STH în ${session.names.length} mașini) · ` : "";
+    bar.innerHTML = `<span class="ly">Lot ${session.year}</span><span class="ld">${tail}${sth.length} STH · ${th.length} TH de căutat · vezi lista ›</span>`;
+  } else bar.innerHTML = `<span class="ly">Lot: aflu anul… (${total}/3)</span><span class="ld">${esc(dist)}</span>`;
 }
 
 function openLotSheet(y, fresh = false) {
-  y = y || +Object.entries(session.counts).sort((a, b) => b[1] - a[1])[0]?.[0] || Math.max(...years);
+  y = y || lotState().ranked[0]?.y || Math.max(...years);
   const { sth, th } = lotLists(y);
   const seen = new Set(session.seen);
   const mark = (c) => (seen.has(`${c.y}-${c.n}-${c.k}`) ? " · ✓ văzut în lot" : "");
-  const dist = Object.entries(session.counts).sort((a, b) => b[1] - a[1]).map(([yy, n]) => `${yy}: ${n} mașini`).join(", ");
+  const st = lotState();
+  const dist = st.total ? `${st.total} nume citite; se potrivesc cu ` + st.ranked.slice(0, 3).map((r) => `${r.y}: ${r.n}`).join(", ") : "";
   $("#sheetContent").innerHTML = `
     <h2>${fresh ? "Lotul e din " + y + "!" : "Lot din " + y}</h2>
     <p class="hint">${dist ? "Recunoscute până acum: " + esc(dist) + "." : "Încă nu am recunoscut nicio mașină."} Uită-te după numerele de mai jos.</p>
+    ${isDud() ? `<div class="note"><b>Posibil DUD.</b> Am citit ${session.names.length} mașini din lot și niciuna nu e TH sau STH. Lotul poate fi fără mașini rare (sau au fost deja luate).</div>` : ""}
     <div class="acts"><button class="btn ghost" id="lotReset">Începe un lot nou</button></div>
     <div class="list lot">
       <h3>Super Treasure Hunt ${y} (${sth.length})</h3>

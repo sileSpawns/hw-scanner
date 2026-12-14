@@ -13,6 +13,7 @@ export function normName(s) {
 
 // Comparație fără spații și apostroafe: OCR-ul le pierde des.
 const squash = (s) => s.replace(/[\s']/g, "");
+const letterCore = (k) => squash(k).replace(/[0-9]/g, "");
 
 export function similarity(a, b) {
   a = squash(a); b = squash(b);
@@ -75,7 +76,14 @@ export function createMatcher(cars) {
       grams.get(g).add(k);
     }
   }
-  return { cars, byNum, byKey, keys, grams };
+  // nume care diferă doar prin cifre („1970 PONTIAC FIREBIRD” / „'67 PONTIAC FIREBIRD 400”): OCR-ul citește prost cifrele
+  const byCore = new Map();
+  for (const k of keys) {
+    const c = letterCore(k);
+    if (!byCore.has(c)) byCore.set(c, []);
+    byCore.get(c).push(k);
+  }
+  return { cars, byNum, byKey, keys, grams, byCore };
 }
 
 // Cât de bine se potrivește o bucată de nume citită (ex. „GAS MON”, „WISSAN SKYLINE”) cu un nume complet.
@@ -226,13 +234,27 @@ export function analyze({ words = [], lines = [] }, matcher, years, yearBonus = 
   // 2) nume citit fără număr (ex. numărul e acoperit de etichetă de preț sau de degete)
   const taken = new Set(detections.map((d) => d.casting.k));
   const inYearKeys = new Set(matcher.cars.filter(inYears).map((c) => c.k));
-  for (const t of texts) {
-    if (usedTexts.has(t) || squash(t.k).length < 5) continue;
+  // textele mai lungi întâi: „CUSTOM VANSTER” are prioritate față de „VANSTER” din același loc
+  const byLen = [...texts].sort((a, b) => squash(b.k).length - squash(a.k).length);
+  const nameBoxes = [];
+  const covered = (b) => nameBoxes.some((o) => {
+    const ix = Math.min(b.x1, o.x1) - Math.max(b.x0, o.x0), iy = Math.min(b.y1, o.y1) - Math.max(b.y0, o.y0);
+    return ix > 0 && iy > 0 && ix * iy >= 0.5 * (b.x1 - b.x0) * (b.y1 - b.y0);
+  });
+  for (const t of byLen) {
+    if (usedTexts.has(t) || squash(t.k).length < 5 || covered(t.bbox)) continue;
     const cands = nameCandidates(t, matcher, inYearKeys).filter(([k]) => !taken.has(k));
     if (!cands.length) continue;
     const [bestK, bestS] = cands[0];
     // toate castingurile posibile: ale numelui cel mai bun (pe ani) + alte nume aproape la fel de bune
     const closeKeys = cands.filter(([, sc]) => bestS - sc < 0.05).map(([k]) => k);
+    const digits = (x) => x.replace(/[^0-9]/g, "");
+    if (digits(t.k) !== digits(bestK)) // cifrele nu sunt citite exact: poate fi oricare din numele cu aceleași litere
+      for (const k of matcher.byCore.get(letterCore(bestK)) || []) if (!closeKeys.includes(k) && inYearKeys.has(k) && !taken.has(k)) closeKeys.push(k);
+    // o bucată de nume („PONTIAC”, „VANSTER”) care se potrivește în mai multe nume nu spune nimic sigur
+    const partial = squash(t.k).length < squash(bestK).length - 3;
+    if (partial && closeKeys.length > 1) continue;
+    nameBoxes.push(t.bbox);
     const castings = [];
     for (const k of closeKeys) {
       const byYear = new Map();
@@ -255,7 +277,27 @@ export function analyze({ words = [], lines = [] }, matcher, years, yearBonus = 
       score: bestS,
       sure: single || sureByYear,
       confirmed: single && bestS >= 0.9,
+      nameClear: closeKeys.length === 1 && bestS >= 0.88, // numele e sigur, chiar dacă anul nu e
     });
   }
   return detections;
+}
+
+// Anul lotului. Fiecare nume citit sigur „acoperă” anii în care există în colecție
+// (un nume poate exista în 2-3 ani; dacă l-am citit cu numărul, doar anul acela).
+// Anul care acoperă aproape toate numele, cu avans clar față de următorul, e anul lotului.
+// entries: [{k, y?}]
+export function lotYear(entries, matcher, { min = 3, share = 0.75, lead = 2 } = {}) {
+  const cov = {};
+  for (const e of entries) {
+    const ys = e.y ? [e.y] : [...new Set((matcher.byKey.get(e.k) || []).map((c) => c.y))];
+    for (const y of ys) cov[y] = (cov[y] || 0) + 1;
+  }
+  const ranked = Object.entries(cov).map(([y, n]) => ({ y: +y, n })).sort((a, b) => b.n - a.n || b.y - a.y);
+  const top = ranked[0], second = ranked[1] || { n: 0 };
+  // 2025 și 2026 au multe modele comune (aceeași mașină, altă culoare), deci avansul crește încet;
+  // dacă un an acoperă TOATE numele citite (minim 5), ajunge și un avans de 1
+  const all = !!top && entries.length >= 5 && top.n === entries.length;
+  const ok = !!top && entries.length >= min && top.n >= share * entries.length && top.n - second.n >= (all ? 1 : lead);
+  return { year: ok ? top.y : null, ranked, total: entries.length };
 }
