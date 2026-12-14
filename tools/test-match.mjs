@@ -85,6 +85,9 @@ const datsun = [{ text: "1972", bbox: box(300, 400, 340, 420) }, { text: "DATSUN
   const r2 = analyze(line("DRIFT ENDER"), M, Y);
   const rare = r2[0] && (r2[0].casting.label === "SUPER TREASURE HUNT" || r2[0].alternatives.some((a) => a.label === "SUPER TREASURE HUNT"));
   check("Drift-Ender fără lot: varianta STH 2026 e printre opțiuni", rare, first(r2));
+  const r4 = analyze(line("DRIFT ENDER 3"), M, Y);
+  const rare4 = r4[0] && (r4[0].casting.label === "SUPER TREASURE HUNT" || r4[0].alternatives.some((a) => a.label === "SUPER TREASURE HUNT"));
+  check("citire reală IMG_2698 'DRIFT ENDER 3' -> posibil STH", rare4, first(r4));
   const r3 = analyze({ words: [{ text: "13/250", bbox: box(500, 0, 560, 20) }], lines: [] }, M, Y, lot26);
   check("numărul 13/250 (lot 2026) -> Drift-Ender STH", r3[0]?.casting.label === "SUPER TREASURE HUNT", first(r3));
 }

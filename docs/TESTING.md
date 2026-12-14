@@ -47,6 +47,7 @@ Pe GitHub Pages modul de test e inactiv.
 | IMG_2693 | cartonașe albastre văzute din față, pe cârlige | 17–21 | 0–1 (Kei Swap #80, după număr + serie) | nedetectat |
 | IMG_2700 | coș rotund, mașini amestecate | 20–34 | 0–1 (1972 Datsun Sunny Coupe 2026 #211, Căutat) | nedetectat |
 | IMG_2692 | podea (fără cartonașe) | – | – | – |
+| IMG_2698 | Drift-Ender pe cârlig (dud), apoi stivă de blistere de jos | 16 | 5 corecte: **Drift-Ender încercuit verde, „SUPER TH · verifică”** la 4,6 s; Deora Too'nd, Super Twin Mill, El Segundo Rallye | nedetectat (prea puține nume) |
 
 Niciun clip nu conține un TH sau STH. Clipurile 2690, 2691 și 2697 arată ca un **lot „dud”**.
 
@@ -87,9 +88,10 @@ Fără anunț vocal: ecranul e semnalul principal (cerința utilizatorului). Ast
 - numele există în mai mulți ani și doar unul are TH/STH. Exemplu: Drift-Ender e STH în 2026 (#13),
   dar obișnuit în 2027 (#7); eticheta arată varianta rară, cu „sau: Drift-Ender (2027)”.
 
-Verificarea „e TH/STH sau dud” o face omul. Drift-Ender filmat în magazin a fost un dud; în
-cadrele extrase (1-2 pe secundă) nu l-am găsit, deci nu a putut fi testat pe imagine reală.
-E acoperit de testele din `tools/test-match.mjs`.
+Verificarea „e TH/STH sau dud” o face omul. Drift-Ender filmat în magazin (IMG_2698) a fost un dud: aplicația l-a citit după nume
+(„DRIFT ENDER 3”) și l-a încercuit cu verde, cu „SUPER TH · verifică”. Textul citit e și în
+`tools/test-match.mjs`. Numărul 13/250 din colț, vizibil clar în primele 2 secunde, nu a fost citit:
+de îmbunătățit.
 
 ## Limitări cunoscute
 
