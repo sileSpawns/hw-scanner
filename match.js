@@ -263,9 +263,13 @@ export function analyze({ words = [], lines = [] }, matcher, years, yearBonus = 
     // cifrele nu sunt citite exact: poate fi oricare din numele cu aceleași litere ale căror cifre se potrivesc
     // cu ce s-a citit („70 PONTIAC FIREBIRD” → „1970 …”, nu „'67 … 400”; „PONTIAC FIREBIRD” → oricare)
     // (cifre citite și identice cu ale numelui = sigur; fără cifre citite = poate s-a pierdut un „'11” din față)
-    if (!(digits(t.k) && digits(t.k) === digits(bestK)))
-      for (const k of matcher.byCore.get(letterCore(bestK)) || [])
-        if (!closeKeys.includes(k) && inYearKeys.has(k) && !taken.has(k) && digits(k).includes(digits(t.k))) closeKeys.push(k);
+    if (!(digits(t.k) && digits(t.k) === digits(bestK))) {
+      const sameCore = (matcher.byCore.get(letterCore(bestK)) || []).filter((k) => k !== bestK && inYearKeys.has(k) && digits(k).includes(digits(t.k)));
+      // unul din ele e deja recunoscut în cadru: e aproape sigur aceeași mașină citită a doua oară
+      // (în teste: „PONTIAC FIREBIRD A” lângă „1970 PONTIAC FIREBIRD” devenea fals STH-ul „'67 … 400”)
+      if (sameCore.some((k) => taken.has(k))) continue;
+      for (const k of sameCore) if (!closeKeys.includes(k)) closeKeys.push(k);
+    }
     // o bucată de nume („PONTIAC”, „VANSTER”) care se potrivește în mai multe nume nu spune nimic sigur
     const partial = squash(t.k).length < squash(bestK).length - 3;
     if (partial && closeKeys.length > 1) continue;
