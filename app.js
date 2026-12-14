@@ -349,7 +349,6 @@ function maybeAlert(d) {
   const rare = kind === "sth" || kind === "th";
   beep(dl.maybe && !rare ? tones.slice(0, 2) : tones);
   navigator.vibrate?.(kind === "want" ? 80 : [120, 60, 120]);
-  if (rare) say(`${kind === "sth" ? "Super Treasure Hunt" : "Treasure Hunt"}: ${(dl.alt || d.casting).name}. Verifică!`);
   if (!dl.maybe) addFound(d.casting, dl.label);
   else pushRecent(dl.alt || d.casting, dl); // la citire nesigură arătăm varianta rară posibilă
 }
