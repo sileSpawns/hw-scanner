@@ -11,7 +11,7 @@ Clipurile **nu fac parte din proiect** și nu se publică: rămân local, pe cal
 node tools/test-match.mjs
 ```
 
-39 de verificări pe **texte citite real de OCR** din filmări, cu greșelile lor
+47 de verificări pe **texte citite real de OCR** din filmări, cu greșelile lor
 („SALT STREAXER”, „PRIFT BOX”, „79 CHEVY CNEVETTE”...). Verifică și:
 - alarmele false de evitat: „1970 Pontiac Firebird” obișnuit nu e anunțat ca STH-ul „'67 Pontiac Firebird 400”;
 - alegerea anului după serie („10/10”) și după ecusonul de an („2026”);
@@ -34,6 +34,10 @@ Rulează-l după orice schimbare în `app/match.js`.
    cât ar dura o trecere calmă pe lângă raft) și, la final, salvează jurnalul în
    `HW_OUT_DIR/live_v2691.json`: fiecare mașină recunoscută, textul citit, momentul, anul lotului.
    Modul funcționează **doar pe localhost**.
+4. **Recomandat: pas cu pas**, `?fakecam=/_test/v2691.mp4&step=0.5`. Clipul stă pe loc și avansează
+   cu 0,5 s după fiecare cadru citit, deci rezultatul nu mai depinde de viteza calculatorului sau de
+   panoul ascuns (în timp real, același clip a dat între 6 și 24 de cadre). `&passes=old` rulează
+   ciclul de treceri OCR de dinainte, pentru comparații A/B.
 
 Pe GitHub Pages modul de test e inactiv.
 
@@ -50,6 +54,17 @@ Pe GitHub Pages modul de test e inactiv.
 | IMG_2698 | Drift-Ender pe cârlig (dud), apoi stivă de blistere de jos | 16 | 5 corecte: **Drift-Ender încercuit verde, „SUPER TH · verifică”** la 4,6 s; Deora Too'nd, Super Twin Mill, El Segundo Rallye | nedetectat (prea puține nume) |
 
 Niciun clip nu conține un TH sau STH. Clipurile 2690, 2691 și 2697 arată ca un **lot „dud”**.
+
+### Rulare pas cu pas (0,5 s), după citirea numerelor albe, culoare și loturi (14.12.2026)
+
+| Clip | Cadre | Mașini | Lot | Loturi (case) pe raft |
+|---|---|---|---|---|
+| IMG_2691 | 34 | 15 corecte; Hako Type D: culoarea alege 2026 (0,68) în loc de 2027 | **2026** la 3,5 s | ’26 C, D, F, J, K, M |
+| IMG_2690 | 53 | 8 (ciclul vechi: 8); vezi limitări la „GRAND SPORT 3” | **2026** la 18,5 s | ’26 C, F, G, H, K, M |
+| IMG_2697 | 21 | 6; „3/250” (de fapt 103/250) doar galben „?”, nenumărat | **2026** la 3,5 s | ’26 D, J, K, M |
+| IMG_2698 | 21 | 6; **Drift-Ender: culoarea alege 2026 #13 (0,79)**, galben „? Posibil SUPER TH” | 2026 la 7,5 s (variabil) | ’26 D, F |
+
+Rezultatele variază de la o rulare la alta (ce trecere OCR nimerește ce cadru, cât durează încărcarea pozelor).
 
 ## Ce am învățat
 
@@ -92,6 +107,36 @@ Verificarea „e TH/STH sau dud” o face omul. Drift-Ender filmat în magazin (
 („DRIFT ENDER 3”) și l-a încercuit cu verde, cu „SUPER TH · verifică”. Textul citit e și în
 `tools/test-match.mjs`. Numărul 13/250 din colț, vizibil clar în primele 2 secunde, nu a fost citit:
 de îmbunătățit.
+
+## Identificare din mai multe semnale (cerința utilizatorului, 14.12.2026)
+
+O mașină e identificată din tot ce se vede: numele de sub mașină, numărul „N/250” din dreapta sus,
+seria „N/5”, ecusonul de an și **culoarea mașinii** (de pe cartonaș și din blister). Ajunge un singur
+semnal (de ex. doar numele), dar dacă el se potrivește cu mai multe variante, mașina rămâne
+**galbenă, cu „?”**, până se adună destule date:
+- **verde** = sigur de interes (STH/TH/căutat; la STH verifici tu dacă e dud);
+- **roșu** = sigur fără valoare;
+- **galben „?”** = citită, dar încă nu știm care variantă e (an, culoare). Dacă una din variante e TH/STH, apare eticheta mare galbenă „Posibil SUPER TH ?”.
+
+**Numărul din dreapta sus e ALB pe albastru.** Tesseract nu-l găsea deloc (nici pe cadrul întreg, nici
+pe decupaje, la nicio binarizare): e text deschis pe fond închis. Trecerea nouă inversează canalul
+roșu (`mode: "inv"` în `app/vision.js`) și folosește binarizarea locală Sauvola (`tm 2`); pe IMG_2698 a
+citit 13/250, 105/250, 84/250, iar pe IMG_2697 103/250 (vechea trecere citea „03/250”). O dată la 8 cadre
+(mai des pierdea nume). Un număr citit o singură dată apare galben „?”, fără alertă și fără să intre în lot.
+
+**Culoarea** (`colorSig` în `app/vision.js`): histogramă de nuanțe a zonei cartonașului (fără alb/gri și
+fără albastrul cerului), comparată cu pozele variantelor din bază. Drift-Ender pe IMG_2698: 2026 = 0,60-0,79,
+2025 = 0,06-0,16. Decide doar dacă diferența e clară (≥ 0,4 și cu 0,25 peste următoarea). Multe mașini
+2027 nu au poză în bază: atunci culoarea pune varianta potrivită prima, dar mașina rămâne „?”.
+
+**Loturi multiple pe raft** (`caseOf`/`shelfCases` în `app/match.js`): baza are litera lotului (case A, B,
+C…) doar la TH/STH, iar numerele lor cresc cu litera (2026: A 9-13, B 29-43, C 58-63…). Fiecare mașină
+identificată sigur își primește lotul după număr; raftul poate avea mai mulți ani și loturi, iar lista arată
+TH/STH-urile tuturor („Raft: ’26 D,F · ’25 E”). Lotul e estimat („probabil”): reeditările în altă culoare
+ale unor numere vechi apar în loturi mai noi.
+
+Ce nu e încă folosit: **logo-ul seriei** ca imagine (doar numele seriei apare ca text vertical, rar citit
+împreună cu „N/5”) și recunoașterea mașinii doar din formă, fără text.
 
 ## Limitări cunoscute
 

@@ -2,7 +2,7 @@
 // Textele de mai jos sunt citiri REALE ale OCR-ului din filmările de la raft (decembrie 2026),
 // cu greșelile lor tipice (litere lipsă, „3+” lipit de nume, cifre pierdute).
 import { readFileSync } from "node:fs";
-import { createMatcher, analyze, lotYear, readCollectionNumber, readSeriesNumber } from "../app/match.js";
+import { createMatcher, analyze, lotYear, readCollectionNumber, readSeriesNumber, caseOf, shelfCases } from "../app/match.js";
 
 const db = JSON.parse(readFileSync(new URL("../app/db.json", import.meta.url), "utf8"));
 const M = createMatcher(db.cars);
@@ -104,6 +104,21 @@ for (let i = 1; i <= seq.length && !at; i++) if (lotYear(seq.slice(0, i).map((k)
 check("lotul 2026 e găsit după cel mult 5 nume", at && at <= 5, `după ${at}`);
 check("2 nume nu ajung pentru lot", lotYear(seq.slice(0, 2).map((k) => ({ k })), M).year === null);
 check("un nume citit cu număr fixează anul", lotYear([{ k: "KEI SWAP", y: 2026 }, { k: "TIME SHIFTER", y: 2026 }, { k: "CLICK SHIFT", y: 2026 }], M).year === 2026);
+
+// 6) numere citite de trecerea inversată (cifre albe pe albastru, IMG_2698)
+check("„13/260” = 13", readCollectionNumber("13/260") === 13);
+check("„84/750” = 84", readCollectionNumber("84/750") === 84);
+check("„185/259” = 185", readCollectionNumber("185/259") === 185);
+check("„1/2500” nu e număr de colecție", readCollectionNumber("1/2500") === null);
+
+// 7) loturile (case) de pe raft: Drift-Ender 2026 #13 e în lotul A (TH #9 Buick Regal GNX, STH #13 Drift-Ender)
+{
+  const a = caseOf(M, 2026, 13);
+  check("2026 #13 -> lotul A", a.length === 1 && a[0].cs === "A", a.map((g) => g.cs).join(","));
+  const sc = shelfCases([{ y: 2026, n: 13 }, { y: 2026, n: 9 }, { y: 2025, n: 114 }], M);
+  check("raft cu 2 ani -> 2 loturi, cel mai văzut primul", sc.length === 2 && sc[0].y === 2026 && sc[0].cs === "A" && sc[1].y === 2025, sc.map((g) => g.y + g.cs).join(","));
+  check("lotul A 2026 are TH #9 și STH #13", sc[0].th.some((c) => c.n === 9) && sc[0].sth.some((c) => c.n === 13));
+}
 
 console.log(`\n${n - fail}/${n} teste trecute`);
 process.exit(fail ? 1 : 0);
