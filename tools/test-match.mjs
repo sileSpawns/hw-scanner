@@ -46,6 +46,15 @@ for (const txt of ["1970 PONTIAC FIREBIRD", "70 PONTIAC FIREBIRD"]) {
   const r = analyze(line("CORVETTE GRAND SPORT"), M, Y, lot26);
   check("„CORVETTE GRAND SPORT” are alternativa „'11 Corvette Grand Sport”", r[0] && r[0].alternatives.some((a) => a.n === 189), first(r));
 }
+// aceeași mașină citită de două ori în cadru: a doua citire, parțială, nu devine STH-ul cu nume asemănător
+{
+  const r = analyze({ words: [], lines: [{ text: "1970 PONTIAC FIREBIRD", bbox: box(0, 400, 300, 420) }, { text: "PONTIAC FIREBIRD A", bbox: box(0, 600, 300, 620) }] }, M, Y, lot26);
+  check("„PONTIAC FIREBIRD A” lângă „1970 PONTIAC FIREBIRD” nu e STH", !r.some((d) => d.casting.n === 249), r.map((d) => d.casting.n).join(","));
+}
+{
+  const r = analyze(line("PONTIAC FIREBIRD A"), M, Y, lot26);
+  check("„PONTIAC FIREBIRD A” singur nu e anunțat sigur ca STH", !r.some((d) => d.casting.n === 249 && d.sure), first(r) || "nimic");
+}
 // fragment care se potrivește în mai multe nume din anii activi: nu dă nimic
 {
   const r = analyze(line("PONTIAC"), M, Y, lot26);

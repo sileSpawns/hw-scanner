@@ -11,7 +11,7 @@ Clipurile **nu fac parte din proiect** și nu se publică: rămân local, pe cal
 node tools/test-match.mjs
 ```
 
-34 de verificări pe **texte citite real de OCR** din filmări, cu greșelile lor
+36 de verificări pe **texte citite real de OCR** din filmări, cu greșelile lor
 („SALT STREAXER”, „PRIFT BOX”, „79 CHEVY CNEVETTE”...). Verifică și:
 - alarmele false de evitat: „1970 Pontiac Firebird” obișnuit nu e anunțat ca STH-ul „'67 Pontiac Firebird 400”;
 - alegerea anului după serie („10/10”) și după ecusonul de an („2026”);
@@ -71,7 +71,11 @@ Niciun clip nu conține un TH sau STH. Clipurile 2690, 2691 și 2697 arată ca u
    sigur. Asta e exact situația unui „dud” confundat cu un STH.
 8. **Seria („10/10”) și ecusonul de an („2026”)** citite lângă nume aleg anul corect
    (Datsun Sunny Coupe: 2026 #211, nu 2027 #62).
-9. **Un număr „N/250” citit singur**, fără nume sau serie, e des greșit (ex. „Night Shifter #12”
+9. **Aceeași mașină e citită des de două ori în cadru**, o dată întreg și o dată parțial
+   („1970 PONTIAC FIREBIRD” + „PONTIAC FIREBIRD A”). A doua citire devenea fals STH-ul
+   „'67 Pontiac Firebird 400” și număra un TH/STH găsit într-un lot de fapt „dud”. Acum, dacă un nume
+   cu aceleași litere e deja recunoscut în cadru, citirea parțială e ignorată.
+10. **Un număr „N/250” citit singur**, fără nume sau serie, e des greșit (ex. „Night Shifter #12”
    dintr-un cadru neclar, întors). E afișat doar dacă apare în cel puțin 2 cadre.
 
 ## Limitări cunoscute
