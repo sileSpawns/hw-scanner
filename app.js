@@ -79,13 +79,44 @@ async function ocr(canvas, tm = "0") {
 }
 
 // ---------------- cameră ----------------
+// Pe iPhone, „camera din spate” implicită e una virtuală (dublă/triplă) care trece singură pe
+// ultra-wide/macro când te apropii de raft. Alegem lentila principală (1x) și o ținem fixă.
+// Etichetele sunt în limba telefonului („Back Camera”, „Back Ultra Wide Camera”, „Back Triple Camera”…).
+const CAM_SPECIAL = /dual|triple|dubl|tripl|ultra|tele|wide|unghi|macro|depth|adâncime|tof|infra/i;
+const CAM_FRONT = /front|față|fata|selfie|facetime|user/i;
+const camSize = { width: { ideal: 1920 }, height: { ideal: 1080 } };
+async function backCameras() {
+  try {
+    return (await navigator.mediaDevices.enumerateDevices()).filter((d) => d.kind === "videoinput" && d.label && !CAM_FRONT.test(d.label));
+  } catch { return []; }
+}
+function camName(d) {
+  return !d ? "Cam" : CAM_SPECIAL.test(d.label) ? (/ultra|unghi/i.test(d.label) ? "0.5x" : /tele/i.test(d.label) ? "Tele" : /dual|dubl|tripl|triple/i.test(d.label) ? "Auto" : "Cam") : "1x";
+}
+async function openStream(deviceId) {
+  return navigator.mediaDevices.getUserMedia({
+    video: deviceId ? { deviceId: { exact: deviceId }, ...camSize } : { facingMode: { ideal: "environment" }, ...camSize },
+    audio: false,
+  });
+}
 async function startCamera() {
   unlockAudio();
   try {
-    state.stream = await navigator.mediaDevices.getUserMedia({
-      video: { facingMode: { ideal: "environment" }, width: { ideal: 1920 }, height: { ideal: 1080 } },
-      audio: false,
-    });
+    const saved = TEST_VIDEO ? null : store.get("hw.cam", null);
+    state.stream = await openStream(saved).catch(() => openStream(null));
+    if (!TEST_VIDEO) {
+      // etichetele camerelor apar abia după ce avem permisiunea, deci alegem după prima pornire
+      state.cams = await backCameras();
+      const cur = state.stream.getVideoTracks()[0]?.getSettings().deviceId;
+      const want = state.cams.find((d) => d.deviceId === saved) || state.cams.find((d) => !CAM_SPECIAL.test(d.label));
+      if (want && want.deviceId !== cur) {
+        state.stream.getTracks().forEach((t) => t.stop());
+        state.stream = await openStream(want.deviceId).catch(() => openStream(null));
+      }
+      state.camId = state.stream.getVideoTracks()[0]?.getSettings().deviceId || want?.deviceId;
+      $("#camBtn").hidden = state.cams.length < 2;
+      $("#camBtn").textContent = camName(state.cams.find((d) => d.deviceId === state.camId));
+    }
   } catch (e) {
     setStatus("Nu am acces la cameră. Folosește „Fă o poză”, sau permite camera din Setări › Safari.");
     return;
@@ -103,11 +134,32 @@ async function startCamera() {
   loop();
 }
 
+// „Cam”: trece la următoarea cameră din spate și o ține minte (implicit: lentila principală, 1x)
+async function switchCamera() {
+  const cams = state.cams || [];
+  if (cams.length < 2 || state.mode !== "live") return;
+  const i = cams.findIndex((d) => d.deviceId === state.camId);
+  const next = cams[(i + 1) % cams.length];
+  try {
+    const s = await openStream(next.deviceId);
+    state.stream?.getTracks().forEach((t) => t.stop());
+    state.stream = s;
+    state.camId = next.deviceId;
+    store.set("hw.cam", next.deviceId);
+    const v = $("#video");
+    v.srcObject = s;
+    await v.play().catch(() => {});
+    state.tracks.clear();
+    $("#camBtn").textContent = camName(next);
+    setStatus(`Cameră: ${next.label}`);
+  } catch { setStatus("Nu pot porni camera aceea"); }
+}
 function stopCamera() {
   state.mode = "idle";
   state.stream?.getTracks().forEach((t) => t.stop());
   state.stream = null;
   $("#stopBtn").hidden = true;
+  $("#camBtn").hidden = true;
   $("#intro").hidden = false;
   $("#overlay").innerHTML = "";
   setStatus("Oprit");
@@ -766,6 +818,7 @@ document.querySelectorAll(".tabs button").forEach((b) => {
 function setStatus(s) { $("#status").textContent = s; }
 $("#startBtn").onclick = startCamera;
 $("#stopBtn").onclick = stopCamera;
+$("#camBtn").onclick = switchCamera;
 for (const id of ["#photoInput", "#photoInput2"]) {
   $(id).addEventListener("change", (e) => { const f = e.target.files[0]; if (f) scanPhoto(f); e.target.value = ""; });
 }
