@@ -80,9 +80,9 @@ Niciun clip nu conține un TH sau STH. Clipurile 2690, 2691 și 2697 arată ca u
 
 ## Alerta pentru TH/STH posibil (regulă stabilită cu utilizatorul)
 
-Orice mașină care **poate** fi TH sau STH primește alerta completă: sunet, vibrație, chenar verde,
-eticheta „SUPER TH” / „TREASURE HUNT” (cu „· verifică” când citirea e nesigură) și anunț vocal
-cu numele („Super Treasure Hunt: Drift-Ender. Verifică!”). Asta include:
+Orice mașină care **poate** fi TH sau STH apare direct pe ecranul camerei încercuită cu verde, cu
+eticheta „SUPER TH” / „TREASURE HUNT” (cu „· verifică” când citirea e nesigură), plus beep și vibrație.
+Fără anunț vocal: ecranul e semnalul principal (cerința utilizatorului). Asta include:
 - numărul are o variantă STH (mașina poate fi cea obișnuită, adică un „dud”);
 - numele există în mai mulți ani și doar unul are TH/STH. Exemplu: Drift-Ender e STH în 2026 (#13),
   dar obișnuit în 2027 (#7); eticheta arată varianta rară, cu „sau: Drift-Ender (2027)”.
