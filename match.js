@@ -40,7 +40,8 @@ function digitize(s) {
 export function readCollectionNumber(text) {
   const t = digitize(text.replace(/\s+/g, ""));
   // bara „/” e citită uneori ca 1 sau 7 („91250” = 9/250)
-  const m = t.match(/(?:^|[^0-9])(\d{1,3})[/\\]250/) || t.match(/^(\d{1,3})[17]250$/);
+  // numitorul e citit uneori „260”, „259”, „750” (trecerea inversată pe cifre albe, IMG_2698)
+  const m = t.match(/(?:^|[^0-9])(\d{1,3})[/\\](?:25\d|260|750)(?![0-9])/) || t.match(/^(\d{1,3})[17]250$/);
   if (!m) return null;
   const n = parseInt(m[1], 10);
   return n >= 1 && n <= 250 ? n : null;
@@ -328,4 +329,53 @@ export function lotYear(entries, matcher, { min = 3, share = 0.75, lead = 2 } = 
   const all = !!top && entries.length >= 5 && top.n === entries.length;
   const ok = !!top && entries.length >= min && top.n >= share * entries.length && top.n - second.n >= (all ? 1 : lead);
   return { year: ok ? top.y : null, ranked, total: entries.length };
+}
+
+// ---------------- loturi (case A, B, C…) ----------------
+// Baza are litera lotului doar la TH/STH. Numerele lor cresc cu litera (2026: A 9-13, B 29-43, C 58-63…),
+// deci intervalul de numere al fiecărui lot se poate estima, iar o mașină văzută pe raft își primește
+// lotul după număr. Un raft poate avea mai multe loturi și mai mulți ani amestecați: le întoarcem pe toate.
+const caseTables = new WeakMap();
+export function caseTable(matcher) {
+  if (caseTables.has(matcher)) return caseTables.get(matcher);
+  const t = new Map(); // an -> [{cs, lo, hi, th, sth}]
+  for (const c of matcher.cars) {
+    if (!c.cs) continue;
+    if (!t.has(c.y)) t.set(c.y, new Map());
+    const m = t.get(c.y);
+    if (!m.has(c.cs)) m.set(c.cs, { y: c.y, cs: c.cs, lo: c.n, hi: c.n, th: [], sth: [] });
+    const g = m.get(c.cs);
+    g.lo = Math.min(g.lo, c.n); g.hi = Math.max(g.hi, c.n);
+    if (c.sth) g.sth.push(c); else if (c.l === "TREASURE HUNT") g.th.push(c);
+  }
+  const out = new Map([...t].map(([y, m]) => [y, [...m.values()].sort((a, b) => a.lo - b.lo)]));
+  caseTables.set(matcher, out);
+  return out;
+}
+
+// loturile posibile pentru numărul n din anul y: cele al căror interval îl conține, altfel cel mai apropiat
+export function caseOf(matcher, y, n) {
+  const list = caseTable(matcher).get(y) || [];
+  if (!list.length) return [];
+  const inside = list.filter((g) => n >= g.lo && n <= g.hi);
+  if (inside.length) return inside;
+  const dist = (g) => (n < g.lo ? g.lo - n : n - g.hi);
+  const best = Math.min(...list.map(dist));
+  return list.filter((g) => dist(g) === best);
+}
+
+// cards: [{y, n}] mașinile identificate sigur pe raft. Întoarce loturile prezente, cele mai văzute întâi.
+export function shelfCases(cards, matcher) {
+  const acc = new Map();
+  for (const { y, n } of cards) {
+    const gs = caseOf(matcher, y, n);
+    for (const g of gs) {
+      const k = y + g.cs;
+      if (!acc.has(k)) acc.set(k, { ...g, count: 0, nums: [] });
+      const a = acc.get(k);
+      a.count += 1 / gs.length;
+      if (!a.nums.includes(n)) a.nums.push(n);
+    }
+  }
+  return [...acc.values()].sort((a, b) => b.count - a.count || b.y - a.y || a.lo - b.lo);
 }

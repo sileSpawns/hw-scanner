@@ -149,3 +149,10 @@ main{position:fixed;inset:0;bottom:calc(64px + var(--safe-b))}
 .hl.stale,.chip-no.stale{opacity:.4}
 .chip-no{position:absolute;pointer-events:auto;cursor:pointer;max-width:45vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
   background:#ff3b30;color:#fff;font:italic 800 14px/1 "Saira Condensed",sans-serif;padding:5px 8px;border-radius:8px}
+/* galben „?”: mașina e citită, dar nu știm încă sigur care e (an / variantă) => nici valoarea */
+.hl-maybe{border-color:#ffcc00;border-style:dashed;background:#ffcc0030}
+.hl-maybe.rare{box-shadow:0 0 18px #ffcc00aa}
+.chip-maybe{position:absolute;pointer-events:auto;cursor:pointer;max-width:55vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  background:#ffcc00;color:#1a1a1a;font:italic 800 14px/1 "Saira Condensed",sans-serif;padding:5px 8px;border-radius:8px}
+.chip-maybe.stale{opacity:.4}
+.tag.l-maybe{border-left-color:#ffcc00;outline:3px dashed #ffcc00}

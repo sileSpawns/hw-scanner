@@ -60,7 +60,8 @@ export function prepCanvas(src, sx, sy, sw, sh, side, rot = 0, mode = "red") {
   x.setTransform(1, 0, 0, 1, 0, 0);
   const d = x.getImageData(0, 0, cw, ch), p = d.data;
   for (let i = 0; i < p.length; i += 4) {
-    const v = mode === "red" ? p[i] : 0.299 * p[i] + 0.587 * p[i + 1] + 0.114 * p[i + 2];
+    // red: nume albastre pe alb; inv: numere albe pe albastru (N/250), inversate ca să fie text închis pe fond deschis
+    const v = mode === "red" ? p[i] : mode === "inv" ? 255 - p[i] : 0.299 * p[i] + 0.587 * p[i + 1] + 0.114 * p[i + 2];
     p[i] = p[i + 1] = p[i + 2] = v;
   }
   x.putImageData(d, 0, 0);
@@ -77,3 +78,31 @@ export function prepCanvas(src, sx, sy, sw, sh, side, rot = 0, mode = "red") {
   };
   return { canvas: c, backBox };
 }
+
+// Semnătura de culoare a unei zone: histogramă de nuanțe (12 × 30°) ponderată cu saturația, plus „negru”.
+// Albul și griul deschis sunt ignorate (fundalul pozelor din bază, blisterul), la fel albastrul deschis
+// al cerului de pe cartonaș (skipSky). Folosită doar ca să aleagă între variante (ani/culori) ale aceluiași nume.
+export function colorSig(px, w, x0, y0, x1, y1, skipSky = false) {
+  const h = new Float32Array(13);
+  let tot = 0;
+  x0 = Math.max(0, Math.round(x0)); y0 = Math.max(0, Math.round(y0));
+  x1 = Math.min(w, Math.round(x1)); y1 = Math.min(px.length / 4 / w, Math.round(y1));
+  for (let y = y0; y < y1; y += 2) {
+    for (let x = x0; x < x1; x += 2) {
+      const i = (y * w + x) * 4, r = px[i], g = px[i + 1], b = px[i + 2];
+      const mx = Math.max(r, g, b), mn = Math.min(r, g, b);
+      if (mx < 56) { h[12] += 0.6; tot += 0.6; continue; } // negru / foarte închis
+      const s = (mx - mn) / mx;
+      if (s < 0.25) continue; // alb, gri
+      const d = mx - mn;
+      let hue = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
+      hue = (hue * 60 + 360) % 360;
+      if (skipSky && hue >= 190 && hue <= 225 && mx > 150) continue; // cerul de pe cartonaș
+      h[Math.floor(hue / 30) % 12] += s;
+      tot += s;
+    }
+  }
+  if (tot) for (let k = 0; k < 13; k++) h[k] /= tot;
+  return h;
+}
+export const sigSimilarity = (a, b) => { let s = 0; for (let k = 0; k < 13; k++) s += Math.min(a[k], b[k]); return s; };

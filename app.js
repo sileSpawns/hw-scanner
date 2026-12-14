@@ -1,5 +1,5 @@
-import { createMatcher, analyze, castingOf, normName, similarity, lotYear } from "./match.js";
-import { estimateSkew, prepCanvas } from "./vision.js";
+import { createMatcher, analyze, castingOf, normName, similarity, lotYear, readCollectionNumber, readSeriesNumber, shelfCases } from "./match.js";
+import { estimateSkew, prepCanvas, colorSig, sigSimilarity } from "./vision.js";
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -55,15 +55,17 @@ function ensureWorker() {
 // - imaginea se îndreaptă mereu după unghiul liniilor (estimateSkew): fără asta textul înclinat nu se citește deloc;
 // - binarizarea standard (Otsu) a citit cel mai bine numele albastre pe alb;
 // - canalul roșu dă cel mai mult contrast pentru albastru pe alb (cele mai multe nume citite în teste);
-// - din când în când încercăm și textul vertical (cartonașe întoarse cu 90°; în teste -90° a adus nume noi).
+// - din când în când încercăm și textul vertical (cartonașe întoarse cu 90°; în teste -90° a adus nume noi);
+// - numărul „N/250” e ALB pe albastru: îl citește doar trecerea inversată („inv”) cu binarizare locală (Sauvola, tm 2);
+//   pe IMG_2698 a citit 13/250, 105/250, 84/250, unde celelalte treceri nu citeau nimic.
 const OCR_PASSES = [
   { side: 1600, mode: "red", tm: "0", turn: 0 },
-  { side: 2000, mode: "gray", tm: "0", turn: 0 },
+  { side: 2000, mode: "inv", tm: "2", turn: 0 },
   { side: 2000, mode: "red", tm: "0", turn: -90 },
+  { side: 2000, mode: "gray", tm: "0", turn: 0 },
   { side: 1600, mode: "red", tm: "0", turn: 0 },
   { side: 2000, mode: "gray", tm: "0", turn: 0 },
   { side: 2000, mode: "red", tm: "0", turn: -90 },
-  { side: 1600, mode: "red", tm: "0", turn: 0 },
   { side: 2000, mode: "red", tm: "0", turn: 90 },
 ];
 
@@ -71,7 +73,8 @@ async function ocr(canvas, tm = "0") {
   const w = await ensureWorker();
   if (state.tm !== tm) { await w.setParameters({ thresholding_method: tm }); state.tm = tm; }
   const { data } = await w.recognize(canvas);
-  const pick = (a) => (a || []).filter((x) => x.confidence > 25).map((x) => ({ text: x.text, bbox: x.bbox }));
+  // numerele „N/250” și „N/5” au des încredere mică, dar forma lor e strictă: le păstrăm (un număr singur e crezut abia din al doilea cadru)
+  const pick = (a) => (a || []).filter((x) => x.confidence > 25 || readCollectionNumber(x.text) || readSeriesNumber(x.text)).map((x) => ({ text: x.text, bbox: x.bbox }));
   return { words: pick(data.words), lines: pick(data.lines) };
 }
 
@@ -114,7 +117,7 @@ function stopCamera() {
 // Întâi „înghețăm” cadrul (createImageBitmap): desenatul direct din <video> pe o pânză citită de procesor
 // a durat ~3,5 s pe cadru în teste, din bitmap ~0,15 s. Și unghiul, și OCR-ul folosesc astfel același cadru.
 async function grabFrame() {
-  const v = $("#video"), st = $("#stage");
+  const v = TEST_STEP ? TEST_VIDEO : $("#video"), st = $("#stage");
   const vw = v.videoWidth, vh = v.videoHeight;
   if (!vw) return null;
   const sw = st.clientWidth, sh = st.clientHeight;
@@ -129,14 +132,106 @@ async function grabFrame() {
   // opțional: o trecere cu „zoom” citește doar centrul mărit (încercat pe IMG_2693, n-a adus citiri noi; nefolosit)
   const z = pass.zoom || 1, zx = cw * (1 - z) / 2, zy = ch * (1 - z) / 2;
   const { canvas, backBox } = prepCanvas(src, cx + zx, cy + zy, cw * z, ch * z, pass.side, -skew + pass.turn, pass.mode);
+  const thumb = makeThumb(src, cx, cy, cw, ch, sw, sh);
   src.close?.();
   const toScreen = (b) => { const q = backBox(b); return { x0: (q.x0 + zx) * scale, x1: (q.x1 + zx) * scale, y0: (q.y0 + zy) * scale, y1: (q.y1 + zy) * scale }; };
-  return { canvas, toScreen, tm: pass.tm };
+  return { canvas, toScreen, tm: pass.tm, thumb };
+}
+
+// Copie mică, color, a ce e pe ecran (coordonate ecran × k), pentru compararea culorilor cu pozele din bază.
+function makeThumb(src, sx, sy, sWidth, sHeight, screenW, screenH, dx = 0, dy = 0, dw = screenW, dh = screenH) {
+  try {
+    const k = 320 / Math.max(screenW, screenH);
+    const c = document.createElement("canvas");
+    c.width = Math.round(screenW * k); c.height = Math.round(screenH * k);
+    const x = c.getContext("2d", { willReadFrequently: true });
+    x.drawImage(src, sx, sy, sWidth, sHeight, dx * k, dy * k, dw * k, dh * k);
+    return { px: x.getImageData(0, 0, c.width, c.height).data, w: c.width, k };
+  } catch { return null; }
+}
+
+// ---------------- culoare: alege între variante după poza din bază ----------------
+// Pentru o citire nesigură (același nume în mai mulți ani, sau un număr fără nume) comparăm culorile mașinii
+// de pe ecran cu pozele variantelor. Pe IMG_2698 (Drift-Ender): 2026 = 0,60-0,70, 2025 = 0,06-0,16.
+// Mașinile fără poză în bază (multe din 2027) nu pot fi comparate: atunci rămâne „?”.
+const sigCache = new Map(); // url -> semnătură | null (eșuat) ; lipsă = se încarcă
+function imageSig(url) {
+  if (sigCache.has(url)) return sigCache.get(url);
+  sigCache.set(url, undefined);
+  const im = new Image();
+  im.crossOrigin = "anonymous";
+  im.onload = () => {
+    try {
+      const k = Math.min(1, 160 / Math.max(im.naturalWidth, im.naturalHeight));
+      const c = document.createElement("canvas");
+      c.width = Math.round(im.naturalWidth * k); c.height = Math.round(im.naturalHeight * k);
+      const x = c.getContext("2d", { willReadFrequently: true });
+      x.drawImage(im, 0, 0, c.width, c.height);
+      sigCache.set(url, colorSig(x.getImageData(0, 0, c.width, c.height).data, c.width, 0, 0, c.width, c.height));
+    } catch { sigCache.set(url, null); }
+    refineTracks(); // o poză nouă: reîncercăm mașinile nesigure de pe ecran
+  };
+  im.onerror = () => { sigCache.set(url, null); refineTracks(); };
+  im.src = url;
+  return undefined;
+}
+// semnăturile pozelor unei variante (obișnuită + STH etc.); null = nicio poză; undefined = încă se încarcă
+function castingSigs(c) {
+  const urls = [...new Set(c.cars.map((x) => x.img).filter(Boolean))];
+  if (!urls.length) return null;
+  const sigs = urls.map(imageSig);
+  if (sigs.some((s) => s === undefined)) return undefined;
+  const ok = sigs.filter(Boolean);
+  return ok.length ? ok : null;
+}
+// Reordonează variantele unei citiri nesigure după culoare. screenBox = textul citit, pe ecran.
+// Întoarce true dacă a schimbat ceva.
+function visualPick(d, screenBox, thumb) {
+  if (!thumb || d.sure || d.visualDone || !d.alternatives.length) return false;
+  const ov = $("#overlay"), W = ov.clientWidth, H = ov.clientHeight;
+  const cands = [d.casting, ...d.alternatives];
+  const sigs = cands.map(castingSigs);
+  if (sigs.some((s) => s === undefined)) return false; // pozele se încarcă; data viitoare
+  const reg = cardRegion({ box: screenBox, det: d }, W, H);
+  const live = colorSig(thumb.px, thumb.w, reg.x0 * thumb.k, reg.y0 * thumb.k, reg.x1 * thumb.k, reg.y1 * thumb.k, true);
+  const sc = sigs.map((s) => (s ? Math.max(...s.map((x) => sigSimilarity(live, x))) : null));
+  const known = sc.map((v, i) => i).filter((i) => sc[i] !== null).sort((i, j) => sc[j] - sc[i]);
+  if (!known.length) return false;
+  const unknown = sc.map((v, i) => i).filter((i) => sc[i] === null);
+  const b = known[0], b2 = known[1];
+  const clear = sc[b] >= 0.4 && (b2 === undefined || sc[b] - sc[b2] >= 0.25);
+  let order;
+  if (clear) order = [b, ...unknown, ...known.slice(1)];
+  else if (unknown.length && sc[b] < 0.2) order = [...unknown, ...known]; // nicio poză nu seamănă: probabil varianta fără poză
+  else return false;
+  d.casting = cands[order[0]];
+  d.alternatives = order.slice(1).map((i) => cands[i]);
+  d.visual = +(sc[order[0]] ?? 0).toFixed(2);
+  d.visualDone = true;
+  if (clear && !unknown.length) { d.sure = true; d.alternatives = []; } // culoarea a decis între toate variantele
+  return true;
+}
+function applyVisual(dets, toScreen, thumb) {
+  for (const d of dets) visualPick(d, toScreen(d.box), thumb);
+}
+// mașinile deja pe ecran, încă nesigure: reîncercăm culoarea pe cadrul în care au fost văzute
+// (pozele din bază se încarcă abia după prima citire, uneori după ce mașina a ieșit din cadru)
+function refineTracks() {
+  let changed = false;
+  for (const [key, t] of [...state.tracks]) {
+    if (!visualPick(t.det, t.box, t.thumb)) continue;
+    changed = true;
+    const nk = t.det.casting.key;
+    if (nk !== key) { state.tracks.delete(key); if (!state.tracks.has(nk)) state.tracks.set(nk, t); }
+    if (!weakRead(t)) { addToSession(t.det); maybeAlert(t.det); logDet(t.det); }
+  }
+  if (changed) renderTags();
 }
 
 async function loop() {
   if (state.mode !== "live") return;
-  if (document.hidden || state.busy) { setTimeout(loop, 400); return; }
+  if ((document.hidden && !TEST_STEP) || state.busy) { setTimeout(loop, 400); return; }
+  if (TEST_STEP && !(await testStep())) return;
   const f = await grabFrame();
   if (!f) { setTimeout(loop, 200); return; }
   state.busy = true;
@@ -145,8 +240,10 @@ async function loop() {
     const res = await ocr(f.canvas, f.tm);
     if (state.mode !== "live") return;
     const dets = analyze(res, M, years, yearBonus);
+    applyVisual(dets, f.toScreen, f.thumb);
     if (window.__testLog) window.__testFrames = (window.__testFrames || 0) + 1;
-    updateTracks(dets, f.toScreen, true);
+    updateTracks(dets, f.toScreen, true, f.thumb);
+    refineTracks();
     const n = [...state.tracks.values()].filter((t) => !t.stale).length;
     setStatus(`${((performance.now() - t0) / 1000).toFixed(1)} s/cadru · ${n ? n + " recunoscute" : "caut numărul „N/250”…"}`);
   } catch (e) {
@@ -185,6 +282,7 @@ async function scanPhoto(fileOrUrl) {
   state.tracks.clear();
   let total = 0;
   const skew = estimateSkew(img, 0, 0, iw, ih);
+  const thumb = makeThumb(img, 0, 0, iw, ih, sw, sh, ox, oy, iw * s, ih * s);
   const passes = OCR_PASSES.filter((p, i) => OCR_PASSES.findIndex((q) => q.side === p.side && q.mode === p.mode && q.turn === p.turn) === i);
   for (const [i, pass] of passes.entries()) {
     setStatus(`Citesc poza… ${i + 1}/${passes.length}`);
@@ -192,7 +290,9 @@ async function scanPhoto(fileOrUrl) {
     const toScreen = (b) => { const q = backBox(b); return { x0: ox + q.x0 * s, x1: ox + q.x1 * s, y0: oy + q.y0 * s, y1: oy + q.y1 * s }; };
     const res = await ocr(c, pass.tm);
     window.__lastOCR.push(res); // pentru depanare
-    updateTracks(analyze(res, M, years, yearBonus), toScreen, false);
+    const pdets = analyze(res, M, years, yearBonus);
+    applyVisual(pdets, toScreen, thumb);
+    updateTracks(pdets, toScreen, false, thumb);
   }
   const dets = [...state.tracks.values()];
   setStatus(`${((performance.now() - t0) / 1000).toFixed(1)} s · ${dets.length ? dets.length + " mașini recunoscute" : "nimic recunoscut: apropie-te ca numărul „N/250” să fie clar"}`);
@@ -206,7 +306,10 @@ function displayLabel(det) {
 }
 
 const weakRead = (t) => t.det.how === "număr" && !t.det.evidence && t.hits < 2;
-function updateTracks(dets, toScreen, live) {
+function logDet(d, weak = false) {
+  if (window.__testLog) window.__testLog.push({ t: +(TEST_VIDEO?.currentTime ?? 0).toFixed(1), y: d.casting.y, n: d.casting.n, name: d.casting.name, how: d.how + (weak ? " (o citire)" : ""), text: d.text, sure: d.sure, label: displayLabel(d).label, maybe: displayLabel(d).maybe, vis: d.visual, alts: d.alternatives.map((a) => a.y + "#" + a.n), lot: session.year });
+}
+function updateTracks(dets, toScreen, live, thumb = null) {
   const now = Date.now();
   const better = (a, b) => (a.sure !== b.sure ? a.sure : a.score >= b.score);
   const near = (a, b) => Math.hypot((a.x0 + a.x1 - b.x0 - b.x1) / 2, (a.y0 + a.y1 - b.y0 - b.y1) / 2) < 40;
@@ -223,13 +326,13 @@ function updateTracks(dets, toScreen, live) {
     }
     if (skip) continue;
     const t = state.tracks.get(key) || { first: now, hits: 0 };
-    Object.assign(t, { det: d, box, seen: now, hits: t.hits + 1, stale: false });
+    Object.assign(t, { det: d, box, seen: now, hits: t.hits + 1, stale: false, thumb });
     state.tracks.set(key, t);
     // un număr citit singur (fără nume sau serie) e des o citire greșită: îl credem abia din al doilea cadru
-    if (weakRead(t)) continue;
+    if (weakRead(t)) { logDet(d, true); continue; }
     addToSession(d);
     maybeAlert(d);
-    if (window.__testLog) window.__testLog.push({ t: +(TEST_VIDEO?.currentTime ?? 0).toFixed(1), y: d.casting.y, n: d.casting.n, name: d.casting.name, how: d.how, text: d.text, sure: d.sure, label: displayLabel(d).label, maybe: displayLabel(d).maybe, lot: session.year });
+    logDet(d);
   }
   if (live) {
     for (const [k, t] of state.tracks) {
@@ -266,19 +369,27 @@ function renderTags() {
   const html = [];
   const list = [...state.tracks.entries()].sort((a, b) => a[1].box.y0 - b[1].box.y0);
   for (const [key, t] of list) {
-    if (weakRead(t)) continue;
     const d = t.det, c = d.casting;
     const dl = displayLabel(d);
-    const hot = !!dl.label; // verde = de interes (STH, TH, căutat, sau posibil rar); roșu = nu
+    // verde = sigur de interes (STH, TH, căutat); roșu = sigur fără valoare;
+    // galben „?” = citită, dar încă nu știm sigur care variantă e (deci nici dacă e valoroasă)
+    const unsure = !d.sure || weakRead(t); // un număr citit o singură dată, fără nume: „?” până se confirmă
+    const hot = !!dl.label;
+    const rareMaybe = unsure && (dl.label === "SUPER TREASURE HUNT" || dl.label === "TREASURE HUNT");
     const reg = cardRegion(t, W, H);
-    html.push(`<div class="hl ${hot ? "hl-ok" : "hl-no"} ${t.stale ? "stale" : ""}" style="left:${reg.x0}px;top:${reg.y0}px;width:${reg.x1 - reg.x0}px;height:${reg.y1 - reg.y0}px"></div>`);
+    html.push(`<div class="hl ${unsure ? "hl-maybe" + (rareMaybe ? " rare" : "") : hot ? "hl-ok" : "hl-no"} ${t.stale ? "stale" : ""}" style="left:${reg.x0}px;top:${reg.y0}px;width:${reg.x1 - reg.x0}px;height:${reg.y1 - reg.y0}px"></div>`);
 
+    if (unsure && !rareMaybe) {
+      const opts = [c, ...d.alternatives].slice(0, 3).map((a) => "’" + String(a.y).slice(2)).join("/");
+      html.push(`<div class="chip-maybe ${t.stale ? "stale" : ""}" data-key="${esc(key)}" style="left:${Math.max(4, reg.x0 + 6)}px;top:${Math.max(top, reg.y0 + 6)}px">? ${esc(c.name)} · ${opts}${hot ? " · posibil " + esc(LABEL_SHORT[dl.label]) : ""}</div>`);
+      continue;
+    }
     if (!hot) {
       // mașină fără interes: doar un cip mic în colțul zonei roșii
       html.push(`<div class="chip-no ${t.stale ? "stale" : ""}" data-key="${esc(key)}" style="left:${Math.max(4, reg.x0 + 6)}px;top:${Math.max(top, reg.y0 + 6)}px">#${c.n} ${esc(c.name)}${d.sure ? "" : "?"}</div>`);
       continue;
     }
-    const cls = "l-" + LABEL_CLASS[dl.label];
+    const cls = rareMaybe ? "l-maybe" : "l-" + LABEL_CLASS[dl.label];
     // TH/STH posibil doar într-un alt an al aceluiași nume (ex. Drift-Ender 2027 obișnuit / 2026 STH):
     // arătăm direct varianta rară, cu „sau” mașina obișnuită
     const rareAlt = dl.alt && dl.label !== "Căutat";
@@ -295,17 +406,17 @@ function renderTags() {
     html.push(`<div class="tag ${cls} ${t.stale ? "stale" : ""}" data-key="${esc(key)}" style="right:${x}px;top:${y}px">
       ${shown.img ? `<img src="${esc(shown.img)}" alt="" loading="lazy">` : `<div class="noimg"></div>`}
       <div>
-        <div class="t1">${esc(shown.name)}${d.sure ? "" : "?"}</div>
+        <div class="t1">${d.sure ? "" : "? "}${esc(shown.name)}</div>
         <div class="t2">${shown.y} · #${shown.n}/250 · ${esc(shown.s)} ${shown.sn ? shown.sn + "/" + shown.st : ""}</div>
         ${alts}
-        ${(() => { const rare = dl.label !== "Căutat"; const m = dl.maybe && !rare; return `<span class="b ${m ? "b-maybe" : "b-" + LABEL_CLASS[dl.label]}">${m ? "Posibil " : ""}${esc(LABEL_SHORT[dl.label])}${dl.maybe && rare ? " · verifică" : ""}</span>`; })()}
+        ${(() => { const rare = dl.label !== "Căutat"; const m = dl.maybe || !d.sure; return `<span class="b ${m ? "b-maybe" : "b-" + LABEL_CLASS[dl.label]}">${m ? "Posibil " : ""}${esc(LABEL_SHORT[dl.label])}${m ? " ?" : rare ? " · verifică" : ""}</span>`; })()}
       </div></div>`);
   }
   ov.innerHTML = html.join("");
 }
 
 $("#overlay").addEventListener("click", (e) => {
-  const tag = e.target.closest(".tag, .chip-no");
+  const tag = e.target.closest(".tag, .chip-no, .chip-maybe");
   if (!tag) return;
   const t = state.tracks.get(tag.dataset.key);
   if (t) openSheet(t.det.casting, t.det.alternatives);
@@ -480,7 +591,7 @@ function closeSheet() { $("#sheet").hidden = true; }
 const LOT_WINDOW = 15;
 let session = store.get("hw.session", null);
 if (!session || !session.names || Date.now() - session.t > 12 * 3600 * 1000) session = newSession();
-function newSession() { return { t: Date.now(), names: [], seen: [], rare: [], year: null }; }
+function newSession() { return { t: Date.now(), names: [], seen: [], rare: [], year: null, cards: [] }; }
 // „Dud” = lot fără niciun TH/STH. Dacă am citit destule mașini și niciuna nu e TH/STH, îl semnalăm.
 const DUD_MIN = 10;
 function isDud() { return !!session.year && session.names.length >= DUD_MIN && !(session.rare || []).length; }
@@ -507,6 +618,8 @@ function addToSession(d) {
     if (entry.y) session.names.find((e) => e.k === entry.k).y = entry.y;
   } else session.names.push(entry);
   if (!session.seen.includes(c.key) && (entry.y || d.sure)) session.seen.push(c.key);
+  // mașini identificate sigur (an + număr): din ele aflăm loturile (case) de pe raft
+  if (d.sure && !(session.cards ||= []).some((x) => x.y === c.y && x.n === c.n)) session.cards.push({ y: c.y, n: c.n });
   const lbl = displayLabel(d).label;
   if ((lbl === "TREASURE HUNT" || lbl === "SUPER TREASURE HUNT") && !(session.rare ||= []).includes(c.key)) session.rare.push(c.key);
   const wasDud = isDud();
@@ -547,19 +660,36 @@ function announceLot(y) {
 function renderLotBar() {
   const bar = $("#lotBar");
   const { ranked, total } = lotState();
-  if (!total) { bar.hidden = true; return; }
+  const cases = shelfCases(session.cards || [], M);
+  if (!total && !cases.length) { bar.hidden = true; return; }
   bar.hidden = false;
   const dist = `${total} nume · ` + ranked.slice(0, 3).map((r) => `${r.y}: ${r.n}`).join(" · ");
   if (session.year) {
     const { sth, th } = lotLists(session.year);
     const found = (session.rare || []).length;
     const tail = found ? `<b>${found} TH/STH găsite</b> · ` : isDud() ? `<b>posibil DUD</b> (0 TH/STH în ${session.names.length} mașini) · ` : "";
-    bar.innerHTML = `<span class="ly">Lot ${session.year}</span><span class="ld">${tail}${sth.length} STH · ${th.length} TH de căutat · vezi lista ›</span>`;
+    const count = cases.length ? casesCount(cases) + " pe raft" : `${sth.length} STH · ${th.length} TH`;
+    bar.innerHTML = `<span class="ly">Lot ${session.year}${cases.length ? " · " + esc(casesShort(cases)) : ""}</span><span class="ld">${tail}${count} de căutat · vezi lista ›</span>`;
+  } else if (cases.length) {
+    bar.innerHTML = `<span class="ly">Raft: ${esc(casesShort(cases))}</span><span class="ld">${casesCount(cases)} posibile pe raft · vezi lista ›</span>`;
   } else bar.innerHTML = `<span class="ly">Lot: aflu anul… (${total}/3)</span><span class="ld">${esc(dist)}</span>`;
 }
 
+// „’26 A,C · ’25 E”
+function casesShort(cases) {
+  const by = new Map();
+  for (const g of cases) { if (!by.has(g.y)) by.set(g.y, []); by.get(g.y).push(g.cs); }
+  return [...by].sort((a, b) => b[0] - a[0]).map(([y, cs]) => "’" + String(y).slice(2) + " " + cs.sort().join(",")).join(" · ");
+}
+function casesCount(cases) {
+  const th = cases.reduce((s, g) => s + g.th.length, 0), sth = cases.reduce((s, g) => s + g.sth.length, 0);
+  return `${sth} STH · ${th} TH`;
+}
+const carKey = (c) => `${c.y}-${c.n}-${c.k}`;
+
 function openLotSheet(y, fresh = false) {
-  y = y || lotState().ranked[0]?.y || Math.max(...years);
+  const cases = shelfCases(session.cards || [], M);
+  y = y || lotState().ranked[0]?.y || cases[0]?.y || Math.max(...years);
   const { sth, th } = lotLists(y);
   const seen = new Set(session.seen);
   const mark = (c) => (seen.has(`${c.y}-${c.n}-${c.k}`) ? " · ✓ văzut în lot" : "");
@@ -570,7 +700,16 @@ function openLotSheet(y, fresh = false) {
     <p class="hint">${dist ? "Recunoscute până acum: " + esc(dist) + "." : "Încă nu am recunoscut nicio mașină."} Uită-te după numerele de mai jos.</p>
     ${isDud() ? `<div class="note"><b>Posibil DUD.</b> Am citit ${session.names.length} mașini din lot și niciuna nu e TH sau STH. Lotul poate fi fără mașini rare (sau au fost deja luate).</div>` : ""}
     <div class="acts"><button class="btn ghost" id="lotReset">Începe un lot nou</button></div>
+    ${cases.length ? `<div class="list lot">
+      <h3>Pe acest raft: ${esc(casesShort(cases))}</h3>
+      <p class="sub">Loturile (case) estimate din numerele mașinilor recunoscute sigur. Pe un raft pot fi mai mulți ani și mai multe loturi: aici sunt TH/STH-urile tuturor. Lotul e estimat după număr, deci e „probabil”.</p>
+      ${cases.map((g) => `<h3>${g.y} · lot ${esc(g.cs)}</h3>
+        <p class="sub">probabil; mașini văzute: #${[...g.nums].sort((a, b) => a - b).join(", #")}</p>
+        ${g.sth.map((c) => row({ ...c, key: carKey(c) }, c.l, (c.col ? " · " + esc(c.col) : "") + mark(c))).join("")}
+        ${g.th.map((c) => row({ ...c, key: carKey(c) }, c.l, mark(c))).join("")}`).join("")}
+    </div>` : ""}
     <div class="list lot">
+      ${cases.length ? `<h3>Tot anul ${y}</h3>` : ""}
       <h3>Super Treasure Hunt ${y} (${sth.length})</h3>
       <p class="sub">Același număr ca mașina obișnuită: verifică flacăra aurie, roțile de cauciuc, vopseaua Spectraflame.</p>
       ${sth.map((c) => row({ ...c, key: `${c.y}-${c.n}-${c.k}` }, c.l, (c.col ? " · " + esc(c.col) : "") + mark(c))).join("")}
@@ -641,22 +780,48 @@ if (test) scanPhoto(test);
 
 // Mod de test (doar local): ?fakecam=/_test/clip.mp4&rate=0.25 folosește un clip filmat în magazin
 // în locul camerei, pornind de la o sesiune curată, și ține jurnalul în window.__testLog.
-var TEST_VIDEO = null;
+var TEST_VIDEO = null, TEST_STEP = 0;
+// mod pas cu pas: următorul cadru al clipului; la final declanșează „ended”
+async function testStep() {
+  const v = TEST_VIDEO;
+  if (state.stepped) {
+    const t = v.currentTime + TEST_STEP;
+    if (t >= v.duration) { v.onended?.(); return false; }
+    await new Promise((r) => { v.addEventListener("seeked", r, { once: true }); v.currentTime = t; });
+  }
+  state.stepped = true;
+  return true;
+}
 const fake = params.get("fakecam");
 if (fake && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
   session = newSession(); saveSession(); renderLotBar();
   found = []; store.set("hw.found", found); renderFound();
   window.__testLog = [];
   TEST_VIDEO = document.createElement("video");
-  Object.assign(TEST_VIDEO, { src: fake, muted: true, playsInline: true });
+  Object.assign(TEST_VIDEO, { src: fake, muted: true, playsInline: true, preload: "auto" });
+  TEST_VIDEO.load();
+  // &step=0.5: clipul stă pe loc și avansează cu 0,5 s după fiecare cadru citit. Rezultatul nu mai depinde
+  // de viteza calculatorului sau de panoul ascuns (testele în timp real dădeau 6-24 de cadre pe același clip).
+  TEST_STEP = +(params.get("step") || 0);
+  // &passes=old: ciclul de treceri dinainte de trecerea inversată, pentru comparații A/B
+  if (params.get("passes") === "old") OCR_PASSES.splice(0, OCR_PASSES.length,
+    { side: 1600, mode: "red", tm: "0", turn: 0 }, { side: 2000, mode: "gray", tm: "0", turn: 0 }, { side: 2000, mode: "red", tm: "0", turn: -90 },
+    { side: 1600, mode: "red", tm: "0", turn: 0 }, { side: 2000, mode: "gray", tm: "0", turn: 0 }, { side: 2000, mode: "red", tm: "0", turn: -90 },
+    { side: 1600, mode: "red", tm: "0", turn: 0 }, { side: 2000, mode: "red", tm: "0", turn: 90 });
   navigator.mediaDevices.getUserMedia = async () => {
-    await TEST_VIDEO.play();
-    TEST_VIDEO.playbackRate = +(params.get("rate") || 0.25);
+    await ensureWorker(); // clipul pornește abia când OCR-ul e gata, ca primele secunde să nu se piardă
+    if (TEST_STEP) {
+      TEST_VIDEO.preload = "auto";
+      await new Promise((r) => (TEST_VIDEO.readyState >= 2 ? r() : TEST_VIDEO.addEventListener("loadeddata", r, { once: true })));
+    } else {
+      await TEST_VIDEO.play();
+      TEST_VIDEO.playbackRate = +(params.get("rate") || 0.25);
+    }
     TEST_VIDEO.onended = () => {
       window.__testDone = true; stopCamera();
       // serverul local (tools/serve.mjs, HW_OUT_DIR) salvează jurnalul pentru comparații între versiuni
       const name = (params.get("save") || fake.split("/").pop().replace(/\.\w+$/, "")) + ".json";
-      fetch("/_save/live_" + name, { method: "POST", body: JSON.stringify({ clip: fake, frames: window.__testFrames, lot: session.year, names: session.names, rare: session.rare, log: window.__testLog }, null, 1) }).catch(() => {});
+      fetch("/_save/live_" + name, { method: "POST", body: JSON.stringify({ clip: fake, frames: window.__testFrames, lot: session.year, names: session.names, rare: session.rare, cards: session.cards, cases: shelfCases(session.cards || [], M).map((g) => g.y + g.cs), log: window.__testLog }, null, 1) }).catch(() => {});
     };
     return TEST_VIDEO.captureStream();
   };
