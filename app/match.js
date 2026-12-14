@@ -174,6 +174,15 @@ export function analyze({ words = [], lines = [] }, matcher, years, yearBonus = 
     }
   }
 
+  // Ecusonul cu anul de pe cartonaș (steluța galbenă „2026”): indiciu pentru anul mașinilor din cadru.
+  // Folosit doar când în cadru apare un singur an.
+  const yearHints = new Set();
+  for (const w of words) {
+    const m = digitize(w.text.replace(/\s+/g, "")).match(/^(202[4-9])$/);
+    if (m) yearHints.add(+m[1]);
+  }
+  const yb = (y) => yearBonus(y) + (yearHints.size === 1 && yearHints.has(y) ? 0.25 : 0);
+
   // 1) numerele de colecție „N/250” = colțul dreapta-sus al fiecărui cartonaș
   const nums = [];
   const series = [];
@@ -211,7 +220,7 @@ export function analyze({ words = [], lines = [] }, matcher, years, yearBonus = 
       }
       const ser = series.some((s) => inside(s.bbox) && s.num === cars[0].sn && s.total === cars[0].st) ? 0.35 : 0;
       const evidence = (nameScore >= 0.5 ? nameScore : 0) + ser;
-      return { cars, nameScore, nameText, evidence, score: evidence + yearBonus(cars[0].y) };
+      return { cars, nameScore, nameText, evidence, score: evidence + yb(cars[0].y) };
     }).sort((a, b) => b.score - a.score);
 
     const best = scored[0];
@@ -224,8 +233,10 @@ export function analyze({ words = [], lines = [] }, matcher, years, yearBonus = 
       casting: castingOf(best.cars),
       alternatives: sure ? [] : scored.slice(1, 4).map((s) => castingOf(s.cars)),
       box: num.bbox,
+      text: (best.nameText ? best.nameText.k + " + " : "") + num.n + "/250",
       how: best.nameScore >= 0.6 ? "număr + nume" : "număr",
       score: best.score,
+      evidence: best.evidence, // 0 = doar numărul, fără nume sau serie care să-l confirme
       sure,
       confirmed,
     });
@@ -249,8 +260,12 @@ export function analyze({ words = [], lines = [] }, matcher, years, yearBonus = 
     // toate castingurile posibile: ale numelui cel mai bun (pe ani) + alte nume aproape la fel de bune
     const closeKeys = cands.filter(([, sc]) => bestS - sc < 0.05).map(([k]) => k);
     const digits = (x) => x.replace(/[^0-9]/g, "");
-    if (digits(t.k) !== digits(bestK)) // cifrele nu sunt citite exact: poate fi oricare din numele cu aceleași litere
-      for (const k of matcher.byCore.get(letterCore(bestK)) || []) if (!closeKeys.includes(k) && inYearKeys.has(k) && !taken.has(k)) closeKeys.push(k);
+    // cifrele nu sunt citite exact: poate fi oricare din numele cu aceleași litere ale căror cifre se potrivesc
+    // cu ce s-a citit („70 PONTIAC FIREBIRD” → „1970 …”, nu „'67 … 400”; „PONTIAC FIREBIRD” → oricare)
+    // (cifre citite și identice cu ale numelui = sigur; fără cifre citite = poate s-a pierdut un „'11” din față)
+    if (!(digits(t.k) && digits(t.k) === digits(bestK)))
+      for (const k of matcher.byCore.get(letterCore(bestK)) || [])
+        if (!closeKeys.includes(k) && inYearKeys.has(k) && !taken.has(k) && digits(k).includes(digits(t.k))) closeKeys.push(k);
     // o bucată de nume („PONTIAC”, „VANSTER”) care se potrivește în mai multe nume nu spune nimic sigur
     const partial = squash(t.k).length < squash(bestK).length - 3;
     if (partial && closeKeys.length > 1) continue;
@@ -265,15 +280,24 @@ export function analyze({ words = [], lines = [] }, matcher, years, yearBonus = 
       }
       castings.push(...[...byYear.values()].map(castingOf));
     }
-    castings.sort((a, b) => (b.k === bestK) - (a.k === bestK) || yearBonus(b.y) - yearBonus(a.y));
-    const sureByYear = castings.length > 1 && closeKeys.length === 1 && yearBonus(castings[0].y) - yearBonus(castings[1].y) >= 0.2;
-    const single = castings.length === 1;
+    castings.sort((a, b) => (b.k === bestK) - (a.k === bestK) || yb(b.y) - yb(a.y));
+    // seria („10/10”) citită lângă nume alege între anii aceluiași nume (ex. Datsun Sunny 2026 10/10 vs 2027 3/10)
+    let bySeries = false;
+    if (castings.length > 1) {
+      const h = Math.max(t.bbox.y1 - t.bbox.y0, 6), c0 = center(t.bbox);
+      const near = series.filter((sr) => { const c = center(sr.bbox); return Math.abs(c.x - c0.x) < 25 * h && Math.abs(c.y - c0.y) < 25 * h; });
+      const hit = castings.filter((c) => near.some((sr) => sr.num === c.sn && sr.total === c.st));
+      if (hit.length === 1) { castings.splice(castings.indexOf(hit[0]), 1); castings.unshift(hit[0]); bySeries = true; }
+    }
+    const sureByYear = castings.length > 1 && closeKeys.length === 1 && yb(castings[0].y) - yb(castings[1].y) >= 0.2;
+    const single = castings.length === 1 || (bySeries && closeKeys.length === 1);
     for (const k of closeKeys) taken.add(k);
     detections.push({
       casting: castings[0],
       alternatives: single || sureByYear ? [] : castings.slice(1, 4),
       box: t.bbox,
-      how: "nume",
+      text: t.k,
+      how: bySeries ? "nume + serie" : "nume",
       score: bestS,
       sure: single || sureByYear,
       confirmed: single && bestS >= 0.9,

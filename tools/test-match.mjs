@@ -1,0 +1,86 @@
+// Teste de regresie pentru recunoaștere (fără cameră, fără OCR): node tools/test-match.mjs
+// Textele de mai jos sunt citiri REALE ale OCR-ului din filmările de la raft (decembrie 2026),
+// cu greșelile lor tipice (litere lipsă, „3+” lipit de nume, cifre pierdute).
+import { readFileSync } from "node:fs";
+import { createMatcher, analyze, lotYear, readCollectionNumber, readSeriesNumber } from "../app/match.js";
+
+const db = JSON.parse(readFileSync(new URL("../app/db.json", import.meta.url), "utf8"));
+const M = createMatcher(db.cars);
+const Y = new Set([2026, 2027]);
+const box = (x0, y0, x1, y1) => ({ x0, y0, x1, y1 });
+const line = (text) => ({ words: [], lines: [{ text, bbox: box(0, 400, 300, 420) }] });
+const lot26 = (y) => (y - 2024) * 0.01 + (y === 2026 ? 0.4 : 0); // lot 2026 deja detectat
+
+let fail = 0, n = 0;
+function check(name, ok, info = "") {
+  n++;
+  if (!ok) fail++;
+  console.log(`${ok ? "ok  " : "FAIL"} ${name}${info ? "  (" + info + ")" : ""}`);
+}
+const first = (r) => r[0] && `${r[0].casting.y}#${r[0].casting.n} ${r[0].casting.name}`;
+
+// 1) nume citite din filmări -> mașina corectă (cu lotul 2026 cunoscut)
+const names = [
+  ["SALT STREAXER", 226, "Salt Streaker"], ["NAULERBACK", 33, "Haulerback"], ["TWN TAGS", 166, "Twin Tags"],
+  ["CHOP 'NBLOC", 182, "Chop 'n Bloc"], ["MORGAN SUPE 3", 138, "Morgan Super 3"], ["ORGAN SUPER 3", 138, "Morgan Super 3"],
+  ["CRUISE EB RUISER", 87, "Cruise Bruiser"], ["79 CHEVY CNEVETTE", 76, "'76 Chevy Chevette"], ["DRIFT ROX", 65, "Drift Box"],
+  ["PRIFT BOX", 65, "Drift Box"], ["HAKO TYPED", 78, "Hako Type D"], ["VAIRSTRIRE", 155, "Vairstrike"], ["GONE TAD", 165, "Gone Mad"],
+  ["70 BUICK 6SX", 183, "'70 Buick GSX"], ["1979 PONTIAC FIREDIND", 201, "1970 Pontiac Firebird"], ["BUICK RI VIERA", 228, "'66 Buick Riviera"],
+  ["POLESTOR", 84, "Polestar"], ["MAILED IT", 168, "Mailed It!"], ["CUSTOM VANSTER", 248, "Custom Vanster"], ["RAPID PULSE 5", 83, "Rapid Pulse"],
+];
+for (const [txt, num, nm] of names) {
+  const r = analyze(line(txt), M, Y, lot26);
+  check(`„${txt}” -> #${num} ${nm}`, r[0] && r[0].casting.n === num && r[0].casting.y === 2026, first(r) || "nimic");
+}
+
+// 2) alarme false de evitat: mașina obișnuită 1970 Pontiac Firebird nu e STH-ul '67 Pontiac Firebird 400
+for (const txt of ["1970 PONTIAC FIREBIRD", "70 PONTIAC FIREBIRD"]) {
+  const r = analyze(line(txt), M, Y, lot26);
+  check(`„${txt}” nu e anunțat sigur ca STH`, r[0] && r[0].casting.n === 201 && !r[0].alternatives.some((a) => a.n === 249), first(r));
+}
+{
+  const r = analyze(line("PONTIAC FIREBIRD"), M, Y, lot26);
+  check("„PONTIAC FIREBIRD” (fără cifre) e ignorat: poate fi oricare din cele două", r.length === 0, first(r) || "nimic");
+}
+{
+  const r = analyze(line("CORVETTE GRAND SPORT"), M, Y, lot26);
+  check("„CORVETTE GRAND SPORT” are alternativa „'11 Corvette Grand Sport”", r[0] && r[0].alternatives.some((a) => a.n === 189), first(r));
+}
+// fragment care se potrivește în mai multe nume din anii activi: nu dă nimic
+{
+  const r = analyze(line("PONTIAC"), M, Y, lot26);
+  check("fragmentul „PONTIAC” e ignorat", r.length === 0, first(r) || "nimic");
+}
+// fragment unic în anii activi (2026-2027 au doar „Custom Vanster”): e recunoscut
+{
+  const r = analyze(line("VANSTER"), M, Y, lot26);
+  check("fragmentul „VANSTER” -> Custom Vanster", r[0]?.casting.n === 248, first(r) || "nimic");
+}
+
+// 3) seria și ecusonul de an aleg anul (1972 Datsun Sunny Coupe: 2026 #211 10/10, 2027 #62 3/10)
+const datsun = [{ text: "1972", bbox: box(300, 400, 340, 420) }, { text: "DATSUN", bbox: box(345, 400, 420, 420) },
+  { text: "SUNNY", bbox: box(425, 400, 480, 420) }, { text: "COUPE", bbox: box(485, 400, 540, 420) }];
+{
+  const r = analyze({ words: [{ text: "10/10", bbox: box(500, 100, 540, 120) }, ...datsun], lines: [] }, M, Y);
+  check("Datsun + seria 10/10 -> 2026 #211", r[0]?.casting.n === 211 && r[0].sure, first(r));
+}
+{
+  const r = analyze({ words: [{ text: "2026", bbox: box(500, 50, 540, 70) }, ...datsun], lines: [] }, M, Y);
+  check("Datsun + ecusonul „2026” -> 2026 #211", r[0]?.casting.n === 211, first(r));
+}
+
+// 4) numere și serii
+check("„91250” = 9/250", readCollectionNumber("91250") === 9);
+check("„80/250” = 80", readCollectionNumber("80/250") === 80);
+check("„110” = seria 1/10", readSeriesNumber("110")?.total === 10);
+
+// 5) anul lotului din numele văzute (ordinea reală din IMG_2691)
+const seq = ["HAKO TYPE D", "PUNK ROD", "1970 PONTIAC FIREBIRD", "MORGAN SUPER 3", "CUSTOM VANSTER", "MAD DRIP", "RAPID PULSE"];
+let at = null;
+for (let i = 1; i <= seq.length && !at; i++) if (lotYear(seq.slice(0, i).map((k) => ({ k })), M).year === 2026) at = i;
+check("lotul 2026 e găsit după cel mult 5 nume", at && at <= 5, `după ${at}`);
+check("2 nume nu ajung pentru lot", lotYear(seq.slice(0, 2).map((k) => ({ k })), M).year === null);
+check("un nume citit cu număr fixează anul", lotYear([{ k: "KEI SWAP", y: 2026 }, { k: "TIME SHIFTER", y: 2026 }, { k: "CLICK SHIFT", y: 2026 }], M).year === 2026);
+
+console.log(`\n${n - fail}/${n} teste trecute`);
+process.exit(fail ? 1 : 0);

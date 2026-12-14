@@ -52,6 +52,8 @@ Aplicație web pentru iPhone/Android: deschizi linkul în Safari, apoi „Partaj
 - **Strat AR**: fiecare cartonaș citit se colorează pe ecran: **roșu** = nu e de interes, **verde** (pulsează) = STH / TH / căutat sau posibil rar.
 - **Sesiunea de hunt (lotul)**: fiecare nume citit sigur votează pentru **toți anii în care există** mașina cu acel nume (citit împreună cu „N/250”: doar anul acela). Pe un stand mașinile sunt aproape toate din același an, deci anul comun iese în față după ~5 nume, chiar dacă fiecare nume luat separat apare în 2-3 ani. Când un an acoperă ≥75% din ultimele 15 nume și are avans de 2, aplicația anunță „Lot din 2026” (sunet + voce) și arată lista cu TH și STH din colecția acelui an, cu cele deja văzute bifate. Anul lotului ajută apoi la alegerea anului pentru fiecare nume. „Începe un lot nou” resetează; la trecerea la un stand din alt an, lotul se schimbă singur.
 - **Citirea textului (din filmări reale la raft)**: numele e albastru pe alb și aproape mereu înclinat (5-30°). Înainte de OCR imaginea se îndreaptă după unghiul dominant al liniilor (`app/vision.js`), altfel Tesseract nu citește nimic. Din când în când se încearcă și rotirea cu ±90° pentru cartonașe întoarse.
+- **Posibil DUD**: când lotul e cunoscut și s-au citit cel puțin 10 mașini fără niciun TH/STH, bara de lot arată „posibil DUD”.
+- **Teste**: `node tools/test-match.mjs` (citiri reale din filmări, fără cameră) și modul „cameră falsă” pe localhost. Rezultatele și ce am învățat din filmări: [docs/TESTING.md](docs/TESTING.md).
 - **Vânătoare**: lista TH/STH pentru anii aleși + căutare după număr sau nume.
 - **Găsite**: istoricul mașinilor rare găsite (salvat pe telefon).
 - Butonul „Ani” de sus: alegi ce ani sunt pe raft (implicit 2026 și 2027).

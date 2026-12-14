@@ -111,7 +111,9 @@ function stopCamera() {
 }
 
 // Decupează exact ce vede utilizatorul (video e „cover”) și îl micșorează pentru OCR.
-function grabFrame() {
+// Întâi „înghețăm” cadrul (createImageBitmap): desenatul direct din <video> pe o pânză citită de procesor
+// a durat ~3,5 s pe cadru în teste, din bitmap ~0,15 s. Și unghiul, și OCR-ul folosesc astfel același cadru.
+async function grabFrame() {
   const v = $("#video"), st = $("#stage");
   const vw = v.videoWidth, vh = v.videoHeight;
   if (!vw) return null;
@@ -121,16 +123,21 @@ function grabFrame() {
   const cx = (vw - cw) / 2, cy = (vh - ch) / 2;
   state.pass = (state.pass + 1) % OCR_PASSES.length;
   const pass = OCR_PASSES[state.pass];
-  const skew = estimateSkew(v, cx, cy, cw, ch);
-  const { canvas, backBox } = prepCanvas(v, cx, cy, cw, ch, pass.side, -skew + pass.turn, pass.mode);
-  const toScreen = (b) => { const q = backBox(b); return { x0: q.x0 * scale, x1: q.x1 * scale, y0: q.y0 * scale, y1: q.y1 * scale }; };
+  let src = v;
+  try { src = await createImageBitmap(v); } catch {}
+  const skew = estimateSkew(src, cx, cy, cw, ch);
+  // opțional: o trecere cu „zoom” citește doar centrul mărit (încercat pe IMG_2693, n-a adus citiri noi; nefolosit)
+  const z = pass.zoom || 1, zx = cw * (1 - z) / 2, zy = ch * (1 - z) / 2;
+  const { canvas, backBox } = prepCanvas(src, cx + zx, cy + zy, cw * z, ch * z, pass.side, -skew + pass.turn, pass.mode);
+  src.close?.();
+  const toScreen = (b) => { const q = backBox(b); return { x0: (q.x0 + zx) * scale, x1: (q.x1 + zx) * scale, y0: (q.y0 + zy) * scale, y1: (q.y1 + zy) * scale }; };
   return { canvas, toScreen, tm: pass.tm };
 }
 
 async function loop() {
   if (state.mode !== "live") return;
   if (document.hidden || state.busy) { setTimeout(loop, 400); return; }
-  const f = grabFrame();
+  const f = await grabFrame();
   if (!f) { setTimeout(loop, 200); return; }
   state.busy = true;
   const t0 = performance.now();
@@ -138,6 +145,7 @@ async function loop() {
     const res = await ocr(f.canvas, f.tm);
     if (state.mode !== "live") return;
     const dets = analyze(res, M, years, yearBonus);
+    if (window.__testLog) window.__testFrames = (window.__testFrames || 0) + 1;
     updateTracks(dets, f.toScreen, true);
     const n = [...state.tracks.values()].filter((t) => !t.stale).length;
     setStatus(`${((performance.now() - t0) / 1000).toFixed(1)} s/cadru · ${n ? n + " recunoscute" : "caut numărul „N/250”…"}`);
@@ -146,7 +154,7 @@ async function loop() {
     setStatus("Eroare OCR: " + e.message);
   } finally {
     state.busy = false;
-    requestAnimationFrame(loop);
+    setTimeout(loop, 0); // nu requestAnimationFrame: acela se oprește când pagina nu e în față
   }
 }
 
@@ -197,6 +205,7 @@ function displayLabel(det) {
   return alt ? { label: alt.label, maybe: true, alt } : { label: null };
 }
 
+const weakRead = (t) => t.det.how === "număr" && !t.det.evidence && t.hits < 2;
 function updateTracks(dets, toScreen, live) {
   const now = Date.now();
   const better = (a, b) => (a.sure !== b.sure ? a.sure : a.score >= b.score);
@@ -207,7 +216,8 @@ function updateTracks(dets, toScreen, live) {
     // Același cartonaș citit diferit în alt cadru: păstrăm citirea mai sigură.
     let skip = false;
     for (const [k, o] of state.tracks) {
-      if (k === key || !near(o.box, box)) continue;
+      // același cartonaș (aproape pe ecran) sau același nume citit în alt an: păstrăm citirea mai sigură
+      if (k === key || (!near(o.box, box) && o.det.casting.k !== d.casting.k)) continue;
       if (better(d, o.det)) state.tracks.delete(k);
       else skip = true;
     }
@@ -215,8 +225,11 @@ function updateTracks(dets, toScreen, live) {
     const t = state.tracks.get(key) || { first: now, hits: 0 };
     Object.assign(t, { det: d, box, seen: now, hits: t.hits + 1, stale: false });
     state.tracks.set(key, t);
+    // un număr citit singur (fără nume sau serie) e des o citire greșită: îl credem abia din al doilea cadru
+    if (weakRead(t)) continue;
     addToSession(d);
     maybeAlert(d);
+    if (window.__testLog) window.__testLog.push({ t: +(TEST_VIDEO?.currentTime ?? 0).toFixed(1), y: d.casting.y, n: d.casting.n, name: d.casting.name, how: d.how, text: d.text, sure: d.sure, label: displayLabel(d).label, maybe: displayLabel(d).maybe, lot: session.year });
   }
   if (live) {
     for (const [k, t] of state.tracks) {
@@ -232,7 +245,7 @@ function updateTracks(dets, toScreen, live) {
 function cardRegion(t, W, H) {
   const b = t.box;
   let r;
-  if (t.det.how === "nume") {
+  if (t.det.how.startsWith("nume")) {
     // din poze reale: cartonașul are ~30-45 înălțimi de literă în lățime; numele poate fi citit doar parțial,
     // deci ne luăm după înălțimea textului, nu după lățimea lui
     const w = b.x1 - b.x0, h = b.y1 - b.y0, cx = (b.x0 + b.x1) / 2;
@@ -253,6 +266,7 @@ function renderTags() {
   const html = [];
   const list = [...state.tracks.entries()].sort((a, b) => a[1].box.y0 - b[1].box.y0);
   for (const [key, t] of list) {
+    if (weakRead(t)) continue;
     const d = t.det, c = d.casting;
     const dl = displayLabel(d);
     const hot = !!dl.label; // verde = de interes (STH, TH, căutat, sau posibil rar); roșu = nu
@@ -267,7 +281,7 @@ function renderTags() {
     const cls = "l-" + LABEL_CLASS[dl.label];
     // eticheta mare, ancorată cu marginea dreaptă la marginea dreaptă a numărului, ca să nu iasă din ecran
     // număr citit: eticheta sub numărul din colț; nume citit: eticheta deasupra numelui (peste mașină)
-    const byName = d.how === "nume";
+    const byName = d.how.startsWith("nume");
     const x = byName ? Math.max(8, W - Math.min(W, (t.box.x0 + t.box.x1) / 2 + 140)) : Math.max(8, W - t.box.x1);
     let y = Math.min(Math.max(top, byName ? t.box.y0 - 78 : t.box.y1 + 8), H - 70);
     for (const p of placed) if (Math.abs(p.x - x) < 200 && Math.abs(p.y - y) < 70) y = p.y + 72;
@@ -472,7 +486,8 @@ function yearBonus(y) {
 function addToSession(d) {
   const c = d.casting;
   let entry = null;
-  if (d.how !== "nume" && d.confirmed) entry = { k: c.k, y: c.y };
+  if (!d.how.startsWith("nume") && d.confirmed) entry = { k: c.k, y: c.y };
+  else if (d.how === "nume + serie" && d.nameClear) entry = { k: c.k, y: c.y }; // seria fixează anul
   else if (d.how === "nume" && d.nameClear) entry = { k: c.k };
   if (!entry) return;
   if (session.names.some((e) => e.k === entry.k)) {
@@ -503,6 +518,7 @@ function lotLists(y) {
 }
 
 function announceLot(y) {
+  window.__testLog?.push({ t: +(TEST_VIDEO?.currentTime ?? 0).toFixed(1), lotAnnounced: y, names: session.names.length });
   if (!years.has(y)) { years.add(y); store.set("hw.years", [...years]); renderYears(); renderHunt(); } // recunoaștem și mașinile anului lotului
   const { sth, th } = lotLists(y);
   beep([523, 659, 784, 1047], 0.1);
@@ -607,5 +623,30 @@ if ("serviceWorker" in navigator && location.protocol === "https:") navigator.se
 
 await loadDB();
 renderLotBar();
-const test = new URLSearchParams(location.search).get("test");
+const params = new URLSearchParams(location.search);
+const test = params.get("test");
 if (test) scanPhoto(test);
+
+// Mod de test (doar local): ?fakecam=/_test/clip.mp4&rate=0.25 folosește un clip filmat în magazin
+// în locul camerei, pornind de la o sesiune curată, și ține jurnalul în window.__testLog.
+var TEST_VIDEO = null;
+const fake = params.get("fakecam");
+if (fake && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+  session = newSession(); saveSession(); renderLotBar();
+  found = []; store.set("hw.found", found); renderFound();
+  window.__testLog = [];
+  TEST_VIDEO = document.createElement("video");
+  Object.assign(TEST_VIDEO, { src: fake, muted: true, playsInline: true });
+  navigator.mediaDevices.getUserMedia = async () => {
+    await TEST_VIDEO.play();
+    TEST_VIDEO.playbackRate = +(params.get("rate") || 0.25);
+    TEST_VIDEO.onended = () => {
+      window.__testDone = true; stopCamera();
+      // serverul local (tools/serve.mjs, HW_OUT_DIR) salvează jurnalul pentru comparații între versiuni
+      const name = (params.get("save") || fake.split("/").pop().replace(/\.\w+$/, "")) + ".json";
+      fetch("/_save/live_" + name, { method: "POST", body: JSON.stringify({ clip: fake, frames: window.__testFrames, lot: session.year, names: session.names, rare: session.rare, log: window.__testLog }, null, 1) }).catch(() => {});
+    };
+    return TEST_VIDEO.captureStream();
+  };
+  startCamera();
+}
