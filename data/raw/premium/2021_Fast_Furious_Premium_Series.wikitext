@@ -1,0 +1,280 @@
+==Euro Fast==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Tampos'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5 
+|GPK55
+|[[Aston Martin 1963 DB5|Aston Martin DB5]]
+|Silver 
+|Detailed headlights & taillights, Aston Martin emblem on front & rear, 'DB5' on rear
+|Chrome [[D7RR]]
+|''Fast & Furious 6''
+|Base Code(s): N38, N39
+|[[File:Fast_-_Aston_Martin_DB5.jpg|100px]]
+|[[File:FFFE0005.jpeg|100px]]
+|-
+|2/5
+|GPK54
+|[[McLaren 720S]]
+|Metalflake Steel Blue
+|Detailed Headlights & Taillights. McLaren emblem on front. 
+|Black [[RR10SPM]]
+|''Fast & Furious Presents: Hobbs & Shaw''
+|''New Die-Cast Chassis''<br>Base Code(s): N37, N40, N52 
+|[[File:20201217 203757.jpg|100px]]
+|[[File:FFFE0004.jpeg|100px]]
+|-
+|3/5
+|GXV65
+|[[Lamborghini Aventador LP 700-4|Lamborghini Aventador Coupé]]
+|Black
+|Detailed Headlights. Lamborghini emblem.
+|Black [[RR5SPM]]
+|''Furious 7''
+|Base Code(s): N37, N38, N40
+|[[File:20201217_203830_HDR.jpg|100px]]
+|[[File:FFFE0003.jpeg|100px]]
+|-
+|4/5
+|GPK53
+|[[BMW E36 M3 Race|BMW M3 E36]]
+|Black 
+|Detailed headlights & taillights, BMW emblem on hood & rear
+|Chrome [[RRA]]
+|''2 Fast 2 Furious''
+|''New Die-Cast Chassis''<br>Base Code(s): N37, N38, N40, N52 
+|[[File:20201217_203854_HDR.jpg|100px]]
+|[[File:FFFE0002.jpeg|100px]]
+|-
+|5/5
+|GPK52
+|[[BMW M3 E46]]
+|White
+|Detailed headlights, front grille & taillights, BMW emblem on hood & rear
+|Turquoise [[RR10SPM]]
+|''Furious 7''
+|''New Casting''<br>Base Code(s): N38, N39, N40, N52
+|[[File:20201217_203735.jpg|100px]]
+|[[File:FFFE0001.jpeg|100px]]
+|}
+
+==Fast Stars==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Tampos'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|GRL73
+|[['95 Mitsubishi Eclipse|Mitsubishi Eclipse]]
+|Green
+|Blue & white waves, "Toyo Tires" on fender wheel lip, gloss black hood, head & taillight detail.
+|[[RR10SPM]]
+|''The Fast and the Furious''
+|Base code(s): P07, P12, P13
+|[[File:FastStarsEclipseThumbNail.jpg|100px]]
+|[[File:GRL73-Card.jpg|100px]]
+|-
+|2/5
+|GRL72
+|[['92 Ford Mustang]]
+|Metalflake cyan
+|Detailed front & rear lights, black stripe
+|[[RRPrf]]
+|''F9''
+|Base code(s): P07, P12, P13
+|[[File:GRL72-01.JPG|100px]]
+|[[File:GRL72-Card.JPG|100px]]
+|-
+|3/5
+|GRL74
+|[[2019 Jeep Grand Cherokee Trackhawk|Jeep Grand Cherokee - Trackhawk]]
+|Metalflake gray
+|Detailed headlamps & taillamps
+|[[RR5SPM]]
+|''F9''
+|''New Casting''<br>Base code(s): P07, P12, P13
+|[[File:TrackHawkThumbNail.jpg|100px]]
+|[[File:GRL74-Card.jpg|100px]]
+|-
+|4/5
+|GRL71
+|[['68 Dodge Charger|Dodge Charger]]
+|Black
+|Detailed headlamps & taillamps
+|[[RR5SPM]]
+|''F9''
+|''New Casting''<br />Base code(s): P07, P12, P13
+|[[File:'68DodgeCharger.jpg|100px]]
+|[[File:dodge charger is fast.JPG|100px]]
+|-
+|5/5 
+|GRL70
+|[[W Motors Lykan HyperSport]]
+|Red
+|Detailed headlamps & taillamps 
+|[[RR10SPM]]
+|''Furious 7''
+|''New Casting''<br />Base code(s): P07, P12, P13
+|[[File:LykanThumbNail.jpg|100px]]
+|[[File:GRL70-card.jpg|100px]]
+|}
+
+==Fast Superstars==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Tampos'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|GRL84
+|[[Nissan Skyline GT-R (BNR34)|Nissan Skyline GTR (BNR34)]]
+|Metalflake Blue
+|Detailed headlamps & taillamps
+|[[RR10SPM]]
+|''Fast & Furious''
+|Base code(s): P25, P26, P27, P28
+|[[File:Nissan Skyline GTR (BNR34).jpg|100px]]
+|[[File:R34 Fast Superstars.jpg|100px]]
+|-
+|2/5
+|GRL81
+|[[1970 Chevrolet Chevelle SS|'70 Chevelle SS]]
+| Matte Gray
+|Front & rear details 
+|[[RR5SP]]
+|''Fast & Furious''
+|''Identical to GBW86''<br>Base code(s): P30
+|[[File:70 Chevelle SS.jpg|100px]]
+|[[File:Chevelle Fast Superstars.jpg|100px]]
+|-
+|3/5
+|GRL83
+|[['70 Dodge Charger]]
+|Black
+|Red stripe around rear with "HEMI" on rear sides
+|Black [[RR8DOT]]
+|''Furious 7''
+|''New Die-Cast Chassis''<br>Base code(s): P25
+|[[File:70 Dodge Charger.jpg|100px]]
+|[[File:Charger Fast Superstars.jpg|100px]]
+|-
+|4/5
+|GRK50
+|[[1970 Chevrolet Nova SS|'70 Chevy Nova SS]]
+|Metalflake Gray
+|Detailed headlamps, taillamps & reflectors 
+|[[RR5SP]]
+|''F9''
+|''New Casting''<br>Base code(s): P25 
+|[[File:70 Chevy Nova SS.jpg|100px]]
+|[[File:70 Chevy Nova SS GRK50.jpg|100px]]
+|-
+|5/5
+|GRL80
+|[[2021 Toyota GR Supra|Toyota GR Supra]]
+|Matte Orange
+|Detailed headlamps & taillamps, black stripe down hood
+|[[RR10SPM]]
+|''F9''
+|''New Casting''<br>Base code(s): P30
+|[[File:Toyota GR Supra.jpg|100px]]
+|[[File:Supra Fast Superstars.png|100px]]
+|}
+
+==Furious Fleet==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Tampos'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|GRK60 
+|[[Honda S2000]]
+|Black
+|Detailed headlamps & taillamps,  Ninja stars on sides & hood  & Yokohama on doors
+|[[RR10SP]]
+|''The Fast and the Furious''
+|Base code(s): P37
+|[[File:HondaS2000JohnnyTranFleet.jpg|100px]]
+|[[File:Honda S2000 Furious Fleet.jpg|100px]]
+|-
+|2/5
+|GRK56
+|[[Ford Shelby GT350R|Custom Mustang]]
+|''Deep Impact Blue''
+|Detailed headlamps & taillamps, stripes down hood
+|[[RR10SPM]]
+|''F9''
+|''New Die-Cast Chassis''<br>Base code(s): P33, P37
+|[[File:FordMystangShelbyGT350RFleet.jpg|100px]]
+|[[File:Custom Mustang Furious Fleet.jpg|100px]]
+|-
+|3/5
+|GRL82
+|[['20 Dodge Charger Hellcat|Dodge Charger SRT Hellcat Widebody]]
+|Black
+|Detailed headlamps & taillamps, pinstriping down hood
+|[[RR5SPM]]
+|''F9''
+|''New Casting''<br>Base code(s): P33, P37
+|[[File:DodgeChargerSRTHellCatWidebodyFleet.jpg|100px]]
+|[[File:Dodge Charger SRT Hellcat Widebody Furious Fleet.png|100px]]
+|-
+|4/5
+|GRK52
+|[['20 Jeep Gladiator|Jeep Gladiator]]
+|Silver
+|Detailed headlamps, taillamps & reflectors
+|[[RR8DOT]]
+|''F9''
+|''Modified Casting''<br>Base code(s): P34
+|[[File:F9JeepGladiator.jpg|100px]]
+|[[File:Jeep Gladiator Furious Fleet.jpg|100px]]
+|-
+|5/5
+|GRK58
+|[[Land Rover Defender 90]]
+|Glossy Black
+|Detailed headlamps & taillamps 
+|[[ORRR6SPM]]
+|''Fast & Furious 6''
+|''New Die-Cast Chassis''<br>Base code(s): P34
+|[[File:20220614202100.jpg|100px]]
+|[[File:Land Rover Defender 90 Furious Fleet.jpg|100px]]
+|}
+
+{{F&FPremium}}
+{{DEFAULTSORT:2020s}}
+[[Category:2021 Hot Wheels]]
+[[Category:Fast & Furious Series]]

@@ -1,0 +1,78 @@
+==Vehicles==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid;  " |'''Toy #'''
+! style="border-style: none none solid solid;  " |'''Casting Name'''
+! style="border-style: none none solid solid;  " |'''Color'''
+! style="border-style: none none solid solid;  " |'''Tampo'''
+! style="border-style: none none solid solid;  " |'''Wheel Type'''
+! style="border-style: none none solid solid;  " |'''Notes'''
+! style="border-style: none none solid solid;  " |'''Photo Loose'''
+! style="border-style: none none solid solid;  " |'''Photo Carded'''
+|-
+|HCW08
+|[[Alfa Romeo Giulia Sprint GTA]]
+|[[Spectraflame]] blue
+|Hot Wheels logo, gold pinstriping, "1" on sides, Alfa Romeo logo on rear
+|[[RR8SP]]
+|Dollar General Mail-in
+|[[File:AlfaGiuliaDG.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HCW07
+|[['70 Ford Mustang Boss 302|'70 Mustang Boss 302]]
+|[[ZAMAC]]
+|Hot Wheels logo, gold pinstriping, "2" on sides
+|[[RR8SP]]
+|Wal-Mart exclusive
+|[[File:'70BossMustangWM.jpg|100px]]
+|[[File:2022-CE HCW07 ZAM Mustang Boss 302 r-1.jpg|100px]]
+|-
+|HCW10
+|[[Porsche 356 Speedster]]
+|[[Spectraflame]] blue
+|Detailed headlamps, Hot Wheels logo, gold pinstriping, "3" on sides
+|[[RR8SP]]
+|Kroger mail-in
+|[[File:2022 Collector Series Porsche 356 Speedster.jpeg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HCW11
+|[[Nissan Skyline C210]]
+|[[Spectraflame]] blue
+|Detailed headlamps, Hot Wheels logo, gold pinstriping, "4" on sides
+|[[MiniC4SP]]
+|Kroger/Walmart mail-in
+|[[File:20240809200904.jpg|100px]]
+|[[File:Collector Edition Mail-In 2022 Nissan Skyline C210 Blue Malaysia HCW11.jpg|100px]]
+|-
+|HCR80
+|[['85 Ford Bronco]]
+|[[Spectraflame]] blue
+|Hot Wheels logo, gold pinstriping, "5" on sides
+|[[RR8DOT]]
+|Target/Walmart mail-in
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Collector Edition Mail-In 2022 '85 Ford Bronco Blue Malaysia HCR80.jpg|100px]]
+|-
+|HCW09 
+|[[Subaru Impreza WRX]]
+|[[Spectraflame]] blue
+|Detailed headlamps, Hot Wheels logo, gold pinstriping, "6" on sides
+|[[RR8SP]]
+|Best Buy/Walmart mail-in
+|[[File:Subaru Impreza WRX (2017) collectors edition .jpg|100px]]
+|[[File:Collector Edition Mail-In 2022 Subaru Impreza WRX Malaysia HCW09.jpg|100px]]
+|}
+
+==Gallery==
+<gallery>
+2022-CE HCW07 ZAM Mustang Boss 302 r-1.jpg
+2022-CE HCW07 ZAM Mustang Boss 302 r-2.jpg
+</gallery>
+
+<center>
+{{Mail-In/CollectorEdition}}
+[[Category:2022 Hot Wheels]]
+[[Category:Mail-in Promotions]]
+[[Category:Hot Wheels by Series]]

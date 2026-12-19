@@ -1,0 +1,256 @@
+==''Teenage Mutant Ninja Turtles''==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1
+|HCN86
+|[['66 Dodge A100]]
+|Party Wagon
+|Yellow
+|[[RRMag]]
+|
+|[[File:20220618 152101.jpg|100px]]
+|[[File:2022 Hot Wheels Premium TMNT -1 '66 Dodge A100.jpg|100px]]
+|-
+|2
+|HCN88
+|[['55 Chevy Panel]]
+|Michelangelo
+|Orange
+|[[RR5SP]]
+|
+|[[File:20220618 152053.jpg|100px]]
+|[[File:Premium Pop Culture TMNT '55 Chevy Panel HCN88 2022.jpg|100px]]
+|-
+|3
+|HCN89
+|[['70s Van]]
+|Leonardo
+|Blue
+|[[DDRR]]
+|
+|[[File:20220618 152123.jpg|100px]]
+|[[File:Premium Pop Culture TMNT '70s Van HCN89 2022.jpg|100px]]
+|-
+|4
+|HCN90
+|[[Custom GMC Panel Van]]
+|Raphael
+|Red
+|[[RRPrf]]
+|
+|[[File:20220618 152032.jpg|100px]]
+|[[File:Premium Pop Culture TMNT Custom GMC Panel Van HCN90 2022.jpg|100px]]
+|-
+|5
+|HCN93
+|[[Dream Van XGW]]
+|Donatello
+|Purple
+|[[RRPrf]]
+|
+|[[File:20220618 152114.jpg|100px]]
+|[[File:Premium Pop Culture TMNT Dream Van XGW HCN93 2022.jpg|100px]]
+|}
+
+== Batman ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1
+|HCN84
+|[['09 Custom Ford Transit Connect]]
+|Greg Capullo
+|Tan
+|[[RR6SPM]]
+|''New Casting''
+|[[File:Custom Ford Transit. DC Comics 2022 (4).jpg|100px]]
+|[[File:Custom Ford Transit. DC Comics 2022 (1).jpg|100px]]
+|-
+|2
+|HCN96
+|[['66 Dodge A100]]
+|Mike Cho
+|Orange
+|[[RRMag]]
+|Base Code(s): R06
+|[[File:66 Dodge A-100. 2022 Batman (Driv Side).jpg|100px]]
+|[[File:Premium Pop Culture Batman '66 Dodge A100 HCN96 2022.jpg|100px]]
+|-
+|3
+|HCN95
+|[[Land Rover Defender 110 Hard Top]]
+|Frank Miller
+|Brown
+|[[RR8DOT]]
+|
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Premium Pop Culture Batman Land Rover Defender 110 Hard Top HCN95 2022.jpg|100px]]
+|-
+|4
+|HCN87
+|[[MBK Van]]
+|Jim Lee
+|Spanish gray
+|[[C4SPRR]]
+|
+|[[File:MBK batman.JPG|100px]]
+|[[File:Premium Pop Culture Batman MBX Van HCN87 2022.jpg|100px]]
+|-
+|5
+|HCN94
+|[[Haulin' Gas]]
+|Bernie Wrightson
+|Red
+|[[RR5SP]]
+|
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Premium Pop Culture Batman Haulin' Gas HCN94 2022.jpg|100px]]
+|}
+
+== ''Jurassic World ''==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1
+|HCN98
+|[[Bread Box]]
+|Velociraptor 'Blue'
+|Orange
+|[[RR5SP]]
+|
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Pop Culture Jurassic World 2022 Bread Box HCN98.jpg|100px]]
+|-
+|2
+|HCN97
+|[[Mercedes-Benz Unimog U 1300 L]]
+|Tyrannosaurus Rex
+|Two-tone black and red
+|[[RR8DOT|ORRR8DOT]] Brown
+|Base Code(s): R16
+|[[File:HCN97 Unimog Jurassic Park.png|100px]] 
+|[[File:Pop Culture Jurassic World 2022 Mercedes-Benz Unimog U 1300 L HCN97.jpg|100px]]
+|-
+|3
+|HCN99
+|[['38 Dodge Airflow]]
+|Indominus Rex
+|Ivory
+|[[RRMag]]
+|
+|[[File:Image Not Available.jpg|100px]]
+|[[File:38 Dodge Airflow-Jurassic World.jpg|100px]]
+|-
+|4
+|HCN92
+|[[Combat Medic]]
+|Dilophosaurus
+|Tan
+|[[RRSteelie]]
+|
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Pop Culture Jurassic World 2022 Combat Medic HCN92.jpg|100px]]
+|-
+|5
+|HCN91
+|[[HW Tour Bus]]
+|Mosasaurus
+|Silver
+|[[RRA|MiniRRA]]
+|
+|[[File:Jurassic Tour Bus loose.JPG|100px]]
+|[[File:HW Tour Bus-Jurassic World.jpg|100px]]
+|}
+
+==Mattel Brands==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1
+|HKC90
+|[[1985 Chevy Astro Van]]
+|[[Hot Wheels]]
+|Black
+|[[MD]]
+|Base Code(s): R30
+|[[File:0230615225126.jpg|100x100px]]
+|[[File:Premium Pop Culture Mix 4 2022 1985 Chevy Astro Van HKC90.jpg|100px]]
+|-
+|2
+|HCP03
+|[[Kool Kombi]]
+|Barbie
+|White & Turquoise
+|[[MiniC4SP]]
+|Base Code(s): R30, R31, R32, R33, R34
+|[[File:Hot Wheels Kool Kombi Barbie loose.png|100px]]
+|[[File:Hot Wheels Kool Kombi Barbie carded.png|100px]]
+|-
+|3
+|HCP01
+|[[Ford Transit SuperVan]]
+|Masters of the Universe
+|Forest Green
+|[[RRWSP]]
+|Base Code(s): R31
+|[[File:20230615225136.jpg|100px]]
+|[[File:Premium Pop Culture Mix 4 2022 Ford Transit Supervan HCP01.jpg|100px]]
+|-
+|4
+|HCP00
+|[[Quick D-Livery]]
+|Rock 'Em Sock 'Em Robots
+|Yellow
+|[[RR5SP]]
+|Base Code(s): R31
+|[[File:230615225131.jpg|100px]]
+|[[File:Premium Pop Culture Mix 4 2022 Quick D-Livery HCP00.jpg|100px]]
+|-
+|5
+|HCP02
+|[[Volkswagen T1 Panel Bus]]
+|[[Fisher-Price]]
+|Red, White, & Blue
+|[[RRLW5]]
+|Base Code(s): R31,  R32, R33
+|[[File:Hot Wheels 2022 Pop Culture Fisher Price (1).jpg|100px]]
+|[[File:Premium Pop Culture Mix 4 2022 Volkswagen T1 Panel Bus HCP02.jpg|100px]]
+|}
+
+{{PopCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:2022 Hot Wheels]]
+[[Category:Pop Culture]]

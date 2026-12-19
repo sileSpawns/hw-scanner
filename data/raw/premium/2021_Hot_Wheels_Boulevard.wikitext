@@ -1,0 +1,236 @@
+== Mix 1 ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|GRL99
+|21
+|[['63 Chevy Nova]]
+|Metalflake Purple
+|[[RRDragS]]
+|Base code(s): N45, N46
+|[[File:2021B-21 (Large).JPG|center|100px]]
+|[[File:IMG 4193.jpg|center|100px]]
+|-
+|GRM00
+|22
+|[[1968 Mazda Cosmo Sport]]
+|White
+|[[C4SPRR]]
+|Base code(s): N45
+|[[File:GRM00-01.JPG|center|100px]]
+|[[File:GRM00-Card.JPG|center|100px]]
+|-
+|GRL95
+|23
+|[['64 Buick Riviera (Star Trek)|'64 Buick Riviera]]
+|Metalflake Red
+|[[RR10SP]]
+|Base code(s): N46, N47
+|[[File:2021B-23 (Large).JPG|center|100px]]
+|[[File:GRL95-Card.jpg|center|100px]]
+|-
+|GRL97
+|24
+|[[2016 Subaru WRX STI|2019 Subaru WRX STI]]
+|Metalflake WR Blue Pearl
+|[[RR10SPM]]
+|Base code(s): N44, N45, N46
+|[[File:BlvdWRX.jpg|center|100px]]
+|[[File:IMG 4196.jpg|center|100px]]
+|-
+|GRL93
+|25
+|[[Volkswagen Drag Bus]]
+|Yellow
+|[[RR5SP]]
+|Base code(s): N45, N46
+|[[File:2021B-25 (Large).JPG|center|100px]]
+|[[File:2021-Boulevard 25 GRL93 VW Bus Mooneyes r1.jpg|center|100px]]
+|}
+
+== Mix 2 ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|GRL96
+|26
+|[[Corvette Z06 Drag Racer]]
+|Metalflake Blue
+|[[RRDragD]] & [[Mini RRDragD]]
+|''New casting''<br>Base code(s): P09, P10
+|[[File:GRL96 Corvette Z06 Drag Racer Loose.jpg|center|100px]]
+|[[File:GRL96-Carded.JPG|center|100px]]
+|-
+|GRL98
+|27
+|[[Custom '67 Pontiac Firebird]]
+|[[ZAMAC]]
+|[[RR5SPM]]
+|''New Die-cast chassis''<br />Base code(s): P09, P10
+|[[File:GRL98 Custom '67 Pontiac Firebird Loose.jpg|center|100px]]
+|[[File:27_Custom_67_Pontiac_Firebird.jpg|center|100px]]
+|-
+|GRM10
+|28
+|[[Porsche 964]]
+|Olive Green
+|[[RRLW5]]
+|Base code(s): P09, P10, P14
+|[[File:GRM10 Porsche 964 Loose.jpg|center|100px]]
+|[[File:GRM10 Card.jpg|center|100px]]
+|-
+|GRM01
+|29
+|[[Lancia Stratos Group 5]]
+|White
+|[[C4SPRR]]
+|''New casting''<br>Base code(s): P09, P10, P12
+|[[File:GRM01 Lancia Stratos Group 5 Loose.jpg|center|100px]]
+|[[File:Lancia Stratos Group 5 sealed.JPG|center|100px]]
+|-
+|GRL94
+|30
+|[['87 Buick Regal GNX]]
+|Metalflake Dark Gray
+|[[RR10SPM]]
+|Base code(s): P09, P10, P12
+|[[File:GRL94.jpg|center|100px]]
+|[[File:GRL94-Carded.JPG|center|100px]]
+|}
+
+== Mix 3 ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|GRM03
+|31
+|[[Volkswagen "Classic Bug"]]
+|Candy Apple Magenta
+|[[RR6SPM]]
+|Base code(s):
+|[[File:VolkswagenClassic bug.jpg|center|100px]]
+|[[File:Volkswagen Classic Bug.jpg|center|100px]]
+|-
+|GRM02
+|32
+|[['66 Pontiac GTO]]
+|Pale Metallic Blue
+|[[RR5SP]]
+|Base code(s): P25
+|[[File:'66 Pontiac GTO.jpg|center|100px]]
+|[[File:PaleBlue66GTO.jpg|center|100px]]
+|-
+|GRM06
+|33
+|[['70 Plymouth Superbird]]
+|Yellow
+|[[RRSteelie]]
+|Base code(s): 
+|[[File:Superbird.jpg|center|100px]]
+|[[File:Hot-Wheels-Boulevard-Series-2021-70-Plymouth-Superbird-e1622115236135.webp|center|100px]]
+|-
+|HCM79
+|34
+|[[DMC DeLorean]]
+|[[ZAMAC]]
+|[[RR8SP]]
+|Base code(s): P25
+|[[File:DMC DeLorean.jpg|center|100px]]
+|[[File:E2aAEzTWYAMERse.jpg|center|100px]]
+|-
+|GRM04
+|35
+|[[Custom '70 Chevy Nova]]
+|Anodized Matte Gray
+|[[RR5SPM]]
+|''New casting''<br>Base code(s): P25
+|[[File:'70Novazilla.jpg|center|100px]]
+|[[File:Custom '70 Chevy Nova.jpg|center|100px]]
+|}
+
+== Mix 4 ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|GRM08
+|36
+|[['18 Toyota 4Runner]]
+|White
+|[[ORRR6SPM]]
+|''New casting''<br>Base code(s): P34, P35
+|[[File:'18Toyota4Runner.jpg|center|100px]]
+|[[File:KUYKU58KJH7.jpg|center|100px]]
+|-
+|GTT27
+|37
+|[[1997 Mercedes-Benz CLK-GTR]]
+|Silver
+|[[RR10SPM]]
+|''New casting''<br>Base code(s): P34, P35, P38
+|[[File:Mercedes-Benz CLK-GTR (Premium).jpg|center|100px]]
+|[[File:GTT27-Card.JPG|center|100px]]
+|-
+|GRM09
+|38
+|[[Custom '93 Nissan Hardbody (D21)]]
+|Black
+|[[D7RR]]
+|Base code(s): P34, P35
+|[[File:BlvdD21.jpg|center|100px]]
+|[[File:GRM09.jpg|center|100px]]
+|-
+|GRM11
+|39
+|[[Volkswagen Käfer Racer|Volkswagen Kafer Racer]]
+|Tan
+|[[C4SPRR]]
+|''New Die-cast chassis''<br />Base code(s): P34, P35
+|[[File:BlvdKäfer.jpg|center|100px]]
+|[[File:GRM11.jpg|center|100px]]
+|-
+|GRM05
+|40
+|[[Honda Civic EG|Honda Civic EG Custom Version]]
+|Silver
+|[[RR8SP]]
+|Base code(s): P34, P35
+|[[File:GRM05-01.JPG|center|100px]]
+|[[File:GRM05-Card.JPG|center|100px]]
+|}
+{{Boulevard}}
+{{DEFAULTSORT:2020s}}
+[[Category:Hot Wheels Boulevard]]
+[[Category:Hot Wheels Boulevard by Year]]
+[[Category:Hot Wheels by Series]]

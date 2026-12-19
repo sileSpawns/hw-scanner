@@ -185,3 +185,6 @@ details.pset[open]{padding:0 6px 2px}
 .tag.l-prem{border-color:#7f8bb8}
 .tag.maybe{border-style:dashed}
 .b-prem{background:#2a3358;color:#dfe5ff}
+.ychips{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.ychips button{flex:none;min-height:36px;padding:0 12px;border-radius:18px;border:1px solid var(--line);background:var(--panel);color:var(--mute);font-weight:600;cursor:pointer}
+.ychips button[aria-pressed="true"]{background:var(--ink);color:#111;border-color:var(--ink)}

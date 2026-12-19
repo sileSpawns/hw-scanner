@@ -1,0 +1,255 @@
+==Masters of the Universe==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1
+|GRL30
+|[[Mercedes-Benz Unimog U 1300 L|Mercedes-Benz Unimog U 1300L]]
+|He-Man
+|Purple
+|Gray [[ORRR6SPM]]
+|Base code(s): N45
+|[[File:2020 grl30a.jpg|100px]]
+|[[File:Unimog U-1300 He-man3.jpg|100px]]
+|-
+|2
+|GRL34
+|[['70s Van|70s Van]]
+|Skeletor
+|Lime Green
+|[[TRR]]
+|Base code(s):
+|[[File:70s Van. MOTU. Skeletor.jpg|100px]]
+|[[File:GRL34.jpg|100px]]
+|-
+|3
+|GJR25
+|[[Bread Box]]
+|Teela
+|Dark Green
+|[[RR5SP]]
+|Base code(s):
+|[[File:GJR25 Bread Box 2021 Masters of the Universe.jpg|100px]]
+|[[File:20220618.jpg|100px]]
+|-
+|4
+|GRL32
+|[[Volkswagen T1 Panel Bus]]
+|Beast Man
+|Blue
+|[[RRMAG]]
+|Base code(s): N44, N45, N46
+|[[Image:MOTUPanel.jpg|100px]]
+|[[File:Beastman.jpg|100px]]
+|-
+|5
+|GRL33
+|[['55 Chevy Panel]]
+|Evil-Lyn
+|Maroon
+|[[RR10SP]]
+|Base code(s): N45
+|[[Image:55 Chevy Panel.jpg|100px]]
+|[[Image:55_Chevy_Panel_Evil-Lyn.jpg|100px]]
+|}
+
+==Speed Shop Garage==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1
+|GRL42
+|[[MBK Van]]
+|HKS
+|Black
+|[[RR10SPM]]
+|''New Casting''  Base code(s):
+|[[File:Hot wheels MBK van.png|100px]]
+|[[Image:2021 pop culture van.JPG|100px]]
+|-
+|2
+|HBL44
+|[[Land Rover Defender 110 Hard Top|Land Rover Defender 110 Hardtop]]
+|BILSTEIN 
+|White
+|[[RR8DOT]]
+|Base code(s):
+|[[File:Land-Rover-Defender-110-Bilstein-Livery.jpg|100px]]
+|[[Image:Carded Land Rover Bilstein.jpg|100px]]
+|-
+|3
+|GRL26
+|[[Custom '77 Dodge Van|Custom 77 Dodge Van]]
+|Hooker Headers
+|Maroon
+|[[RRPrf]]
+|Base code(s):
+|[[File:2021-04-13 上午11.57.46.png|100px]]
+|[[Image:2021 pop culture van 2.JPG|100px]]
+|-
+|4
+|GRL28
+|[[Volkswagen T1 Panel Bus]]
+|KONI
+|Gray
+|[[C4SPRR]]
+|Base code(s): P04, P05
+|[[File:2021-04-13 下午12.00.38.png|100px]]
+|[[Image:Hot Wheels Volkswagen T1 Panel Bus Koni 2021.jpg|100px]]
+|-
+|5
+|GRL25
+|[[Custom GMC Panel Van]]
+|Michelin
+|Blue
+|[[RR5SP]]
+|Base code(s):
+|[[File:20210413 下午12.02.43.png|100px]]
+|[[Image:2021 pop culture van 3.JPG|100px]]
+|}
+
+==Marvel==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1
+|GRL44
+|[[Volkswagen Drag Bus|Volkswagen T1 Drag Bus]]
+|Captain America
+|White
+|[[DISH|MD]] & [[RR5SP]]
+|Base code(s):
+|[[File:Vw drag bus shut 2021.jpg|100px]]
+|[[File:Pop Culture Marvel 2021 Volkswagen T1 Drag Bus.jpg|100px]]
+|-
+|2
+|GJR20
+|[[MBK Van]]
+|Red Skull
+|Tan
+|[[RR8SP]]
+|Base code(s):
+|[[File:Marvel MBK Van.jpg|100px]]
+|[[File:GJR20.jpg|100px]]
+|-
+|3
+|GRL27
+|[[Combat Medic]]
+|Falcon
+|Yellow
+|[[RR10SP]]
+|Base code(s):
+|[[File:20220618 142157.jpg|100px]]
+|[[File:Pop Culture Marvel 2021 Combat Medic.jpg|100px]]
+|-
+|4
+|GRL40
+|[[Hiway Hauler (1992)|Hiway Hauler 2]]
+|Taskmaster
+|Purple
+|[[RRMag]]
+|Base code(s):
+|[[File:P20610-102742(1).jpg|100px]]
+|[[File:Pop Culture Marvel 2021 Hiway Hauler.jpg|100px]]
+|-
+|5
+|GJR27
+|[[Land Rover Defender 110 Hard Top]]
+|Nick Fury
+|Gray
+|[[RR8DOT]]
+|Base code(s):
+|[[File:20220107 175122.jpg|100px]]
+|[[File:Pop Culture Marvel 2021 Land Rover Defender 110 Hard Top.jpg|100px]]
+|}
+==DC Comics==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1
+|GRL31
+|[[Mercedes-Benz Sprinter Tourer]]
+|Wonder Woman
+|Metalflake gold
+|[[RRMag]]
+|''New Casting''<br>Base Code(s): R44
+|[[File:GRL31 - Mercedes-Benz Sprinter Tourer (1 of 2)-2.jpg|100px]]
+|[[File:GRL31 Carded.jpg|100px]]
+|-
+|2
+|GRL43
+|[[Kool Kombi]]
+|Green Lantern
+|Black
+|[[RRA]]
+|Base code(s):
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Premium Pop Culture DC Comics Kool Kombi 2021.jpg|100px]]
+|-
+|3
+|GJR24
+|[[Mercedes-Benz Unimog U 1300 L|88 Mercedes Unimog U1300]]
+|Superman
+|Red
+|[[ORRR6SPM]]
+|Base code(s):
+|[[File:Image Not Available.jpg|100px]]
+|[[File:GJR24 Carded.jpg|100px]]
+|-
+|4
+|GJR52
+|[[HW Tour Bus]]
+|Batman
+|Navy blue
+|[[RRA]]
+|''New Casting''<br>Base code(s):
+|[[File:HWTourBus.jpg|100px]]
+|[[File:Premium Pop Culture 2021 DC HW Tour Bus.jpg|100px]]
+|-
+|5
+|GJR31
+|[[Combat Medic]]
+|The Flash
+|Red
+|[[DDRR]]
+|Base code(s):
+|[[File:Image Not Available.jpg|100px]]
+|[[File:GJR31 Carded.jpg|100px]]
+|}
+
+{{PopCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:2021 Hot Wheels]]
+[[Category:Pop Culture]]

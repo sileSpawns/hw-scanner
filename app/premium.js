@@ -32,11 +32,18 @@ function pRow(c) {
 }
 
 // lista „Alte serii”: pentru fiecare linie, întâi chase-urile, apoi seturile (pliate)
-export function renderSeries(el, years) {
-  if (!P) { el.innerHTML = `<p class="empty">Încarc seriile…</p>`; loadPremium().then(() => renderSeries(el, years)); return; }
+export function renderSeries(el, years, onYear) {
+  if (!P) { el.innerHTML = `<p class="empty">Încarc seriile…</p>`; loadPremium().then(() => renderSeries(el, new Set(), onYear)); return; }
+  const allYears = [...new Set(P.cars.map((c) => c.y))].sort((a, b) => b - a);
+  const all = !years.size || years.size === allYears.length;
+  if (!years.size) years = new Set(allYears);
   const yrs = [...years].sort((a, b) => b - a);
   const inYears = (c) => years.has(c.y);
-  const out = [`<p class="sub">Linii premium și de colecție. <b>CHASE</b> = varianta rară a unui set (Car Culture „0/5”, F&F Spectraflame, RLC cromat), <b>TH</b> = Treasure Hunt la Monster Trucks. Anii se aleg din „Ani”, sus.</p>`];
+  const out = [`<div class="ychips" role="group" aria-label="Anii seriilor">
+      <button data-y="all" aria-pressed="${all}">Toți anii</button>
+      ${allYears.map((y) => `<button data-y="${y}" aria-pressed="${!all && years.has(y)}">${y}</button>`).join("")}
+    </div>
+    <p class="sub">Linii premium și de colecție. <b>CHASE</b> = varianta rară a unui set (Car Culture „0/5”, F&F Spectraflame, RLC cromat), <b>TH</b> = Treasure Hunt la Monster Trucks.</p>`];
   for (const line of P.lines) {
     const cars = P.cars.filter((c) => c.li === line.id && inYears(c));
     if (!cars.length) continue;
@@ -52,7 +59,8 @@ export function renderSeries(el, years) {
       ${rare.map(pRow).join("")}
       ${[...sets].sort((a, b) => b[0].localeCompare(a[0])).map(([k, cs]) => `<details class="pset"><summary>${esc(k)} <span class="cnt">${cs.length}</span>${cs.some((c) => c.l === "CHASE" || c.l === "TREASURE HUNT") ? ` <span class="b b-chase">CHASE</span>` : ""}</summary>${cs.sort((a, b) => (a.sn ?? 99) - (b.sn ?? 99)).map(pRow).join("")}</details>`).join("")}`);
   }
-  el.innerHTML = out.length > 1 ? out.join("") : `<p class="empty">Nimic în anii aleși (${yrs.join(", ")}).</p>`;
+  el.innerHTML = out.length > 1 ? out.join("") : out[0] + `<p class="empty">Nimic în anii aleși (${yrs.join(", ")}).</p>`;
+  el.querySelectorAll(".ychips button").forEach((b) => { b.onclick = (e) => { e.stopPropagation(); onYear?.(b.dataset.y === "all" ? "all" : +b.dataset.y); }; });
 }
 
 export function searchPremium(q, years) {

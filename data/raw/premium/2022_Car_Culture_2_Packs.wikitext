@@ -1,0 +1,239 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HCY71
+| rowspan="2" |RTR
+|[['18 Ford Mustang RTR Spec 5|'21 Ford Mustang RTR Spec 5]]
+|Black
+|[[RR5SPM]]
+|Base code(s): P49
+|[[File:'21MustangRTR.jpg|center|100px]]
+| rowspan="2" |[[File:2022 RTR Car Culture 2-Pack.jpg|center|100px]]
+|-
+|[['18 Ford Mustang RTR Spec 5|'20 Ford Mustang RTR Spec 5]]
+|Black
+|[[RR10SPM]]
+|''Identical to GRJ80''<br>Base code(s): P49
+|[[File:'20MustangRTR.jpg|center|100px]]
+|-
+| rowspan="2" |HCY75
+| rowspan="2" |NISMO
+|[[Nissan Skyline GT-R (BNR32)]]
+|Metalflake silver 
+|[[RR10SPM]]
+|Base code(s): P49, R03, R04
+|[[File:LQDPJxZXjLPGoGzNAc7NA-CwgYyS6LMRRPUCkIHyRUDxAQ 992 462.jpg|center|100px]]
+| rowspan="2" |[[File:2022 NISMO Car Culture 2-Pack.jpg|center|100px]]
+|-
+|[[Nissan Skyline GT-R (BNR34)]]
+|Metalflake silver
+|[[RR6SPM]]
+|''Identical to FYT10''<br>Base code(s): P49, R03, R04
+|[[File:LQDPJxZXjLPGnqTNAZjNA3ywPnRWonDjkgkCkIHx3cDxAA 892 408.jpg|center|100px]]
+|-
+| rowspan="2" |HCY76
+| rowspan="2" |Plymouth
+|[['70 Plymouth Superbird]]
+|Orange & Blue
+|[[RRSteelie]]
+|''Identical to FYT07''<br>Base code(s): P49
+|[[File:Superbird256841.png|center|100px]]
+| rowspan="2" |[[File:2022 Plymouth Car Culture 2-Pack.jpg|center|100px]]
+|-
+|[['70 Plymouth Roadrunner (1998)|'70 Roadrunner]]
+|Blue & Orange
+|[[RRPrf]]
+|Base code(s): P49
+|[[File:Roadrunner168453254.png|center|100px]]
+|-
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HCY74
+| rowspan="2" |Knight Rider
+|[[K.I.T.T.]]
+|Black
+|[[MD]]
+|''Identical to FVD06''<br>Base code(s): R09
+|[[File:20221206 235211.jpg|center|100px]]
+| rowspan="2" |[[File:Kitt.png|center|100px]]
+|-
+|[[K.A.R.R.]]
+|Black
+|[[MD]]
+|''Identical to FVD07''<br>Base code(s): R09
+|[[File:2022 KARR.JPG|center|100px]]
+|-
+| rowspan="2" |HFF33
+| rowspan="2" |Nissan Z
+|[[2023 Nissan Z|Nissan Z Proto]]
+|''Ikazuchi Yellow''
+|[[RR5SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): R09
+|[[File:Z proto 2.jpg|center|100px]]
+| rowspan="2" |[[File:Z 2P.jpg|center|100px]]
+|-
+|[[Nissan Fairlady Z]]
+|Bright yellow
+|[[C4SPRR]]
+|''Identical to FLC08''<br>Base code(s): R10
+|[[File:Fair Z 2.jpg|center|100px]]
+|-
+| rowspan="2" | HCY73
+| rowspan="2" |Group B
+|[[Lancia Rally 037]]
+|White 
+|[[RR8DOT]]
+|''Identical to GJP93''<br>Base code(s):
+|[[File:LanciaRally037.jpg|center|100px]]
+| rowspan="2" |[[File:0220701115037.jpg|center|100px]]
+|-
+|[['84 Audi Sport quattro]]
+|White
+|[[RR6SPM]]
+|Base code(s):
+|[[File:Audiquattro.jpg|center|100px]]
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HFF31
+| rowspan="2" |Classic Stock Cars
+|[['69 Ford Torino Talladega]]
+|White
+|[[RRSteelie]]
+|Base code(s): R29, R30, R31
+|[[File:230131123034440.jpg|center|99x99px]]
+| rowspan="2" |[[File:2022 Mix 3- Classic NASCAR.jpg|center|100x100px]]
+|-
+|[['66 Chevelle]]
+|White
+|[[RRSteelie|WGYRRS]]
+|Base code(s): R29, R30, R31
+|[[File:CHEVELLE66-2022-01B.jpg|center|100px]]
+|-
+| rowspan="2" |HFF32
+| rowspan="2" |Lamborghini
+|[[Lamborghini Aventador LP 700-4|Lamborghini Aventador Coupé]]
+|''Grigio Telesto''
+|[[RR5SPM]]
+|''Similar to GJR43''<br>Base code(s): R29, R30, R31
+|[[File:LamborghiniAventador.jpg|center|100px]]
+| rowspan="2" |[[File:2022 Mix 3- Lamborghini.jpg|center|100x100px]]
+|-
+|[[Lamborghini Huracán LP 610-4]]
+|''Blu Notte''
+|[[RR10SPM]]
+|Base code(s): R29, R30, R31
+|[[File:2014LamborghiniHuracán.jpg|center|100px]]
+|-
+| rowspan="2" |HFF30
+| rowspan="2" |Group 5
+|[[BMW M1 Procar]]
+|White 
+|[[RRA]]
+|Base code(s): R30, R31
+|[[File:Group 5 2 Car BMW.JPG|center|100px]]
+| rowspan="2" |[[File:2022 Mix 3- Group 5.jpg|center|100x100px]]
+|-
+|[[Lancia Stratos Group 5]]
+|White
+|[[RR6SPM]]
+|''Identical to GRM01''<br>Base code(s): R30, R31
+|[[File:Group 5 2 Car Lancia.JPG|center|100px]]
+|}
+
+==Mix 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HFF29
+| rowspan="2" |Snake and Mongoose
+|[['72 Plymouth Cuda FC]]
+|Yellow
+|[[RRDragS]] & [[Mini RR5SP]]
+|''Updated tooling''<br>''Similar to FLF57''<br>Base code(s): R40 
+|[[File:0230212174709.jpg|center|100px]]
+| rowspan="2" |[[File:0230212174657.jpg|center|100px]]
+|-
+|[[Plymouth Duster Funny Car]]
+|Red
+|[[RRDragS]] & [[Mini RR5SP]]
+|''Updated tooling''<br>''Similar to FLF58''<br>Base code(s): R40, R41
+|[[File:0230212174622.jpg|center|100px]]
+|-
+| rowspan="2" |HCY72
+| rowspan="2" |Ford GT
+|[[2016 Ford GT Race|'16 Ford GT Race]]
+|White
+|[[RR10SP]]
+|''Similar to GJT40''<br>Base code(s): R40, R41
+|[[File:CGRUKGTLMGTE.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack '16 Ford GT Race & '16 Ford GT Race Thailand HCY72.jpg|center|100px]]
+|-
+|[[2016 Ford GT Race|'16 Ford GT Race]]
+|Light blue
+|[[RR10SP]]
+|Base code(s): R40, R41
+|[[File:CGRUSGTLMGTE.jpg|center|100px]]
+|-
+| rowspan="2" |HFF97
+| rowspan="2" |McLaren
+|[[McLaren Senna]]
+|''Abyss Black''
+|[[RR5SPM]]
+|Base code(s): R40, R42
+|[[File:Car culture 2-packs Senna.jpg|center|100x100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack McLaren Senna & McLaren 720S Thailand HFF97.jpg|center|100px]]
+|-
+|[[McLaren 720S]]
+|''Azores''
+|[[RR10SPM]]
+|Base code(s): R40, R44
+|[[File:Car culture 2-packs 720S.jpg|center|100x100px]]
+|}
+
+{{CarCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:Car Culture]]
+[[Category:Car Culture by Year]]
+[[Category:Hot Wheels by Series]]
+[[Category:2022 Hot Wheels]]

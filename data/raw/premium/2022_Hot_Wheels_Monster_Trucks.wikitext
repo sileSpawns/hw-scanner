@@ -1,0 +1,1489 @@
+==Monster Trucks==
+{| class="wikitable sortable" style="font-size: 100%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Col. #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Series'''
+! style="border-style: none none solid solid" |'''Set #'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| HCN55
+| 1/75
+|[[Night Shifter (Monster Truck)|Night Shifter]]
+|Crash Legends 
+|1/11
+|[[File:HWMT Shifter.png|100px]]
+|[[File:2022 night shifter monster truck.jpg|100px]]
+|-
+|HCP89
+| 2/75
+|[[Gunkster]]
+|Hot Wheels Monster Trucks Live
+|1/8
+|[[File:HWMT Gunkster.png|100px]]
+|[[File:2022 Gunkster monster truck.jpg|100px]]
+|-
+|HHG63
+|3/75
+|[[Mega-Wrex (Hot Wheels Monster Trucks)|Mega-Wrex]]
+|Beast Bashers
+|1/6
+|[[File:HWMT Mega Wrex.png|100px]]
+|[[File:2022HWMonsterTrucksMegaWrex-3.jpg|100px]]
+|-
+|HCP60
+|4/75
+|[[1963 Volkswagen Beetle]]
+|Psycho-Delic
+|1/6
+|[[File:HWMT Volkswagen Betle HCP60.png|100px]]
+|[[File:2022HWMonsterTrucksVolkswagenBeetle-4.jpg|100px]]
+|-
+|HHG82
+|5/75
+|[[Spider-Man (Monster Truck)|Spider-Man]]
+|Marvel
+|N/A
+|[[File:HWMT Spider-man.png|100px]]
+|[[File:2022HWMonsterTrucksSpiderMan-5.jpg|100px]]
+|-
+|HHG74
+|6/75
+|[[5 Alarm (Monster Truck)|5 Alarm]]
+|Hot Wheels Monster Trucks Live
+|2/8
+|[[File:HWMT 5 Alarm.png|100px]]
+|[[File:2022HWMonsterTrucks5Alarm-6.jpg|100px]]
+|-
+|HCP63
+|7/75
+|[[Wreckreational]]
+|Psycho-Delic
+|2/6
+|[[File:HWMT Wreckreational.png|100px]]
+|[[File:2022HWMonsterTrucksWreckreational-7.jpg|100px]]
+|-
+|HHG76
+|8/75
+|[[Oscar Mayer Wienermobile (Monster Truck)|Oscar Mayer Wienermobile]]
+|Snack Pack
+|1/6
+|[[File:HWMT Oscar Mayer.png|100px]]
+|[[File:2022HWMonsterTrucksOscarMayer-8.jpg|100px]]
+|-
+|HCP75
+|9/75
+|[[Town Hauler]]
+|Twisted Tredz
+|1/7
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Thumbnail 20220321 121238 (2).jpg|100px]]
+|-
+|HHG72
+|10/75
+|[[Bigfoot]]
+|Hot Wheels Monster Trucks Live
+|3/8
+|[[File:HWMT_Bigfoot_GWK03.jpg|100px]]
+|[[File:Bigfoot HHG72.jpg|100px]]
+|-
+|HHG81
+|11/75
+|[[SpongeBob SquarePants (Monster Truck)|SpongeBob SquarePants]]
+|Nickelodeon
+|N/A
+|[[File:20220626 103159.jpg|100px]]
+|[[File:2022 hhg81.jpg|100px]]
+|-
+|HHG65
+|12/75
+|[[Shark Wreak (Monster Truck)|Shark Wreak]]
+|Beast Bashers
+|2/6
+|[[File:2022 Shark Wreak.JPG|100px]]
+|[[File:20221122 144020.jpg|100px]]
+|-
+|HHG68
+|13/75
+|[[HW MT Taxi]]
+|Crash Legends
+|2/11
+|[[File:2022 HW MT Taxi.JPG|100px]]
+|[[File:20221122 143751.jpg|100px]]
+|-
+|HHG73
+|14/75
+|[[Race Ace]]
+|Hot Wheels Monster Trucks Live 
+|4/8
+| [[File:2022 Race Ace.JPG|100px]]
+|[[File:20221122 144129.jpg|100px]]
+|-
+|HCP61
+|15/75
+|[[VW Drag Bus (Monster Truck)|VW Drag Bus]]
+|Psycho-Delic
+|3/6
+|[[File:20240422135337.jpg|100px]]
+|[[File:VW Drag Bus HCP21.jpg|100px]]
+|-
+|HHG84
+|16/75
+|[[Bowser (Monster Truck)|Bowser]]
+|Nintendo
+|N/A
+|[[File:Monster Truck - Bowser - 2022 - Monster Trucks Demolition Doubles - HNX23.jpg|100px]]
+|[[File:20221122 142118.jpg|100px]]
+|-
+|HCP45
+|17/75
+|[[Back to the Future Time Machine (Monster Truck)|Back to the Future Time Machine]]
+|Back to the Future
+|N/A
+|[[File:Image Not Available.jpg|100px]]
+|[[File:2022HWMonsterTrucksBTTFTimeMachine-17.jpg|100px]]
+|-
+|HHG66
+|18/75
+|[[Corvette (Monster Truck)|Corvette]]
+| Crash Legends
+|3/11
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122 173610.jpg|100px]]
+|-
+|HCP74
+|19/75
+|[[Rhinomite]]
+|Comic Book Crashers
+|1/5
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Rhinomite HCP74.jpg|100px]]
+|-
+|HHG69
+|20/75
+|[[Tiger Shark]]
+|Hot Wheels Monster Trucks Live
+|5/8
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122 173529.jpg|100px]]
+|-
+|HCP64
+|21/75
+|[[Dairy Delivery (Monster Truck)|Dairy Delivery]]
+|Psycho-Delic
+|4/6
+|[[File:Image Not Available.jpg|100px]]
+|[[File:2022HWMonsterTrucksHWDelivery-21.jpg|100px]]
+|-
+|HHH73
+|22/75
+|[[Thanos (Monster Truck)|Thanos]]
+|Marvel
+|N/A
+|[[File:HWMT - Thanos (2022 - HHH73).jpg|100px]]
+|[[File:HWMT - Thanos (2022 - HHH73) Box Front.jpg|100px]]
+|-
+|HHG77
+|23/75
+|[[VW Drag Bus (Monster Truck)|VW Drag Bus]]
+|Crash Legends 
+|4/11
+|[[File:HWMT Dragbus flame.png|100px]]
+|[[File:2022HWMonsterTrucksVWDragBus-23.jpg|100px]]
+|-
+|HCP36
+|24/75
+|[[Buns of Steel (Monster Truck)|Buns of Steel]]
+|Snack Pack
+|2/6
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Buns of Steel (monster truck).jpg|100px]]
+|-
+|HCP87
+|25/75
+|[[Town Hauler]]
+|Off-Road Race
+|1/5
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Town Hauler Off - Road Race.jpg|100px]]
+|-
+|HHG70
+|26/75
+|[[Demo Derby|HW Demo Derby]]
+|Hot Wheels Monster Trucks Live
+|6/8
+|[[File:Image Not Available.jpg|100px]]
+|[[File:2022HWMonsterTrucksDemoDerby-26.jpg|100px]]
+|-
+|HHG78
+|27/75
+|[[Rhinomite]]
+|Beast Bashers
+|3/6
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Rhinomite HHG78.jpg|100px]]
+|-
+|HHG86
+|28/75
+|[[Snake Bite]]
+|Crash Legends
+|5/11
+|[[File:Image Not Available.jpg|100px]]
+|[[File:2022HWMonsterTrucksSnakeBite-28.jpg|100px]]
+|-
+|HCP79
+|29/75
+|[['70 Dodge Charger R/T (Monster Truck)|Fast & Furious - '70 '70 Dodge Charger R/T]]
+|Fast & Furious
+|N/A
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Dodge Charger RT HCP79.jpg|100px]]
+|-
+|HHG62
+|30/75
+|[[1 Bad Scoop]]
+|Snack Pack
+|3/6
+|[[File:Image Not Available.jpg|100px]]
+|[[File:2022HWMonsterTrucks1BadScoop-30.jpg|100px]]
+|-
+|HHG75
+|31/75
+|[[Mega-Wrex (Hot Wheels Monster Trucks)|Mega-Wrex]]
+|Hot Wheels Monster Trucks Live
+|7/8
+|[[File:Image Not Available.jpg|100px]]
+|[[File:2022HWMonsterTrucksMegaWrex-31.jpg|100px]]
+|-
+|HCP62
+|32/75
+|[[Too S'cool]]
+|Psycho-Delic
+|5/6
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Too S'cool HCP62.jpg|100px]]
+|-
+|HCP41
+|33/75
+|[[1983 Chevy Silverado (Monster Truck)|1983 Chevy Silverado]]
+| Crash Legends
+|6/11
+|[[File:'83ChevySilveradoMT.jpg|100px]]
+|[[File:1983 Chevy Silverado HCP41.jpg|100px]]
+|-
+|HHG71
+|34/75
+|[[Bone Shaker (Monster Truck)|Bone Shaker]]
+|Hot Wheels Monster Trucks Live
+|8/8
+|[[File:Bone Shaker HWMTL 2023.jpg|100px]]
+|[[File:Bone Shaker HHG71.jpg|100px]]
+|-
+|HCP78
+|35/75
+|[[Town Hauler]]
+|Psycho-Delic
+|6/6
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122 141555.jpg|100px]]
+|-
+|HHG61
+|36/75
+|[[Nacho Mammas]]
+|Snack Pack 
+|4/6
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122 141502.jpg|100px]]
+|-
+|HGD00
+|37/75
+|[[Tiger Shark]]
+|Twisted Tredz
+|3/7
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HCP43
+|38/75
+|[[2017 Ford Raptor (Monster Truck)|2017 Ford Raptor]]
+|Crash Legends
+|7/11
+|[[File:'17FordRaptorMT.jpg|100px]]
+|[[File:2017 Ford Raptor HCP43A.jpg|100px]]
+|-
+|HCP80
+|39/75
+|[[Bigfoot]]
+|Crash Squad
+|1/4
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Bigfoot HCP80.png|100px]]
+|-
+|HHG83
+|40/75
+|[[Leonardo (Monster Truck)|TMNT Leonardo]]
+|Teenage Mutant Ninja Turtles 
+|N/A
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122 141705.jpg|100px]]
+|-
+|HCP38
+|41/75
+|[[Battitude]]
+|Beast Bashers
+|4/6
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Battitude HCP38.jpg|100px]]
+|-
+|HHG67
+|42/75
+|[[Will Trash It All]]
+|Crash Legends 
+|8/11
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Will Trash It All HHG67.jpg|100px]]
+|-
+|HCP73
+|43/75
+|[[El Superfasto (Monster Truck)|El Superfasto]]
+|Comic Book Crashers
+|2/5
+|[[File:Image Not Available.jpg|100px]]
+|[[File:2022HWMonsterTrucksElSuperfasto-43.jpg|100px]]
+|-
+|HHG64
+|44/75
+|[[Chum'n Get It]]
+|Snack Pack 
+|5/6
+|[[File:Image Not Available.jpg|100px]]
+|[[File:2022HWMonsterTrucksChumNGetIt-44.jpg|100px]]
+|-
+|HGC98
+|45/75
+|[[5 Alarm (Monster Truck)|5 Alarm]]
+|Twisted Tredz
+|3/7
+|[[File:Image Not Available.jpg|100px]]
+|[[File:5 Alarm HCG98A.jpg|100px]]
+|-
+|HGK43
+|46/75
+|[[Skeletor (Monster Truck)|Skeletor]]
+| Masters of the Universe
+|None
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Skeletor HGK43.jpg|100px]]
+|-
+|HCP81
+|47/75
+|[[Race Ace]]
+| Crash Squad
+|2/4
+|[[File:Image Not Available.jpg|100px]]
+|[[File:2022HWMonsterTrucksRaceAce-47.jpg|100px]]
+|-
+|HCP85
+|48/75
+|[[Mercedes-Benz Unimog (Monster Truck)|Mercedes-Benz Unimog]]
+|Off-Road Race
+|2/5
+|[[File:Unimog Monster Teal.jpg|100x100px]]
+|[[File:Mercedes-Benz Unimog HCP85.jpg|100px]]
+|-
+|HCP82
+|50/75
+|[[Mega-Wrex (Hot Wheels Monster Trucks)|Mega-Wrex]]
+|Crash Squad
+|3/4
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122 173202.jpg|100px]]
+|-
+|HCP44
+|51/75
+|[[Triceratops (Monster Truck)|Triceratops]]
+|Jurassic World
+|N/A
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Triceratops HCP44A.jpg|100px]]
+|-
+|HCP77
+|52/75
+|[[1963 Volkswagen Beetle]]
+|Twisted Tredz
+|4/7
+|[[File:2022-MT HCP77 BEETLE Monster Blue open-2.jpg|100px]]
+|[[File:VW Beetle HCP77-01.jpg|100px]]
+|-
+|HGB56
+|53/75
+|[[Buzz Lightyear (Monster Truck)|Buzz Lightyear]]
+|Lightyear
+|N/A
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Buzz Lightyear HGB56A.jpg|100px]]
+|-
+|HCP83
+|54/75
+|[[Tiger Shark]]
+|Crash Squad
+|4/4
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122 173217.jpg|100px]]
+|-
+|HHG79
+|55/75
+|[[Dairy Delivery (Monster Truck)|Dairy Delivery]]
+|Crash Legends
+|10/11
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122 173230.jpg|100px]]
+|-
+|HCP35
+|56/75
+|[[Carbonator XXL]]
+|Snack Pack
+|6/6
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122 173257.jpg|100px]]
+|-
+|HHG85
+|57/75
+|[[Darth Vader (Monster Truck)|Darth Vader]]
+|Star Wars
+|N/A
+|[[File:1F2F99F5-28FC-4520-A6BB-1B35BD8CF92E.jpeg|100px]]
+|[[File:2022HWMonsterTrucksDarthVader-57.jpg|100px]]
+|-
+|HGC97
+|58/75
+|[[Bone Shaker (Monster Truck)|Bone Shaker]]
+|Twisted Tredz
+|5/7
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Bone Shaker HGC97.jpg|100px]]
+|-
+|HCP68
+|59/75
+|[[Piran-AHHHH]]
+|X-Wreckers
+|1/5
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122 173641.jpg|100px]]
+|-
+|HCP37
+|60/75
+|[[Tri-To-Crush-Me]]
+|Crash Legends
+|11/11
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Tri-To-Crush-Me HCP37.jpg|100px]]
+|-
+|HHG80
+|61/75
+|[[Battle Cat]]
+|Masters of the Universe
+|N/A 
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122 133324.jpg|100px]]
+|-
+|HCP86
+|62/75
+|[[Podium Crasher]]
+|Off-Road Race
+|3/5
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122 133229.jpg|100px]]
+|-
+|HGC99
+|63/75
+|[[Rodger Dodger (Monster Truck)|Rodger Dodger]]
+|Twisted Tredz
+|6/7
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Rodger Dodger HGC99.jpg|100px]]
+|-
+|HCP65
+|64/75
+|[[Motosaurus (Monster Truck)|Motosaurus]]
+|X-Wreckers
+|2/5
+|[[File:Image Not Available.jpg|100px]]
+|[[File:2022HWMonsterTrucksMotosaurus-64.jpeg|100px]]
+|-
+|HCP39
+|65/75
+|[[Bear Devil]]
+|Beast Bashers
+|5/6
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Bear Devil HCP39.jpg|100px]]
+|-
+|HCP88
+|66/75
+|[[Land Rover Defender 90 (Monster Truck)|Land Rover Defender 90]]
+|Off-Road Race
+|4/5
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Land Rover Defender 90 HCP88.jpg|100px]]
+|-
+|HCP70
+|67/75
+|[[Mega-Wrex (Monster Trucks)|Mega-Wrex]]
+|Comic Book Crashers
+|3/5
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122 150459.jpg|100px]]
+|-
+|HCP69
+|68/75
+|[[Shark Wreak (Monster Truck)|Shark Wreak]]
+|X-Wreckers
+|3/5
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122 141059.jpg|100px]]
+|-
+|HCP40
+|69/75
+|[[Cage Rattler]]
+|Beast Bashers
+|6/6
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Cage Rattler HCP40.jpg|100px]]
+|-
+|HCP71
+|70/75
+|[[Rodger Dodger (Monster Truck)|Rodger Dodger]]
+|Comic Book Crashers
+|4/5
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HCP76
+|71/75
+|[[Pure Muscle]]
+|Twisted Tredz
+|7/7
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HCP67
+|72/75
+|[[Hotweiler (Monster Truck)|Hotweiler]]
+|X-Wreckers
+|4/5
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HCP72
+|73/75
+|[[Bone Shaker (Monster Truck)|Bone Shaker]]
+|Comic Book Crashers
+|5/5
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Bone Shaker HCP72.jpg|100px]]
+|-
+|HCP66
+|74/75
+|[[Bear Devil]]
+|X-Wreckers
+|5/5
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Bear Devil HCP66.jpg|100px]]
+|-
+|HCP84
+|75/75
+|[['18 Jeep Wrangler Unlimited]]
+|Off-Road Race
+|5/5
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Jeep Wrangler Unlimited HCP84.jpg|100px]]
+|-
+|HCP93
+|N/A
+|[[Oscar Mayer Wienermobile (Monster Truck)|Oscar Mayer Wienermobile]]
+|Treasure Hunt
+|N/A
+|[[File:HWMT Oscar Mayer STH.png|100px]]
+|[[File:2022HWMonsterTrucksOscarMayerTH.jpg|100px]]
+|-
+|HCP90
+|N/A
+|[[1983 Chevy Silverado (Monster Truck)|1983 Chevy Silverado - Samson 1]]
+|Treasure Hunt
+|N/A
+|[[File:Image Not Available.jpg|100px]]
+|[[File:1983 Chevy Silverado HCP90.jpg|100px]]
+|-
+|HGD03
+|N/A
+|[[VW Drag Bus (Monster Truck)|VW Drag Bus]]
+|Treasure Hunt 
+|N/A
+|[[File:Image Not Available.jpg|100px]]
+|[[File:VW Drag Bus HGD03.jpg|100px]]
+|-
+|HCP91
+|N/A
+|[[Rodger Dodger (Monster Truck)|Rodger Dodger]]
+|Treasure Hunt 
+|N/A
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122_145420.jpg|100px]]
+|-
+|HGD02
+|N/A
+|[[Bigfoot]]
+|Walmart Exclusive
+|N/A
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HCP92
+|N/A
+|[[Thomas (Monster Truck)|Thomas]]
+|Walmart Exclusive
+|N/A
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Thomas Monster Truck.jpg|100px]]
+|}
+
+==Monster Trucks Color Shifters==
+{| class="wikitable sortable" style="font-size: 100%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Photo (Warm)'''
+! style="border-style: none none solid solid" |'''Photo (Cold)'''
+|-
+|HGX07
+|[[Bone Shaker (Monster Truck)|Bone Shaker]]
+|[[File:Image Not Available.jpg|100px]]
+|[[File:2022 Monster Trucks Color Shifters HGX07 Bone Shaker.jpg|100px]]
+|-
+|HGX08
+|[[Podium Crasher]]
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122_145933.jpg|100px]]
+|-
+|HGX09
+|[[Shark Wreak (Monster Truck)|Shark Wreak]]
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HGX10
+|[[Town Hauler]]
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122_145953.jpg|100px]]
+|-
+|HGX11
+|[[Rodger Dodger (Monster Truck)|Rodger Dodger]]
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122_150016.jpg|100px]]
+|-
+|HMH32
+|[[Scorpedo (Monster Truck)|Scorpedo]]
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HNW05
+|[[The 909]]
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|}
+
+==Hot Wheels Monster Trucks Live Exclusive==
+{| class="wikitable sortable" style="font-size: 100%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Photo'''
+|-
+|HDL79
+|[[Party Crusher]]
+|[[file:Hot wheels monster trucks live party crusher.jpg|100px]]
+|}
+
+==Monster Trucks Demolition Doubles==
+{| class="wikitable sortable" style="font-size: 100%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Photo'''
+|-
+|FYJ66
+|[[Leopard Shark]] vs. [[Mega-Wrex (Monster Trucks)|Mega-Wrex]]
+|[[File:2022 Leopaed Shark vs Mega-Wrex .jpg|100px]]
+|-
+|GJF65
+|[[Raphael (Monster Truck)|Raphael]] vs. [[Leonardo (Monster Truck)|Leonardo]]
+|[[File:2022 Raphael vs Leonardo .jpg|100px]]
+|-
+|GLC86
+|[[Motosaurus (Monster Truck)|Motosaurus]] vs. [[Mega-Wrex (Monster Trucks)|Mega-Wrex]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|GTJ49
+|[[Monster Portions]] vs. [[Sriracha]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|GTJ51
+|[[Bigfoot (2020)|Bigfoot]] vs. [[Snake Bite]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|GTJ52
+|[[Too S'cool]] vs. [[Demo Derby]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|GTR48
+|[[Donkey Kong (Monster Truck)|Donkey Kong]] vs. [[Bowser (Monster Truck)|Bowser]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HDG14
+|[[VW Drag Bus (Monster Truck)|VW Drag Bus]]  vs. [[1963 Volkswagen Beetle]]
+|[[File:VW Drag Bus vs VW Beetle HDG14.jpg|100px]]
+|-
+|HDG15
+|[[Monster Vette (Monster Truck)|Cliff Starbird MonsterVette]] vs. [[Bigfoot]]
+|[[File:2022HWMonsterTrucksDemoDoublesVetteBigfoot.jpg|100px]]
+|-
+|HDG16
+|[[Wrexplorer]] vs. [[Mega-Wrex (Monster Trucks)|Mega-Wrex]]
+|[[File:Wrexplorer vs. Mega-Wrex HDG16.jpg|100px]]
+|-
+|HDG17
+|[[Land Rover Defender 90 (Monster Truck)|Land Rover Defender 90]] vs. [[Mercedes-Benz Unimog (Monster Truck)|Mercedes-Benz Unimog]]
+|[[File:HDG17-01.jpg|100px]]
+|-
+|HDG18
+|[[Iron Man (Monster Truck)|Iron Man]] vs. [[Thanos (Monster Truck)|Thanos]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HDG22
+|[[Tiger Shark]] vs. [[Piran-AHHHH]]
+|[[File:Tiger Shark vs Piran-ahhhh HDG22.png|100px]]
+|-
+|HDG23
+|[[Gunkster]] vs. [[Race Ace]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HHM05
+|[[Buzz Lightyear (Monster Truck)|Buzz Lightyear]] vs. [[Zurg (Monster Truck)|Zurg]]
+|[[File:HHM05 - Buzz Lightyear and Zurg Monster Trucks.jpg|100px]]
+|}
+
+==Monster Trucks Roarin' Rumble 2-Packs==
+{| class="wikitable sortable" style="font-size: 100%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Photo'''
+|-
+|HCL68
+|[[Scorpedo (Monster Truck)|Scorpedo (Radiated Scorpion)]] vs. [[Pure Muscle|Pure Muscle (Hydra)]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HCL69
+|[[The 909|The 909 (One Eye)]] vs. [[Steer Clear (Monster Truck)|Steer Clear (Minotaur)]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HGD14
+|[[Hotweiler (Monster Truck)|Hotweiler (Werewolf)]] vs. [[Rodger Dodger (Monster Truck)|Rodger Dodger (Vampire)]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HGD15
+|[[Podium Crasher|Podium Crasher (Mummy)]] vs. [[Piran-AHHHH|Piran-AHHHH (Swamp Monster)]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HGM78
+|[[Town Hauler|Town Hauler (The Monster)]] vs. [[Hotweiler (Monster Truck)|Hotweiler (Werewolf)]]
+|[[File:Image Not Available.jpg|100px]]
+|}
+
+==Monster Truck + Original Car Packs ==
+{| class="wikitable sortable" style="font-size: 100%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Photo'''
+|-
+|HDB91
+|[[Bone Shaker (Monster Truck)|Bone Shaker]] & [[Bone Shaker]]
+|[[File:Bone Shaker and Bone Shaker.jpg|100px]]
+|-
+|HDB92
+|[[Too S'cool]] & [[Hot Wheels High]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HDB93
+|[[Night_Shifter_(Monster_Truck)|Night Shifter]] & [[Night Shifter]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HDB94
+|[[Hotweiler (Monster Truck)|Hotweiler]] & [[Growler]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HDB95
+|[[Invader (Monster Truck)|Invader]] & [[Dragon Blaster]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HDB96
+|[[Rodger Dodger_(Monster_Truck)|Rodger Dodger]] & [[Jaded]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|}
+
+==Monster Truck + Crushed Die-Cast Car Packs==
+{| class="wikitable sortable" style="font-size: 100%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Photo'''
+|-
+|HDB97
+|[[Invader (Monster Truck)|Invader]] & [[Flat Iron]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HDB98
+|[[Lion's Share]] & [[Speed Bump]]
+|[[File:Lion's_Share+Speed_Bump.jpg|100px]]
+|-
+|HDB99
+|[[Chassis Snapper]] & [[Sudden Stop]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HDC00
+|[[VW_Drag_Bus_(Monster_Truck)|Volkswagen Drag Bus]] & [[Blind-Sided]]
+|[[File:VW Drag Bus and Blind-Sided HDB97.jpg|100px]]
+|-
+|HDC01
+|[[Skeleton Crew]] & [[Blind-Sided]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HDC02
+|[[Snake Bite]] & [[Sudden Stop]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HDC03
+|[[Zombie-Wrex]] & [[Speed Bump]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HDC04
+|[[Loco Punk]] & [[Flat Iron]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|}
+
+==Monster Truck + Car 4-Packs==
+{| class="wikitable sortable" style="font-size: 100%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Photo'''
+|-
+|HJR45
+|[[HW Burger Delivery]] & [[Bone Shaker]] + [[Nitro Nuggets]] & [[Speed Bump]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HJR46
+|[[Scorpedo (Monster Truck)|Scorpedo]] & [[Scorpedo]] + [[Nessie-Sary Roughness]] & [[Flat Iron]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HJR47
+|[[Invader (Monster Truck)|Invader]] & [[5 Alarm]] + [[Stars & Stripes]] & [[Blind-Sided]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HJR48
+|[[Haul Y'all]] & [[Fig Rig]] + [[Town Hauler]] & [[Sudden Stop]]
+|[[File:Haul Y'all & Fig Rig + Town Hauler & Sudden Stop.jpg|100px]]
+|-
+|}
+
+==Monster Truck Glow in the Dark==
+{| class="wikitable sortable" style="font-size: 100%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Base Casting'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo'''
+|-
+|HCB51
+|[[Podium Crasher]]
+|[[File:Image Not Available.jpg|100px]]
+|[[File:HWMT podium crasher glow in he dark.jpg|100px]]
+|-
+|HGD10
+|[[Scorpedo (Monster Truck)|Scorpedo]]
+|[[File:Image Not Available.jpg|100px]]
+|[[File:HWMT Scorpedo glow in he dark.webp|100px]]
+|-
+|HGX16
+|[[Bionic Bruiser]]
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HGK14
+|[[Piran-AHHHH]]
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HCB51
+|[[Podium Crasher]]
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HGX15
+|[[Shark Wreak (Monster Truck)|Shark Wreak]]
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|}
+
+==Monster Maker==
+{| class="wikitable sortable" style="font-size: 100%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Photo'''
+|-
+|HDV01
+|[[Winning Formula]] + [[Horseplay]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HDV02
+|[[Fandango]] + [[Dragon Blaster]]
+|[[File:2022 Monster Maker HDV02.jpg|100px]]
+|-
+|HDV03
+|[[Rogue Hog]] + [[Audacious]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|}
+
+==Multipacks==
+===Bash City 5-Pack===
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Vehicle Photo'''
+! style="border-style: none none solid solid" |'''Card Photo'''
+|-
+| rowspan="5" | HGD08
+|[[Corvette (Monster Truck)|Corvette]]
+|Blue 
+|Chrome rim, White [[MT5SP]]
+|''Pack Exclusive''
+|[[File:Image Not Available.jpg|100px|center]]
+| rowspan="5" |[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Loco Punk]]
+|Black & Gold
+|Dark Gold [[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[5 Alarm (Monster Truck)|5 Alarm]]
+|Red
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Torque Terror]]
+|Pink
+|Lime Green [[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[HW Burger Delivery]]
+|Red
+|Orange [[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|}
+
+===Classic Crashers 5-Pack===
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Vehicle Photo'''
+! style="border-style: none none solid solid" |'''Card Photo'''
+|-
+| rowspan="5" | HGD09
+|[[Bigfoot Bite]]
+|Blue
+|[[MT5SP]]
+|''Pack Exclusive''
+|[[File:Image Not Available.jpg|100px|center]]
+| rowspan="5" |[[File:Image Not Available.jpg|100px|center]]
+|-
+|[['18 Camaro SS (Monster Truck)|'18 Camaro SS]]
+|Metalflake copper
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[['70 Dodge Charger R/T (Monster Truck)|'70 Dodge Charger R/T]]
+|Red
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Bone Shaker (Monster Truck)|Bone Shaker]]
+|White
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Rodger Dodger (Monster Truck)|Rodger Dodger]]
+|Blue
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|}
+
+===Monster Trucks Live 8-Pack===
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Vehicle Photo'''
+! style="border-style: none none solid solid" |'''Card Photo'''
+|-
+| rowspan="8" | HGX21
+|[[Bone Shaker (Monster Truck)|Bone Shaker]]
+|Black
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+| rowspan="8" |[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Demo Derby|HW Demo Derby]]
+|Red
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Race Ace]]
+|Blue
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Gunkster]]
+|Green
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Mega-Wrex (Monster Trucks)|Mega Wrex]]
+|Teal
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Bigfoot]]
+|Green
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Tiger Shark]]
+|Green
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[5 Alarm (Monster Truck)|5-Alarm]]
+|Green
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|}
+
+=== Jurassic World Dominion 5-Pack ===
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Vehicle Photo'''
+! style="border-style: none none solid solid" |'''Card Photo'''
+|-
+| rowspan="5" | HHW33
+|[[Indominus Rex (Monster Truck)|Indominus Rex]]
+|Gray
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+| rowspan="5" |[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Indoraptor (Monster Truck)|Indoraptor]]
+|Orange
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Tyrannosaurus Rex (Themed Monster Truck)|Tyrannosaurus Rex]]
+|Black
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Velociraptor 'Blue' (Monster Truck)|Velociraptor 'Blue']]
+|Teal
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Triceratops (Themed Monster Truck)|Triceratops]]
+|Red
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|}
+
+===Color Shifters 3-Pack===
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Vehicle Photo'''
+! style="border-style: none none solid solid" |'''Card Photo'''
+|-
+| rowspan="3" | HGX20
+|[[Mega-Wrex (Monster Trucks)|Mega-Wrex]]
+|
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+| rowspan="3" |[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Night Shifter (Monster Truck)|Night Shifter]]
+|
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[The 909]]
+|
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|}
+
+===Gnash & Crash 4-Pack===
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Vehicle Photo'''
+! style="border-style: none none solid solid" |'''Card Photo'''
+|-
+| rowspan="4" |HDB85
+|[[32 Degrees]]
+|Blue
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+| rowspan="4" |[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Nessie-Sary Roughness]]
+|Blue
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Shark Wreak (Monster Truck)|Shark Wreak]]
+|Black
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Hissy Fit]]
+|Silver
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|}
+
+===Monster Truck Legends 4-Pack===
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Vehicle Photo'''
+! style="border-style: none none solid solid" |'''Card Photo'''
+|-
+| rowspan="4" |HDB86
+|[[Snake Bite]]
+|Green
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+| rowspan="4" |[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Hot Wheels Racing 3]]
+|Red
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Bigfoot]]
+|Dark Blue
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Hot Wheels Racing 1]]
+|Dark Blue
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|}
+
+===No Neonsense 4-Pack===
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Vehicle Photo'''
+! style="border-style: none none solid solid" |'''Card Photo'''
+|-
+| rowspan="4" |HDB87
+|[[Rodger Dodger (Monster Truck)|Rodger Dodger]]
+|Blue
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+| rowspan="4" |[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[1963 Volkswagen Beetle]]
+|Orange & Pink
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Loco Punk]]
+|Lime Green
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|[[Torque Terror]]
+|Pink
+|[[MT5SP]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|}
+
+==Themed==
+===Hot Wheels Racing===
+{| class="wikitable sortable" style="font-size: 100%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Col. #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|GYY56
+|1/5 
+|'''Falken'''
+|[['18 Jeep Wrangler Unlimited]]
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122 153715.jpg|center|100px]]
+|-
+|GYY57
+|2/5 
+|'''Momo'''
+|[[1963 Volkswagen Beetle]]
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122 153727.jpg|center|100px]]
+|-
+|GYY58 
+|3/5
+|'''GReddy'''
+|[[Land Rover Defender 90 (Monster Truck)|Land Rover Defender 90]]
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122 153754.jpg|center|100px]]
+|-
+|GYY59
+|4/5 
+|'''Ramchargers'''
+|[[Rodger Dodger (Monster Truck)|Rodger Dodger]]
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122 153810.jpg|center|100px]]
+|-
+|GYY60
+|5/5
+|'''Lucas Oil'''
+|[[Podium Crasher]]
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20221122 153822.jpg|center|100px]]
+|}
+
+===Jurassic World: Dominion===
+{| class="wikitable sortable" style="font-size: 100%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Col. #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Photo'''
+|-
+|HCR70
+|1/5 
+|[[Giganotosaurus (Monster Truck)|Giganotosaurus]]
+|[[Town Hauler]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HCR71
+|2/5
+|[[Beta (Monster Truck)|Beta]]
+|[[The 909]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+| HCR72
+|3/5
+|[[Velociraptor 'Blue' (Monster Truck)|Velociraptor 'Blue']]
+|[[Podium Crasher]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HCR73
+|4/5
+|[[Tyrannosaurus Rex (Themed Monster Truck)|Tyrannosaurus Rex]]
+|[[Dairy Delivery (Monster Truck)|Dairy Delivery]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HCR74
+|5/5
+|[[Indoraptor (Monster Truck)|Indoraptor]]
+|[[Rodger Dodger (Monster Truck)|Rodger Dodger]]
+|[[File:Image Not Available.jpg|100px]]
+|}
+
+==Playsets==
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Name'''
+! style="border-style: none none solid solid" |'''Contents'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo'''
+|-
+|GCG00
+|[[Big Air Breakout]]
+|[[5 Alarm (Monster Truck)|5 Alarm]]
+|
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HFB12
+|[[Blast Station]]
+|[[Demo Derby]]
+|''Includes 3 Crushed Cars''
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HGV15
+|[[Epic Loop Challenge]]
+|[[Twin Mill III]], [[Sharkruiser]], [[Bone Shaker]], [[5 Alarm]], [[Shark Wreak (Monster Truck)|Shark Wreak]], [[Twin Mill (Monster Truck)|Twin Mill]] [[Demo Derby]], & [[Hot Wheels Racing 3]]''
+|
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HBN02
+|[[Epic Loop Challenge]]
+|[[Nitro Doorslammer]], [[Race Ace]]
+|''Glow in the Dark''
+|[[File:Image Not Available.jpg|100px]]
+|-
+|GYL12
+|[[Fire Through]]
+|[[5 Alarm (Monster Truck)|5 Alarm]]
+|
+|[[File:Image Not Available.jpg|100px]]
+|-
+|GVK08
+|[[Launch & Bash]]
+|[[Bone Shaker (Monster Truck)|Bone Shaker]]
+|
+|[[File:Image Not Available.jpg|100px]]
+|-
+|GKD37
+|[[Monster Mover (2018)|Monster Mover]]
+|None
+|''Hold up to 12 Trucks''
+|[[File:Image Not Available.jpg|100px]]
+|-
+|GYL11
+|[[Octo-Slam]]
+|[[Tiger Shark]]
+|
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HFB13
+|[[Rhino Rig]]
+|None
+|
+|[[File:Image Not Available.jpg|100px]]
+|-
+|GYL10
+|[[Sabretooth Showdown]]
+|[[Mega-Wrex (Monster Trucks)|Mega-Wrex]]
+|
+|[[File:Image Not Available.jpg|100px]]
+|-
+|GTL33
+|[[Scorpion Sting Raceway]]
+|[[Night Shifter]], [[Podium Crasher]]
+|
+|[[File:Image Not Available.jpg|100px]]
+|-
+|GVK48
+|[[Stunt Tire]]
+|[[Drift Rod]], [[Tiger Shark]]
+|
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HGV14
+|[[Swamp Chomp]]
+|[[Piran-AHHHH]]
+|''Color Shifters''
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HHH57
+|[[Ultimate Smash Pack]]
+|[[Tiger Shark]], [[Bionic Bruiser]], [[Shark Wreak (Monster Truck)|Shark Wreak]], [[Mega-Wrex (Monster Trucks)|Mega-Wrex]], [[Sharkruiser]], [[What-4-2]], [[24 Ours]], [[Clear Speeder]], [[Drift Rod]]
+|''Bundle of 4 Playsets''
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HJG32
+|[[Wreckin' Raceway]]
+|[[Bigfoot]], [[Gunkster]]
+|''Includes Announcer Guy figure''
+|[[File:Image Not Available.jpg|100px]]
+|}
+
+{{HWMT}}
+{{DEFAULTSORT:2020s}}
+[[Category:2022 Hot Wheels]]
+[[Category:Hot Wheels Monster Trucks]]

@@ -168,7 +168,7 @@ function parseLine(line, text, pageYear) {
 const all = [];
 const stats = [];
 for (const line of LINES) {
-  const pages = line.page ? [[line.page, null]] : [2023, 2024, 2025, 2026, 2027].map((y) => [line.pageFor(y), y]);
+  const pages = line.page ? [[line.page, null]] : [2021, 2022, 2023, 2024, 2025, 2026, 2027].map((y) => [line.pageFor(y), y]);
   for (const [page, y] of pages) {
     const f = pageFile(page);
     if (!have.has(f)) continue;

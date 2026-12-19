@@ -1,13 +1,13 @@
 # Seriile Hot Wheels din afara mainline-ului (premium, colecționari, chase)
 
 Baza de date are acum, pe lângă mainline-ul cu cartonaș scurt (`app/db.json`, 1.734 de mașini 2023–2027; 2023 adăugat pe 20.12.2026 pentru stocul vechi),
-**1.892 de mașini din 11 alte linii, 2023–2027** (`app/premium.json`, ~560 KB). Sursa e
+**2.646 de mașini din 11 alte linii, 2021–2027** (`app/premium.json`, ~770 KB; 2021–2022 adăugate pentru premium-urile care stau mult pe raft). Sursa e
 [Hot Wheels Wiki](https://hotwheels.fandom.com) (CC BY-SA), aceeași ca la mainline.
 
 Refacere (de exemplu când apar seturile noi pe wiki):
 
 ```
-node tools/fetch-premium.mjs 2023 2024 2025 2026 2027
+node tools/fetch-premium.mjs        # implicit 2021–2027
 node tools/build-premium.mjs
 ```
 
@@ -18,23 +18,23 @@ Liniile, paginile wiki și descrierile sunt în `tools/premium-lines.mjs`; o lin
 
 | Linie | Ani | Mașini | Chase / TH | Cu poză |
 |---|---|---|---|---|
-| Car Culture | 2023–2027 | 194 | 32 CHASE | 183 |
-| Team Transport | 2023–2027 | 135 | – | 121 |
-| Car Culture 2-Pack | 2023–2027 | 110 | – | 98 |
-| Boulevard | 2023–2027 | 115 | – | 110 |
-| Pop Culture | 2023–2027 | 126 | – | 117 |
-| Fast & Furious Premium | 2023–2027 | 115 | 4 CHASE (2026) | 114 |
-| Mystery Models | 2023–2027 | 120 | – | 117 |
-| Monster Trucks | 2023–2027 | 805 | 16 TREASURE HUNT | 388 |
-| Red Line Club (RLC) | 2023–2026 | 109 | 4 CHASE (2026) | 107 |
+| Car Culture | 2021–2027 | 282 | 40 CHASE | 263 |
+| Team Transport | 2021–2027 | 189 | – | 175 |
+| Car Culture 2-Pack | 2021–2027 | 146 | – | 134 |
+| Boulevard | 2021–2027 | 160 | – | 155 |
+| Pop Culture | 2021–2027 | 166 | – | 156 |
+| Fast & Furious Premium | 2021–2027 | 135 | 4 CHASE | 134 |
+| Mystery Models | 2021–2027 | 186 | – | 183 |
+| Monster Trucks | 2021–2027 | 1151 | 24 TREASURE HUNT | 612 |
+| Red Line Club (RLC) | 2021–2026 | 156 | 5 CHASE | 154 |
 | Elite 64 | 2023–2026 | 35 | – | 35 |
-| Collector Edition | 2023–2027 | 28 | – | 22 |
+| Collector Edition | 2021–2027 | 40 | – | 34 |
 
 Anul 2027 e încă parțial pe wiki (seturile apar pe măsură ce sunt anunțate) și multe mașini 2027 nu au încă poză.
 
 ## Ce e rar în fiecare linie (din datele wiki)
 
-- **Car Culture**: seturi tematice de 5 (Japan Historics, Modern Classics, Race Day…). Fiecare set are o
+- **Car Culture**: seturi tematice de 5 (chase-urile „0/5” sunt marcate pe wiki din 2022) (Japan Historics, Modern Classics, Race Day…). Fiecare set are o
   mașină **CHASE numerotată „0/5”** pe cartonaș, în loc de 1/5…5/5. Culoarea chase-urilor s-a schimbat de la an la an:
   negru (2023–2025, cu excepții: „Roxy” Porsche 911 GT3 R roz în 2024), **auriu în 2026**, **negru mat în 2027**.
   Toate Car Culture au caroserie și șasiu din metal și roți de cauciuc (Real Riders), în afară de Speed Machines.
@@ -54,7 +54,7 @@ Modelele din `data/watchlist.json` (JDM, Porsche, VW…) sunt marcate „căutat
 
 ## În aplicație
 
-- **Vânătoare › Alte serii (chase)**: pentru fiecare linie apar întâi chase-urile și TH-urile din anii aleși, apoi
+- **Vânătoare › Alte serii (chase)**: are anii lui (rândul de butoane de sus, implicit „Toți anii”), separat de „Ani” de la mainline, fiindcă premium-urile stau ani de zile pe raft. Camera și căutarea folosesc aceiași ani. Pentru fiecare linie apar întâi chase-urile și TH-urile, apoi
   seturile (se deschid la atingere). Fișa unei mașini arată setul, numărul din set, culoarea, roțile, tirajul și
   **ce chase are setul**, ca să știi ce să cauți lângă.
 - **Căutarea** găsește în ambele baze (de exemplu „Skyline” sau numele unui set, „Japan Historics”).

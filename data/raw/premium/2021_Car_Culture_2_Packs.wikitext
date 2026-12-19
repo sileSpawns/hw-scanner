@@ -1,0 +1,123 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HBL97
+| rowspan="2" |Larry Chen 
+|[[Nissan Skyline GT-R (BNR32)]]
+|Red
+|[[RR5SPM]]
+|Base code(s): P19, P22
+|[[File:2PackLarryChenR32.jpg|center|100px]]
+| rowspan="2" |[[File:2-Car Set (Nissan Larry Chen).jpg|center|100px]]
+|-
+|[[Nissan Skyline GT-R (BNR32)]]
+|Black
+|[[RRE]]
+|''Similar to FYN60''<br>Base code(s): P19, P22
+|[[File:2PackHKSR32.jpg|center|100px]]
+|-
+| rowspan="2" |HBL98
+| rowspan="2" |Borla
+|[['83 Chevy Silverado]]
+|Black
+|[[RR5SP]]
+|''Similar to FLC22''<br>Base code(s): P19
+|[[File:Siverado.png|center|100px]]
+| rowspan="2" |[[File:2-Car Set (Borla Pickups).jpg|center|100px]]
+|-
+|[['91 GMC Syclone]]
+|Black
+|[[RR8SP]]
+|Base code(s): P19
+|[[File:Syclone16548741.png|center|100px]]
+|-
+| rowspan="2" |HBL99
+| rowspan="2" | Mercedes-Benz
+|[['72 Mercedes-Benz 280 SEL 4.5]]
+|Metallic Gray
+|[[RR10SPM]]
+|Base code(s): P19
+|[[File:LQDPJxZXjLRfNHvNAZ7NAlOw3BqWMpsSxKgCkIHyzIDxAA 595 414.jpg|center|100px]]
+| rowspan="2" |[[File:2-Car Set (Mercedes-Benz).jpg|center|100px]]
+|-
+|[[Mercedes-Benz 190 E 2.5-16]]
+|Glossy black
+|[[RRA]]
+|''Similar to DWH66''<br>Base code(s): P19
+|[[File:LQDPJxZXjLRfNqPNAd NAu6w8qYIEUvzqwkCkIHzTMDxAA 750 479.jpg|center|100px]]
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HBM00
+| rowspan="2" |BRE Datsun
+|[[Datsun Bluebird 510|'71 BRE Datsun 510]]
+| White
+|[[MiniC4SP]]
+|Base code(s): P32, P49
+|[[File:HBM00 - 71 BRE Datsun 510 Blue 85-1.jpg|center|100px]]
+| rowspan="2" |[[File:HBM00 - 71 BRE Datsun 510 Blue and Red carded-1.jpg|center|100px]]
+|-
+|[[Datsun Bluebird 510|'71 BRE Datsun 510]]
+|White
+|[[MiniC4SP]]
+|''Similar to T8455''<br>Base code(s): P32, P49
+|[[File:HBM00 - 71 BRE Datsun 510 Red 46-1.jpg|center|100px]]
+|-
+| rowspan="2" |HBM01
+| rowspan="2" |Mooneyes Volkswagen
+|[[Volkswagen T1 Panel Bus]]
+|Yellow
+|[[MD]]
+|''Identical to FLC14''<br>Base code(s): P32
+|[[File:HBM01 - Volkswagen t1 Panel Bus-1.jpg|center|100px]]
+| rowspan="2" |[[File:HBM01 - Volkswagen t1 Panel Bus and Custom Volkswagen Beetle Carded-1.jpg|center|100px]]
+|-
+|[[Custom Volkswagen Beetle]]
+|Yellow
+|[[MD]]
+|Base code(s): P32 
+|[[File:HBM01 - Custom Volkswagen Beetle-1.jpg|center|100px]]
+|-
+| rowspan="2" |HBM02
+| rowspan="2" |Porsche 962
+|[[Porsche 962]]
+|Black
+|[[RRA]]
+|''Identical to FLC29''<br>Base code(s): P32 
+|[[File:HBM02 - Porsche 962 Advan-1.jpg|center|100px]]
+| rowspan="2" |[[File:HBM02 - Porsche 962 Carded-1.jpg|center|100px]]
+|-
+|[[Porsche 962]]
+|White
+|[[RR6SPM]]
+|Base code(s): P32
+|[[File:HBM02 - Porsche 962 Valvoline-1.jpg|center|100px]]
+|-
+|}
+
+{{CarCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:Car Culture]]
+[[Category:Car Culture by Year]]
+[[Category:Hot Wheels by Series]]
+[[Category:2021 Hot Wheels]]

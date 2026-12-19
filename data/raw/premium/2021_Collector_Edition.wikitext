@@ -1,0 +1,74 @@
+==Vehicles==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid;  |'''Toy #'''
+! style="border-style: none none solid solid;  |'''Casting Name'''
+! style="border-style: none none solid solid;  |'''Color'''
+! style="border-style: none none solid solid;  |'''Tampo'''
+! style="border-style: none none solid solid;  |'''Wheel Type'''
+! style="border-style: none none solid solid;  |'''Notes'''
+! style="border-style: none none solid solid;  |'''Photo Loose'''
+! style="border-style: none none solid solid;  |'''Photo Carded'''
+|-
+|GTD70
+|[[1980 Dodge Macho Power Wagon]]
+|[[ZAMAC]]
+|Orange and red stripes, Hot Wheels logo and "1"
+|[[ORRRPrf]]
+|''Walmart mail-in''
+|[[File:GTD70 CE ZAMAK Power Wagon o4.jpg|100px]]
+|[[File:2021 Dodge Power ZAMAC.JPG|100px]]
+|-
+|GTD72
+|[['17 Ford F-150 Raptor]]
+|[[Spectraflame]] Aqua Green
+|White, Yellow, and Orange Stripes, Hot Wheels logo and "2"
+|Chrome [[ORDDRR]]
+|''Dollar General mail-in''
+|[[File:'17 Ford F-150 Raptor Dollar general 2021 Mail-in.png|100x100px]]
+|[[File:mail in a raptor.JPG|100px]]
+|-
+|GWL86
+|[[Nissan Laurel 2000 SGX]]
+|[[Spectraflame]] Aqua Green
+|White, Yellow, and Orange Stripes, Hot Wheels logo and "3"
+|[[MiniC4SP]]
+|''Kroger mail-in''
+|[[File:Hot Wheels Nissan Laurel Loose.jpg|100x100px]]
+|[[File:2021 Collector Nissan 2000.JPG|100px]]
+|-
+|GTD74
+|[['65 Ford Galaxie]]
+|[[Spectraflame]] Aqua Green
+|White, Yellow, and Orange Stripes, Hot Wheels logo and "4"
+|[[MiniC4SP]]
+|''Kroger/Walmart mail-in''
+|[[File:CIGalaxie500.jpg|100px]]
+|[[File:20240808112222.jpg|100px]]
+|-
+|GTD71
+|[['71 Porsche 911]]
+|[[Spectraflame]] Aqua Green
+|White, Yellow, and Orange Stripes, Hot Wheels logo and "5"
+|[[MiniC4SP]]
+|''Target/Walmart mail-in''
+|[[File:GTD71 - 71 Porsche 911-1.jpg|100px]]
+|[[File:GTD71 - 71 Porsche 911 carded-1.jpg|100px]]
+|-
+|GTD73
+|[['67 Off Road Camaro]]
+|[[Spectraflame]] Aqua Green
+|White, Yellow, and Orange Stripes, Hot Wheels logo and "6"
+|White Rim, Black [[RR8DOT]]
+|''GameStop/Family Dollar/Walmart mail-in''
+|[[File:Hot Wheels 2021- Collector Edition - '57 Off Road Camaro Camaro - Loose.png|100px]]
+|[[File:Hot Wheels 2021- Collector Edition - '57 Off Road Camaro Camaro - Carded.png|100px]]
+|}
+
+<center>
+{{Mail-In/CollectorEdition}}
+[[Category:2021 Hot Wheels]]
+[[Category:Mail-in Promotions]]
+[[Category:Hot Wheels by Series]]
+[[Category:Mail Away Hot Wheels]]
+[[Category:Promotions]]

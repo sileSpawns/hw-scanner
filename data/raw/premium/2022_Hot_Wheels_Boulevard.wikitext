@@ -1,0 +1,314 @@
+== Mix 1 ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|HCR23
+|41
+|[[Acura NSX GT3]]
+|White
+|[[RR5SPM]]
+|Base code(s): P50
+|[[File:568461386541.png|center|100px]]
+|[[File:S-l300 (2).jpg|center|100px]]
+|-
+|HCR15
+|42
+|[[Volkswagen Drag Bus]]
+|Red
+|[[RR5SP]]
+|Base code(s): P49 
+|[[File:2022 Boulevard Drag Bus.jpg|center|100px]]
+|[[File:2022 Hot Wheels Drag Bus Boulebvard carded.jpg|center|100px]]
+|-
+|HCR08
+|43
+|[[Baja Bouncer]]
+|White
+|[[ORRR6SPM]]
+|Base code(s): 
+|[[File:615461896541.png|center|100px]]
+|[[File:Baja Bouncer. -43 (2, Card).jpg|center|100px]]
+|-
+|HCR01
+|44
+|[[Volkswagen Deluxe Station Wagon]]
+|Blue
+|[[RRSteelie]]
+|Base code(s): P45, P46
+|[[File:20220617223158.jpg|center|100px]]
+|[[File:GDFHNDGYJF4543.jpg|center|100px]]
+|-
+|HCR09
+|45
+|[[Nissan Laurel 2000 SGX]]
+|Blue-Grey
+|[[MiniRR5SPM]]
+|Base code(s): P50
+|[[File:NissanLaurel.jpg|center|100px]]
+|[[File:HNBVCVCF2022.jpg|center|100px]]
+|}
+
+== Mix 2 ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|HCR11
+|46
+|[[1975 Datsun Sunny Truck (B120)|'75 BRE Datsun Sunny Truck (B120)]]
+|Red
+|[[MiniC4SP]]
+|Base code(s): R07
+|[[File:BRESunnyTruck.jpg|center|100px]]
+|[[File:HCR11.jpg|center|100px]]
+|-
+|HCR10
+|47
+|[[Land Rover Defender 90]]
+|Metalflake Cherry Red
+|[[RR8DOT]]
+|Base code(s): R08
+|[[File:LRDefender90.jpg|center|100px]]
+|[[File:HCR10.jpg|center|100px]]
+|-
+|HCR03
+|48
+|[['67 Austin Mini Pickup]]
+|British Racing Green
+|[[C4SPRR]]
+|''New Casting''<br>Base code(s): R04
+|[[File:MiniPickup.jpg|center|100px]]
+|[[File:HCR03.jpg|center|100px]]
+|-
+|HCR19
+|49
+|[[W Motors Lykan HyperSport|Lykan HyperSport]]
+|Glossy Black
+|[[RR6SPM]]
+|Base code(s): R03
+|[[File:LykanHyperSport.jpg|center|100px]]
+|[[File:HCR19.jpg|center|100px]]
+|-
+|HCR13
+|50
+|[[Volvo P220 Amazon Estate]]
+|Cream Yellow
+|[[RR5SPM]]
+|Base code(s): R03
+|[[File:VolvoAmazonWagon.jpg|center|100px]]
+|[[File:HCR13.jpg|center|100px]]
+|}
+
+== Mix 3 ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|HCR12
+|51
+|[[Corvette Z06 Drag Racer|'12 Corvette Z06 Drag Racer]]
+|Metalflake dark blue
+|[[RRDragD]] & [[Mini RRDragD]]
+|Base code(s): R19, R22
+|[[File:'12CorvetteZ06DragRacer.jpg|center|100px]]
+|[[File:HCR12.jpg|center|100px]]
+|-
+|HCR16
+|52
+|[['20 Toyota GR Supra]]
+|''Pearl White''
+|[[RR10SPM]]
+|Base code(s): R19, R22
+|[[File:'20ToyotaSupra.jpg|center|100px]]
+|[[File:HCR16.jpg|center|100px]]
+|-
+|HCR02
+|53
+|[['73 Holden Monaro GTS]]
+|Metalflake ''Indy Orange''
+|[[RRLW5]]
+|''New Casting''<br>Base code(s): R19, R22
+|[[File:HoldenMonaro.jpg|center|100px]]
+|[[File:HCR02.jpg|center|100px]]
+|-
+|HCR14
+|54
+|[[Mercedes-Benz 300 SEL 6.8 AMG]]
+|Metalflake gray
+|[[RREURO]]
+|Base code(s): R19, R22
+|[[File:GrayPig.jpg|center|100px]]
+|[[File:HCR14.jpg|center|100px]]
+|-
+|HCP34
+|55
+|[[Alfa Romeo 155 V6 TI|Alfa Romeo 155 V6 Ti]]
+|''Rosso Alfa''
+|[[RR6SPM]]
+|''New Casting''<br>Base code(s): R19, R22
+|[[File:155DTM.jpg|center|100px]]
+|[[File:HCP34.jpg|center|100px]]
+|}
+
+== Mix 4 ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|HCR21
+|56
+|[['71 Mustang Mach 1]]
+|Matte black
+|[[RR5SPM]]
+|Base code(s): R30, R31
+|[[File:LoganoMach1.jpg|center|100px]]
+|[[File:HCR21.jpg|center|100px]]
+|-
+|HCR17
+|57
+|[['78 Ford Escort RS1800 MK2|'78 Ford Escort RS 1800 MK2]]
+|White
+|[[RR8SP]]
+|Base code(s): R30, R31
+|[[File:RothmansMK2.jpg|center|100px]]
+|[[File:HCR17.jpg|center|100px]]
+|-
+|HCR18
+|58
+|[['18 Toyota 4Runner|Toyota 4Runner]]
+|Black
+|[[ORRR6SPM]]
+|Base code(s): R30, R31
+|[[File:40th4Runner.jpg|center|100px]]
+|[[File:HCR18.jpg|center|100px]]
+|-
+|HCR04
+|59
+|[[De Tomaso Pantera Gruppo 4]]
+|Red
+|[[RR8SP]]
+|''New Casting''<br />Base code(s): R30
+|[[File:DeTomasoPantera.jpg|center|100px]]
+|[[File:HCR04.jpg|center|100px]]
+|-
+|HCR05
+|60
+|[[Mercedes-Benz E 36 AMG|Mercedes-Benz AMG E 36 Estate Special Edition]]
+|Black
+|[[RR5SPM]]
+|''New Casting''<br />Base code(s): R30, R31
+|[[File:Mercedes-BenzE36AMG.jpg|center|100px]]
+|[[File:HCR05.jpg|center|100px]]
+|-
+|}
+
+== Mix 5 ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|HCR20
+|61
+|[['18 Ford Mustang RTR Spec 5]]
+|Black
+|[[RR10SPM]]
+|Base code(s): R35
+|[[File:PennzoilMustang.jpg|center|100px]]
+|[[File:HCR20.jpg|center|100px]]
+|-
+|HCR00
+|62
+|[['70 Rover P6 Group 2]]
+|Red
+|[[RR8SP]]
+|''New Casting''<br>Base code(s): R35
+|[[File:RoverP6GP2.jpg|center|100px]]
+|[[File:HCR00.jpg|center|100px]]
+|-
+|HCR07
+|63
+|[[2016 Subaru WRX STI|'16 Subaru WRX STI]]
+|Metalflake silver
+|[[RR6SPM]]
+|Base code(s): R35
+|[[File:VSCImpreza.jpg|center|100px]]
+|[[File:HCR07.jpg|center|100px]]
+|-
+|HCR06
+|64
+|[[Aero Sculpt]]
+|[[ZAMAC]]
+|[[C4SPRR]]
+|''New Casting''<br />Base code(s): R35, R36
+|[[File:AerodynamicSculpt.jpg|center|100px]]
+|[[File:HCR06.jpg|center|100px]]
+|-
+|HCR22
+|65
+|[[Custom '70 Chevy Nova]]
+|Metalflake green
+|[[RR6SPM]]
+|Base code(s): R35
+|[[File:GreenNovazilla.jpg|center|100px]]
+|[[File:HCR22.jpg|center|100px]]
+|-
+|}
+
+==Boxed Set==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Cover'''
+! style="border-style: none none solid solid" |'''Inside Cover'''
+! style="border-style: none none solid solid" |'''Display'''
+! style="border-style: none none solid solid" |'''Back'''
+|-
+|HJT52
+|
+|[[File:Image Not Available.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|}
+
+{{Boulevard}}
+{{DEFAULTSORT:2020s}}
+[[Category:Hot Wheels Boulevard]]
+[[Category:Hot Wheels Boulevard by Year]]
+[[Category:Hot Wheels by Series]]

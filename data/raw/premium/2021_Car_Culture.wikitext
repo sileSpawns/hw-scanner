@@ -1,0 +1,471 @@
+==British Horsepower ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|GRJ62
+|1/5
+|[[McLaren F1 GTR]]
+|Light Blue
+|Orange [[RR5SPM]]
+| Base code(s): N41, N43, N44, N45
+|[[Image:F1GTR2021CCLoose.JPG|100px]]
+|[[Image:F1GTR2021CCCarded.JPG|100px]]
+|-
+|GRJ60
+| 2/5
+|[[Jaguar Lightweight E-Type]]
+|White
+|Chrome [[SRR]]
+|Base code(s): N40, N43, N44
+|[[Image:GRJ60 Jaguar Lightweight E Type Loose.jpeg|100px]]
+|[[Image:Jaguar Lightweight E Type 2021 Car Culture Carded.JPG|100px]]
+|-
+|GRJ59
+|3/5
+|[[Mini Cooper|Morris Mini]]
+|Orange 
+|White [[RR8SP]]
+|Base code(s): N40, N43, N44, N46
+|[[Image:MiniCooperCC2021Loose.JPG|100px]]
+|[[Image:Morris Mini 2021 Car Culture Carded.JPEG|100px]]
+|-
+|GRJ61
+|4/5
+|[[Lotus Esprit S1]]
+|Yellow
+|Light Grey [[RREx]]
+|Base code(s): N43, N44, N46
+|[[Image:LotusEspritS1CCLoose.JPG|100px]]
+|[[Image:Lotus Esprit S1 2021 Car Culture Carded.JPG|100px]]
+|-
+|GRJ63
+|5/5
+|[[Land Rover Defender 110 Hard Top]]
+|Olive Green
+|Black [[RR8DOT]]
+|Base code(s): N40, N41, N44
+|[[File:2021LandRoverD110htF.jpg|100px]]
+|[[Image:Land Rover Defender 110 Hard Top 2021 Car Culture Carded.JPG|100px]]
+|}
+
+==Fast Wagons==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|GRJ68
+|1/5
+|[['69 Nissan Skyline Van]]
+|Red 
+| Grey [[C4SPRR]]
+|Base code(s): N51, P01, P05, P06, P08
+|[[File:2021-03-26 19.10.17.jpg|100px]]
+|[[File:GRJ68.jpg|100px]]
+|-
+|GRJ66
+|2/5 
+|[['64 Chevy Nova Wagon|'64 Chevy Nova Panel]]
+|Metalflake Steel Blue
+|Chrome [[RRSteelie|RRS]]
+|Base code(s): N51 
+|[[File:1964 Chevy Nova Panel.jpg|100px]]
+|[[Image:fastwaggonsealed1.JPG|100px]]
+|-
+|GRJ64
+|3/5
+|[[Volvo P220 Amazon Estate|Volvo P220 Amazon Wagon]]
+|Dark Green
+|Grey [[RR8SP]]
+|''New Casting''<br />Base code(s): P01, P05, P06, P08
+|[[File:Volvo P220 Amazon Wagon.jpg|100px]]
+|[[Image:fastwaggonsealed3.JPG|100px]]
+|-
+| GRJ67
+| 4/5
+|[[Volvo 850 Estate]]
+|Light Yellow
+|Grey [[RR5SPM]]
+|''New Die-cast Chassis''<br />Base code(s): P01, P05, P06, P08 
+|[[File:Volvo 850 Estate.jpg|100px]]
+|[[Image:fastwaggonsealed.JPG|100px]]
+|-
+|GRJ65
+|5/5
+|[['17 Audi RS 6 Avant]]
+| Dark Grey
+|Dark Grey [[RR10SPM]]
+|''New Die-cast Chassis''<br />Base code(s): N51, P01, P05, P06, P08
+|[[File:2017 Audi RS 6 Avant.jpg|100px]]
+|[[Image:fastwaggonsealed2.JPG|100px]]
+|}
+
+==Deutschland Design==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|GRJ72
+|1/5
+|[[BMW M3 E46]]
+|''Laguna Seca Blue''
+|[[RR10SPM]]
+|Base code(s):
+|[[Image:BMWE46M3BlueThumbNail.jpg|100px]]
+|[[Image:Deutschland Design bmw.JPG|100px]]
+|-
+|GRJ71
+|2/5
+|[[Volkswagen T1 Panel Bus]]
+|Red
+|[[DDRR]]
+|Base code(s): P07, P10
+|[[Image:PorschePanel.jpg|100px]]
+|[[Image:Deutschland Design VW.JPG|100px]]
+|-
+|GRJ70
+|3/5
+|[[Porsche 959 (1986)]]
+|White 
+|[[RR6SPM]]
+|Base code(s): P11
+|[[File:Porsche 959 white-20210606 125345.jpg|100px]]
+|[[Image:Deutschland Design porsche.JPG|100px]]
+|-
+|GRJ73
+|4/5 
+|[[Mercedes-Benz 300 SEL 6.8 AMG]]
+| Red
+|[[RRE]]
+|''New Casting''<br />Base code(s): P11
+|[[Image:RedPig.jpg|100px]]
+|[[Image:euro wacky racer.JPG|100px]]
+|-
+|GRJ69
+|5/5
+|[[Audi S4 quattro]]
+|''Nogaro Blue''
+|[[RR6SPM]]
+|''New Casting''<br />Base code(s):
+|[[Image:AudiS4.jpg|100px]]
+|[[Image:Deutschland Design Audi.JPG|100px]]
+|}
+
+==Exotic Envy==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|GRJ78
+|1/5
+|[[McLaren Senna]]
+|''Dove Grey''
+|[[RR10SPM]]
+|''New Die-cast Chassis''<br />Base code(s): P14
+|[[File:EnvySenna.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|GRJ77
+|2/5
+|[[Aston Martin Vulcan]]
+|''Volcanic Orange''
+|[[RR10SP]]
+|''New Die-cast Chassis''<br />Base code(s): P14 
+|[[File:EnvyVulcan.jpg|100px]]
+|[[File:Aston Martin Vulcan. 2021 Exotic Envy 2o5.jpg|100px]]
+|-
+|GRJ75 
+|3/5 
+|[[Aston Martin Valhalla Concept]]
+|''Lava Red''
+|[[RR10SPM]]
+|''New Casting''<br />Base code(s): P14
+|[[File:AstonMartinValhalla.jpg|100px]]
+|[[File:Aston Martin Valhalla Concept. 2021 Exotic Envy.jpg|100px]]
+|-
+|GRJ76
+|4/5
+|[['16 Bugatti Chiron]]
+|''French Racing Blue''
+|[[RRE]]
+|''New Die-cast Chassis''<br />Base code(s): P14
+|[[File:EnvyChiron.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|GRJ74
+|5/5
+|[[Lamborghini Huracán LP 610-4]]
+|''Verde Ithaca''
+|[[RR5SPM]]
+|Base code(s): P14 
+|[[File:EnvyHuracán.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|}
+
+==Slide Street==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|GRJ82
+|1/5
+|[[Nissan 240SX (S14)|Nissan Silvia (S14)]]
+|White 
+|[[RR5SPM]]
+|Base code(s): P23
+|[[File:FDNissan240SX.jpg|100px]]
+|[[File:Nissan Silvia. 2021 Slide Street.jpg|100px]]
+|-
+|GRJ79
+|2/5
+|[['20 Toyota GR Supra]]
+|White
+|[[RR5SPM]]
+|''New Die-cast Chassis''<br />Base code(s): P23
+|[[File:KenGushiSupra.jpg|100px]]
+|[[File:GR Supra. Slide Street 2021.jpg|100px]]
+|-
+|GRJ83
+|3/5
+|[[Toyota AE86 Sprinter Trueno]]
+|White
+|[[MiniC4SP]]
+|Base code(s): P23
+|[[File:TRDToyotaAE86.jpg|100px]]
+|[[File:AE86 Sprinter Trueno. Slide Street 2021.jpg|100px]]
+|-
+|GRJ81
+|4/5
+|[[Pandem Subaru BRZ]]
+|Blue
+|[[RR10SPM]]
+|Base code(s): P23
+|[[File:FalkenBRZ.jpg|100px]]
+|[[File:Pandem Subary. 2021 Slide Street.jpg|100px]]
+|-
+| GRJ80
+|5/5
+|[['18 Ford Mustang RTR Spec 5|'20 Ford Mustang RTR Spec 5]]
+|Black
+|[[RR10SPM]]
+|''New Casting''<br />Base code(s): P23
+|[[File:'18MustangRTR.jpg|100px]]
+|[[File:Mustang RTRSpec5. Slide Street 2021.jpg|100px]]
+|}
+
+==Hyper Haulers==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|GRJ88
+|1/5
+|[['99 Ford F-150 SVT Lightning]]
+|Metalflake Silver
+|[[RRE]]
+|Base code(s): P29
+|[[File:FordLightning.jpg|100px]]
+|[[File:Car Culture Hyper Haulers '99 Ford F-150 SVT Lightning.jpg|100px]]
+|-
+|GRJ84
+|2/5 
+|[[Baja Bouncer]]
+|White
+|[[RRF52T]]
+|''New Casting''<br />Base code(s): P29
+|[[File:BajaBouncer.jpg|100px]]
+|[[File:Car Culture Hyper Haulers Baja Bouncer.jpg|100px]]
+|-
+|GRJ86 
+|3/5
+|[['20 Jeep Gladiator]]
+|Metalflake Forest Green
+|[[RRF52T]]
+|''New Die-Cast Chassis''<br>Base code(s): P27, P29
+|[[File:'20JeepGladiator.jpg|100px]]
+|[[File:Car Culture Hyper Haulers '20 Jeep Gladiator.jpg|100px]]
+|-
+|GRJ85
+|4/5
+|[[Ford Bronco R]]
+|Glossy Black
+|[[RR8DOT]]
+|''New Casting''<br>Base code(s): P29, P31
+|[[File:FordBroncoR.jpg|100px]]
+|[[File:Car Culture Hyper Haulers Ford Bronco R.jpg|100px]]
+|-
+|GRJ87
+|5/5
+|[[1975 Datsun Sunny Truck (B120)|'75 Datsun Sunny Truck (B120)]]
+|White
+|[[MiniC4SP]]
+|Base code(s): P29, P31
+|[[File:'75SunnyTruck.jpg|100px]]
+|[[File:Car Culture Hyper Haulers '75 Datsun Sunny Truck (B120).jpg|100px]]
+|-
+|}
+
+==Modern Classics==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|GRJ93
+|1/5
+|[[Nissan 300ZX Twin Turbo]]
+|Yellow
+|[[RR10SP]]
+|''New Die-Cast Chassis''<br>Base code(s): P32
+|[[File:Nissan300ZX.jpg|100px]]
+|[[File:Car Culture Modern Classics 2021 Nissan 300ZX Twin Turbo.jpg|100px]]
+|-
+|GRJ92
+|2/5 
+|[['92 BMW M3]]
+|Black
+|[[RRMC]]
+|Base code(s): P33
+|[[File:'92BMWE30M3.jpg|100px]]
+|[[File:Car Culture Modern Classics 2021 '92 BMW M3.jpg|100px]]
+|-
+|GRJ91
+|3/5
+|[['98 Honda Prelude]]
+|Metalflake silver 
+|[[RR6SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): P33 
+|[[File:'98HondaPrelude.jpg|100px]]
+|[[File:Car Culture Modern Classics 2021 '98 Honda Prelude.jpg|100px]]
+|-
+|GRJ89 
+|4/5
+|[[Mitsubishi Lancer Evolution VI]]
+|Metalflake blue
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): P33
+|[[File:'00MitsubishiEvo.jpg|100px]]
+|[[File:Car Culture Modern Classics 2021 Mitsubishi Lancer Evolution VI.jpg|100px]]
+|-
+|GRJ90
+|5/5
+|[[Mitsubishi 3000GT VR-4]]
+|Red
+|[[RRE]]
+|''New Casting''<br>Base code(s): P33
+|[[File:Mitsubishi3000GT.jpg|100px]]
+|[[File:Car Culture Modern Classics 2021 Mitsubishi 3000GT VR-4.jpg|100px]]
+|-
+|}
+
+==Toyota==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|GRJ96
+|1/5
+|[[Toyota Supra]]
+|White
+|[[RRE]]
+|Base code(s): P35, P39
+|[[File:1994ToyotaSupra.jpg|100px]]
+|[[File:Toyota Supra Car Culture Toyota Set.jpg|100px]]
+|-
+|GRJ97
+|2/5 
+|[[1987 Toyota Pickup Truck|'87 Toyota Pickup Truck]]
+|Blue
+|[[RRPrf]]
+|Base code(s): P35, P39
+|[[File:'87ToyotaTruck.jpg|100px]]
+|[[File:87 Toyota Pickup. Car Culture Toyota Set.jpg|100px]]
+|-
+|GRJ98
+| 3/5
+|[[Toyota 2000GT|Toyota 2000 GT]]
+|White
+|[[RR10SP]]
+|Base code(s): P35, P39, P40
+|[[File:Toyota2000GT.jpg|100px]]
+|[[File:2000 GT Car Culture Toyota Set.jpg|100px]]
+|-
+|GRJ95
+|4/5
+|[['81 Toyota Starlet KP61]]
+|Red
+|[[MiniC4SP]]
+|''New Casting''<br>Base code(s): P35, P39, P40
+|[[File:'81ToyotaStarlet.jpg|100px]]
+|[[File:81 Starlet. Car Culture Toyota Set.jpg|100px]]
+|-
+|GRJ94
+|5/5
+|[[Toyota Land Cruiser FJ60|Toyota LandCruiser FJ60]]
+|Tan
+|[[ORRR6SPM]]
+|''New Casting''<br>Base code(s): P35, P39
+|[[File:ToyotaFJ60.jpg|100px]]
+|[[File:Landcruiser FJ60. Car Culture Toyota Set.jpg|100px]]
+|}
+
+{{CarCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:Car Culture]]
+[[Category:Car Culture by Year]]
+[[Category:Hot Wheels by Series]]

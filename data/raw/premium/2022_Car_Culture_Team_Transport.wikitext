@@ -1,0 +1,272 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HCR33
+| rowspan="2" |38
+|[[Ford C-800]]
+|White
+|[[RR5SP]]
+|Base code(s): R08
+|[[File:23012444192727.jpg|100px]]
+| rowspan="2" |[[File:Num 38 C-800 and Galaxie (2022) 1.jpg|100x100px]]
+|-
+|[['65 Ford Galaxie]]
+|White
+|[[RRSteelie]]
+|Base code(s): R08
+|[[File:2304444131123030.jpg|100px]]
+|-
+| rowspan="2" |HCR32
+| rowspan="2" |39
+|[[Fleet Flyer]]
+|Yellow
+|[[DDRR]]
+|Base code(s): R08
+|[[File:FleetFlyerMerc.jpg|100px]]
+| rowspan="2" |[[File:HCR32.jpg|100px]]
+|-
+|[[Mercedes-Benz 300 SEL 6.8 AMG]]
+|Yellow
+|[[RRE]]
+|Base code(s): R08
+|[[File:YellowPig.jpg|100px]]
+|-
+| rowspan="2" |HCR35
+| rowspan="2" |40
+|[[Aero Lift]]
+|Red
+|[[TRR]]
+|Base code(s): R07, R08
+|[[File:HKSAeroLift.jpg|100px]]
+| rowspan="2" |[[File:Image Not Available.jpg|100px]]
+|-
+|[[Nissan Silvia (S15)]]
+|Red
+|[[RR5SPM]]
+|Base code(s): R07, R08
+|[[File:GenkiHyperSilvia.jpg|100px]]
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HCR36
+| rowspan="2" |41
+|[[Fleet Flyer]]
+|Orange
+|[[RR6SPM]]
+| Base code(s): R13, R14, R17, R18
+|[[File:GulfFlyer.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport Porsche 917 LH & Fleet Flyer HCR36.jpg|100px]]
+|-
+|[[Porsche 917 LH]]
+|Sky blue
+|[[RR5SPM]]
+|''New Die-Cast Chassis''<br />Base code(s): R13, R14, R17, R18
+|[[File:Porsche917LH.jpg|100px]]
+|-
+| rowspan="2" |HCR37
+| rowspan="2" |42
+|[[Sakura Sprinter]]
+|Red
+|[[TRR]]
+|Base code(s): R13, R14
+|[[File:LanciaSprinter.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport Lancia Statos Group 5 & Sakura Sprinter HCR37.jpg|100px]]
+|-
+|[[Lancia Stratos Group 5]]
+|White
+|[[RR6SPM]]
+|Base code(s): R13, R14
+|[[File:LanciaStratosGruppo5.jpg|100px]]
+|-
+| rowspan="2" |HCR38
+| rowspan="2" |43 
+|[[Wide Open]]
+|Red
+|[[DDRR]]
+|Base code(s): R14
+|[[File:0220807181614.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport AMC Rebel Machine & Wide Open HCR38.jpg|100px]]
+|-
+|[[AMC Rebel Machine]]
+|White
+|[[RRSteelie]]
+| Base code(s): R14
+|[[File:20220807181609.jpg|100px]]
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HCN54
+| rowspan="2" | 44
+|[[Fleet Street]]
+|Red
+|[[RR6SPM]]
+|''New Casting''<br />Base code(s): R14
+|[[File:FleetStreet.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport -44 LB-ER34 Super Silhouette Nissan Skyline & Fleet Street HCN54.jpg|100px]]
+|-
+|[[LB-ER34 Super Silhouette Nissan Skyline]]
+|Red
+|[[RR10SPM]]
+|Base  Code(s): R11
+|[[File:LegendsR34.jpg|100px]]
+|-
+| rowspan="2" |HCR34
+| rowspan="2" |45
+|[[Sakura Sprinter]]
+|Yellow
+|[[RRSteelie]]
+|Base code(s): R19, R26
+|[[File:2022CCTT-45T (Large).JPG|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport -45 Porsche 962 & Sakura Sprinter HCR34.jpg|100px]]
+|-
+|[[Porsche 962]]
+|Yellow
+|[[RRA]]
+|Base code(s): R26
+|[[File:2022CCTT-45C (Large).JPG|100px]]
+|-
+| rowspan="2" |HCR40
+| rowspan="2" | 46
+|[[Retro Rig]]
+|White
+|[[RRPrf]]
+| Base code(s): R19, R25
+|[[File:2022CCTT-46T (Large).JPG|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport -46 '72 Plymouth Cuda FC & Retro Rig HCR40.jpg|100px]]
+|-
+|[['72 Plymouth Cuda FC]]
+|White 
+|[[RRDragS]] & [[Mini RR5SP]]
+|Base code(s): R19
+|[[File:2022CCTT-46C (Large).JPG|100px]]
+|}
+
+==Mix 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="3" |HCR29
+| rowspan="3" | 47
+|[[HW Rally Hauler]]
+|Yellow
+|[[RR8SP]]
+|Base code(s): R37, R38, R39
+|[[File:HWRallyHauler.jpg|100px]]
+| rowspan="3" |[[File:HCR29.jpg|100px]]
+|-
+|[[HW Rally Trailer]]
+|White
+|[[RR8SP]]
+|Base code(s): R37, R38, R39
+|[[File:HWRallyTrailer.jpg|100px]]
+|-
+|[[MG Metro 6R4]]
+|Yellow
+|[[RR8SP]]
+|''New Casting''<br>Base code(s):
+|[[File:MGMetro6R4.jpg|100px]]
+|-
+| rowspan="2" | HCR39
+| rowspan="2" | 48
+|[[Fleet Street]]
+|Silver
+|[[TRR]]
+|Base code(s): R37, R38, R39, R40
+|[[File:IWCHauler.jpg|100px]]
+| rowspan="2" |[[File:HCR30.jpg|100px]]
+|-
+|[['16 Mercedes-AMG GT3]]
+|Silver
+|[[RR10SPM]]
+|Base code(s): R37, R38, R39, R41
+|[[File:IWCAMGGT3.jpg|100px]]
+|-
+| rowspan="2" |HCR31
+| rowspan="2" | 49
+|[[Speed Waze]]
+|Navy blue
+|[[RRSteelie]]
+|Base code(s): R37, R38, R39, R41
+|[[File:Hi-PoHydroHauler.jpg|100px]]
+| rowspan="2" |[[File:HCR31.jpg|100px]]
+|-
+|[[HW Classic Hydroplane]]
+|Navy blue
+|None
+|''New Casting''<br />Base code(s): R37, R38, R39
+|[[File:Hydroplane.jpg|100px]]
+|}
+
+==Walmart Legends Tour Exclusive==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HHL50
+| rowspan="2" |N/A
+|[[Horizon Hauler]]
+|Yellow
+|[[DDRR]]
+|Base code(s): R05, R13
+|[[File:LegendsHorizon.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport Walmart Legends Tour Exclusive 2022 Custom '70 Chevy Nova & Horizon Hauler Thailand HHL50.jpg|100px]]
+|-
+|[[Custom '70 Chevy Nova]]
+|Yellow
+|[[RR6SPM]]
+|Base code(s): R05
+|[[File:LegendsNovaWB.jpg|100px]]
+|}
+
+{{CarCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:Car Culture]]
+[[Category:Car Culture by Year]]
+[[Category:2022 Hot Wheels]]
+[[Category:Hot Wheels by Series]]

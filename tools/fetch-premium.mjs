@@ -1,7 +1,7 @@
 // Descarcă listele seriilor Hot Wheels în afara mainline-ului (premium, colecționari, chase-uri)
 // de pe Hot Wheels Wiki (Fandom, MediaWiki API) și rezolvă pozele. Rezultatul ajunge în data/raw/premium/.
 //
-// Utilizare:  node tools/fetch-premium.mjs 2023 2024 2025 2026 2027
+// Utilizare:  node tools/fetch-premium.mjs   (implicit 2021–2027)
 import { mkdir, writeFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -13,7 +13,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const RAW = join(ROOT, "data", "raw", "premium");
 
 const years = process.argv.slice(2).map(Number).filter(Boolean);
-if (!years.length) years.push(2023, 2024, 2025, 2026, 2027);
+if (!years.length) years.push(2021, 2022, 2023, 2024, 2025, 2026, 2027);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function api(params) {

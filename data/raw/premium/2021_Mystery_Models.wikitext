@@ -1,0 +1,286 @@
+==Series 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" | '''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Photo'''
+! style="border-style: none none solid solid" |'''Sticker'''
+|-
+|1
+|[[Mini Cooper S Challenge]]
+|Black
+|GTD94
+| [[File:2021 - Mystery Models Series 1 - 01 Mini Cooper S Challenge.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 1 - Sticker 01.jpg|center|100px]]
+|-
+|2
+|[[Lancia Stratos]]
+|Turquise
+|GTD93
+| [[File:2021 - Mystery Models Series 1 - 02 Lancia Stratos.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 1 - Sticker 02.jpg|center|100px]]
+|-
+|3
+|[[Mitsubishi Double Shotz]]
+|White
+|GTF24
+| [[File:2021 - Mystery Models Series 1 - 03 Mitsubishi Double Shotz.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 1 - Sticker 03.jpg|center|100px]]
+|-
+|4
+|[[Sling Shot]]
+|Orange
+|GTF06
+| [[File:2021 - Mystery Models Series 1 - 04 Sling Shot.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 1 - Sticker 04.jpg|center|100px]]
+|-
+|5
+|[[Torque Twister]] 
+|Gray
+|GTF08
+| [[File:2021 - Mystery Models Series 1 - 05 Torque Twister.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 1 - Sticker 05.jpg|center|100px]]
+|-
+|6
+|[[RD-03]]
+|Black
+|GTD98
+| [[File:2021 - Mystery Models Series 1 - 06 RD-03.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 1 - Sticker 06.jpg|center|100px]]
+|-
+|7
+| [[Gotta Go]]
+|Tan
+|GTF04
+| [[File:2021 - Mystery Models Series 1 - 07 Gotta Go.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 1 - Sticker 07.jpg|center|100px]]
+|-
+|8
+|[[RRRoadster]]
+|Black
+|GTD95
+| [[File:2021 - Mystery Models Series 1 - 08 RRRoadster.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 1 - Sticker 08.jpg|center|100px]]
+|-
+| 9
+|[[RD-05]]
+|Red
+|GTD97
+| [[File:2021 - Mystery Models Series 1 - 09 RD-05.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 1 - Sticker 09.jpg|center|100px]]
+|-
+|10
+|[[Fast Fish]] 
+|Red
+|GTD96
+| [[File:2021 - Mystery Models Series 1 - 10 Fast Fish.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 1 - Sticker 10.jpg|center|100px]]
+|-
+|11
+|[[Twin Mill Gen-E]]
+|Light Blue
+|GTF00
+| [[File:2021 - Mystery Models Series 1 - 11 Twin Mill Gen-E.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 1 - Sticker 11.jpg|center|100px]]
+|-
+|12
+|[[Dune-A-Soar]]
+| Yellow
+|GTF02
+| [[File:2021 - Mystery Models Series 1 - 12 Dune-A-Solar.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 1 - Sticker 12.jpg|center|100px]]
+|}
+
+==Series 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" | '''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Photo'''
+! style="border-style: none none solid solid" |'''Sticker'''
+|-
+|1
+|[[Toyota Supra]]
+|
+|GTF13
+| [[File:2021 - Mystery Models Series 2 - 01 Toyota Supra.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 2 - Sticker 01.jpg|center|100px]]
+|-
+|2
+|[[Lamborghini Sesto Elemento]]
+|
+|GTF10
+| [[File:2021 - Mystery Models Series 2 - 02 Lamborghini Sesto Elemento.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 2 - Sticker 02.jpg|center|100px]]
+|-
+|3
+|[[Porsche Cayman S]]
+|
+|GTF16
+| [[File:2021 - Mystery Models Series 2 - 03 - Porsche Cayman S.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 2 - Sticker 03.jpg|center|100px]]
+|-
+|4
+|[[Loop Coupe]]
+|
+|GTF14
+| [[File:2021 - Mystery Models Series 2 - 04 - Loop Coupe.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 2 - Sticker 04.jpg|center|100px]]
+|-
+|5
+|[[Winning Formula]]
+|
+|GTF21
+| [[File:2021 - Mystery Models Series 2 - 05 Winning Formula.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 2 - Sticker 05.jpg|center|100px]]
+|-
+|6
+|[[Amazoom]]
+|
+|GTF22
+| [[File:2021 - Mystery Models Series 2 - 06 Amazoom.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 2 - Sticker 06.jpg|center|100px]]
+|-
+|7
+|[[Super Blitzen]]
+|
+|GTF17
+| [[File:2021 - Mystery Models Series 2 - 07 Super Blitzen.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 2 - Sticker 07.jpg|center|100px]]
+|-
+|8
+| [[Fast 4WD]]
+|
+|GTF12
+| [[File:2021 - Mystery Models Series 2 - 08 Fast 4WD.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 2 - Sticker 08.jpg|center|100px]]
+|-
+|9
+|[[Gruppo x24]]
+|
+|GTF18
+| [[File:2021 - Mystery Models Series 2 - 09 Gruppo x24.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 2 - Sticker 09.jpg|center|100px]]
+|-
+|10
+|[[Futurismo]]
+|
+|GTF15
+| [[File:2021 - Mystery Models Series 2 - 10 Futurismo.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 2 - Sticker 10.jpg|center|100px]]
+|-
+|11
+|[[Formula Flashback]]
+|
+|GTF20
+| [[File:2021 - Mystery Models Series 2 - 11 Formula Flashback.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 2 - Sticker 11.jpg|center|100px]]
+|-
+|12
+|[[Electro Silhouette]]
+|
+|GTF19
+| [[File:2021 - Mystery Models Series 2 - 12 Electro Silhouette.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 2 - Sticker 12.jpg|center|100px]]
+|}
+
+
+==Series 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" | '''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Photo'''
+! style="border-style: none none solid solid" |'''Sticker'''
+|-
+|1
+|[[DMC DeLorean]]
+|Black
+|GTF34 
+|[[File:'81 DeLorean DMC-12 Mystery Models.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 3 - Sticker 1.jpg|center|100px]]
+|-
+|2
+|[[Nissan Skyline RS (KDR30)]]
+|Blue-ish Grey
+|GTF33
+| [[File:'82 Nissan Skyline R30 Mystery Models 2021.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 3 - Sticker 2.jpg|center|100px]]
+|-
+|3
+|[[Super Volt]]
+|Grey
+|GTF23
+| [[File:Super Volt Mystery Models 2021 series 3.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 3 - Sticker 3.jpg|center|100px]]
+|-
+|4
+|[[Bad to the Blade]] 
+|Gray
+|GTF28
+| [[File:2021 - Mystery Models Series 3 - 04 Bad To The Blade.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 3 - Sticker 4.jpg|center|100px]]
+|-
+|5
+|[[Cyber Speeder]]
+|Dark Blue
+|GTF26
+| [[File:2021 - Mystery Models Series 3 - 05 Cyber Speeder.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 3 - Sticker 5.jpg|center|100px]]
+|-
+|6
+|[[La Fasta]]
+|Baby Blue
+|GTF29
+| [[File:2021 - Mystery Models Series 3 - 06 La Fasta.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 3 - Sticker 6.jpg|center|100px]]
+|-
+|7
+|[[Solar Reflex]]
+|Gold and Red 
+|GTF31 
+|[[File:Solar Reflex Mystery Models (Series 3) 2021.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 3 - Sticker 7.jpg|center|100px]]
+|-
+|8
+|[[Speed Spider]]
+|Black
+|GTF30
+| [[File:2021 - Mystery Models Series 3 - 08 Speed Spider.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 3 - Sticker 8.jpg|center|100px]]
+|-
+|9
+|[[Speed Slayer]] 
+|Chrome 
+|GTD92 
+|[[File:Speed Slayer Mystery Models (Series 3) 2021.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 3 - Sticker 9.jpg|center|100px]]
+|-
+|10
+|[[Quick n' Sik]]
+|Red 
+|GTF27 
+|[[File:Quick_n'_Sik_Mystery_Models_(Series_3)_2021.jpg|center|100x100px]]
+| [[File:2021 - Mystery Models Series 3 - Sticker 10.jpg|center|100px]]
+|-
+|11
+|[[Pharodox]]
+|White
+|GTF25
+| [[File:2021 - Mystery Models Series 3 - 11 Pharadox.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 3 - Sticker 11.jpg|center|100px]]
+|-
+|12
+|[[Zombot]]
+|Chrome
+|GTF32
+| [[File:2021 - Mystery Models Series 3 - 12 Zombot.jpg|center|100px]]
+| [[File:2021 - Mystery Models Series 3 - Sticker 12.jpg|center|100px]] 
+|}
+{{MysteryModels}}
+{{DEFAULTSORT:2020s}}
+[[Category:Hot Wheels by Series]]
+[[Category:Mystery Models]]

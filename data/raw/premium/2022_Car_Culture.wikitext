@@ -1,0 +1,595 @@
+==American Scene==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HCK03
+|1/5
+|[[Corvette C8.R]]
+|Metalflake White
+|[[RR10SPM]]
+|Base code(s): P45, P46, P47
+|[[File:CorvetteC8R AmericanScene 2022 Loose.JPG|100px]]
+|[[File:CorvetteC8R AmericanScene 2022 Carded.JPG|100px]]
+|-
+|HCJ83
+|2/5
+|[['69 Chevelle SS 396]]
+|Orange
+|[[RR5SP]]
+|Base code(s): P45, P46
+|[[File:Chevelle454 AmericanScene 2022 Loose.JPG|100px]]
+|[[File:Chevelle454 AmericanScene 2022 Carded.JPG|100px]]
+|-
+|HCK05
+|3/5
+|[[Ford Bronco R]]
+|Aqua
+|[[RR6SPM]]
+|Base code(s): P45, P46
+|[[File:BroncoR AmericanScene 2022 Loose.JPG|100px]]
+|[[File:BroncoR AmericanScene 2022 Carded.JPG|100px]]
+|-
+|HCK04
+|4/5
+|[['20 Dodge Charger Hellcat]]
+|Acid Green
+|[[RR5SPM]]
+|Base code(s): P45, P46
+|[[File:ChargerHellcatWide AmericanScene 2022 Loose.JPG|100px]]
+|[[File:ChargerHellcatWide AmericanScene 2022 Carded.JPG|100px]]
+|-
+|HCK02
+|5/5
+|[[Tesla Roadster]]
+|Silver
+|[[RRA]]
+|''New Casting''<br>Base code(s): P45, P46, P47
+|[[File:'22TeslaRoadster.jpg|100px]]
+|[[File:TeslaRoadster AmericanScene 2022 Carded.JPG|100px]]
+|-
+|HCK06
+|0/5
+|[[Corvette C8.R]]
+|Black
+|[[RR10SPM]]
+|''Chase''<br>Base code(s): P46
+|[[File:Corvette-C8R-Chase.jpg|100px]]
+|[[File:20220708150103.jpg|100px]]
+|-
+|}
+
+==Deutschland Design==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HCJ96
+|1/5
+|[[Mercedes-Benz Sprinter Tourer|Mercedes-Benz Sprinter]]
+|Metalflake Olive 
+|[[RRSteelie]]
+|Base code(s): R03
+|[[File:MercedesSprinter.jpg|100px]]
+|[[File:HCJ96.jpg|100px]]
+|-
+|HCJ95
+|2/5
+|[[Audi S4 quattro]]
+|Yellow
+|[[RR6SPM]]
+|Base code(s): R02, R03, R06
+|[[File:'00AudiS4.jpg|100px]]
+|[[File:2022HWCarCultureDeutschlandAudiS4-2.jpg|100px]]
+|-
+|HCJ94
+|3/5
+|[[Porsche 911 GT3 RS (2011)|Porsche 911 GT3 RS]]
+|Sky Blue
+|[[RR5SPM]]
+|Base code(s): R02, R03, R04
+|[[File:Porsche911GT3RS4.0.jpg|100px]]
+|[[File:2022HWCarCultureDeutschlandPorsche911GT3RS-3.jpg|100px]]
+|-
+| HCJ79
+|4/5
+|[[2012 Mercedes-Benz C 63 AMG Coupe Black Series|'12 Mercedes-Benz C63 AMG Coupe Black Series]]
+|Red
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): R03, R04, R05
+|[[File:C63BlackSeries.jpg|100px]]
+|[[File:HCJ79.jpg|100px]]
+|-
+|HCJ80 
+|5/5
+|[[1994 AMG-Mercedes C-Class DTM Touring Car]]
+|Metalflake Silver
+|[[RRA]]
+|''New Casting''<br>Base code(s): R02, R03, R04
+|[[File:C-KlasseDTM.jpg|100px]]
+|[[File:2022HWCarCultureDeutschland1994AMGMBCDTM-5.jpg|100px]]
+|-
+|HCJ97
+|0/5
+|[[2012 Mercedes-Benz C 63 AMG Coupe Black Series|'12 Mercedes-Benz C63 AMG Coupe Black Series]]
+|Black
+|[[RR10SPM]]
+|''Chase''<br>Base code(s): R03, R13
+|[[File:20220708145904.jpg|100px]]
+|[[File:2022HWCarCultureDeutschland12MBC63Chase-0.jpg|100px]]
+|}
+
+==Mountain Drifters==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HCJ99
+|1/5
+|[[Toyota AE86 Sprinter Trueno]]
+|White
+|[[MiniRR6SPM]]
+|Base code(s): R10, R11, R12
+|[[File:TougeAE86.jpg|100px]]
+|[[File:HCJ99.jpg|100px]]
+|-
+|HCJ98
+| 2/5
+|[[Mitsubishi 3000GT VR-4]]
+|Metalflake Royal Blue
+|[[RR10SPM]]
+|Base code(s): R11, R12, R13, R26 
+|[[File:MitsubishiGTO.jpg|100px]]
+|[[File:HCJ98.jpg|100px]]
+|-
+|HCK00
+|3/5
+|[[2003 Honda NSX Type-R|'03 Honda NSX Type-R]]
+|Championship White
+|[[RR10SPM]]
+|Base code(s): R11
+|[[File:'03HondaNSX-R.jpg|100px]]
+|[[File:HCK00.jpg|100px]]
+|-
+|HCJ81
+|4/5
+|[[LB-ER34 Super Silhouette Nissan Skyline]]
+|Red
+|[[RR5SPM]]
+|''New Casting''<br>Base code(s): R11, R13
+|[[File:LBR34.jpg|100px]]
+|[[File:HCJ81.jpg|100px]]
+|-
+|HCJ82
+|5/5
+|[['95 Toyota Celica GT-Four]]
+|''Super Bright Yellow''
+|[[RR5SPM]]
+|''New Casting''<br>Base code(s): R11, R12
+|[[File:ToyotaCelicaGT-Four.jpg|100px]]
+|[[File:HCJ82.jpg|100px]]
+|-
+|HCK01
+|0/5
+|[[LB-ER34 Super Silhouette Nissan Skyline]]
+|Black
+|[[RR5SPM]]
+|''Chase''<br>Base code(s): R07, R10, R12, R34 (box set)
+|[[File:Image Not Available.jpg|100px]]
+|[[File:HCK01.jpg|100px]]
+|}
+
+==Exotic Envy==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HCJ91
+|1/5
+|[['69 Alfa Romeo 33 Stradale]]
+|''Giallo Prototipo''
+|[[D7RR]]
+|Base code(s): R24, R25, R26
+|[[File:AlfaRomeo33Stradale.jpg|100px]]
+|[[File:HCJ91.jpg|100px]]
+|-
+|HCJ92
+|2/5
+|[[McLaren Speedtail]]
+|''Frozen Diamond Silver''
+|[[RR10SPM]]
+|Base code(s): R24, R26
+|[[File:McLarenSpeedtail.jpg|100px]]
+|[[File:HCJ92.jpg|100px]]
+|-
+|HCJ90
+|3/5
+|[[Koenigsegg Agera R]]
+|''Candy Red''
+|[[RR5SPM]]
+|Base code(s): R24
+|[[File:KoenigseggAgeraR.jpg|100px]]
+|[[File:HCJ90.jpg|100px]]
+|-
+|HCJ89
+|4/5
+|[['94 Bugatti EB110 SS|'94 Bugatti EB110]]
+|''French Racing Blue''
+|[[RRA]]
+|''New Die-Cast Chassis''<br>Base code(s): R24, R26, R27
+|[[File:'94BugattiEB110.jpg|100px]]
+|[[File:HCJ89.jpg|100px]]
+|-
+|HCJ29
+|5/5
+|[[Lamborghini Essenza SCV12]]
+|Two-tone ''Verde Selvans'' and ''Nero Aldebaran''
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): R24, R26, R27
+|[[File:LamborghiniEssenzaSCV12.jpg|100px]]
+|[[File:HCJ29.jpg|100px]]
+|-
+|HCJ93
+|0/5
+|[[Lamborghini Essenza SCV12]]
+|''Nero Aldebaran''
+|[[RR10SPM]]
+|''Chase''<br>Base code(s): R26
+|[[File:Lamborghini Essenza Chase.jpg|alt=Lamborghini Essenza Chase|100x100px]]
+|[[File:2022HWCarCultureLamborghiniEssenzaSCV12Chase-0.jpg|100px]]
+|}
+
+==''Jay Leno's Garage''==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HCK07
+|1/5
+|[[Mercedes-Benz 300 SL]]
+|Red
+|[[RRSteelie]]
+|Base code(s): R30, R32
+|[[File:300SLRacer.jpg|100px]]
+|[[File:HCK07.jpg|100px]]
+|-
+|HCK08 
+|2/5
+|[[McLaren F1]]
+|''Jet Black''
+|[[RR5SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): R31, R32, R34
+|[[File:'94McLarenF1.jpg|100px]]
+|[[File:HCK08.jpg|100px]]
+|-
+|HCJ84
+|3/5
+|[['66 Chevrolet Corvair Yenko Stinger]]
+|White
+|[[RR8SP]]
+|''New Casting''<br>Base code(s): R30, R31, R33
+|[[File:YenkoStinger.jpg|100px]]
+|[[File:HCJ84.jpg|100px]]
+|-
+|HCK09
+|4/5
+|[[Lamborghini Countach LP 5000 QV]]
+|''Rosso Siviglia''
+|[[RR8SP]]
+|''New Casting''<br>Base code(s): R30, R31, R32
+|[[File:LamborghiniCountachLP5000.jpg|100px]]
+|[[File:HCK09.jpg|100px]]
+|-
+|HCJ85 
+|5/5 
+|[[Jay Leno Tank Car]]
+|[[ZAMAC]]
+|[[RRSteelie]] & [[RRDragD]]
+|''New Casting''<br>Base code(s): R30, R32
+|[[File:BlastoleneSpecial.jpg|100px]]
+|[[File:HCJ85.jpg|100px]]
+|-
+|HCK10
+|0/5
+|[[Lamborghini Countach LP 5000 QV]]
+|''Nero Tenebre''
+|[[RRA]]
+|''Chase''<br>Base code(s): R30, R32
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Chase Lambo.jpg|100px]]
+|}
+
+==AutoStrasse==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HCK18
+|1/5
+|[['72 Mercedes-Benz 280 SEL 4.5]]
+|Metalflake Forest Green
+|[[DDRR]]
+|Base code(s): R38, R39, R41, R42, R45
+|[[File:MercedesSEL.jpg|100px]]
+|[[File:HCK18.jpg|100px]]
+|-
+|HCK19
+|2/5
+|[[BMW M3 E46|BMW M3 (E46)]]
+|''Imola Red''
+|[[RR10SPM]]
+|Base code(s): R39, R41, R45
+|[[File:BMWE46.jpg|100px]]
+|[[File:HCK19.jpg|100px]]
+|-
+|HCK16
+|3/5
+|[[Lamborghini Urus]]
+|''Arancio Borealis''
+|[[RR5SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): R37, R38, R39, R40
+|[[File:LamborghiniUrusConcept.jpg|100px]]
+|[[File:HCK16.jpg|100px]]
+|-
+|HCJ87
+|4/5
+|[['73 Volvo 142 GL]]
+|Teal
+|[[RR6SPM]]
+|''New Casting''<br>Base code(s): R39, R41, R45
+|[[File:Volvo142GL.jpg|100px]]
+|[[File:HCJ87.jpg|100px]]
+|-
+|HCK17
+|5/5
+|[[Alpine A110]]
+|''Alpine Blue''
+|[[RR10SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): R38, R41
+|[[File:OconA110.jpg|100px]]
+|[[File:HCK17.jpg|100px]]
+|-
+|HCK20
+|0/5
+|[['73 Volvo 142 GL]]
+|Black
+|[[RR6SPM]]
+|''Chase''<br>Base code(s): R39
+|[[File:AutoStrasse HCK20 0-5 '73 Volvo Chase o-4.jpg|100px]]
+|[[File:Car Culture 2022 AutoStrasse '73 Volvo 142 GL Chase HCK20.jpg|100px]]
+|-
+|}
+
+==Ronin Run==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HCK13
+|1/5
+|[['95 Mazda RX-7|'95 Mazda RX7]]
+|Navy blue
+|[[RR5SPM]]
+|Base code(s): R43, R44, R45
+|[[File:'95MazdaRX-7.jpg|100px]]
+|[[File:HCK13.jpg|100px]]
+|-
+|HCK12
+|2/5
+|[[Nissan 300ZX Twin Turbo]]
+|Red
+|[[RR6SPM]]
+|Base code(s): R43, R44
+|[[File:Nissan300ZXTT.jpg|100px]]
+|[[File:HCK12.jpg|100px]]
+|-
+|HCK11
+|3/5
+|[['81 Toyota Starlet KP61]]
+|Purple
+|[[MiniC4SP]]
+|Base code(s): R43, R44
+|[[File:WORKStarlet.jpg|100px]]
+|[[File:HCK11.jpg|100px]]
+|-
+|HCK14
+|4/5
+|[['98 Subaru Impreza 22B STi-Version]]
+|Orange
+|[[RR10SPM]]
+|Base code(s): R42, R44
+|[[File:22BSTi.jpg|100px]]
+|[[File:HCK14.jpg|100px]]
+|-
+|HCJ86
+|5/5
+|[[Mazda RX7 FC Pandem]]
+|White
+|[[MiniRR6SPM]]
+|''New Casting''<br>Base code(s): R43
+|[[File:MazdaRX-7Pandem.jpg|100px]]
+|[[File:HCJ86.jpg|100px]]
+|-
+|HCK15
+|0/5
+|[[Mazda RX7 FC Pandem]]
+|Black
+|[[MiniRR6SPM]]
+|''Chase''<br>Base code(s): R42, S05
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Premium Car Culture 2022 Ronin Run Mazda RX7 FC Pandem Black Chase Thailand HCK15.jpg|100px]]
+|-
+|}
+
+==Dragstrip Demons==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HCK24
+|1/5
+|[['65 Dodge Coronet]]
+|White
+|[[DDRR]] & [[RRPrf]]
+|Base code(s): R43, R46, R47, S01
+|[[File:DodgeCoronetAFX.jpg|100px]]
+|[[File:HCK24.jpg|100px]]
+|-
+|HCK23
+|2/5
+|[[Volkswagen "Classic Bug"]]
+|Metalflake white
+|[[C4SPRR]]
+|Base code(s): R44, R46, R47, R48
+|[[File:VWDragBug.jpg|100px]]
+|[[File:HCK23.jpg|100px]]
+|-
+|HCK21
+|3/5
+|[['64 Nova Wagon Gasser|'64 Chevy Nova Gasser]]
+|Metalflake powder blue
+|[[RRDragS]] & [[RRPrf]]
+|''New Die-Cast Chassis''<br>Base code(s): R46, R47, S01
+|[[File:'64DragGasser.jpg|100px]]
+|[[File:HCK21.jpg|100px]]
+|-
+|HCK22
+|4/5
+|[['73 Plymouth Duster]]
+|Purple
+|[[RRSteelie]]
+|Base code(s): R46, R47
+|[[File:'73PlymouthDuster.jpg|100px]]
+|[[File:HCK22.jpg|100px]]
+|-
+|HCJ88
+|5/5
+|[['33 Willys]]
+|Matte anodized desert sand
+|[[RRDragD]] & [[Mini RRDragD]]
+|''New Casting''<br>Base code(s): R46, R47, R48
+|[[File:'33WillysPickup.jpg|100px]]
+|[[File:HCJ88.jpg|100px]]
+|-
+|HCK25
+|0/5
+|[['33 Willys]]
+|Black
+|[[RRDragD]] & [[Mini RRDragD]]
+|''Chase''<br>Base code(s): R43, R46, S05
+|[[File:33 Willys Chase.JPG|100px]]
+|[[File:Premium Car Culture 2022 Dragstrip Demons '33 Willys Flat Black Chase Thailand HCK25.jpg|100px]]
+|-
+|}
+
+==Container Sets==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series'''
+! style="border-style: none none solid solid" |'''Photo Front'''
+! style="border-style: none none solid solid" |'''Photo Back'''
+|-
+|HFF44
+|[[#American Scene|American Scene]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|HFF41
+|[[#Deutschland Design|Deutschland Design]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|HFF43
+|[[#Mountain Drifters|Mountain Drifters]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|HFF42
+|[[#Exotic Envy|Exotic Envy]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|HFF45
+|[[#Jay Leno's Garage|Jay Leno's Garage]]
+|[[File:2022-CC_Container_HFF45_Jay_Leno's_Garage_ref-01.jpg|center|100px]]
+|[[File:2022-CC_Container_HFF45_Jay_Leno's_Garage_ref-02.jpg|center|100px]]
+|-
+|HFF47
+|[[#AutoStrasse|AutoStrasse]]
+|[[File:2022-CC_Container_HFF47_AutoStrasse_ref-01.jpg|center|100px]]
+|[[File:2022-CC_Container_HFF47_AutoStrasse_ref-02.jpg|center|100px]]
+|-
+|HFF46
+|[[#Ronin Run|Ronin Run]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|HFF48
+|[[#Dragstrip Demons|Dragstrip Demons]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+{{CarCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:Car Culture]]
+[[Category:Car Culture by Year]]
+[[Category:Hot Wheels by Series]]

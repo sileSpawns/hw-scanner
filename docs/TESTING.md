@@ -150,8 +150,8 @@ Lucid Air #59, Honda galbenă de pe fundul cutiei. Cauze văzute în cadre: cart
 
 **Fals pozitiv important:** '64 Impala #95 e numărul unui STH din 2026, dar mașina filmată e cea
 obișnuită (roți albe de plastic, fără flacăra aurie). Aplicația a pus-o la „TH/STH găsite” ca sigură.
-De făcut: un STH să fie trecut ca găsit doar cu dovadă vizuală (flacăra aurie în cerc / roți de cauciuc);
-fără ea, rămâne galben „posibil SUPER TH ?”.
+Rezolvat (20.12.2026): un SUPER TH nu mai intră singur la „Găsite”; rămâne încercuit și apare cu „?” în banda
+de jos, iar la „Găsite” îl treci tu („+ Am găsit-o”) după ce verifici flacăra aurie / roțile de cauciuc.
 
 Alte îmbunătățiri sugerate de clip: o trecere OCR pe cartonașul rotit ±20–35° (nu doar ±90°)
 pentru cartonașele ținute oblic; sărirea cadrelor neclare (măsura clarității înainte de OCR).

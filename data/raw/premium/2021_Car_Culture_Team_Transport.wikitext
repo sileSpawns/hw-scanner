@@ -1,0 +1,273 @@
+For 2021, Team Transport packaging was simplified with the cardboard insert being removed and the model names being printed on the back card instead.
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |GRK49
+| rowspan="2" |26
+|[[Euro Hauler]]
+|Light blue & orange
+|Chrome rim, Gray [[RR5SP]]
+|Base code(s): N46, N47 
+|[[File:Euro Hauler.jpg|100px]]
+| rowspan="2" |[[File:Image Not Available.jpg|100px]]
+|-
+|[[Lancia Rally 037]]
+|Light blue
+|Chrome rim, Orange [[RR10SP]]
+|Base code(s): N43, N48
+|[[File:Lancia Rally 037.jpg|100px]]
+|-
+| rowspan="2" |GRK55
+| rowspan="2" |27
+|[[Sakura Sprinter]]
+|Black & Red
+|Gray [[SRR]]
+|Base code(s): N47, N48, P14, P22, P23
+|[[File:Sakura Sprinter.jpg|100px]]
+| rowspan="2" |[[File:GRK56 Advan.jpg|100px]]
+|-
+|[[Nissan Skyline GT-R (BNR32)]]
+|Black & Red
+|Dark Gray [[RR5SPM]]
+|Base code(s): N48, P22, P23
+|[[File:Nissan Skyline GT-R (BNR32).jpg|100px]]
+|-
+| rowspan="2" | GRK59
+| rowspan="2" |28
+|[[Ford C-800]]
+|Red
+|[[RR5SP]]
+|Base code(s): N48
+|[[File:Ford C-800.jpg|100px]]
+| rowspan="2" |[[File:GRK59 Comet.jpg|100px]]
+|-
+|[['65 Mercury Comet Cyclone]]
+|Red & White
+|[[SRR]] & [[RRWSP]]
+|Base code(s): N47
+|[[File:1965 Mercury Comet Cyclone.jpg|100px]]
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |GRK57
+| rowspan="2" |29
+|[[Aero Lift]]
+| Red
+|Dark Gray [[RR8SP]]
+|Base code(s): P04
+|[[File:Aero Lift TT29.jpg|100px]]
+| rowspan="2" |[[File:GRK57-Carded.jpg|100px]]
+|-
+|[[BMW M3 E46]]
+|Red
+|Dark Gray [[RR10SPM]]
+|Base code(s): P04
+|[[File:TT29 BMW M3 E46.jpg|100px]]
+|-
+| rowspan="2" |GRK51 
+| rowspan="2" |30 
+|[[Retro Rig]]
+| Blue
+|Gray [[RRPrf]]
+|Base code(s): P03, P04
+|[[File:TT30 Retro Rig.jpg|100px]]
+| rowspan="2" |[[File:GRK51-Carded.jpg|100px]]
+|-
+|[['18 Dodge Challenger SRT Demon]]
+|Blue
+|Gray [[RR5SPM]]
+| Base code(s): P04
+|[[File:TT30 Dodge Challenger Demon.jpg|100px]]
+|-
+| rowspan="2" |GRK61
+| rowspan="2" |31
+|[[Horizon Hauler]]
+|Orange
+|Gray [[RRSteelie]]
+|Base code(s): P03, P04, P15, P20
+|[[File:TT31 Horizon Hauler.jpg|100px]]
+| rowspan="2" |[[File:75df685e514043719391e4874ea8156b.jpg|100px]]
+|-
+|[[Volkswagen "Baja Bug"]]
+|Glossy orange
+|Gray [[RR8DOT]]
+|Base code(s): P04, P20
+|[[File:TT31 Baja Bug.jpg|100px]]
+|-
+| rowspan="2" |GRK53
+| rowspan="2" |32
+|[[Speed Waze]]
+|Sky Blue
+|Gray [[RR10SPM]]
+|''New Casting''<br />Base code(s): P03, P04, P05
+|[[File:TT32 Speed Waze.jpg|100px]]
+| rowspan="2" |[[File:team transport 32 fordy.JPG|100px]]
+|-
+|[['32 Ford]]
+|Matte orange
+|[[MD|RRLD]]
+|Base code(s): P04
+|[[File:TT32 32 Ford.jpg|100px]]
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="3" |GTT28
+| rowspan="3" |33
+|[[HW Rally Hauler|Rally Van]]
+| White
+|Gray [[RR8SP]]
+|''New Casting''<br />Base code(s): P15, P18 
+|[[File:2021CCTT33-RV (Large).JPG|100px]]
+| rowspan="3" |[[File:Car Culture Team Transport Ford RS200 & Rally Van.jpg|100px]]
+|-
+|[[HW Rally Trailer|Rally Trailer]]
+|White 
+|Gray [[RR8SP]]
+|''New Casting''<br />Base code(s): P14, P15, P18
+|[[File:Rally Trailer.jpg|100px]]
+|-
+|[[Ford RS200]]
+| White
+|Gray [[RR8SP]]
+| Base code(s): P15, P18
+|[[File:2021CCTT33-C (Large).JPG|100px]]
+|-
+| rowspan="2" |GRK63
+| rowspan="2" |34
+|[[Horizon Hauler]]
+|Red
+|[[RRSteelie]]
+|Base code(s): P19
+|[[File:2021CCTT34-T (Large).JPG|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport '74 Chevrolet Vega Pro Stock & Horizon Hauler.jpg|100px]]
+|-
+|[['74 Chevrolet Vega Pro Stock]]
+|White
+|[[RRMag]]
+|Base code(s): P17
+|[[File:2021CCTT34-C (Large).JPG|100px]]
+|}
+
+==Mix 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |GRK69
+| rowspan="2" |35
+|[[Aero Lift]]
+|Black
+|Black [[DDRR]]
+|Base code(s): P32, P34, P35
+|[[File:Aero Lift R.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport Volkswagen ID R & Aero Lift.jpg|100px]]
+|-
+|[[Volkswagen ID R]]
+|Two-tone black and blue
+|Chrome and Black [[RRA]]
+|Base code(s): P34
+|[[File:GRK59 - Volkswagen ID R-1.jpg|100px]]
+|-
+| rowspan="2" |GRK67
+| rowspan="2" |36
+|[[Carry On]]
+|Two-tone gray and yellow
+|Chrome rim, Black [[SRR]]
+|Base code(s): P32. P34
+|[[File:20220610230653.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport Corvette C8.R & Carry On.jpg|100px]]
+|-
+|[[Corvette C8.R]]
+|Yellow 
+|Black [[RR10SPM]]
+|Base code(s): P36
+|[[File:CorvetteRacingC8.R.jpg|100px]]
+|-
+| rowspan="2" |GRK65
+| rowspan="2" |37
+|[[Aero Lift]]
+| White
+|Chrome rim, Black [[RR8SP]]
+|Base code(s): P32, P35
+|[[File:Aero Lift GR.jpg|100px]]
+| rowspan="2" |[[File:GRK65.jpg|100px]]
+|-
+|[[2021 Toyota GR Supra|'21 Toyota GR Supra]]
+|White
+|Black [[RR10SPM]]
+|Base code(s): P32
+|[[File:'21ToyotaGRSupra.jpg|100px]]
+|}
+
+==Walmart Legends Tour Exclusive==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |GRL85
+| rowspan="2" |N/A
+|[[Carry On]]
+|Yellow
+|Chrome rim, Gray [[RRSteelie]]
+|Base code(s): N50
+|[[File:Carry On.jpg|100px]]
+| rowspan="2" |[[File:Legends Tour Team Transport.jpg|100px]]
+|-
+|[[Custom Corvette Stingray Coupe]]
+|Yellow
+|Chrome rim, Black [[RR5SPM]]
+|Base code(s): N49 
+|[[File:65 Corvette Stingray Coupe.jpg|100px]]
+|}
+
+{{CarCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:Car Culture]]
+[[Category:Car Culture by Year]]
+[[Category:2021 Hot Wheels]]
+[[Category:Hot Wheels by Series]]
