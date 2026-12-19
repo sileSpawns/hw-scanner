@@ -156,3 +156,12 @@ main{position:fixed;inset:0;bottom:calc(64px + var(--safe-b))}
   background:#ffcc00;color:#1a1a1a;font:italic 800 14px/1 "Saira Condensed",sans-serif;padding:5px 8px;border-radius:8px}
 .chip-maybe.stale{opacity:.4}
 .tag.l-maybe{border-left-color:#ffcc00;outline:3px dashed #ffcc00}
+
+/* înregistrare sesiune */
+.recdot{color:#ff3b30;font:800 12px/1 system-ui,sans-serif;letter-spacing:.04em;animation:recblink 1.4s ease-in-out infinite;flex:none}
+@keyframes recblink{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.recdot{animation:none}}
+.recs .rec-row{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0}
+.recs .rec-row .t1{font-weight:700}
+.recs .rec-row .t2{font-size:13px;color:#8d96bd;margin-top:2px}
+.recs .rec-row .acts{margin-top:8px}
