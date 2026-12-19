@@ -541,7 +541,7 @@ const overlaps = (a, b) => a.x0 < b.x1 && b.x0 < a.x1 && a.y0 < b.y1 && b.y0 < a
 function updatePremium(res, dets, toScreen, live) {
   if (!PREM.P || NO_PREMIUM) return dets;
   const now = Date.now();
-  const pd = analyzePremium(res, years, mainHas);
+  const pd = analyzePremium(res, pYears(), mainHas);
   const strong = pd.filter((p) => p.how !== "nume");
   dets = dets.filter((d) => /număr/.test(d.how) || !strong.some((p) => overlaps(d.box, p.box)));
   // și etichetele mainline puse deja din cadre/treceri anterioare pe același cartonaș
@@ -593,15 +593,17 @@ function maybeAlert(d) {
   fl.style.borderColor = color; fl.classList.add("go");
   setTimeout(() => fl.classList.remove("go"), 700);
   navigator.vibrate?.(kind === "want" ? 80 : [120, 60, 120]);
-  if (!dl.maybe) addFound(d.casting, dl.label);
-  else pushRecent(dl.alt || d.casting, dl); // la citire nesigură arătăm varianta rară posibilă
+  // SUPER TH: același număr și nume ca varianta obișnuită, deci citirea nu dovedește că e STH-ul
+  // (IMG_2749: '64 Impala obișnuit ajungea la „Găsite” ca STH). Îl treci tu, cu „+ Am găsit-o”, după ce verifici.
+  if (!dl.maybe && dl.label !== "SUPER TREASURE HUNT") addFound(d.casting, dl.label);
+  else pushRecent(dl.alt || d.casting, { ...dl, maybe: true }); // la citire nesigură arătăm varianta rară posibilă
 }
 
 function pushRecent(c, dl) {
   const r = $("#recent");
   const el = document.createElement("span");
   el.className = "b " + (dl.maybe && dl.label === "Căutat" ? "b-maybe" : "b-" + LABEL_CLASS[dl.label]);
-  el.textContent = `#${c.n} ${c.name}`;
+  el.textContent = `${dl.maybe && dl.label !== "Căutat" ? "? " : ""}#${c.n} ${c.name}`;
   r.prepend(el);
   while (r.children.length > 8) r.lastChild.remove();
 }
@@ -641,12 +643,22 @@ function castingByKey(key) {
 }
 
 let huntMode = store.get("hw.huntMode", "main"); // „main” = mainline TH/STH, „series” = alte serii (premium, chase)
+// anii pentru seriile premium: separați de „Ani” (mainline), fiindcă premium-urile stau ani de zile pe raft.
+// Gol = toți anii.
+let pYearSel = new Set(store.get("hw.pyears", []));
+const pYears = () => (pYearSel.size ? pYearSel : new Set(PREM.P ? PREM.P.cars.map((c) => c.y) : []));
+function togglePYear(y) {
+  if (y === "all") pYearSel.clear();
+  else if (pYearSel.has(y)) pYearSel.delete(y); else pYearSel.add(y);
+  store.set("hw.pyears", [...pYearSel]);
+  renderHunt();
+}
 function renderHunt() {
   const q = $("#q").value.trim();
   const el = $("#huntList");
   document.querySelectorAll("#huntSeg button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.mode === huntMode));
   const pool = M.cars.filter((c) => years.has(c.y));
-  if (!q && huntMode === "series") { renderSeries(el, years); return; }
+  if (!q && huntMode === "series") { renderSeries(el, pYears(), togglePYear); return; }
   if (!q) {
     const yrs = [...years].sort((a, b) => b - a);
     el.innerHTML = yrs.map((y) => {
@@ -668,7 +680,7 @@ function renderHunt() {
     hits = pool.map((c) => ({ c, s: c.k.includes(nq) ? 1 : similarity(nq, c.k) })).filter((x) => x.s >= 0.7).sort((a, b) => b.s - a.s).map((x) => x.c);
   }
   hits = hits.slice(0, 60).sort((a, b) => b.y - a.y || a.n - b.n);
-  const ph = /^\d{1,3}$/.test(q) ? [] : searchPremium(q, years);
+  const ph = /^\d{1,3}$/.test(q) ? [] : searchPremium(q, pYears());
   const main = hits.map((c) => row({ ...c, key: `${c.y}-${c.n}-${c.k}` }, c.l)).join("");
   const prem = ph.length ? `<h3>Alte serii (${ph.length})</h3>${premiumRows(ph)}` : "";
   const mainFirst = huntMode !== "series";
