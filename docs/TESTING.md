@@ -153,8 +153,10 @@ obișnuită (roți albe de plastic, fără flacăra aurie). Aplicația a pus-o l
 Rezolvat (20.12.2026): un SUPER TH nu mai intră singur la „Găsite”; rămâne încercuit și apare cu „?” în banda
 de jos, iar la „Găsite” îl treci tu („+ Am găsit-o”) după ce verifici flacăra aurie / roțile de cauciuc.
 
-Alte îmbunătățiri sugerate de clip: o trecere OCR pe cartonașul rotit ±20–35° (nu doar ±90°)
-pentru cartonașele ținute oblic; sărirea cadrelor neclare (măsura clarității înainte de OCR).
+Încercat (20.12.2026, `&passes=tilt`): două treceri rotite ±25° în locul „gray 0” și „red +90” din ciclul de 8.
+Rezultat pe IMG_2749 pas cu pas: **mai prost** (6 mașini în loc de 7; Quick Chat, citit de trecerea gray, s-a pierdut;
+niciuna dintre mașinile oblice n-a fost recuperată). Ciclul rămâne cel actual. Cartonașele oblice par limitate
+de claritate (mișcare) mai mult decât de unghi; următorul pas ar fi sărirea cadrelor neclare înainte de OCR.
 
 ## Înregistrările din magazin (material de antrenament)
 

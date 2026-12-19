@@ -1085,6 +1085,8 @@ if (fake && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
     { side: 1600, mode: "red", tm: "0", turn: 0 }, { side: 2000, mode: "gray", tm: "0", turn: 0 }, { side: 2000, mode: "red", tm: "0", turn: -90 },
     { side: 1600, mode: "red", tm: "0", turn: 0 }, { side: 2000, mode: "gray", tm: "0", turn: 0 }, { side: 2000, mode: "red", tm: "0", turn: -90 },
     { side: 1600, mode: "red", tm: "0", turn: 0 }, { side: 2000, mode: "red", tm: "0", turn: 90 });
+  // experiment: cartonașe ținute oblic (IMG_2749) -> două treceri rotite ±25° în locul gray 0 / red +90
+  if (params.get("passes") === "tilt") { OCR_PASSES[5] = { side: 1600, mode: "red", tm: "0", turn: 25 }; OCR_PASSES[7] = { side: 1600, mode: "red", tm: "0", turn: -25 }; }
   navigator.mediaDevices.getUserMedia = async () => {
     await ensureWorker(); // clipul pornește abia când OCR-ul e gata, ca primele secunde să nu se piardă
     if (TEST_STEP) {
