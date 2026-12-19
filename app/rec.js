@@ -84,3 +84,12 @@ export function recName(rec) {
   const d = new Date(rec.date), p = (x) => String(x).padStart(2, "0");
   return `hw-sesiune-${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}_${p(d.getHours())}-${p(d.getMinutes())}-${p(d.getSeconds())}`;
 }
+
+// după urcarea în Drive: păstrăm doar jurnalul și id-urile din Drive; video-ul se șterge de pe telefon
+export async function markUploaded(id, drive) {
+  const rec = await getRec(id);
+  if (!rec) return;
+  rec.drive = { ...drive, at: new Date().toISOString() };
+  delete rec.blob;
+  await putRec(rec);
+}

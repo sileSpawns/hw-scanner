@@ -1,6 +1,7 @@
 import { createMatcher, analyze, castingOf, normName, similarity, lotYear, readCollectionNumber, readSeriesNumber, shelfCases } from "./match.js";
 import { estimateSkew, prepCanvas, colorSig, sigSimilarity } from "./vision.js";
-import { SessionRecorder, listRecs, getRec, deleteRec, storageInfo, recName } from "./rec.js";
+import { SessionRecorder, listRecs, getRec, deleteRec, storageInfo, recName, markUploaded } from "./rec.js";
+import { driveConfigured, driveConnected, connectDrive, disconnectDrive, prepareDrive, uploadRecording } from "./drive.js";
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -154,7 +155,8 @@ function stopRecording() {
   if (!r) return;
   r.log.end = { lot: session.year, names: session.names.length, rare: session.rare || [], cases: shelfCases(session.cards || [], M).map((g) => g.y + g.cs) };
   r.stop().then((rec) => {
-    if (rec) setStatus(`Sesiune înregistrată: ${Math.round(rec.dur)} s, ${(rec.size / 1048576).toFixed(0)} MB (Ani › Înregistrări)`);
+    if (rec) setStatus(`Sesiune înregistrată: ${Math.round(rec.dur)} s, ${(rec.size / 1048576).toFixed(0)} MB${driveConfigured() ? "" : " (Ani › Înregistrări)"}`);
+    if (rec) uploadPending();
   }).catch((e) => setStatus("Nu am putut salva înregistrarea: " + e.message));
 }
 // aplicația ascunsă (iPhone oprește camera): salvăm ce s-a înregistrat; la revenire pornim o înregistrare nouă
@@ -840,6 +842,41 @@ $("#recOn").onchange = (e) => {
 };
 $("#recsBtn").onclick = () => { $("#yearsPop").hidden = true; openRecs(); };
 
+// ---------------- urcarea în Google Drive ----------------
+// După fiecare sesiune, înregistrările se urcă singure în Drive (folderul „HW Scanner – sesiuni”), dacă
+// Drive e conectat. Fără semnal sau cu logarea expirată (iPhone: după o oră) rămân în coadă pe telefon.
+async function uploadPending({ interactive = false } = {}) {
+  if (!driveConfigured() || state.uploading) return;
+  let pending = [];
+  try { pending = (await listRecs()).filter((r) => !r.drive && r.blob).sort((a, b) => a.id - b.id); } catch { return; }
+  if (!pending.length) return;
+  if (!driveConnected()) {
+    if (!interactive) { setStatus(`${pending.length} sesiuni de urcat în Drive: Ani › Înregistrări › Conectează Drive`); return; }
+    try { await connectDrive(); } catch (e) { setStatus("Drive: " + e.message); return; }
+  }
+  if (!navigator.onLine) { setStatus("Fără internet: sesiunile se urcă în Drive când revine semnalul"); return; }
+  state.uploading = true;
+  let done = 0;
+  try {
+    for (const [i, r] of pending.entries()) {
+      const ids = await uploadRecording(r, recName(r), (p) => {
+        if (state.mode !== "live") setStatus(`Urc în Drive ${i + 1}/${pending.length}: ${Math.round(p * 100)}%`);
+      });
+      await markUploaded(r.id, ids);
+      done++;
+    }
+    setStatus(`${done} sesiuni urcate în Drive`);
+  } catch (e) {
+    setStatus(e.auth ? "Conectează din nou Drive ca să urc sesiunile (Ani › Înregistrări)" : `Urcarea în Drive s-a oprit (${e.message}); reîncerc mai târziu`);
+  } finally {
+    state.uploading = false;
+    if (!$("#sheet").hidden && $("#sheetContent .recs")) openRecs();
+  }
+}
+window.addEventListener("online", () => uploadPending());
+prepareDrive();
+setTimeout(() => uploadPending(), 5000); // ce a rămas de data trecută
+
 // ---------------- lista înregistrărilor ----------------
 const mb = (b) => (b / 1048576).toFixed(b < 10485760 ? 1 : 0) + " MB";
 const fmtDur = (s) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, "0")}`;
@@ -847,18 +884,24 @@ async function openRecs() {
   let recs = [];
   try { recs = await listRecs(); } catch (e) { setStatus("Nu pot citi înregistrările: " + e.message); }
   const st = await storageInfo();
-  const total = recs.reduce((s, r) => s + r.size, 0);
+  const total = recs.reduce((s, r) => s + (r.blob ? r.size : 0), 0);
   $("#sheetContent").innerHTML = `
     <h2>Înregistrări (${recs.length})</h2>
-    <p class="hint">Fiecare pornire a camerei e înregistrată, cu jurnalul a ce a recunoscut aplicația și după cât timp. Rămân doar pe telefon până le trimiți tu (de ex. în Google Drive) ca să fie folosite la îmbunătățirea vitezei de detectare.</p>
+    <p class="hint">Fiecare pornire a camerei e înregistrată, cu jurnalul a ce a recunoscut aplicația și după cât timp. Se adună ca material pentru îmbunătățirea scanerului (baza de mașini și detectarea).</p>
+    ${driveConfigured() ? `<div class="note drive">${driveConnected()
+      ? `<b>Google Drive conectat.</b> Sesiunile se urcă singure în folderul „HW Scanner – sesiuni”, apoi video-ul se șterge de pe telefon.`
+      : `<b>Google Drive neconectat.</b> Conectează-l ca sesiunile să se urce singure în folderul „HW Scanner – sesiuni” (logarea ține o oră; după aceea aplicația îți cere să reconectezi).`}
+      <div class="acts">${driveConnected() ? `<button class="btn ghost" id="driveOff">Deconectează</button>` : `<button class="btn primary" id="driveOn">Conectează Drive</button>`}
+      ${recs.some((r) => !r.drive && r.blob) ? `<button class="btn ghost" id="driveNow">Urcă acum (${recs.filter((r) => !r.drive && r.blob).length})</button>` : ""}</div></div>`
+      : `<div class="note">Urcarea automată în Google Drive nu e configurată încă: până atunci, trimite-le cu „Trimite / salvează”.</div>`}
     <p class="sub">Ocupat: ${mb(total)}${st && st.quota ? ` · spațiu disponibil pentru aplicație ≈ ${mb(st.quota)}` : ""}. iPhone poate șterge singur datele site-urilor nefolosite mult timp: trimite-le din când în când.</p>
     <div class="list recs">${recs.length ? recs.map((r) => {
       const d = new Date(r.date);
       const found = [...new Set((r.log?.dets || []).filter((x) => x.sure && x.name).map((x) => x.name))];
       return `<div class="rec-row" data-id="${r.id}">
-        <div class="t1">${d.toLocaleDateString("ro-RO")} ${d.toLocaleTimeString("ro-RO", { hour: "2-digit", minute: "2-digit" })} · ${fmtDur(r.dur)} · ${mb(r.size)}</div>
+        <div class="t1">${d.toLocaleDateString("ro-RO")} ${d.toLocaleTimeString("ro-RO", { hour: "2-digit", minute: "2-digit" })} · ${fmtDur(r.dur)} · ${mb(r.size)} · ${r.drive ? "✓ în Drive" : "pe telefon"}</div>
         <div class="t2">${(r.log?.frames || []).length} cadre citite · ${found.length} mașini sigure${r.log?.end?.lot ? " · lot " + r.log.end.lot : ""}${found.length ? ": " + esc(found.slice(0, 4).join(", ")) + (found.length > 4 ? "…" : "") : ""}</div>
-        <div class="acts"><button class="btn primary" data-act="share">Trimite / salvează</button><button class="btn ghost" data-act="del">Șterge</button></div>
+        <div class="acts">${r.blob ? `<button class="btn ${driveConfigured() ? "ghost" : "primary"}" data-act="share">Trimite / salvează</button>` : ""}<button class="btn ghost" data-act="del">${r.drive ? "Scoate din listă" : "Șterge"}</button></div>
       </div>`;
     }).join("") : `<p class="empty">Nicio înregistrare încă. Pornește camera: sesiunea se înregistrează singură (vezi „● REC” jos).</p>`}</div>
     ${recs.length > 1 ? `<div class="acts"><button class="btn ghost" id="recsDelAll">Șterge toate</button></div>` : ""}`;
@@ -866,12 +909,20 @@ async function openRecs() {
     b.onclick = async () => {
       const id = +b.closest(".rec-row").dataset.id;
       if (b.dataset.act === "share") shareRec(id);
-      else if (confirm("Ștergi înregistrarea? Nu poate fi recuperată.")) { await deleteRec(id); openRecs(); }
+      else if (confirm(b.textContent === "Scoate din listă" ? "Scoți sesiunea din listă? Fișierele din Drive rămân." : "Ștergi înregistrarea? Nu e în Drive și nu poate fi recuperată.")) { await deleteRec(id); openRecs(); }
     };
   });
+  const on = $("#driveOn"), off = $("#driveOff"), now = $("#driveNow");
+  if (on) on.onclick = async () => {
+    try { await connectDrive(); setStatus("Google Drive conectat"); } catch (e) { setStatus("Drive: " + e.message); }
+    openRecs(); uploadPending();
+  };
+  if (off) off.onclick = () => { disconnectDrive(); openRecs(); };
+  if (now) now.onclick = () => uploadPending({ interactive: true });
   const all = $("#recsDelAll");
   if (all) all.onclick = async () => {
-    if (!confirm(`Ștergi toate cele ${recs.length} înregistrări (${mb(total)})? Nu pot fi recuperate.`)) return;
+    const local = recs.filter((r) => !r.drive).length;
+    if (!confirm(local ? `Ștergi toate cele ${recs.length} înregistrări? ${local} nu sunt în Drive și nu pot fi recuperate.` : `Scoți toate cele ${recs.length} sesiuni din listă? Fișierele din Drive rămân.`)) return;
     for (const r of recs) await deleteRec(r.id);
     openRecs();
   };
