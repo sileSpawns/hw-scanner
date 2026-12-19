@@ -75,7 +75,11 @@
   <!-- VÂNĂTOARE -->
   <section id="tab-hunt" class="tab">
     <div class="pad">
-      <input id="q" class="search" type="search" placeholder="Caută: număr (ex. 6) sau nume (ex. Skyline)" autocomplete="off">
+      <div id="huntSeg" class="seg" role="group" aria-label="Ce cauți">
+        <button data-mode="main" aria-pressed="true">Mainline (TH / STH)</button>
+        <button data-mode="series" aria-pressed="false">Alte serii (chase)</button>
+      </div>
+      <input id="q" class="search" type="search" placeholder="Caută: număr (ex. 6) sau nume (ex. Skyline, Car Culture)" autocomplete="off">
       <div id="huntList" class="list"></div>
     </div>
   </section>

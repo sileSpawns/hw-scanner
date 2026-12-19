@@ -1,6 +1,8 @@
 import { createMatcher, analyze, castingOf, normName, similarity, lotYear, readCollectionNumber, readSeriesNumber, shelfCases } from "./match.js";
 import { estimateSkew, prepCanvas, colorSig, sigSimilarity } from "./vision.js";
 import { SessionRecorder, listRecs, getRec, deleteRec, storageInfo, recName, markUploaded } from "./rec.js";
+import { loadPremium, renderSeries, searchPremium, premiumRows, premiumSheetHtml, analyzePremium, setChase } from "./premium.js";
+import * as PREM from "./premium.js";
 import { driveConfigured, driveConnected, connectDrive, disconnectDrive, prepareDrive, uploadRecording } from "./drive.js";
 
 const $ = (s) => document.querySelector(s);
@@ -10,8 +12,8 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
 };
 
-const LABEL_CLASS = { "SUPER TREASURE HUNT": "sth", "TREASURE HUNT": "th", "Căutat": "want" };
-const LABEL_SHORT = { "SUPER TREASURE HUNT": "SUPER TH", "TREASURE HUNT": "TREASURE HUNT", "Căutat": "Căutat" };
+const LABEL_CLASS = { "SUPER TREASURE HUNT": "sth", "TREASURE HUNT": "th", "Căutat": "want", CHASE: "chase", RLC: "rlc", "ELITE 64": "rlc" };
+const LABEL_SHORT = { "SUPER TREASURE HUNT": "SUPER TH", "TREASURE HUNT": "TREASURE HUNT", "Căutat": "Căutat", CHASE: "CHASE", RLC: "RLC", "ELITE 64": "ELITE 64" };
 const LABEL_RANK = { "SUPER TREASURE HUNT": 3, "TREASURE HUNT": 2, "Căutat": 1 };
 
 let DB, M;
@@ -19,7 +21,7 @@ let years = new Set(store.get("hw.years", [2026, 2027]));
 let recOn = store.get("hw.rec", true); // fiecare sesiune de cameră e înregistrată (rămâne pe telefon)
 let found = store.get("hw.found", []);
 
-const state = { pass: 0, mode: "idle", worker: null, workerReady: null, stream: null, tracks: new Map(), alerted: new Map(), busy: false };
+const state = { pass: 0, mode: "idle", worker: null, workerReady: null, stream: null, tracks: new Map(), ptracks: new Map(), alerted: new Map(), busy: false };
 
 // ---------------- baza de date ----------------
 async function loadDB() {
@@ -31,6 +33,7 @@ async function loadDB() {
   renderHunt();
   renderFound();
   setStatus(`Bază: ${DB.cars.length} mașini · pregătit`);
+  loadPremium().then((pj) => { setStatus(`Bază: ${DB.cars.length} mainline + ${pj.cars.length} din alte serii · pregătit`); renderHunt(); }).catch(() => {});
 }
 
 // ---------------- OCR ----------------
@@ -131,6 +134,7 @@ async function startCamera() {
   $("#stopBtn").hidden = false;
   state.mode = "live";
   state.tracks.clear();
+  state.ptracks.clear();
   ensureWorker();
   loop();
   startRecording();
@@ -323,9 +327,10 @@ async function loop() {
   try {
     const res = await ocr(f.canvas, f.tm);
     if (state.mode !== "live") return;
-    const dets = analyze(res, M, years, yearBonus);
+    let dets = analyze(res, M, years, yearBonus);
     applyVisual(dets, f.toScreen, f.thumb);
     if (window.__testLog) window.__testFrames = (window.__testFrames || 0) + 1;
+    dets = updatePremium(res, dets, f.toScreen, true);
     updateTracks(dets, f.toScreen, true, f.thumb);
     refineTracks();
     const n = [...state.tracks.values()].filter((t) => !t.stale).length;
@@ -364,6 +369,7 @@ async function scanPhoto(fileOrUrl) {
   const t0 = performance.now();
   window.__lastOCR = [];
   state.tracks.clear();
+  state.ptracks.clear();
   let total = 0;
   const skew = estimateSkew(img, 0, 0, iw, ih);
   const thumb = makeThumb(img, 0, 0, iw, ih, sw, sh, ox, oy, iw * s, ih * s);
@@ -376,9 +382,10 @@ async function scanPhoto(fileOrUrl) {
     window.__lastOCR.push(res); // pentru depanare
     const pdets = analyze(res, M, years, yearBonus);
     applyVisual(pdets, toScreen, thumb);
-    updateTracks(pdets, toScreen, false, thumb);
+    const mdets = updatePremium(res, pdets, toScreen, false);
+    updateTracks(mdets, toScreen, false, thumb);
   }
-  const dets = [...state.tracks.values()];
+  const dets = [...state.tracks.values(), ...state.ptracks.values()];
   setStatus(`${((performance.now() - t0) / 1000).toFixed(1)} s · ${dets.length ? dets.length + " mașini recunoscute" : "nimic recunoscut: apropie-te ca numărul „N/250” să fie clar"}`);
 }
 
@@ -497,12 +504,77 @@ function renderTags() {
         ${(() => { const rare = dl.label !== "Căutat"; const m = dl.maybe || !d.sure; return `<span class="b ${m ? "b-maybe" : "b-" + LABEL_CLASS[dl.label]}">${m ? "Posibil " : ""}${esc(LABEL_SHORT[dl.label])}${m ? " ?" : rare ? " · verifică" : ""}</span>`; })()}
       </div></div>`);
   }
+  // seriile premium (Car Culture, Boulevard…): mov pentru CHASE / chase posibil în set, albastru-gri pentru restul
+  for (const [key, t] of state.ptracks) {
+    const c = t.car, rare = c.l === "CHASE" || c.l === "TREASURE HUNT" || !!t.chaseAlt;
+    const chaseInSet = !rare && setChase(c).length;
+    const x = Math.max(8, W - Math.min(W, (t.box.x0 + t.box.x1) / 2 + 140));
+    let y = Math.min(Math.max(top, t.box.y0 - 78), H - 70);
+    for (const p of placed) if (Math.abs(p.x - x) < 200 && Math.abs(p.y - y) < 70) y = p.y + 72;
+    placed.push({ x, y });
+    const lineName = PREM.P.byLine.get(c.li).name;
+    html.push(`<div class="tag ${rare ? "l-chase" : "l-prem"} ${t.sure ? "" : "maybe"} ${t.stale ? "stale" : ""}" data-p="${c.i}" style="right:${x}px;top:${y}px">
+      ${c.img ? `<img src="${esc(c.img)}" alt="" loading="lazy">` : `<div class="noimg"></div>`}
+      <div>
+        <div class="t1">${t.sure ? "" : "? "}${esc(c.name)}</div>
+        <div class="t2">${esc(lineName)} ${c.y}${c.set ? " · " + esc(c.set) : ""}${c.sn != null && c.st ? " · " + c.sn + "/" + c.st : ""}</div>
+        ${t.alts.length ? `<div class="t2 maybe">sau: ${esc(t.alts.slice(0, 2).map((a) => (a.set || PREM.P.byLine.get(a.li).name) + " " + a.y).join(", "))}</div>` : ""}
+        ${t.chaseAlt ? `<span class="b b-chase">Posibil CHASE ?</span><div class="t2 maybe">chase: ${esc(t.chaseAlt.col || "decor diferit")}</div>`
+          : rare ? `<span class="b b-chase">${esc(c.l === "CHASE" ? "CHASE" : "TREASURE HUNT")}${t.sure ? " · verifică" : " ?"}</span>`
+          : chaseInSet ? `<span class="b b-prem">Setul are CHASE: ${esc(setChase(c)[0].name)}</span>` : `<span class="b b-prem">${esc(lineName)}</span>`}
+      </div></div>`);
+  }
   ov.innerHTML = html.join("");
+}
+
+// ---------------- serii premium pe cameră ----------------
+const NO_PREMIUM = new URLSearchParams(location.search).get("premium") === "0"; // pentru comparații A/B în teste
+const sqk = (s) => s.replace(/[\s']/g, "");
+const mainHasCache = new Map();
+function mainHas(k) {
+  if (!mainHasCache.has(k)) mainHasCache.set(k, M.byKey.has(k) || [...M.byKey.keys()].some((mk) => similarity(sqk(mk), sqk(k)) >= 0.84));
+  return mainHasCache.get(k);
+}
+const overlaps = (a, b) => a.x0 < b.x1 && b.x0 < a.x1 && a.y0 < b.y1 && b.y0 < a.y1;
+// Întoarce detecțiile mainline rămase: un nume citit doar ca nume (fără „N/250”) pe un cartonaș cu semne
+// de premium (set, „Car Culture”, „Metal/Metal”, „Real Riders”) e mașina premium, nu cea mainline cu același nume.
+function updatePremium(res, dets, toScreen, live) {
+  if (!PREM.P || NO_PREMIUM) return dets;
+  const now = Date.now();
+  const pd = analyzePremium(res, years, mainHas);
+  const strong = pd.filter((p) => p.how !== "nume");
+  dets = dets.filter((d) => /număr/.test(d.how) || !strong.some((p) => overlaps(d.box, p.box)));
+  // și etichetele mainline puse deja din cadre/treceri anterioare pe același cartonaș
+  const strongScreen = strong.map((p) => toScreen(p.box));
+  for (const [k, t] of state.tracks) if (!/număr/.test(t.det.how) && strongScreen.some((b) => overlaps(t.box, b))) state.tracks.delete(k);
+  const mainBoxes = dets.map((d) => d.box);
+  for (const p of pd) {
+    if (mainBoxes.some((b) => overlaps(b, p.box))) continue; // același text a fost deja recunoscut ca mainline
+    const key = p.car.id, prev = state.ptracks.get(key);
+    const hits = (prev?.hits || 0) + 1;
+    state.ptracks.set(key, { ...p, box: toScreen(p.box), seen: now, hits, stale: false, sure: p.sure || hits >= 2 });
+    if (!prev) {
+      state.rec?.det({ premium: true, line: p.car.li, y: p.car.y, set: p.car.set, name: p.car.name, label: p.car.l || null, how: p.how, text: p.text, sure: p.sure, alts: p.alts.map((a) => a.li + " " + a.y + " " + (a.set || "")) });
+      window.__testLog?.push({ t: +(TEST_VIDEO?.currentTime ?? 0).toFixed(1), premium: p.car.li, y: p.car.y, set: p.car.set, name: p.car.name, label: p.car.l || null, how: p.how, text: p.text, sure: p.sure });
+      if (p.car.l === "CHASE" || p.car.l === "TREASURE HUNT" || p.chaseAlt) {
+        const fl = $("#flash");
+        fl.style.borderColor = "#a45cff"; fl.classList.add("go");
+        setTimeout(() => fl.classList.remove("go"), 700);
+        navigator.vibrate?.([120, 60, 120]);
+      }
+    }
+  }
+  if (live) for (const [k, t] of state.ptracks) {
+    if (now - t.seen > 6000) state.ptracks.delete(k);
+    else if (now - t.seen > 2500) t.stale = true;
+  }
+  return dets;
 }
 
 $("#overlay").addEventListener("click", (e) => {
   const tag = e.target.closest(".tag, .chip-no, .chip-maybe");
   if (!tag) return;
+  if (tag.dataset.p) { openPremium(+tag.dataset.p); return; }
   const t = state.tracks.get(tag.dataset.key);
   if (t) openSheet(t.det.casting, t.det.alternatives);
 });
@@ -546,7 +618,7 @@ function addFound(c, label) {
 
 function row(c, label, extra = "") {
   return `<button class="row" data-key="${esc(c.key || c.id)}">
-    <div class="num">#${c.n}<small>${c.y}</small></div>
+    <div class="num">${c.n != null ? "#" + c.n : ""}<small>${c.y}</small></div>
     ${c.img ? `<img src="${esc(c.img)}" alt="" loading="lazy">` : `<div class="noimg"></div>`}
     <div><div class="nm">${esc(c.name)}${c.v ? ` <span class="meta">(${esc(c.v)})</span>` : ""}</div>
     <div class="meta">${esc(c.s)} ${c.sn ? c.sn + "/" + c.st : ""}${extra}</div>
@@ -568,10 +640,13 @@ function castingByKey(key) {
   return cars.length ? castingOf(cars) : null;
 }
 
+let huntMode = store.get("hw.huntMode", "main"); // „main” = mainline TH/STH, „series” = alte serii (premium, chase)
 function renderHunt() {
   const q = $("#q").value.trim();
   const el = $("#huntList");
+  document.querySelectorAll("#huntSeg button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.mode === huntMode));
   const pool = M.cars.filter((c) => years.has(c.y));
+  if (!q && huntMode === "series") { renderSeries(el, years); return; }
   if (!q) {
     const yrs = [...years].sort((a, b) => b - a);
     el.innerHTML = yrs.map((y) => {
@@ -593,13 +668,38 @@ function renderHunt() {
     hits = pool.map((c) => ({ c, s: c.k.includes(nq) ? 1 : similarity(nq, c.k) })).filter((x) => x.s >= 0.7).sort((a, b) => b.s - a.s).map((x) => x.c);
   }
   hits = hits.slice(0, 60).sort((a, b) => b.y - a.y || a.n - b.n);
-  el.innerHTML = hits.length ? hits.map((c) => row({ ...c, key: `${c.y}-${c.n}-${c.k}` }, c.l)).join("") : `<p class="empty">Nimic pentru „${esc(q)}” în anii aleși.</p>`;
+  const ph = /^\d{1,3}$/.test(q) ? [] : searchPremium(q, years);
+  const main = hits.map((c) => row({ ...c, key: `${c.y}-${c.n}-${c.k}` }, c.l)).join("");
+  const prem = ph.length ? `<h3>Alte serii (${ph.length})</h3>${premiumRows(ph)}` : "";
+  const mainFirst = huntMode !== "series";
+  el.innerHTML = hits.length || ph.length
+    ? (mainFirst ? (hits.length ? `<h3>Mainline (${hits.length})</h3>` + main : "") + prem : prem + (hits.length ? `<h3>Mainline (${hits.length})</h3>` + main : ""))
+    : `<p class="empty">Nimic pentru „${esc(q)}” în anii aleși.</p>`;
+}
+document.querySelectorAll("#huntSeg button").forEach((b) => b.onclick = () => { huntMode = b.dataset.mode; store.set("hw.huntMode", huntMode); renderHunt(); });
+
+function openPremium(i) {
+  const c = PREM.P?.cars[i];
+  if (!c) return;
+  $("#sheetContent").innerHTML = premiumSheetHtml(i);
+  $("#addFoundBtn").onclick = () => {
+    addFound({ key: "p:" + c.id, y: c.y, n: null, name: c.name, s: PREM.P.byLine.get(c.li).name + (c.set ? " · " + c.set : ""), sn: c.sn, st: c.st, img: c.img }, c.l || null);
+    closeSheet();
+  };
+  $("#sheetContent").querySelectorAll(".row[data-p]").forEach((r) => { r.onclick = () => openPremium(+r.dataset.p); });
+  $("#sheet").hidden = false;
 }
 
 for (const id of ["#huntList", "#foundList"]) {
   $(id).addEventListener("click", (e) => {
     const r = e.target.closest(".row");
     if (!r) return;
+    if (r.dataset.p) { openPremium(+r.dataset.p); return; }
+    if (r.dataset.key?.startsWith("p:")) {
+      const id = r.dataset.key.slice(2);
+      loadPremium().then((pj) => { const c = pj.cars.find((x) => x.id === id); if (c) openPremium(c.i); });
+      return;
+    }
     const c = castingByKey(r.dataset.key);
     if (c) openSheet(c, []);
   });
