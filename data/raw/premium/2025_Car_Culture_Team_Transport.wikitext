@@ -1,0 +1,302 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="3" |JBM29
+| rowspan="3" |#74
+|[[2023 Land Rover Defender 110]]
+|''Silicon Silver''
+|[[RRBL10SP|ORRRBL10SP]]
+|''New Casting''<br>Base code(s): T37, T40, T44A
+|[[File:2023LandRoverDefender.jpg|100px]]
+| rowspan="3" |[[File:Car Culture Team Transport 2025 Mix 1 Jaguar MK1 & 2023 Land Rover Defender 110 Thailand JBM29.jpg|100px]]
+|-
+|[[HW Rally Trailer]]
+|Black
+|[[RR8SP]]
+|Base code(s): T37, T40, T44A
+|[[File:RoverTrailer.jpg|100px]]
+|-
+|[[Jaguar Mk1]]
+|British Racing Green
+|[[D7RR]]
+|''New Die-Cast Chassis''<br>Base code(s): T37, T40, T44A
+|[[File:JaguarMark1.jpg|100px]]
+|-
+| rowspan="2" |JBM34
+| rowspan="2" |#75
+|[[Sakura Sprinter]]
+|Yellow
+|[[SRR]]
+|Base code(s): T37, T39
+|[[File:LevinSprinter.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport 2025 Mix 1 1972 Toyota Corolla Levin & Sakura Sprinter Thailand JBM34.jpg|100px]]
+|-
+|[['72 Toyota Corolla Levin|1972 Toyota Corolla Levin]]
+|Yellow
+|[[MiniRR6SPM]]
+|Base code(s): T37, T39
+|[[File:'72ToyotaLevin.jpg|100px]]
+|-
+| rowspan="2" |JBM31
+| rowspan="2" |#76
+|[[Flipsider Hauler]]
+|Black
+|[[RR6SPM]] & [[MiniRR6SPM]]
+|Base code(s): T37, T41
+|[[File:ModernTractorTrailer.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport 2025 Mix 1 Lamborghini Reventon Roadster & Flipsider Hauler Thailand JBM31.jpg|100px]]
+|-
+|[[Lamborghini Reventón Roadster]]
+|''Grigio Reventón''
+|[[RR5SPM]]
+|Base code(s): T37, T41
+|[[File:2010LamborghiniReventón.jpg|100px]]
+|-
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JBM30
+| rowspan="2" |#77
+|[[Fleet Flyer]]
+|Silver
+|[[RR6SPM]]
+|Base code(s): U02A, U04A, U05A
+|[[File:20250803193047.jpg|100x100px]]
+| rowspan="2" |[[File:CCTT 77.jpeg|100px]]
+|-
+|[[Audi S4 quattro]]
+|Silver
+|[[RR10SPM]]
+|Base code(s): U02A, U04A, U05A
+|[[File:Audi S4 quattro 2025 Team Transport.jpg|100px]]
+|-
+| rowspan="3" |JBM35
+| rowspan="3" |#78
+|[[HW Rally Hauler]]
+|White
+|[[RR8SP]]
+|Base code(s): T52A, U05N
+|[[File:Polish 20250801 0809434353.jpg|100px]]
+| rowspan="3" |[[File:CCTT 78.jpeg|100px]]
+|-
+|[[HW Rally Trailer]]
+|Black
+|[[RR8SP]]
+|Base code(s): T52A, U05N
+|[[File:2025-78 JBM35 Rally Trailer oB.jpg|100px]]
+|-
+|[[DMC DeLorean]]
+|White
+|[[RR6SPM]]
+|Base code(s): T52A, U05N
+|[[File:Polish 20250731 220903117.jpg|100px]]
+|-
+| rowspan="2" |JBM32
+| rowspan="2" |#79
+|[[Kousoku Hauler]]
+|White
+|[[RR6SPM]]
+|''New Casting''<br>Base code(s): T52A, U02A, U07, U08A
+|[[File:KōsokuHauler.jpg|100px]]
+| rowspan="2" |[[File:JBM32.jpg|100px]]
+|-
+|[[Toyota Soarer]]
+|White
+|[[RR5SPM]]
+|Base code(s): T52A, U02A, U07, U08A
+|[[File:ToyotaSoarer.jpg|100px]]
+|-
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JBM36
+| rowspan="2" |#80
+|[[Aero Lift]]
+|White
+|[[RRA]]
+|Base code(s): U13A
+|[[File:2025 JBM36 Aero Lift Civic o4.jpg|100px]]
+| rowspan="2" |[[File:風火輪 汽車文化：運輸車隊 -80 Car Culture Team Transport-1.jpg|100px]]
+|-
+|[['73 Honda Civic Custom]]
+|White
+|[[MiniRR6SPM]]
+|Base code(s): U20A
+|[[File:JBM36 73civic o1.jpg|100px]]
+|-
+| rowspan="2" |JBM33
+| rowspan="2" |#81
+|[[Horizon Hauler]]
+|Black
+|[[RRSteelie]]
+|Base code(s): U14A
+|[[File:Team Transport 2025 Mix 2 Horizon Hauler with Toyota FJ Cruiser.jpg|center|100px]]
+| rowspan="2" |[[File:風火輪 汽車文化：運輸車隊 -81 Car Culture Team Transport.jpg|100px]]
+|-
+|[[Toyota FJ Cruiser]]
+|Orange
+|[[RRBL10SP|ORRRBL10SP]]
+|Base code(s): U14A
+|[[File:JBM33-fj.jpg|center|100px]]
+|-
+| rowspan="2" |JBM38
+| rowspan="2" |#82
+|[[Second Story Lorry]]
+|Red
+|[[RRSteelie]]
+|Base code(s): U13A, U17A
+|[[File:JBM38-2.jpg|100px]]
+| rowspan="2" |[[File:風火輪 汽車文化：運輸車隊 -82 Car Culture Team Transport.jpg|100px]]
+|-
+|[['73 Plymouth Duster]]
+|Red
+|[[SRR]]
+|Base code(s): U13A, U17A
+|[[File:JBM38-1.jpg|100px]]
+|-
+|}
+
+==Mix 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JBM37
+| rowspan="2" |#83
+|[[Fiat 642 RN2 Bartoletti Transporter]]
+|''Rosso Cina''
+|[[RRDragS]]
+|''New Casting''<br>Base code(s): U32A, U33A, U34A, U35A, U37A, U41A
+|[[File:FiatBartoletti.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport 2025 Mix 4 Ferrari 250 GTO & Fiat 642 RN2 Bartoletti Transporter Thailand JBM37.jpg|100px]]
+|-
+|[[Ferrari 250 GTO (2025)|Ferrari 250 GTO]]
+|''Rosso Cina''
+|[[RR10SP]]
+|''New Casting''<br>Base code(s): U32A, U33A, U34A, U35A, U37A, U41A
+|[[File:Ferrari250GTO.jpg|100px]]
+|-
+| rowspan="2" |JBM40
+| rowspan="2" |#84
+|[[Fleet Street]]
+|Red
+|[[SRR]]
+|Base code(s): U33A, U34A, U35A, U39A
+|[[File:TruenoHauler.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport 2025 Mix 4 Toyota AE86 Sprinter Trueno & Fleet Street Thailand JBM40.jpg|100px]]
+|-
+|[[Toyota AE86 Sprinter Trueno]]
+|Red
+|[[MiniRR6SPM]]
+|Base code(s): U33A, U34A, U35A, U39A
+|[[File:1985ToyotaSprinter.jpg|100px]]
+|-
+| rowspan="2" |JBM39
+| rowspan="2" |#85
+|[[Euro Hauler]]
+|Black
+|[[RR8DOT]]
+|Base code(s): U33A, U34A, U35A
+|[[File:LykanHauler.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport 2025 Mix 4 Lykan Hypersport & Euro Hauler Thailand JBM39.jpg|100px]]
+|-
+|[[W Motors Lykan HyperSport|Lykan HyperSport]]
+|Silver
+|[[RR10SPM]]
+|Base code(s): U33A, U34A, U35A
+|[[File:WMotorsLykanHyperSport.jpg|100px]]
+|-
+|}
+
+== Walmart [[2025 Hot Wheels Legends Tour|Legends Tour Exclusive]]==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="3" |JFM93
+| rowspan="3" |N/A
+|[[HW Rally Hauler]]
+|Yellow
+|[[RR8SP]]
+|Base code(s): U08A, U10A
+|[[File:0250803193041.jpg|100px]]
+| rowspan="3" |[[File:Car Culture Team Transport Walmart Legends Tour Exclusive 2025 BMW M3 & HW Rally Hauler Thailand JFM93.jpg|100px]]
+|-
+|[[HW Rally Trailer]]
+|White
+|[[RR8SP]]
+|Base code(s): U08A, U10A
+|[[File:20250803193033.jpg|100px]]
+|-
+|[[BMW M3 E46|BMW M3]]
+|Yellow
+|[[RR10SPM]]
+|Base code(s): U08A, U10A
+|[[File:BMW_M3_e46_Legends.jpg|100px]]
+|-
+|}
+
+==Gallery==
+<gallery>
+JBM37 r1.jpg|JBM37 Mix 4 None FLASH Spots/Blots 
+JBM37 r2.jpg|JBM37 Mix 4
+JBM39 r1.jpg|JBM39 Mix 4 none FLASH Spots/Blots 
+JBM39 r2.jpg|JBM39 Mix
+JBM40 r1.jpg|JBM40 Mix 4 None FLASH Spots/Blots 
+JBM40 r2.jpg|JBM40 mix 4
+Kousoku Hauler with Toyota Soarer.jpg|Hot WHeels Car Culture Team Transport 2025 Kousoku Hauler and Toyota Soarer
+Team Transport 2025 Mix 2 Horizon Hauler with Toyota FJ Cruiser.jpg|Team Transport 2025 Mix 2 Horizon Hauler with Toyota FJ Cruiser
+Car Culture Team Transport Mix 3 -82.jpg|Car Culture Team Transport Mix 3 #82, 2nd Story Lorry and '73 Plymouth Duster
+</gallery>
+
+{{CarCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:Car Culture]]
+[[Category:Car Culture by Year]]
+[[Category:2025 Hot Wheels]]
+[[Category:Hot Wheels by Series]]

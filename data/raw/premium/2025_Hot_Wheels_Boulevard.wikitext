@@ -1,0 +1,317 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|JBL17
+|116
+|[[Porsche 935 (2021)|Porsche 935]]
+|Black
+|[[C4SPRR]]/[[RRA]]
+|Base code(s): T43, T45, T46, T47, T49A, T50A
+|[[File:Project935X.jpg|center|100px]]
+|[[File:JBL17.jpg|center|100px]]
+|-
+|JBL18
+|117
+|[[Lancia Delta Integrale]]
+|Red
+|[[RR10SPM]]
+|Base code(s): T45, T46, T47
+|[[File:LanciaDelta.jpg|center|100px]]
+|[[File:JBL18.jpg|center|100px]]
+|-
+|JBL24
+|118
+|[[1991 BMW M5|'91 BMW M5]]
+|White
+|[[RR5SPM]]
+|Base code(s): T45, T46, T47
+|[[File:1991BMWM5.jpg|center|100px]]
+|[[File:JBL24.jpg|center|100px]]
+|-
+|JBL25
+|119
+|[[Toyota Land Cruiser FJ43]]
+|Yellow
+|[[RRBL10SP|ORRRBL10SP]]
+|Base code(s): T45, T46, T47, T47A, T49A
+|[[File:ToyotaLC43.jpg|center|100px]]
+|[[File:JBL25.jpg|center|100px]]
+|-
+|JBL16
+|120
+|[[Alfa Romeo GTV6 3.0]]
+|White
+|[[C4SPRR]]
+|Base code(s): T45, T47, T47A
+|[[File:AlfaGTV6Racing.jpg|center|100px]]
+|[[File:JBL16.jpg|center|100px]]
+|-
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|JBL19
+|121
+|[[Porsche 911 Carrera RS 2.7]]
+|Black
+|[[RRLW5]]
+|Base code(s): U03A, U05A, U06A, U07A, U10A, U13A
+|[[File:1973PorscheCarrera.jpg|center|100px]]
+|[[File:JBL19.jpg|center|100px]]
+|-
+|JBL30
+|122
+|[['16 Bugatti Chiron]]
+|Black
+|[[RR5SPM]]
+|Base code(s): U06A, U08A, U09A
+|[[File:2016Chiron.jpg|center|100px]]
+|[[File:JBL30.jpg|center|100px]]
+|-
+|JBL20
+|123
+|[['69 Ford Mustang Boss 302]]
+|Orange
+|[[RR5SP]]
+|Base code(s): U06A, U07A, U09A
+|[[File:BossMustang.jpg|center|100px]]
+|[[File:JBL20.jpg|center|100px]]
+|-
+|JBL21
+|124
+|[['71 Datsun Bluebird 510 Wagon|Datsun 510 Wagon]]
+|Yellow
+|[[RR8SP]]
+|Base code(s): U06A, U07A, U09A
+|[[File:Datsun510Wagon.jpg|center|100px]]
+|[[File:JBL21.jpg|center|100px]]
+|-
+|JBL22
+|125
+|[[Meyers Manx (2024)|Meyers Manx]]
+|Green
+|[[RR5SP]]
+|Base code(s): U02A, U06A, U07A, U09A
+|[[File:Manx.jpg|center|100px]]
+|[[File:125 - Meyers Manx.jpg|center|100px]]
+|-
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|JBL07
+|126
+|[[2008 Mercedes-Benz CLK 63 AMG Black Series]]
+|''Diamond Silver Metallic''
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): U17A, U18A, U19A, U23A
+|[[File:CLK63AMGBS.jpg|center|100px]]
+|[[File:JBL07.jpg|center|100px]]
+|-
+|JBL11
+|127
+|[[Maserati MC20]]
+|''Bianco Audace''
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): U15A, U17A, U19A, U21A, U25A
+|[[File:MaseratiMC20.jpg|center|100px]]
+|[[File:JBL11.jpg|center|100px]]
+|-
+|JBL08
+|128
+|[[2024 Toyota Tacoma TRD Pro]]
+|''Mudbath''
+|[[RRBL10SP|ORRRBL10SP]]
+|''New Casting''<br>Base code(s): U17A, U19A, U21A
+|[[File:2024ToyotaTacoma.jpg|center|100px]]
+|[[File:JBL08.jpg|center|100px]]
+|-
+|JBL23
+|129
+|[['98 Toyota Altezza]]
+|Yellow
+|[[RR5SPM]]
+|''Modified Casting''<br>Base code(s): U15A, U17A, U19A, U21A, U22A, U30A
+|[[File:1998ToyotaAltezza.jpg|center|100px]]
+|[[File:JBL23.jpg|center|100px]]
+|-
+|JBL15
+|130
+|[['17 Ford GT]]
+|''Holman Moody Gold''
+|[[RR10SP]]
+|Base code(s): U15A, U17A, U19A
+|[[File:HolmanMoodyGT.jpg|center|100px]]
+|[[File:JBL15.jpg|center|100px]]
+|-
+|}
+
+==Mix 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|HRT63
+|131
+|[['80 Mercedes-Benz 500 SLC Rallye]]
+|Silver
+|[[RREURO]]
+|''New Casting''<br>Base code(s): U26A, U28A, U31A, U33A
+|[[File:500SLCRallye.jpg|center|100px]]
+|[[File:Premium Boulevard 2025 Mix 4 '80 Mercedes-Benz 500 SLC Rallye Thailand HRT63.jpg|center|100px]]
+|-
+|JBL13
+|132
+|[['95 Lamborghini Diablo SV]]
+|''Giallo Corona''
+|[[RR5SPM]]
+|''New Casting''<br>Base code(s): U28A, U30A, U31A, U32A, U33A
+|[[File:LamborghiniDiabloSV.jpg|center|100px]]
+|[[File:Premium Boulevard 2025 Mix 4 '95 Lamborghini Diablo SV Thailand JBL13.jpg|center|100px]]
+|-
+|JBL26
+|133
+|[[Mitsubishi Pajero Evolution]]
+|White
+|[[RRA|ORRRA]]
+|Base code(s): U28A, U31A
+|[[File:PajeroEvo.jpg|center|100px]]
+|[[File:Premium Boulevard 2025 Mix 4 Mitsubishi Pajero Evolution Thailand JBL26.jpg|center|100px]]
+|-
+|JBL28
+|134
+|[['77 Pontiac Firebird T/A|'77 Pontiac Firebird TA]]
+|White
+|[[RR10SP]]
+|Base code(s): U28A, U31A, U32A, U33A
+|[[File:'77TransAm.jpg|center|100px]]
+|[[File:Premium Boulevard 2025 Mix 4 '77 Pontiac Firebird TA Thailand JBL28.jpg|center|100px]]
+|-
+|JBL31
+|135
+|[['94 Nissan Primera]]
+|Metalflake green
+|[[RR6SPM]]
+|Base code(s): U28A, U31A, U33A
+|[[File:NissanPrimera.jpg|center|100px]]
+|[[File:Premium Boulevard 2025 Mix 4 '94 Nissan Primera Thailand JBL31.jpg|center|100px]]
+|-
+|}
+
+==Mix 5==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|JHW26
+|136
+|[[Ford GT]]
+|''Speed Yellow Clearcoat''
+|[[RR5SPM]]
+|Base code(s): U38A, U39A
+|[[File:FordGTLM.jpg|center|100px]]
+|[[File:Premium Boulevard 2025 Mix 5 Ford GT Thailand JHW26.jpg|center|100px]]
+|-
+|JBL10
+|137
+|[[Nissan Laurel C33]]
+|Midnight Blue Metallic with Charcoal Gray trim
+|[[RR5SPM]]
+|''New Casting''<br>Base code(s): U38A, U39A
+|[[File:NissanLaurelC33.jpg|center|100px]]
+|[[File:Premium Boulevard 2025 Mix 5 Nissan Laurel C33 Thailand JBL10.jpg|center|100px]]
+|-
+|JBL12
+|138
+|[['75 Ford Bronco]]
+|Pearl ''Glen Green''
+|[[RRPICKUP]]
+|''New Casting''<br>Base code(s): U38A, U39A
+|[[File:1975FordBronco.jpg|center|100px]]
+|[[File:Premium Boulevard 2025 Mix 5 '75 Ford Bronco Thailand JBL12.jpg|center|100px]]
+|-
+|JBL09
+|139
+|[[Lamborghini Temerario]]
+|''Verde Mercurius''
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): U38A, U39A
+|[[File:LamborghiniTemerario.jpg|center|100px]]
+|[[File:Premium Boulevard 2025 Mix 5 Lamborghini Temerario Thailand JBL09.jpg|center|100px]]
+|-
+|JBL29
+|140
+|[[Ford RS200]]
+|Red
+|[[RRA]]
+|Base code(s): U38A, U39A
+|[[File:OldRedS200.jpg|center|100px]]
+|[[File:Premium Boulevard 2025 Mix 5 Ford RS200 Thailand JBL29.jpg|center|100px]]
+|-
+|}
+
+==Boxed Set==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Cover'''
+! style="border-style: none none solid solid" |'''Inside Cover'''
+! style="border-style: none none solid solid" |'''Display'''
+! style="border-style: none none solid solid" |'''Back'''
+|-
+|JFM00
+|
+|[[File:Image Not Available.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|}
+
+{{Boulevard}}
+{{DEFAULTSORT:2020s}}
+[[Category:Hot Wheels Boulevard]]
+[[Category:Hot Wheels Boulevard by Year]]
+[[Category:Hot Wheels by Series]]

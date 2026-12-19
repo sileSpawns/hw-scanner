@@ -1,0 +1,547 @@
+==Hammer Drop==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HRW06
+|1/5
+|[[Bugatti Veyron (2023)|Bugatti Veyron]]
+|White
+|[[RR6SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): T41, T42, T47A, T49A
+|[[File:2011BugattiVeyronEB16.4.jpg|center|100px]]
+|[[File:HRW06.jpg|center|100px]]
+|-
+|HRV77
+|2/5
+|[[Lancia Stratos Zero]]
+|Burnt orange
+|[[RRA]]
+|''New Casting''<br>Base code(s): T40, T42, T43, T47A, T49A
+|[[File:LanciaStratosZero.jpg|center|100px]]
+|[[File:HRV77.jpg|center|100px]]
+|-
+|HRW09
+|3/5
+|[[MG Metro 6R4]]
+|Metalflake blue
+|[[SRR]]
+|Base code(s): T40, T41, T42, T49A, T52A
+|[[File:ComputervisionMetro.jpg|center|100px]]
+|[[File:HRW09.jpg|center|100px]]
+|-
+|HRW07
+|4/5
+|[[Porsche 911 Carrera RS 2.7]]
+|Yellow
+|[[LW5]]
+|''New Die-Cast Chassis''<br>Base code(s): T42, T44, T49A
+|[[File:1973Porsche2.7.jpg|center|100px]]
+|[[File:HRW07.jpg|center|100px]]
+|-
+|HRW08
+|5/5
+|[[Mazda 787B]]
+|Matte black
+|[[RR6SP]]
+|Base code(s): T42, T49A
+|[[File:Mazda787BTest.jpg|center|100px]]
+|[[File:HRW08.jpg|center|100px]]
+|-
+|HRW10
+|0/5
+|[[Lancia Stratos Zero]]
+|Black
+|[[RRA]]
+|''Chase''<br>Base code(s): T41, T42
+|[[File:Lancia Stratos Zero Chase.jpg|center|100px]]
+|[[File:2025 Hammer Drop Lancia Stratos Zero Chase.jpg|center|100px]]
+|-
+|}
+
+==Silhouettes==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JBK59
+|1/5
+|[[LB-ER34 Super Silhouette Nissan Skyline]]
+|White
+|[[RR5SPM]]
+|Base code(s): T46, T48, U02A
+|[[File:LBER34.jpg|center|100px]]
+|[[File:JBK59.jpg|center|100px]]
+|-
+|JBK47
+|2/5
+|[[LB-WORKS McLaren 720S]]
+|''Belize Blue''
+|[[RR6SPM]]
+|''New Casting''<br>Base code(s): T46, T48, U02A
+|[[File:LBWK720S.jpg|center|100px]]
+|[[File:JBK47.jpg|center|100px]]
+|-
+|JBK61
+|3/5
+|[['94 Nissan 300ZX GTS|Nissan 300ZX]]
+|Calsonic Blue
+|[[RR5SPM]]
+|Base code(s): T48, T48A, U02A, U04A
+|[[File:Nissan300ZXGTS.jpg|center|100px]]
+|[[File:JBK61.jpg|center|100px]]
+|-
+|JBK60
+|4/5
+|[[Mazda RX7 FC Pandem]]
+|Sky blue
+|[[RR6SPM]]
+|Base code(s): T46, T47A, T48, T48A, U02A
+|[[File:ColleteDavisRX-7.jpg|center|100px]]
+|[[File:JBK60.jpg|center|100px]]
+|-
+|JBK58
+|5/5
+|[[RWB Porsche 930]]
+|White
+|[[RR6SPM]]
+|Base code(s): T48, T52A, U02A
+|[[File:RWBPorsche930.jpg|center|100px]]
+|[[File:JBK58.jpg|center|100px]]
+|-
+|JBK62
+|0/5
+|[[LB-WORKS McLaren 720S]]
+|''Onyx Black''
+|[[RR6SPM]]
+|''Chase''<br>Base code(s): T46
+|[[File:LBWK720SCoupe.jpg|center|100px]]
+|[[File:JBK62.jpg|center|100px]]
+|-
+|}
+
+==HW Off Road==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JBK73
+|1/5
+|[[1987 Toyota Pickup Truck]]
+|Red
+|[[RRPrf|ORRRPrf]]
+|Base code(s): T50, U05A
+|[[File:1987ToyotaHilux.jpg|center|100px]]
+|[[File:JBK73.jpg|center|100px]]
+|-
+|JBK74
+|2/5
+|[[Land Rover Defender 90]]
+|Yellow
+|[[RR6SPM|ORRR6SPM]]
+|Base code(s): T50, T52A, U05A
+|[[File:LandRover90.jpg|center|100px]]
+|[[File:JBK74.jpg|center|100px]]
+|-
+|JBK72
+|3/5
+|[[Subaru BRAT]]
+|Metalflake apple green
+|[[TRR]]
+|Base code(s): T50, U05A, U08A
+|[[File:SubaruBRAT.jpg|center|100px]]
+|[[File:JBK72.jpg|center|100px]]
+|-
+|JBK70
+|4/5
+|[['17 Ford F-150 Raptor|2017 Ford F-150 Raptor]]
+|Metalflake flax
+|[[RRBL10SP|ORRRBL10SP]]
+|Base code(s): T50, U02A, U04A
+|[[File:2017FordRaptor.jpg|center|100px]]
+|[[File:JBK70.jpg|center|100px]]
+|-
+|JBK52
+|5/5
+|[[2024 Toyota Land Cruiser]]
+|''Heritage Blue''
+|[[RRBL10SP|ORRRBL10SP]]
+|''New Casting''<br>Base code(s): T50, T50A, U02A, U04A, U05A
+|[[File:'24ToyotaPrado.jpg|center|100px]]
+|[[File:JBK52.jpg|center|100px]]
+|-
+|JBK75
+|0/5
+|[[2024 Toyota Land Cruiser]]
+|Black
+|[[RRBL10SP|ORRRBL10SP]]
+|''Chase''<br>Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:24TLC Chase.jpg|center|100px]]
+|-
+|}
+
+==Fast Wagons==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JBK51
+|1/5
+|[[Audi RS 6 Avant]]
+|''Arkona White''
+|[[RR6SPM]]
+|''New Casting''<br>Base code(s): U08A, U10A, U11A
+|[[File:AudiRS6AvantGT.jpg|center|100px]]
+|[[File:JBK51.jpg|center|100px]]
+|-
+|JBK67
+|2/5
+|[['70 Chevelle SS Wagon]]
+|Yellow
+|[[RRPrf]]
+|Base code(s): U08A, U09A, U10A, U11A
+|[[File:YenkoChevelle.jpg|center|100px]]
+|[[File:JBK67.jpg|center|100px]]
+|-
+|JBK68
+|3/5
+|[[Volvo 850 Estate]]
+|White
+|[[RR10SPM]]
+|Base code(s): U07A, U08A, U09A, U10A, U11A
+|[[File:VolvoEstate.jpg|center|100px]]
+|[[File:JBK68.jpg|center|100px]]
+|-
+|JBK69
+|4/5
+|[[Mercedes-Benz E 36 AMG]]
+|Red
+|[[RR6SPM]]
+|Base code(s): U08A, U09A, U10A  U11A
+|[[File:MercedesE36.jpg|center|100px]]
+|[[File:JBK69.jpg|center|100px]]
+|-
+|JBK87
+|5/5
+|[[Subaru Forester STi]]
+|''Crystal Grey Metallic''
+|[[RR6SPM]]
+|Base code(s): U09A, U10A, U11A
+|[[File:2004SubaruForester.jpg|center|100px]]
+|[[File:JBK87.jpg|center|100px]]
+|-
+|JBK71
+|0/5
+|[[Audi RS 6 Avant]]
+|''Mythos Black''
+|[[RR10SPM]]
+|''Chase''<br>Base code(s): U08A
+|[[File:2025 JBK71 Chase Loose.jpeg|center|100px]]
+|[[File:2025 JBK71 Chase r1.jpg|center|100px]]
+|-
+|}
+
+==Circuit Legends==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JBK48
+|1/5
+|[[2024 Ford Mustang RTR Spec 5-FD]]
+|Black
+|[[RR5SPM]]/[[MD]]
+|''New Casting''<br>Base code(s): U15A, U20A
+|[[File:FordMustangFD.jpg|center|100px]]
+|[[File:JBK48.jpg|center|100px]]
+|-
+|JBK49
+|2/5
+|[[Ferrari 499P]]
+|''Rosso Corsa''
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): U15A, U17A, U18A, U20A, U25A, U26A, U27A
+|[[File:Ferrari499P.jpg|center|100px]]
+|[[File:JBK49.jpg|center|100px]]
+|-
+|JBK63
+|3/5
+|[[Porsche 917KH]]
+|Red
+|[[RR5SPM]]
+|Base code(s): U15A, U19A
+|[[File:Porsche917KH.jpg|center|100px]]
+|[[File:JBK63.jpg|center|100px]]
+|-
+|JBK64
+|4/5
+|[[Pandem Subaru BRZ]]
+|White
+|[[RR10SPM]]
+|Base code(s): U15A, U20A
+|[[File:2013SubaruBRZ.jpg|center|100px]]
+|[[File:JBK64.jpg|center|100px]]
+|-
+|JBK65
+|5/5
+|[[Porsche 911 GT3 R (992)]]
+|Gulf Racing Blue
+|[[RR10SPM]]
+|Base code(s): U15A, U17A, U18A, U20A, U24A
+|[[File:Porsche911GT3R.jpg|center|100px]]
+|[[File:JBK65.jpg|center|100px]]
+|-
+|JBK66
+|0/5
+|[[Ferrari 499P]]
+|''Nero''
+|[[RR10SPM]]
+|''Chase''<br>Base code(s): U17A, U20A
+|[[File:Ferrari499PTestCar.jpg|center|100px]]
+|[[File:JBK66.jpg|center|100px]]
+|-
+|}
+
+==Eurospeed==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JBK79
+|1/5
+|[[Bugatti Bolide]]
+|Metalflake Midnight Blue
+|[[RRA]]
+|''New Die-Cast Chassis''<br>Base code(s): U24A, U25A, U26A, U28A
+|[[File:2023Bolide.jpg|center|100px]]
+|[[File:JBK79.jpg|center|100px]]
+|-
+|JBK76
+|2/5
+|[[Aston Martin Vantage GTE]]
+|''Phantom Grey''
+|[[RR5SPM]]
+|Base code(s): U24A,U25A,  U28A, U30A
+|[[File:AMRVantage.jpg|center|100px]]
+|[[File:JBK76.jpg|center|100px]]
+|-
+|JBK55
+|3/5
+|[[LaFerrari (2025)|LaFerrari]]
+|''Rosso Corsa''
+|[[RR5SPM]]
+|''New Casting''<br>Base code(s): U24A, U26A, U28A
+|[[File:LaFerrari.jpg|center|100px]]
+|[[File:JBK55.jpg|center|100px]]
+|-
+|JBK78
+|4/5
+|[[McLaren Solus GT]]
+|''Volcano Orange''
+|[[RR10SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): U24A, U25A, U26A, U28A
+|[[File:SolusGT.jpg|center|100px]]
+|[[File:JBK78.jpg|center|100px]]
+|-
+|JBK77
+|5/5
+|[[Automobili Pininfarina Battista]]
+|''Verde Paradiso''
+|[[RR5SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): U24A, U25A, U28A
+|[[File:2024Battista.jpg|center|100px]]
+|[[File:JBK77.jpg|center|100px]]
+|-
+|JBK80
+|0/5
+|[[Bugatti Bolide]]
+|Black
+|[[RRA]]
+|''Chase''<br>Base code(s): U23A 
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:JBK80.jpg|center|100px]]
+|-
+|}
+
+==Ronin Run II==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JBK88
+|1/5
+|[[Nissan Skyline GT-R (R32) Pandem]]
+|Yellow
+|[[RR6SPM]]
+|Base code(s): U30A, U31A, U32A, U33A
+|[[File:NissanGT-RPandem.jpg|center|100px]]
+|[[File:Car Culture 2025 Ronin Run II Nissan Skyline GT-R (R32) Pandem Thailand JBK88.jpg|center|100px]]
+|-
+|JBK53
+|2/5
+|[['07 Honda Civic Type R]]
+|''Championship White''
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): U30A, U31A, U32A, U33A
+|[[File:2007HondaCivicTypeR.jpg|center|100px]]
+|[[File:Car Culture 2025 Ronin Run II '07 Honda Civic Type R Thailand JBK53.jpg|center|100px]]
+|-
+|JBK50
+|3/5
+|[[Mazda RX-3 Wagon|Mad Mike Mazda RX-3 Wagon]]
+|Light blue
+|[[MiniC4SP]]
+|''New Casting''<br>Base code(s): U30A, U32A, U33A
+|[[File:MazdaRX-3Wagon.jpg|center|100px]]
+|[[File:Car Culture 2025 Ronin Run II Mad Mike Mazda RX-3 Wagon Thailand JBK50.jpg|center|100px]]
+|-
+|JBK86
+|4/5
+|[[Lancer Evolution IX]]
+|Metalflake gunmetal gray
+|[[RR10SPM]]
+|Base code(s): U30A, U31A, U32A, U33A
+|[[File:LancerEvoIX.jpg|center|100px]]
+|[[File:Car Culture 2025 Ronin Run II Lancer Evolution IX Thailand JBK86.jpg|center|100px]]
+|-
+|JBK90
+|5/5
+|[['89 Toyota Supra]]
+|Red
+|[[RRA]]
+|Base code(s): U30A, U31A, U32A, U33A
+|[[File:1989ToyotaSupra.jpg|center|100px]]
+|[[File:Car Culture 2025 Ronin Run II '89 Toyota Supra Thailand JBK90.jpg|center|100px]]
+|-
+|JBK89
+|0/5
+|[['07 Honda Civic Type R]]
+|''Crystal Black Pearl''
+|[[RR6SPM]]
+|''Chase''<br>Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Civic Chase 2025.jpg|center|119x119px]]
+|}
+
+==Timeless Icons==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JBK56
+|1/5
+|[[Ferrari F50]]
+|''Rosso Barchetta''
+|[[RRE]]
+|''New Casting''<br>Base code(s): U35A, U36A
+|[[File:FerrariF50.jpg|center|100px]]
+|[[File:Car Culture 2025 Timeless Icons Ferrari F50 Thailand JBK56.jpg|center|100px]]
+|-
+|JBK93
+|2/5
+|[[Koenigsegg Agera R]]
+|''Pansy Purple''
+|[[RR5SPM]]
+|Base code(s): U35A, U36A
+|[[File:AgeraZijin.jpg|center|100px]]
+|[[File:Car Culture 2025 Timeless Icons Koenigsegg Agera R Thailand JBK93.jpg|center|100px]]
+|-
+|JBK91
+|3/5
+|[[Porsche Carrera GT]]
+|''Fayence Yellow''
+|[[RR5SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): U34A, U35A, U36A
+|[[File:PorscheCarreraGT.jpg|center|100px]]
+|[[File:Car Culture 2025 Timeless Icons Porsche Carrera GT Thailand JBK91.jpg|center|100px]]
+|-
+|JBK92
+|4/5
+|[[Nissan Skyline GT-R V·Spec II (BNR34)]]
+|''Bayside Blue''
+|[[RR5SPM]]
+|''New Casting''<br>Base code(s): U35A, U36A
+|[[File:2002NissanSkylineGT-RNür.jpg|center|100px]]
+|[[File:Car Culture 2025 Timeless Icons Nissan Skyline GT-R V-Spec II (BNR34) Thailand JBK92.jpg|center|100px]]
+|-
+|JBK57
+|5/5
+|[[Lexus LFA]]
+|''Whitest White''
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): U35A, U36A
+|[[File:LexusLFA.jpg|center|100px]]
+|[[File:Car Culture 2025 Timeless Icons Lexus LFA Thailand JBK57.jpg|center|100px]]
+|-
+|JBK94
+|0/5
+|[[Nissan Skyline GT-R V·Spec II (BNR34)]]
+|''Black Pearl''
+|[[RR5SPM]]
+|''Chase''<br>Base code(s): U35A
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:R34 Chase Car Culture.jpg|center|124x124px]]
+|}
+
+{{CarCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:Car Culture]]
+[[Category:Car Culture by Year]]
+[[Category:Hot Wheels by Series]]

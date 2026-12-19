@@ -1,0 +1,375 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|HRT64
+|91
+|[[LB Super Silhouette Nissan Silvia (S15)]]
+|White 
+|[[RR6SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): S51
+|[[File:LBSilvia.jpg|center|100px]]
+|[[File:HRT64.jpg|center|100px]]
+|-
+|HRT67
+|92
+|[[MBK Van]]
+|Black
+|Grey [[RR10SPM]]
+|Base code(s): S50, S51
+|[[File:ADVANVan.jpg|center|100px]]
+|[[File:HRT67.jpg|center|100px]]
+|-
+|HRT71
+|93
+|[[Porsche 718 Cayman GT4]]
+|''Miami Blue''
+|[[RR10SPM]]
+|Base code(s): S50, S51, T02
+|[[File:2019PorscheCaymanGT4.jpg|center|100px]]
+|[[File:HRT71.jpg|center|100px]]
+|-
+|HRT66
+|94
+|[[Nissan Skyline RS (KDR30)]]
+|Black
+|[[RR8SP]]
+|Base code(s): S50, S51
+|[[File:1982NissanSkylineRS.jpg|center|100px]]
+|[[File:HRT66.jpg|center|100px]]
+|-
+|HRT69
+|95
+|[['66 Chevrolet Corvair Yenko Stinger]]
+|White
+|[[RR8SP]]
+|Base code(s): S51
+|[[File:CorvairYenko.jpg|center|100px]]
+|[[File:HRT69.jpg|center|100px]] 
+|-
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|HRT56
+|96
+|[[2021 Toyota GR Supra]]
+|Metalflake dark gray
+|[[RR10SPM]]
+|Base code(s): T16, T18
+|[[File:LarryChenA90.jpg|center|100px]]
+|[[File:HRT56.jpg|center|100px]]
+|-
+|HRT65
+|97
+|[['60s Fiat 500D Modificado|'60s Fiat 500 D Modificado]]
+|Seafoam
+|[[RR8SP|MiniRR8SP]]
+|Base code(s): T16, T17, T18
+|[[File:Fiat500M.jpg|center|100px]]
+|[[File:HRT65.jpg|center|100px]]
+|-
+|HRT68
+|98
+|[[Mitsubishi 3000GT VR-4]]
+|Emerald green
+|[[RR6SPM]]
+|Base code(s): T16, T17, T18, T19
+|[[File:1993Mitsubishi3000.jpg|center|100px]]
+|[[File:HRT68.jpg|center|100px]]
+|-
+|HRT74
+|99
+|[[Nissan Skyline GT-R (BNR32)]]
+|White
+|[[RR10SPM]]
+|Base code(s): T16, T17, T18, T19
+|[[File:NissanSkylineBNR32.jpg|center|100px]]
+|[[File:HRT74.jpg|center|100px]]
+|-
+|HRT70
+|100
+|[[Lamborghini Countach LPI 800-4]]
+|''Blu Uranus''
+|[[RR5SPM]]
+|Base code(s): T16, T17, T18, T19
+|[[File:2022LamborghiniCountach.jpg|center|100px]]
+|[[File:HRT70.jpg|center|100px]]
+|-
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|HRT58
+|101
+|[[1955 Plymouth Savoy]]
+|Matte teal
+|[[RR5SPM]] & [[RRDragS]]
+|''New Casting''<br>Base code(s): T21, T22
+|[[File:1955PlymouthSavoy.jpg|center|100px]]
+|[[File:HRT58.jpg|center|100px]]
+|-
+|HRT60
+|102
+|[[Ford F-150 SVT Lightning|'99 Ford F-150 SVT Lightning]]
+|Ultramarine
+|[[RR5SPM]]
+|Base code(s): T20, T21, T22
+|[[File:1999FordLightning.jpg|center|100px]]
+|[[File:HRT60.jpg|center|100px]]
+|-
+|HRT73
+|103
+|[[Porsche 964]]
+|Aqua
+|[[RRA]]
+|Base code(s): T21, T22
+|[[File:Porsche964Carrera2.jpg|center|100px]]
+|[[File:HRT73.jpg|center|100px]]
+|-
+|HRT72
+|104
+|[['86 Ford Thunderbird Pro Stock]]
+|Purple
+|[[RR5SP]]
+|Base code(s): T21, T22
+|[[File:1986FordT-Bird.jpg|center|100px]]
+|[[File:HRT72.jpg|center|100px]]
+|-
+|HRT61
+|105
+|[['24 Honda Civic Type-R]]
+|Yellow
+|[[RR5SPM]]
+|''New Casting''<br>Base code(s): T21, T22
+|[[File:2024HondaCivicTypeR.jpg|center|100px]]
+|[[File:HRT61.jpg|center|100px]]
+|-
+|}
+
+==Mix 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|HRT59
+|106
+|[[Mazda 323 GTR]]
+|White
+|[[RRA]]
+|''New Casting''<br>Base code(s): T27, T28, T29, T30
+|[[File:Mazda323GTR.jpg|center|100px]]
+|[[File:HRT59.jpg|center|100px]]
+|-
+|HRT77
+|107
+|[[Custom '01 Acura Integra GSR]]
+|Metalflake purple
+|[[RR6SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): T27, T28, T29, T31
+|[[File:2001Integra.jpg|center|100px]]
+|[[File:HRT77.jpg|center|100px]]
+|-
+|HRT57
+|108
+|[[Meyers Manx (2024)|Meyers Manx]]
+|Metalflake gold
+|[[RR8DOT|ORRR8DOT]]
+|''New Casting''<br>Base code(s): T27, T28, T29, T30, T31
+|[[File:MeyersManx.jpg|center|100px]]
+|[[File:HRT57.jpg|center|100px]]
+|-
+|HRT76
+|109
+|[[Ford Transit SuperVan]]
+|Metalflake copper
+|[[RR10SP]]
+|Base code(s): T27, T28, T29, T31
+|[[File:FordSuperVan1.jpg|center|100px]]
+|[[File:HRT76.jpg|center|100px]]
+|-
+|HRT75
+|110
+|[[De Tomaso Pantera Gruppo 4]]
+|Yellow
+|[[RR8SP]]
+|Base code(s): T27, T28, T29, T30
+|[[File:DeTomasoPanteraGP4.jpg|center|100px]]
+|[[File:HRT75.jpg|center|100px]]
+|-
+|}
+
+==Mix 5==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|HRT79
+|111
+|[['73 Volvo 142 GL]]
+|Black
+|[[RR8SP]]
+|Base code(s): T35, T37
+|[[File:1973Volvo142.jpg|center|100px]]
+|[[File:HRT79.jpg|center|100px]]
+|-
+|JFM94
+|112
+|[['32 Ford]]
+|Matte olive
+|[[RRMag]] & [[RRSteelie|RRS]]
+|Base code(s): T35, T37
+|[[File:1932Ford.jpg|center|100px]]
+|[[File:JFM94.jpg|center|100px]]
+|-
+|HRT78
+|113
+|[[Mercedes-Benz E 36 AMG]]
+|Pearlescent metalflake white
+|[[RR10SPM]]
+|''Modified Casting''<br>Base code(s): T35, T37
+|[[File:E36AMGWagon.jpg|center|100px]]
+|[[File:HRT78.jpg|center|100px]]
+|-
+|HRT62
+|114
+|[[1967 Volkswagen Samba Bus]]
+|Orange
+|[[RRLW5]]
+|''New Casting''<br>Base code(s): T35, T36, T37, T39, T40
+|[[File:FluffyBus.jpg|center|100px]]
+|[[File:HRT62.jpg|center|100px]]
+|-
+|HRT80
+|115
+|[[BMW M3 E46|BMW M3]]
+|''Phoenix Yellow''
+|[[RR5SPM]]
+|Base code(s): T35, T37
+|[[File:BMWM3E46.jpg|center|100px]]
+|[[File:HRT80.jpg|center|100px]]
+|-
+|}
+
+==Rerelease Mix==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|JDJ23
+|No #
+|[['99 Honda Civic Type R (EK9)]]
+|''Championship White''
+|[[RR6SPM]]
+|''Identical to HKF19''<br>Base code(s): T08, T09
+|[[File:HondaEK9.jpg|center|100px]]
+|[[File:99 Honda Civic Type R (EK9).jpg|center|100px]]
+|-
+|JDJ24
+|No #
+|[[LB-ER34 Super Silhouette Nissan Skyline]]
+|White
+|[[RR5SPM]]
+|''Identical to HKF21''<br>Base code(s): T09
+|[[File:LBWKR34.jpg|center|100px]]
+|[[File:LB-ER-34 Super Silhouette Skyline.jpg|center|100px]]
+|-
+|JDJ25
+|No #
+|[[2016 Subaru WRX STI|'16 Subaru WRX STI]]
+|Metalflake silver
+|[[RR6SPM]]
+|''Identical to HCR07''<br>Base code(s): T10
+|[[File:VSCImpreza.jpg|center|100px]]
+|[[File:16 Subaru WRX STE.jpg|center|100px]]
+|-
+|JDJ26
+|No #
+|[['18 Toyota 4Runner]]
+|White
+|[[ORRR6SPM]]
+|''Identical to GRM08''<br>Base code(s): T10
+|[[File:'18Toyota4Runner.jpg|center|100px]]
+|[[File:White Toyota 4-Runner.jpg|center|100px]]
+|-
+|JDJ27
+|No #
+|[[1997 Mercedes-Benz CLK-GTR]]
+|Metalflake silver
+|[[RR10SPM]]
+|''Similar to GTT27''<br>Base code(s): T10, T11
+|[[File:Mercedes-Benz CLK-GTR (Premium).jpg|center|100px]]
+|[[File:Premium Boulevard 2024 Rerelease Mix 1 1997 Mercedes-Benz CLK-GTR MF Silver Thailand JDJ27.jpg|center|100px]]
+|}
+
+==Boxed Set==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Cover'''
+! style="border-style: none none solid solid" |'''Inside Cover'''
+! style="border-style: none none solid solid" |'''Display'''
+! style="border-style: none none solid solid" |'''Back'''
+|-
+|HRW96
+|Does not include models from rerelease mix
+|[[File:Image Not Available.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|}
+
+{{Boulevard}}
+{{DEFAULTSORT:2020s}}
+[[Category:Hot Wheels Boulevard]]
+[[Category:Hot Wheels Boulevard by Year]]
+[[Category:Hot Wheels by Series]]

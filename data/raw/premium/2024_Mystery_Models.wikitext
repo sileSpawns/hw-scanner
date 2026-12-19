@@ -1,0 +1,249 @@
+==Series 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" | '''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Photo'''
+! style="border-style: none none solid solid" |'''Sticker'''
+|-
+|1
+|[[Lancer Evolution IX]]
+|White
+|HVW30<br>HWV69 
+|[[File:Lancer Evolution IX Mystery Model.jpg|center|100px]]
+|[[File:Lancer Evolution IX Mystery Model Sticker.jpg|center|100px]]
+|-
+|2
+|[[BMW Z4 M Motorsport]] 
+|Black
+|HVW32<br>HVW71
+|[[File:BMW Z4M. Black. 2024 Mix 1.jpeg|center|100px]]
+|[[File:BMW Z4 M Mystery Model Sticker.jpg|center|100px]]
+|-
+|3
+|[[Mercedes-Benz 300 SL]]
+|Sky blue
+|HVW31<br>HVW70
+|[[File:Mercedes 300SL. Blue (2024 Mix1).jpeg|center|100px]]
+|[[File:2024 - Mystery Models Series 1 - Sticker 3.jpg|center|100px]]
+|-
+|4
+|[[F1 Racer|HW F1 Racer]]
+|Red 
+|HVW29<br>HVW68
+|[[File:Models Series 2024 1 - HW F1 Racer HVW29.jpg|center|100px]]
+|[[File:2024 - Mystery Models Series 1 - Sticker 4.jpg|center|100px]]
+|-
+|5
+|[[Time Tracker]]
+|Dark gray 
+|HVW28<br>HVW67
+|[[File:Models Series 2024 1 - Time Tracker HVW28.jpg|center|100px]]
+|[[File:2024 - Mystery Models Series 1 - Sticker 5.jpg|center|100px]]
+|-
+|6
+|[[Flight '03]] 
+|White 
+|HVW35<br>HVW74
+|[[File:Models Series 2024 1 - Flight 03 HVW35.jpg|center|100px]]
+|[[File:2024 - Mystery Models Series 1 - Sticker 6.jpg|center|100px]]
+|-
+|7
+|[[Gazella R]]
+|Green
+|HVW34<br>HVW73
+|[[File:Models Series 2024 1 - Gazella RMonteracer HVW34.jpg|center|100px]]
+|[[File:2024 - Mystery Models Series 1 - Sticker 7.jpg|center|100px]]
+|-
+|8
+|[[DAVancenator]]
+|Orange
+|HVW33<br>HVW72
+|[[File:2024_1_-_DAVancenator_HVW33.jpg|center|100px]]
+|[[File:2024 - Mystery Models Series 1 - Sticker 8.jpg|center|100px]]
+|-
+|9
+|[[Formula Flashback]]
+|Yellow 
+|HVW36<br>HVW75
+|[[File:Models Series 2024 1 - Formula Flashback HVW36.jpg|center|100px]]
+|[[File:2024 - Mystery Models Series 1 - Sticker 9.jpg|center|100px]]
+|-
+|10
+|[[Monteracer]]
+|Violet 
+|HVW27<br>HVW66
+|[[File:Models Series 2024 1 - Monteracer HVW27.jpg|center|100px]]
+|[[File:2024 - Mystery Models Series 1 - Sticker 10.jpg|center|100px]]
+|-
+|}
+
+==Series 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" | '''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Photo'''
+! style="border-style: none none solid solid" |'''Sticker'''
+|-
+|1
+|[['69 Ford Mustang Boss 302]]
+|Blue
+|HVW84<br>HVW45
+|[[File:Mystery Models Series 2024 2 - 69 Ford Mustang Boss 302 HVW45.jpg|center|100px]]
+|[[File:2024 - Mystery Models Series 2 - Sticker 1.jpg|center|100px]]
+|-
+|2
+|[[Hot Bird]]
+|Black
+|HVW80<br>HVW41
+|[[File:Mystery Models Series 2024 2 - Hot Bird HVW41.jpg|center|100px]]
+|[[File:2024 - Mystery Models Series 2 - Sticker 2.jpg|center|100px]]
+|-
+|3
+|[['68 Plymouth Barracuda Formula S]]
+|Metalflake olive
+|HVW83<br>HVW46
+|[[File:Mystery Models Series 2024 2 - 68 Plymouth Barracuda Formula S HVW46.jpg|center|100px]]
+|[[File:2024 - Mystery Models Series 2 - Sticker 3.jpg|center|100px]]
+|-
+|4
+|[[Bone Shaker]]
+|Dark Silver 
+|HVW77<br>HVW38
+|[[File:Bone Shaker Mystery Model.jpg|center|100px]]
+|[[File:2024 - Mystery Models Series 2 - Sticker 4.jpg|center|100px]]
+|-
+|5
+|[[Lethal Diesel]]
+|Pink 
+|HVW85<br>HVW44
+|[[File:2024 Lethal Diesel.jpg|center|100px]]
+|[[File:2024 Lethal Diesel sticker.jpg|center|100px]]
+|-
+|6
+|[[Maximum Leeway]]
+|Purple
+|HVW79<br>HVW40
+|[[File:Maxmimum Leeway Mystery Model.jpg|center|100px]]
+|[[File:2024 - Mystery Models Series 2 - Sticker 6.jpg|center|100px]]
+|-
+|7
+|[[Project Speeder]]
+|Bronze Metallic
+|HVW76<br>HVW37
+|[[File:Project Speeder Mystery Model.jpg|center|100px]]
+|[[File:2024 - Mystery Models Series 2 - Sticker 7.jpg|center|100px]]
+|-
+|8
+|[[Fish'd & Chip'd]]
+|Metalflake Grey
+|HVW78<br>HVW39
+|[[File:2024MysteryModelsFishdnChipd.jpg|center|100px]]
+|[[File:2024MysteryModelsFishdnChipdsticker.jpg|center|100px]]
+|-
+|9
+|[[Dune-A-Soar]]
+|Red & Silver
+|HVW82<br>HVW43
+|[[File:Mystery Models Series 2024 2 - Dune-A-Soar HVW43.jpg|center|100px]]
+|[[File:2024 - Mystery Models Series 2 - Sticker 9.jpg|center|100px]]
+|-
+|10
+|[[Cruise Bruiser]]
+|Light Blue Metallic
+|HVW81<br>HVW42
+|[[File:Mystery Models Series 2024 2 - Cruise Bruiser HW42.jpg|center|100px]]
+|[[File:2024 - Mystery Models Series 2 - Sticker 10.jpg|center|100px]]
+|}
+
+==Series 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" | '''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Photo'''
+! style="border-style: none none solid solid" |'''Sticker'''
+|-
+|1
+|[['84 Audi Sport quattro]]
+|Dark teal
+|HVW89
+|[[File:2024-MM s3-01 '84 Audi o1.jpg|center|100px]]
+|[[File:2024-MM s3-01 '84 Audi sticker.jpg|center|100px]]
+|-
+|2
+|[['89 Porsche 944 Turbo]]
+|Red
+|HVW94
+|[[File:20240829195345.jpg|center|100px]]
+|[[File:20240829195333.jpg|center|100px]]
+|-
+|3
+|[[Subaru WRX STI]]
+|Black
+|HVW93
+|[[File:20240829195338.jpg|center|100px]]
+|[[File:20240829195323.jpg|center|100px]]
+|-
+|4
+|[[Ollie Rocket|HW Ollie Rocket]]
+|Black
+|HVW92
+|[[File:PXL 20240926 043558718.jpg|center|100px]]
+|[[File:PXL 20240926 020013410.jpg|center|100px]]
+|-
+|5
+|[[Street Creeper]]
+|Orange
+|HVW96<br>HVW56
+|[[File:PXL 20240912 004203414.jpg|center|100px]]
+|[[File:PXL 20240912 004135907.jpg|center|100px]]
+|-
+|6
+|[[Dune Crusher]]
+|Silver
+|HVW86
+|[[File:2024 Crusher Mystery Model 3.jpg|center|100px]]
+|[[File:HW_Dune_Crusher_sticker.jpg|center|100px]]
+|-
+|7
+|[[Fast 4WD|HW Fast 4WD]]
+|Plum
+|HVW91<br>HVW51
+|[[File:HW_Fast_4WD.jpg|center|100px]]
+|[[File:HW Fast 4WD sticker.jpg|center|100px]]
+|-
+|8
+|[[Carbide]]
+|Green
+|HVW95
+|[[File:PXL 20240912 004210469.jpg|center|100px]]
+|[[File:PXL 20240912 004143283.jpg|center|100px]]
+|-
+|9
+|[[Speed Spider]]
+|Brown
+|HVW90
+|[[File:Speed_Spider_2024.jpg|center|100px]]
+|[[File:Speed_Spider_2024_Sticker.jpg|center|100px]]
+|-
+|10
+|[[Cosmic Coupe]]
+|Orange
+|HVW88
+|[[File:Cosmic coupe 01.jpg|center|100px]]
+|[[File:Cosmic coupe 02.jpg|center|100px]]
+|}
+<gallery>
+2024-Mystery Models s1 BOX LANCER BMW BENZ.jpg|s1 BOX
+2024-Mystery Models s1 LANCER BMW BENZ slip.jpg|s1 Booklet
+</gallery>
+
+{{MysteryModels}}
+{{DEFAULTSORT:2020s}}
+[[Category:Hot Wheels by Series]]
+[[Category:Mystery Models]]

@@ -1,0 +1,317 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|JHW25
+|141
+|[[Nissan 300ZX Twin Turbo]]
+|Metalflake silver
+|[[RR5SPM]]
+|Base code(s): U41A, U42A, U44A, U45A
+|[[File:NissanZ32.jpg|center|100px]]
+|[[File:Premium Boulevard 2026 Mix 1 Nissan 300ZX Twin Turbo Thailand JHW25.jpg|center|100px]]
+|-
+|JHW30
+|142
+|[[2001 BMW M3 GTR|BMW M3 GTR]]
+|Metalflake silver
+|[[RR10SPM]]
+|Base code(s): U41A, U42A, U44A, U45A
+|[[File:2001BMWM3GTR.jpg|center|100px]]
+|[[File:Premium Boulevard 2026 Mix 1 BMW M3 GTR Thailand JHW30.jpg|center|100px]]
+|-
+|JHW17
+|143
+|[[2002 Pontiac Firebird]]
+|''Sunset Orange Metallic''
+|[[RR5SPM]]
+|''New Casting''<br>Base code(s): U41A, U42A, U44A, U45A
+|[[File:2002PontiacFirebirdTransAm.jpg|center|100px]]
+|[[File:Premium Boulevard 2026 Mix 1 2002 Pontiac Firebird Thailand JHW17.jpg|center|100px]]
+|-
+|JHW18
+|144
+|[[1993 Toyota 4Runner]]
+|Garnet
+|[[RR8DOT|ORRR8DOT]]
+|''New Casting''<br>Base code(s): U41A, U42A, U44A, U45A
+|[[File:1993Toyota4RunnerSR5.jpg|center|100px]]
+|[[File:Premium Boulevard 2026 Mix 1 1993 Toyota 4Runner Thailand JHW18.jpg|center|100px]]
+|-
+|JHW27
+|145
+|[[1978 Dodge Li'l Red Express Truck]]
+|White
+|[[RR5SP]]
+|Base code(s): U41A, U42A, U43A, U44A, U45A
+|[[File:1978DodgeTruck.jpg|center|100px]]
+|[[File:Premium Boulevard 2026 Mix 1 1978 Dodge Li'l Red Express Truck Thailand JHW27.jpg|center|100px]]
+|-
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|JHW19
+|146
+|[[Toyota GR Yaris]]
+|''Platinum White Pearl''
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): U51N, V02A, V03A
+|[[File:ToyotaGRYaris.jpg|center|100px]]
+|[[File:風火輪 Toyota GR Yaris 豐田 林蔭大道 金標 2026 MIX2 146號-1.jpg|center|100px]]
+|-
+|JHW28
+|147
+|[['69 Ford Torino Talladega]]
+|Otto blue
+|[[SRR]]
+|Base code(s): U51A, U51N, V01A, V02A, V03A, V04A
+|[[File:TorinoTalladega.jpg|center|100px]]
+|[[File:風火輪 '69 Ford Torino Talladega 福特 經典跑車 林蔭大道 金標 2026 MIX2 147號-1.jpg|center|100px]]
+|-
+|JHW33
+|148
+|[[Lamborghini Gallardo LP 570-4 Superleggera]]
+|''Verde Mantis''
+|[[RRE]]
+|Base code(s): U51N, V02A, V03A, V04A 
+|[[File:2011LamborghiniGallardoSuperleggera.jpg|center|100px]]
+|[[File:風火輪 Lamborghini Gallardo LP 570-4 Superleggera 小牛 林蔭大道 金標 2026 MIX2 148號-1.jpg|center|100px]]
+|-
+|JHW40
+|149
+|[['67 Mustang|'67 Custom Mustang]]
+|Metalflake dark red
+|[[RR10SP]]
+|Base code(s): U51N, V01A, V03A
+|[[File:1967FordMustangCoupe.jpg|center|100px]]
+|[[File:風火輪 '67 Custom Mustang 福特 野馬 林蔭大道 金標 2026 MIX2 149號-1.jpg|center|100px]]
+|-
+|JHW41
+|150
+|[[Nissan Skyline GT-R (R32) Pandem]]
+|Black
+|[[RR5SPM]]
+|Base code(s): U51A, U51N, U52N, V02A, V03A
+|[[File:HKSR32Pandem.jpg|center|100px]]
+|[[File:風火輪 Nissan Skyline GT-R (R32) Pandem 日產 林蔭大道 金標 2026 MIX2 150號-1.jpg|center|100px]]
+|-
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|JHW20
+|151
+|[[2015 Toyota Alphard]]
+|Black
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): V06A, V07A, V11A
+|[[File:ToyotaAlphard.jpg|center|100px]]
+|[[File:風火輪 2015 Toyota Alphard 豐田 林蔭大道 金標 2026 MIX3 151號-1.jpg|center|100px]]
+|-
+|JHW21
+|152
+|[[Koenigsegg CC850]]
+|''Moon Silver''
+|[[RR5SPM]]
+|''New Casting''<br>Base code(s): V06A, V07A, V10A, V14A
+|[[File:KoenigseggCC850.jpg|center|100px]]
+|[[File:風火輪 Koenigsegg CC850 科尼賽克 超級跑車 林蔭大道 金標 2026 MIX3 152號-1.jpg|center|100px]]
+|-
+|JHW32
+|153
+|[[Datsun King Cab Baja Custom]]
+|Black
+|[[RR8DOT|ORRR8DOT]]
+|Base code(s): V06A, V07A, V11A
+|[[File:DatsunRacePickup.jpg|center|100px]]
+|[[File:風火輪 Datsun King Cab Baja Custom 達特桑 越野車 林蔭大道 金標 2026 MIX3 153號-1.jpg|center|100px]]
+|-
+|JHW29
+|154
+|[['67 Jeepster Commando|1967 Jeepster Commando]]
+|Orange
+|[[RR8DOT|ORRR8DOT]]
+|''Modified Casting''<br>Base code(s): V06A, V07A, V11A
+|[[File:JeepsterCommando.jpg|center|100px]]
+|[[File:風火輪 1967 Jeepster Commando 吉普 越野車 林蔭大道 金標 2026 MIX3 154號-1.jpg|center|100px]]
+|-
+|JHW34
+|155
+|[[2021 Toyota GR Supra]]
+|Petty Racing Blue
+|[[RR6SPM]]
+|Base code(s): V06A, V07A, V11A
+|[[File:PettySupra.jpg|center|100px]]
+|[[File:風火輪 2021 Toyota GR Supra 豐田 日系跑車 林蔭大道 金標 2026 MIX3 155號-1.jpg|center|100px]]
+|-
+|}
+
+==Mix 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|JHW22
+|156
+|[[Enzo Ferrari (2026)|Enzo Ferrari]]
+|''Rosso Corsa''
+|[[RR5SPM]]
+|''New Casting''<br>Base code(s): V23A
+|[[File:EnzoFerrari.jpg|center|100px]]
+|[[File:風火輪 Enzo Ferrari 恩佐・法拉利 超級跑車 林蔭大道 金標 2026 MIX4 156號-1.jpg|center|124x124px]]
+|-
+|JHW35
+|157
+|[['66 Super Nova]]
+|Yellow
+|[[RR5SP]]
+|Base code(s): V23A, V25A
+|[[File:MooneyesSuperNova.jpg|center|100px]]
+|[[File:風火輪 '66 Chevy Super Nova 雪佛蘭 肌肉車 改裝車 林蔭大道 金標 2026 MIX4 157號-1.jpg|center|124x124px]]
+|-
+|JHW36
+|158
+|[[Aston Martin DBS]]
+|British Racing Green
+|[[RR10SPM]]
+|Base code(s): V23A
+|[[File:2010AstonMartinDBSV12.jpg|center|100px]]
+|[[File:風火輪 Aston Martin DBS 奧斯頓馬丁 跑車 林蔭大道 金標 2026 MIX4 158號-1.jpg|center|122x122px]]
+|-
+|JHW37
+|159
+|[['89 Mercedes-Benz 560 SEC AMG|1989 Mercedes-Benz 560 SEC AMG]]
+|White
+|[[RREx]]
+|''New Die-Cast Chassis''<br>Base code(s): V22A, V23A
+|[[File:LamleyMercedesSEC.jpg|center|100px]]
+|[[File:風火輪 1989 Mercedes-Benz 560 SEC AMG 賓士 林蔭大道 金標 2026 MIX4 159號-1.jpg|center|122x122px]]
+|-
+|JHW38
+|160
+|[['71 El Camino]]
+|Silver
+|[[RR5SP]]
+|Base code(s): V22A, V23A
+|[[File:1971ElCamino.jpg|center|100px]]
+|[[File:風火輪 '71 El Camino 雪佛蘭 皮卡 林蔭大道 金標 2026 MIX4 160號-1.jpg|center|123x123px]]
+|-
+|}
+
+==Mix 5==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|JHW23
+|161
+|[[1995 Chevrolet Tahoe]]
+|Sky blue
+|[[RR5SPM]]
+|''New Casting''<br>Base code(s): V28A, V29A
+|[[File:ChevroletTahoe.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JHW24
+|162
+|[[2023 Lamborghini Revuelto]]
+|''Arancio Apodis''
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): V28A, V29A, V31A, V33A
+|[[File:LamborghiniRevuelto.jpg|center|100px]]
+|[[File:Premium Boulevard 2026 Mix 5 2023 Lamborghini Revuelto Thailand JHW24.jpg|center|100px]]
+|-
+|JHW39
+|163
+|[['49 Ford F1]]
+|Metalflake Gold
+|[[SRR]]
+|Base code(s): V28A, V31A, V32A
+|[[File:1949FordF1.jpg|center|100px]]
+|[[File:Premium Boulevard 2026 Mix 5 '49 Ford F1 Thailand JHW39.jpg|center|100px]]
+|-
+|JBL27
+|164
+|[[BMW M3 GT2]]
+|Black
+|[[RR6SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): V29A, V31A, V32A
+|[[File:BMWM3GT2.jpg|center|100px]]
+|[[File:Premium Boulevard 2026 Mix 5 BMW M3 GT2 Thailand JBL27.jpg|center|100px]]
+|-
+|JHW31
+|165
+|[[Datsun 240Z]]
+|Orange
+|[[RREURO]]
+|Base code(s): V28A, V29A, V31A, V32A
+|[[File:LarryChen240Z.jpg|center|100px]]
+|[[File:Premium Boulevard 2026 Mix 5 Datsun 240Z Thailand JHW31.jpg|center|100px]]
+|-
+|}
+
+==Boxed Set==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Cover'''
+! style="border-style: none none solid solid" |'''Inside Cover'''
+! style="border-style: none none solid solid" |'''Display'''
+! style="border-style: none none solid solid" |'''Back'''
+|-
+|JMN14
+|
+|[[File:Image Not Available.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|}
+
+{{Boulevard}}
+{{DEFAULTSORT:2020s}}
+[[Category:Hot Wheels Boulevard]]
+[[Category:Hot Wheels Boulevard by Year]]
+[[Category:Hot Wheels by Series]]

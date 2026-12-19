@@ -1,0 +1,82 @@
+==Vehicles==
+
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Tampo'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes<br />/<br />Variations'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKL69
+|[[Porsche 993 GT2]]
+|[[Spectraflame]] rubine red
+|Hot Wheels logo, pink and magenta pinstriping, black striping, "1" on sides and hood
+|[[RRSteelie|RRRLSteelie]]
+|Dollar General Mail-in
+|[[File:2023-CE HKL69 993 GT2 o4.jpg|100px]]
+|[[File:2023 Collector's Edition- Porsche 993 GT2.jpg|100px]] 
+|-
+|HKL67
+|[[Jaguar Lightweight E-Type]]
+|[[Spectraflame]] pale pink
+|Hot Wheels logo, pink and magenta pinstriping, black striping, "2" on sides and hood
+|[[RRSteelie|RRRLSteelie]]
+|Kroger/Walmart Mail-in
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Jaguar Lightweight E-Type.jpg|100px]]
+|-
+|HKL65
+|[[Custom '67 Pontiac Firebird]]
+|[[ZAMAC]]
+|Hot Wheels logo, pink and magenta pinstriping, black striping, "3" on sides and hood
+|[[RRSteelie]]
+|Walmart Mail-In
+|[[File:2023-CE Zamac HKL65 Custom '67 Firebird open-1.jpg|100px]]
+|[[File:2023 ZAMAC Custom 67 Firebrid.JPG|100px]]
+|-
+|HKL66
+|[[Custom '93 Nissan Hardbody (D21)]]
+|[[Spectraflame]] pale pink
+|Detailed headlights and taillights, Hot Wheels logo, magenta and white pinstriping, "4" on sides and hood
+|[[RRSteelie|RLRRSteelie]]
+|Target/Walmart Mail-in
+|[[File:2023-collector-hardbody-uncarded.png|100px]]
+|[[File:@023 Purple Custom '93 Nissan Hardbody (D21).jpg|100px]]
+|-
+|HKL68
+|[[Ford Bronco R]]
+|[[Spectraflame]] pale pink 
+|Detailed headlights and taillights, Hot Wheels logo, magenta and white pinstriping, "5" on sides and hood
+|[[RR8DOT|RLORRR8DOT]]
+|Kroger Mail-in
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Ford Bronco R.jpg|100px]]
+|-
+|HKL70
+|[[Mini Cooper|Morris Mini]]
+|[[Spectraflame]] pale pink
+|Detailed headlights and taillights, Hot Wheels logo, magenta and white pinstriping, "6" on sides and hood
+|[[RRSteelie|RRRLSteelie]]
+|Target Mail-in
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Morris Mini Purple Collector Edition.jpg|100px]]
+|}
+
+==Gallery==
+<gallery>
+2023-MI1 DollarGen 993 GT2 Display HRX21 HKL69 Z3.jpg|from Display Tray
+2023-MI1 DollarGen 993 GT2 Display HRX21 HKL69 Z.jpg
+2023-CE HKL69 993 GT2 r2.jpg
+2023-CE HKL69 993 GT2 o2r.jpg
+</gallery>
+
+As a Walmart promotion between November 19th to December 30th, if you spent $20 you could receive one of two cars; the [[2019 Collector Edition]] [['70 Chevelle SS Wagon]] or the [[2021 Collector Edition]] [['65 Ford Galaxie]].
+
+<center>{{Mail-In/CollectorEdition}}
+[[Category:2023 Hot Wheels]]
+[[Category:Mail-in Promotions]]
+[[Category:Hot Wheels by Series]]

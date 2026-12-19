@@ -1,0 +1,133 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|JRN88
+|[[1999 Toyota MR-S]]
+|''Silver Streak Metallic''
+|[[RR5SPM]]
+|''2 Fast 2 Furious''
+|''New Casting''<br>Base code(s): V35A, V36A, V37A, V38A, V41A
+|[[File:ToyotaMR2Spyder.jpg|100px]]
+|[[File:1999 Toyota MR-S. 2026 F&F Premium. Carded.jpg|100px]]
+|-
+|2/5
+|JRN94
+|[['87 Buick Regal GNX]]
+|Black
+|[[RRSPLIT6]]
+|''Fast & Furious''
+|Base code(s): V36A, V37A, V38A, V40A
+|[[File:Image Not Available.jpg|100px]]
+|[[File:1987 Buick Regal GNX. F&F 2027.jpg|100px]]
+|-
+|3/5
+|JRN98
+|[[Toyota Chaser JZX 100]]
+|Yellow
+|[[RR10SPM]]
+|''The Fast and the Furious: Tokyo Drift''
+|''Identical to JBL89''<br>Base code(s): V35A, V38A
+|[[File:ToyotaChaserCustom.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|4/5
+|JRN99
+|[[Honda S2000]]
+|Pink
+|[[MCRR]]
+|''2 Fast 2 Furious''
+|''Identical to GJR81''<br>Base code(s): V38A, V42A
+|[[File:Cd1b463536ea50356e874a090b51a27.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|5/5
+|JRP00
+|[[Toyota FJ Cruiser]]
+|Matte black
+|[[RR8DOT|ORRR8DOT]]
+|''Fast X''
+|''Identical to HRT99''<br>Base code(s): V38A, V42A
+|[[File:ToyotaFJCruiser.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|JRP04
+|[[McLaren 720S]]
+|''Saros''
+|[[RR10SPM]]
+|''Fast & Furious Presents: Hobbs & Shaw''
+|''Identical to GPK54''<br>Base code(s):
+|[[File:F&F McLaren 720s 2020.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|2/5
+|JRP05
+|[[BMW M3 E46|BMW M3]]
+|White
+|[[RR10SPM]]
+|''Furious 7''
+|''Identical to GPK52''<br>Base code(s):
+|[[File:F&F BMW E46 2020.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|3/5
+|JRN95
+|[['61 Impala|1961 Impala]]
+|Polished red
+|[[RR5SPM]]
+|''The Fate of the Furious''
+|Base code(s):
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|4/5
+|JRP01
+|[[1993 Honda Civic Coupe EX EJ1|1993 Honda Civic Coupé EX EJ1]]
+|Black
+|[[RR10SPM]]
+|''Furious 7''
+|''Identical to JBL90''<br>Base code(s):
+|[[File:1993HondaCivicEX.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|5/5
+|JRP02
+|[[Porsche 718 Cayman GT4]]
+|''Carrara White''
+|[[RR5SPM]]
+|''Furious 7''
+|''Identical to HKD20''<br>Base code(s):
+|[[File:Porsche718GT4.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|}
+
+{{F&FPremium}}
+{{DEFAULTSORT:2020s}}
+[[Category:2027 Hot Wheels]]
+[[Category:Fast & Furious Series]]
+[[Category:Movie Cars]]

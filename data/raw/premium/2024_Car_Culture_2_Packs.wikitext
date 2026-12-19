@@ -1,0 +1,242 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HRR73
+| rowspan="2" |Ford Rally
+|[['87 Ford Sierra Cosworth]]
+|Red
+|[[RR6SPM]]
+|Base code(s): T01, T02, T03, T04
+|[[File:HRR73-sierra.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2024 Mix 1 '87 Ford Sierra & '93 Ford Escort RS Cosworth Thailand HRR73.jpg|center|100px]]
+|-
+|[['93 Ford Escort RS Cosworth]]
+|White
+|[[RRA]]
+|''Identical to HKF17''<br>Base code(s): T02, T03, T04
+|[[File:HRR73-escort.jpg|center|100px]]
+|-
+| rowspan="2" |HRR75
+| rowspan="2" |Mazda Street
+|[['04 Mazda Mazdaspeed Miata]]
+|Metalflake dark gray
+|[[MiniC4SP]]
+|Base code(s): T02, T03 
+|[[File:20240522140355.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2024 Mix 1 '04 Mazda Mazdaspeed Miata & Mazda RX7 FC Pandem Thailand HRR75.jpg|center|100px]]
+|-
+|[[Mazda RX7 FC Pandem]]
+|White
+|[[MiniRR6SPM]]
+|''Identical to HCJ86''<br>Base code(s): T02, T03
+|[[File:20240522140334.jpg|center|100px]]
+|-
+| rowspan="2" |HRR76
+| rowspan="2" |Off-Road
+|[[2005 Toyota Land Cruiser Prado|'05 Toyota Land Cruiser Prado]]
+|White
+|[[RRBL10SP|ORRRBL10SP]]
+|Base code(s): T02, T03, T04 
+|[[File:20240420180101.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2024 Mix 1 '05 Toyota Land Cruiser Prado & Mercedes-Benz Sprinter Tourer Thailand HRR76.jpg|center|100px]]
+|-
+|[[Mercedes-Benz Sprinter Tourer]]
+|Cream
+|[[RRSteelie|RRS]]
+|Base code(s): T02, T03, T04
+|[[File:20240420180109.jpg|center|100px]]
+|-
+|}
+
+== Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HRR77
+| rowspan="2" |Ford Trucks
+|[[Ford Bronco R]]
+|Metalflake gold
+|[[RR6SPM|ORRR6SPM]]
+|Base code(s): T07, T09 
+|[[File:HRR77-bronco.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2024 Mix 2 Ford Bronco R & '17 Ford F-150 Raptor Thailand HRR77.jpg|center|100px]]
+|-
+|[['17 Ford F-150 Raptor]]
+|Metalflake black
+|[[RR8DOT|ORRR8DOT]]
+|''Identical to FYN71''<br>Base code(s): T07, T09
+|[[File:HRR77-raptor.jpg|center|100px]]
+|-
+| rowspan="2" |HRR81
+| rowspan="2" |Italian Rally
+|[[Lancia Rally 037]]
+|Gulf Racing Blue
+|[[RR8SP]]
+|''Identical to GRK49''<br>Base code(s): T07 
+|[[File:HRR81-lancia.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2024 Mix 2 Lancia Rally 037 & Fiat 131 Abarth Thailand HRR81.jpg|center|100px]]
+|-
+|[[Fiat 131 Abarth]]
+|Gulf Racing Blue
+|[[MiniC4SP]]
+|Base code(s): T06, T09
+|[[File:HRR81-fiat.jpg|center|100px]]
+|-
+| rowspan="2" |HRR83
+| rowspan="2" |Volkswagen
+|[[Volkswagen Jetta MK3]]
+|Blue
+|[[RR10SPM]]
+|Base code(s): T07
+|[[File:20240508194117.jpg|center|100px]]
+| rowspan="2" |[[File:2024HRR83Volkswagen r-1.jpg|center|100px]]
+|-
+|[[Volkswagen ID R]]
+|Black
+|[[RRA]]
+|''Identical to GRK69''<br>Base code(s): T07
+|[[File:20240508194109.jpg|center|100px]]
+|-
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HRR84
+| rowspan="2" |Nissan Silvia
+|[[Nissan 240SX (S14)]]
+|White
+|[[RR10SPM]]
+|Base code(s): T28
+|[[File:S14 twin.JPG|center|100px]]
+| rowspan="2" |[[File:DSC00025C.jpg|center|100px]]
+|-
+|[[Nissan Silvia (S15)]]
+|White
+|[[RR5SPM]]
+|Base code(s): T28
+|[[File:S15 twin.JPG|center|100px]]
+|-
+| rowspan="2" |HRR74
+| rowspan="2" |Nissan Race Cars
+|[['94 Nissan Primera]]
+|Blue
+|[[RR5SPM]]
+|''New Casting''<br>Base code(s): T28
+|[[File:'94NissanPrimera.jpg|center|100px]]
+| rowspan="2" |[[File:HRR74.jpg|center|100px]]
+|-
+|[[Nissan R390 GT1]]
+|Black
+|[[RR10SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): T28
+|[[File:NissanR390.jpg|center|100px]]
+|-
+| rowspan="2" |HRR80
+| rowspan="2" |Corvette
+|[[Custom Corvette Stingray Coupe]]
+|Blue
+|[[RR8SP]]
+|''Identical to GJT41''<br>Base code(s): T28
+|[[File:-24 CUSTOM CORVETTE STINGRAY COUPE $ FLEET FLYER (25).jpg|center|100px]]
+| rowspan="2" |[[File:2024 CC2PM3 Corvette.png|center|100px]]
+|-
+|[['69 COPO Corvette]]
+|White
+|[[RRMag]]
+|Base code(s): T28
+|[[File:2024 Car Culture 2 Pack COPO Corvette.jpg|center|100px]]
+|-
+|}
+
+==Mix 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HRR78
+| rowspan="2" |Nissan Trucks
+|[[1975 Datsun Sunny Truck (B120)]]
+|Pink
+|[[RRA]]
+|Base code(s): T30 
+|[[File:RetrowaveSunny.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2024 Mix 4 1975 Datsun Sunny Truck (B120) & Custom '93 Nissan Hardbody (D21) Thailand HRR78.jpg|center|100px]]
+|-
+|[[Custom '93 Nissan Hardbody (D21)]]
+|Turquoise
+|[[RR10SP]]
+|''Identical to FYN84''<br>Base code(s): T31
+|[[File:NissanD21.jpg|center|100px]]
+|-
+| rowspan="2" |HRR82
+| rowspan="2" |Porsche
+|[[Porsche 993 GT2]]
+|Yellow
+|[[RR8SP]]
+|''Similar to X8240''<br>Base code(s): T31
+|[[File:25 HW Porsche 993 GT2 Front.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2024 Mix 4 Porsche 993 GT2 & Porsche 718 Cayman GT4 Thailand HRR82.jpg|center|100px]]
+|-
+|[[Porsche 718 Cayman GT4]]
+|''Agate Gray Metallic''
+|[[RR5SPM]]
+|Base code(s): T31
+|[[File:Polish_20250423_050623422.jpg|center|100px]]
+|-
+| rowspan="2" |JDY82
+| rowspan="2" |Audi
+|[[Audi S4 quattro]]
+|''Nogaro Blue''
+|[[RR6SPM]]
+|''Identical to GRJ69''<br>Base code(s): T31, T33, T34
+|[[File:Audi S4 Quattro Blue.jpg|center|100px]]
+| rowspan="2" |[[File:Audi Car Culture 2-Pack 2024.jpg|center|100px]]
+|-
+|[[Audi R8 LMS]]
+|Gray
+|[[RR10SPM]]
+|Base code(s): T31, T33, T34
+|[[File:Audi r8 lms.jpg|center|100px]]
+|-
+|}
+
+{{CarCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:Car Culture]]
+[[Category:Car Culture by Year]]
+[[Category:Hot Wheels by Series]]
+[[Category:2024 Hot Wheels]]

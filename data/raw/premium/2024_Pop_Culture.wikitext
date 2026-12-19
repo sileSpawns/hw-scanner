@@ -1,0 +1,338 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKC23
+|[['78 Ford Escort RS1800 MK2|'78 Ford Escort RS 1800 MK2]]
+|''Forza Horizon 5''
+|White
+|[[RR8SP]]
+|Base code(s): S42, S43, S44
+|[[File:BAEscort.jpg|100px]]
+|[[File:7181349.jpg|100px]]
+|-
+|HKC37
+|[[Custom '71 Datsun 240Z|Custom '71 Datsun 240Z ("Rotsun")]]
+|''Roadkill''
+|Black
+|[[RR10SP]] & [[RRDragS]]
+|Base code(s): S42, S43, S44
+|[[File:HKC37.jpg|100px]]
+|[[File:Pop_Culture_2024_Mix_1_Custom_'71_Datsun_240Z_(Rotsun)_Black_Indonesia_HKC37.jpg|100px]]
+|-
+|HVJ53
+|[[ThunderCats Thunder Tank]]
+|''ThunderCats''
+|Light gray
+|[[MC1]] & [[Micro5SP]]
+|''Similar to GJR37''<br>Base code(s): S43, S44
+|[[File:2020ThundertankFront.jpg|100px]]
+|[[File:217181341.jpg|100px]]
+|-
+|HXD96
+|[[Kool Kombi]]
+|''Barbie''
+|White & turquoise
+|[[RR10SP]]
+|''Similar to HCP03''<br>Base code(s): S34, S40, S41, S42, S43, S44, S45
+|[[File:BarbieKombi.jpg|100px]]
+|[[File:20231217181345.jpg|100px]]
+|-
+|HXD99
+|[[Back to the Future - 1955|Back to the Future Time Machine 50's Version]]
+|''Back to the Future Part III''
+|[[ZAMAC]]
+|[[BTTFRW]]
+|''Identical to HCP22''<br>Base code(s): S43, S44, S47
+|[[File:2024-PopCult HXD99 BTTF III Time Machine 50's o-4.jpg|100px]]
+|[[File:217181353.jpg|100px]]
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKC38
+|[[Nissan Concept 2020 Vision GT|Nissan Concept 2020 Vision Gran Turismo]]
+|''Gran Turismo 7''
+|Silver
+|[[MCRR]]
+|''Similar to DJF56''<br>Base code(s): S48, S49, T03
+|[[File:2024-Pop Culture HKC38 Nissan Concept 2020 open-4.jpg|100px]]
+|[[File:Premium Pop Culture 2024 Mix 2 Nissan Concept 2020 Vision Gran Turismo Silver Indonesia HKC38.jpg|100px]]
+|-
+|HVJ40
+|[[First Batmobile]]
+|''Batman''
+|Red
+|[[RRSteelie]]
+|Base code(s): S48, S49, T03
+|[[File:2024-PopCulture HVJ40 First Batmobile open-4.jpg|100px]]
+|[[File:Premium Pop Culture 2024 Mix 2 First Batmobile Red Indonesia HVJ40.jpg|100px]]
+|-
+|HVJ41
+|[[Hiway Hauler (1992)|Hiway Hauler]]
+|''The Beatles''
+|Orange
+|[[RRMag]]
+|Base code(s): S48, S49, T03, T05
+|[[File:2024-Pop Culture HVJ41 theBeatles Hiway Hauler o-4.jpg|100px]]
+|[[File:Premium Pop Culture 2024 Mix 2 Hiway Hauler Orange Indonesia HVJ41.jpg|100px]]
+|-
+|HVJ42
+|[[Snoopy]]
+|''Peanuts''
+|Red
+|[[RR5SP]]
+|''Similar to DWJ89''<br>Base code(s): S48, S49
+|[[File:2024-PopCulture HVJ42 PEANUTS SNOOPY o4.jpg|100px]]
+|[[File:Premium Pop Culture 2024 Mix 2 Snoopy Red Indonesia HVJ42.jpg|100px]]
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HVJ34
+|[[Nissan GT-R NISMO GT3]]
+|''Gran Turismo''
+|White
+|[[RR6SPM]]
+|''New Casting''<br>Base code(s): T09, T10
+|[[File:NissanGT-RGT3.jpg|100px]]
+|[[File:HVJ34.jpg|100px]]
+|-
+|HVJ35
+|[[Mutt Cutts Van]]
+|''Dumb and Dumber''
+|Tan
+|[[RRSteelie]]
+|''New Casting''<br>Base code(s): T09, T10
+|[[File:Shaggin'Wagon.jpg|100px]]
+|[[File:HVJ35.jpg|100px]]
+|-
+|HVJ44
+|[[Dairy Delivery]]
+|MTV
+|Black
+|[[MD]]
+|Base code(s): T09, T10
+|[[File:MTVDelivery.jpg|100px]]
+|[[File:HVJ44.jpg|100px]]
+|-
+|HVJ43
+|[[Packin' Pacer|'77 Packin' Pacer]]
+|''Beavis and Butt-Head''
+|Dark green
+|[[RRSteelie]]
+|Base code(s): T09, T10
+|[[File:BeavisPacer.jpg|100px]]
+|[[File:HVJ43.jpg|100px]]
+|-
+|HKC28
+|[[Nissan Skyline GT-R (BNR34)]]
+|''Gran Turismo 7''
+|White
+|[[RR6SPM]]
+|Base code(s): T09, T10
+|[[File:R34PaceCar.jpg|100px]]
+|[[File:HKC28.jpg|100px]]
+|}
+
+==Mix 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HVJ36
+|[[Aston Martin V8]]
+|''No Time to Die''
+|Metalflake ''Cumberland Grey''
+|[[RREURO]]
+|''New Casting''<br>Base code(s): T17, T19, T20
+|[[File:AstonMartinV8.jpg|100px]]
+|[[File:HVJ36.jpg|100px]]
+|-
+|HXF03
+|[[Plumber Van]]
+|''The Super Mario Bros. Movie''
+|Matte orange
+|[[Mini RRDragD]]
+|''Identical to HKC19''<br>Base code(s): T17, T20
+|[[File:PlumberVan.jpg|100px|center]]
+|[[File:20240624164241.jpg|100px]]
+|-
+|HXD98
+|[[Lotus Esprit S1]]
+|''The Spy Who Loved Me''
+|White
+|[[RRLW5]]
+|''Similar to GJR41''<br>Base code(s): T17, T19, T20
+|[[File:Esprit (2020) 5.jpg|100px]]
+|[[File:20240624164223.jpg|100px]]
+|-
+|HVJ45
+|[[Hiway Hauler (1992)|Hiway Hauler]]
+|''The Beatles''
+|Mint Green
+|[[RRMag]]
+|Base code(s): T17, T20, T21
+|[[File:20240624164246.jpg|100px]]
+|[[File:20240624164237.jpg|100px]]
+|-
+|HVJ46
+|[[Volkswagen Drag Bus]]
+|''Eastman and Laird's Teenage Mutant Ninja Turtles''
+|Green
+|[[RR5SP]]
+|Base code(s): T10, T12, T16, T19, T20, T21
+|[[File:2024-HVJ46 TMNT VW BUS open-2-5.jpg|100px]]
+|[[File:2024-HVJ46 TMNT VW BUS r-1.jpg|100px]]
+|-
+|}
+
+==Mix 5==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HVJ47
+|[['17 Audi RS 6 Avant]]
+|''Forza''
+|White
+|[[RR10SPM]]
+|Base code(s): T28, T29 
+|[[File:20241221150451.jpg|100px]]
+|[[File:Premium Pop Culture 2024 Mix 5 '17 Audi RS 6 Avant White Indonesia HVJ47.jpg|100px]]
+|-
+|HVJ48
+|[[1985 Chevy Astro Van]]
+|''Batman''
+|Black
+|[[RR5SP]]
+|Base code(s): T28, T29 
+|[[File:HVJ48.jpg|100px]]
+|[[File:Premium Pop Culture 2024 Mix 5 1985 Chevy Astro Van Black Indonesia HVJ48.jpg|100px]]
+|-
+|HVJ51
+|[[Corvette C8.R|Barbie 65th - Corvette C8.R]]
+|''Barbie''
+|Barbie pink
+|[[RR10SPM]]
+|Base code(s): T27, T29, T30, T32 
+|[[File:20241220204814.jpg|100px]]
+|[[File:Premium Pop Culture 2024 Mix 5 Barbie 65th - Corvette C8.R Barbie Pink Indonesia HVJ51.jpg|100px]]
+|-
+|HXD97
+|[[The Dark Knight Batmobile]]
+|''The Dark Knight Trilogy''
+|Tan
+|[[ORDDRR]] & [[DDRR]]
+|''Similar to CFR16''<br>Base code(s): T29 
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Premium Pop Culture 2024 Mix 5 The Dark Knight Batmobile Tan Indonesia HXD97.jpg|100px]]
+|-
+|HXF04
+|[[TMNT Party Wagon|Party Wagon]]
+|''Teenage Mutant Ninja Turtles''
+|Yellow
+|[[MD]]
+|''Identical to GJR50''<br>Base code(s): T29 
+|[[File:PartyVan.jpg|100px]]
+|[[File:Premium Pop Culture 2024 Mix 5 Party Wagon Yellow Indonesia HXF04.jpg|100px]]
+|}
+
+==Mix 6==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HVJ37
+|[[F/A-18E Super Hornet]]
+|''Top Gun: Maverick''
+|Light gray
+|None
+|''New Casting''<br>Base code(s): T33
+|[[File:FA-18ESuperHornet.jpg|100px]]
+|[[File:F-A 18E Super Hornet.jpg|100px]]
+|-
+|HVJ39
+|[[Batman Forever Batmobile]]
+|''Batman Forever''
+|Black
+|[[DISH]]
+|''New Die-Cast Chassis''<br>Base code(s): T31 
+|[[File:HVJ39.jpg|100px]]
+|[[File:Premium Pop Culture 2024 Mix 6 Batman Forever Batmobile Black Indonesia HVJ39.jpg|100px]]
+|-
+|HVJ50
+|[[Action Comics 1 Sedan|Action Comics #1 - Action Sedan]]
+|''Action Comics #1''
+|Green
+|[[RRSteelie|RRS]]
+|Base code(s): T31, T34, T35 
+|[[File:2024PC-ActionSedan (Large).JPG|100px]]
+|[[File:Premium Pop Culture 2024 Mix 6 Action Comics 1 - Action Sedan Green Indonesia HVJ50.jpg|100px]]
+|-
+|HXD95
+|[[Porsche 911 Turbo (930)]]
+|''Cyberpunk 2077''
+|Metalflake Two-tone Gray & Black
+|[[RRLW5]]
+|''Identical to HCP04''<br>Base code(s): T31, T34
+|[[File:20220717_133429a.jpg|100px]]
+|[[File:Premium Pop Culture 2024 Mix 6 Porsche 911 Turbo (930) MF Gray Indonesia HXD95.jpg|100px]]
+|-
+|}
+==Gallery==
+<gallery>
+HVJ42-'24 JBL84-'25 SNooPY r1.jpg|PEANUTS<br>§ŊøøPƳ<br>Differences between 2024 & 2025 Art
+HVJ42-'24 JBL84-'25 SNooPY r1T.jpg
+HVJ42-'24 JBL84-'25 SNooPY rBot.jpg|2024 & 2025
+HVJ42-'24 JBL84-'25 SNooPY r12.jpg|HVJ42 & JBL84
+</gallery>
+
+{{DEFAULTSORT:2020s}}
+{{PopCulture}}
+[[Category:Pop Culture]]
+[[Category:Hot Wheels Premium Series/ Sets]]
+[[Category:2024 Hot Wheels]]

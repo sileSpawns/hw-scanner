@@ -1,0 +1,304 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HKF39
+| rowspan="2" |50
+|[[Aero Lift]]
+|Matte black
+|[[TRR]]
+|Base code(s): S04, S05
+|[[File:0230610094837.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport 2023 Mix 1 '23 Ford Mustang RTR Spec 5 & Aero Lift Thailand HKF39.jpg|100px]]
+|-
+|[['18 Ford Mustang RTR Spec 5|'23 Ford Mustang RTR Spec 5]]
+|Black
+|[[RR10SPM]]
+|Base code(s): S04, S05
+|[[File:0230610094825.jpg|100px]]
+|-
+| rowspan="2" |HKF38
+| rowspan="2" | 51
+|[[Retro Rig]]
+|Royal blue
+|[[RR5SP]]
+|Base code(s): S04, S07 
+|[[File:51A.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport 2023 Mix 1 '80 Dodge Macho Power Wagon & Retro Rig Thailand HKF38.jpg|100px]]
+|-
+|[[1980 Dodge Macho Power Wagon|'80 Dodge Macho Power Wagon]]
+|Royal blue
+|[[RR5SP|ORRR5SP]]
+|Base code(s): S04, S07
+|[[File:51B.jpg|100px]]
+|-
+| rowspan="2" |HKF41
+| rowspan="2" |52
+|[[Sakura Sprinter]]
+|Metalflake gunmetal gray
+|[[TRR]]
+|Base code(s): S05, S06, S07
+|[[File:SakuraSprinter.jpg|100px]]
+| rowspan="2" |[[File:HKF41.jpg|100px]]
+|-
+|[[Nissan Silvia (S13)]]
+|Metalflake gunmetal gray
+|[[D7RR]]
+|''New Die-cast Chassis''
+Base code(s): S05, S06, S07
+|[[File:KWSilviaS13.jpg|100px]]
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HKF42
+| rowspan="2" |53
+|[[Fleet Flyer]]
+|Red 
+|[[RR6SPM]]
+|Base code(s): S18, S20, S22
+|[[File:AlfaTransporter.jpg|100px]]
+| rowspan="2" |[[File:Car_Culture_Team_Transport_2023_Mix_2_Alfa_Romeo_155_V6_Ti_&_Fleet_Flyer_Thailand_HKF42.jpg|100px]]
+|-
+|[[Alfa Romeo 155 V6 TI]]
+|Red
+|[[RR6SPM]]
+|Base code(s): S18, S20, S22
+|[[File:AlfaDTM.jpg|100px]]
+|-
+| rowspan="2" |HKF40
+| rowspan="2" |54
+|[['72 Chevy Ramp Truck]]
+|Red
+|[[RR5SP]]
+|''New Casting''<br>Base code(s): S17, S19, S20, S22
+|[[File:ChevyRampTruck.jpg|100px]]
+| rowspan="2" |[[File:Car_Culture_Team_Transport_2023_Mix_2_'61_Impala_&_'72_Chevy_Ramp_Truck_Thailand_HKF40.jpg|100px]]
+|-
+|[['61 Impala]]
+|Powder blue
+|[[RRSteelie]]
+|Base code(s): S17, S19,S20, S22
+|[[File:'61Impala.jpg|100px]]
+|-
+| rowspan="3" |HKF45
+| rowspan="3" |55
+|[[HW Rally Hauler]]
+|White
+|[[RR8SP]]
+|Base code(s): S18, S22
+|[[File:30705184540.jpg|100px]]
+| rowspan="3" |[[File:Car_Culture_Team_Transport_2023_Mix_2_'70_Rover_P6_Group_2_&_HW_Rally_Hauler_Thailand_HKF45.jpg|100px]]
+|-
+|[[HW Rally Trailer]]
+|White
+|[[RR8SP]]
+|Base code(s): S18, S22
+|[[File:0705184527.jpg|100px]]
+|-
+|[['70 Rover P6 Group 2]]
+|Two-tone red and blue
+|[[RR8SP]]
+|Base code(s): S18, S22
+|[[File:0230705184536.jpg|100px]]
+|-
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HKF37
+| rowspan="2" |56
+|[[Flipsider Hauler]]
+|White
+|[[RRA]] & [[MiniRR6SPM]]
+|''New Casting''<br>Base code(s): S35, S36, S37, S39, S40, T03
+|[[File:Flipsider.jpg|100px]]
+| rowspan="2" |[[File:HKF37.jpg|100px]]
+|-
+|[[LB-Silhouette WORKS GT Nissan 35GT-RR VER.2]]
+|White
+|[[RR6SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): S35, S36, S37, S39, S40, T03
+|[[File:LBNissanGT-R.jpg|100px]]
+|-
+| rowspan="2" |HKF43
+| rowspan="2" |57
+|[[Second Story Lorry]]
+|Gulf Racing Blue
+|[[RRSteelie]]
+|''New Casting''<br>Base code(s): S35, S36, S37, S38, T04
+|[[File:SecondStoryLorry.jpg|100px]]
+| rowspan="2" |[[File:HKF43.jpg|100px]]
+|-
+|[[De Tomaso Pantera Gruppo 4]]
+|Gulf Racing Blue
+|[[RR8SP]]
+|Base code(s): S35, S36, S37, S38, T04
+|[[File:DeTomasoPanteraGruppo4.jpg|100px]]
+|-
+| rowspan="2" |HKF44
+| rowspan="2" |58
+|[[Sakura Sprinter]]
+|Orange
+|[[RRSteelie]]
+|Base code(s): S35, S36, S37, S38, T03
+|[[File:MadMikeTransporter.jpg|100px]]
+| rowspan="2" |[[File:31111174405.jpg|100px]]
+|-
+|[[Mazda RX-3|Mad Mike Mazda RX3 GT]]
+|Orange
+|[[RRSteelie]]
+|Base code(s): S35, S36, S37, S38, T03
+|[[File:TROBUL.jpg|100px]]
+|-
+|}
+
+==Mix 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HKF46
+| rowspan="2" |59
+|[[Fleet Street]]
+|Black
+|[[RRSteelie]]
+|Base code(s): S41, S43
+|[[File:MercedesStreet.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport 2023 Mix 4 1997 Mercedes-Benz CLK-GTR & Fleet Street Thailand HKF46.jpg|100px]]
+|-
+|[[1997 Mercedes-Benz CLK-GTR]]
+|Silver
+|[[RR10SPM]]
+|Base code(s): S41, S43 
+|[[File:Mercedes-BenzCLKGTR.jpg|100px]]
+|-
+| rowspan="2" |HKF48
+| rowspan="2" |60
+|[[Speed Waze]]
+|Black
+|[[RRSteelie]]
+|Base code(s): S41, S42, S43
+|[[File:20240424145107.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport 2023 Mix 4 '33 Wilys & Speed Waze Thailand HKF48.jpg|100px]]
+|-
+|[['33 Willys]]
+|Black
+|[[RRPrf]] & [[RR5SP]]
+|Base code(s): S41, S42, S43 
+|[[File:20240424145113.jpg|100px]]
+|-
+| rowspan="2" |HKF47
+| rowspan="2" |61
+|[[Euro Hauler]]
+|White
+|[[RR8DOT]]
+|Base code(s): S41, S43, S45, S46
+|[[File:BrumosHauler.jpg|100px]]
+| rowspan="2" |[[File:BrumosPorsche1.jpg|100px]]
+|-
+|[[Porsche 959 (1986)]]
+|White
+|[[RRSteelie]]
+|Base code(s): S41, S43, S45, S46 
+|[[File:Brumos959.jpg|100px]]
+|-
+|}
+
+== ''Fast & Furious'' ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HPX97
+| rowspan="2" |N/A
+|[[Carry On]]
+|Sky blue
+|[[RRSteelie]]
+|Base code(s): S26, S27
+|[[File:F&FTruck.jpg|100px]]
+| rowspan="2" |[[File:Team Transport Fast & Furious R34 LBWK.jpg|alt=Team Transport Fast & Furious R34 LBWK|100px]]
+|-
+|[[LB-ER34 Super Silhouette Nissan Skyline]]
+|Silver
+|[[RR5SPM]]
+|Base code(s): S26, S27
+|[[File:F&FLBWKR34.jpg|100px]]
+|}
+
+== Walmart Legends Tour Exclusive==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HPG19
+| rowspan="2" |N/A
+|[[Fleet Street]]
+|Metalflake Silver
+|[[RR6SPM]]
+|Base code(s): S16, S17, S22
+|[[File:TT Fleet Street.jpg|100px]]
+| rowspan="2" |[[File:TT Hot Wheels Legends Tour 2023.jpg|100px]]
+|-
+|[[Porsche 934.5]]
+|Metelflake Silver
+|[[RRA]]
+|Base code(s): S16, S17, S22
+|[[File:TT Porsche 934.5.jpg|100px]]
+|}
+
+{{CarCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:Car Culture]]
+[[Category:Car Culture by Year]]
+[[Category:2023 Hot Wheels]]
+[[Category:Hot Wheels by Series]]

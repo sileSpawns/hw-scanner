@@ -1,0 +1,74 @@
+==Vehicles==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid;  |'''Toy #'''
+! style="border-style: none none solid solid;  |'''Casting Name'''
+! style="border-style: none none solid solid;  |'''Color'''
+! style="border-style: none none solid solid;  |'''Tampo'''
+! style="border-style: none none solid solid;  |'''Wheel Type'''
+! style="border-style: none none solid solid;  |'''Notes'''
+! style="border-style: none none solid solid;  |'''Photo Loose'''
+! style="border-style: none none solid solid;  |'''Photo Carded'''
+|-
+|JKD40
+|[['91 GMC Syclone]]
+|[[Spectraflame]] black
+|Detailed headlights and taillights, white, pink and teal striping, "1" & Hot Wheels logo on hood and sides
+|White [[RR5SPM]]
+|Kroger Exclusive
+|[[File:Hot Wheels 1991 GMC Syclone loose.jpg|100px]]
+|[[File:Hot Wheels 1991 GMC Syclone.jpg|100px]]
+|-
+|JKD39
+|[['78 Ford Escort RS1800 MK2]]
+|[[Spectraflame]] black
+|Detailed headlights and taillights, white, pink and teal striping, "2" & Hot Wheels logo on hood and sides
+|White [[RR5SPM]]
+|Dollar General Exclusive
+|[[File:71 Escort -2026 mail in Dollar general.jpg|100px]]
+|[[File:2026 Dollar General Mail in Escort.jpg|100px]]
+|-
+|JKD36
+|[[Range Rover Classic]]
+|[[ZAMAC]]
+|Detailed headlights and taillights, white, black, pink and teal striping, "3" & Hot Wheels logo on hood and sides
+|White [[RR5SPM|ORRR5SPM]]
+|Wal-Mart Exclusive
+|[[File:Image Not Available.jpg|100px]]
+|[[File:2026_(-3)_Collector_Edition_Range_Roverr_Classic_(Zamac).jpg|100px]]
+|-
+|JKD38
+|[['78 Porsche 935-78]]
+|[[Spectraflame]] black
+|White, pink and teal striping, "4", Hot Wheels logo and Porsche wordmark on front and sides
+|White [[RR5SPM]]
+|Target Exclusive
+|[[File:JKD38 o4.jpg|100px]]
+|[[File:JKD38 r1.jpg|100px]]
+|-
+|JKD37
+|[[2005 Toyota Land Cruiser Prado]]
+|[[Spectraflame]] black
+|Detailed headlights and taillights, white, pink and teal striping, "5" & Hot Wheels logo on hood and sides
+|White [[RR5SPM|ORRR5SPM]]
+|Family Dollar/Dollar Tree Exclusive
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|JKD41
+|[[BMW 2002]]
+|[[Spectraflame]] black
+|Detailed headlights and taillights, white, pink and teal striping, "6" & Hot Wheels logo on hood and sides
+|White [[RR5SPM]]
+|Kroger Exclusive
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|}
+
+A Walmart promotion between August 15 to October 15 had the [[2023 Collector Edition]] [[Custom '93 Nissan Hardbody (D21)]] or the [[2021 Collector Edition]] [['67 Off Road Camaro]] as gift for spending $20.
+
+{{Mail-In/CollectorEdition}}
+[[Category:2026 Hot Wheels]]
+[[Category:Mail-in Promotions]]
+[[Category:Hot Wheels by Series]]

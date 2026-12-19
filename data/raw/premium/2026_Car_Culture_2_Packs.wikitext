@@ -1,0 +1,243 @@
+New art direction is used in consistency with other products sold under the [[Hot Wheels Premium]] banner.
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JHW46
+| rowspan="2" |Japanese Wagons
+|[[2005 Mitsubishi Lancer Evolution IX Wagon]]
+|Red
+|[[RRSPLIT6]]
+|''New Casting''<br>Base code(s): U29A, U37A, U43A
+|[[File:EvoWagon.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2026 Mix 1 2005 Mitsubishi Lancer Evolution IX Wagon & 2004 Subaru Forester STi Thailand JHW46.jpg|center|100px]]
+|-
+|[[Subaru Forester STi|2004 Subaru Forester STi]]
+|''WR Blue Mica''
+|[[RR10SPM]]
+|''Identical to HRV74''<br>Base code(s): U37A, U43A
+|[[File:2004Forester.jpg|center|100px]]
+|-
+| rowspan="2" |JHW47
+| rowspan="2" |Dodge SRT Hellcat
+|[['18 Dodge Challenger SRT Demon|2018 Dodge Challenger SRT Demon]]
+|''Plum Crazy''
+|[[RR5SPM]]
+|Base code(s): U37A, U43A
+|[[File:2018Demon.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2026 Mix 1 2018 Dodge Challenger SRT Demon & 2015 Dodge Charger SRT Thailand JHW47.jpg|center|100px]]
+|-
+|[['15 Dodge Charger SRT|2015 Dodge Charger SRT]]
+|''B5 Blue''
+|[[RR6SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): U37A, U43A
+|[[File:2015Charger.jpg|center|100px]]
+|-
+| rowspan="2" |JHW51
+| rowspan="2" |Porsche 935
+|[[Porsche 935 (2021)|Porsche 935]]
+|Red
+|[[C4SPRR]] & [[RRA]]
+|Base code(s): U37A, U43A
+|[[File:Porsche935-76.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2026 Mix 1 Porsche 935 & 2018 Porsche 935 Thailand JHW51.jpg|center|100px]]
+|-
+|[[Porsche 935 (2022)|2018 Porsche 935]]
+|Red
+|[[RRA]]
+|''Identical to HKF36''<br>Base code(s): U37A, U43A
+|[[File:2018Porsche935.jpg|center|100px]]
+|-
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JHW49
+| rowspan="2" |Volkswagen Golf
+|[[2004 Volkswagen Golf R32]]
+|''Deep Blue Pearl''
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): U50A, U51A
+|[[File:VolkswagenR32.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2026 Mix 2 2004 Volkswagen Golf R32 & Volkswagen Golf Mk7 Thailand JHW49.jpg|center|100px]]
+|-
+|[[Volkswagen Golf Mk7]]
+|''Mystic Blue Pearl''
+|[[RR6SPM]]
+|''Identical to HRV79''<br>Base code(s): U50A, U51A
+|[[File:2012VolkswagenGolf.jpg|center|100px]]
+|-
+| rowspan="2" |JHW48
+| rowspan="2" |''Back to the Future''
+|[[Back to the Future Time Machine]]
+|[[ZAMAC]]
+|[[TRR]]
+|''Identical to DJF49''<br>Base code(s): U49A
+|[[File:JHW48-LOOSE-future.jpg|center|100px]]
+| rowspan="2" |[[File:2026 BTTF Prem 2-Car set.jpg|center|100px]]
+|-
+|[[1987 Toyota Pickup Truck]]
+|Black
+|[[ORRRPrf|GYORRRPrf]]
+|''Identical to HKC20''<br>Base code(s): U49A
+|[[File:JHW48-LOOSE-toyota.jpg|center|100px]]
+|-
+| rowspan="2" |JHW50
+| rowspan="2" |Ford Racers
+|[[Custom '64 Galaxie 500]]
+|Blue
+|[[SRR|GYSRR]]
+|''Identical to FYT15''<br>Base code(s): U50A, U51A, U52A
+|[[File:FYT15 - Car Culture Team Transport Custom 64 Galaxie 500 -5-2.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2026 Mix 2 Custom '64 Galaxie 500 & '67 Ford Anglia Racer Thailand JHW50.jpg|center|100px]]
+|-
+|[['67 Ford Anglia Racer]]
+|Forest green
+|[[RR8SP]]
+|Base code(s): U50A, U51A, U52A
+|[[File:Ford anglia racer green.jpg.jpg|center|100x100px]]
+|-
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JHW55
+| rowspan="2" |Maserati
+|[[Maserati MC12 (2026)|Maserati MC12]]
+|''Bianco Fuji''
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): V11A, V12A
+|[[File:MaseratiMC12.jpg|center|100px]]
+| rowspan="2" |[[File:風火輪 Maserati MC12 & Maserati MC20 瑪莎拉蒂 雙車套裝.jpg|center|100px]]
+|-
+|[[Maserati MC20]]
+|''Bianco Audace''
+|[[RR10SPM]]
+|''Identical to JBL11''<br>Base code(s): V11A, V12A
+|[[File:MaseratiMC20.jpg|center|100px]]
+|-
+| rowspan="2" |JHW54
+| rowspan="2" |Modern Muscle
+|[['12 Corvette Z06|2012 Corvette Z06]]
+|''Velocity Yellow''
+|[[RR5SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): V11A, V12A, V19A
+|[[File:2012ChevroletCorvetteZ06.jpg|center|100px]]
+| rowspan="2" |[[File:風火輪 2012 Corvette Z06 & 2003 Dodge Viper SRT-10 雙車套裝.jpg|center|100px]]
+|-
+|[[2003 Dodge Viper SRT-10]]
+|''Viper Red''
+|[[RR10SPM]]
+|''Identical to JBL85''<br>Base code(s): V12A, V19A
+|[[File:2003DodgeViper.jpg|center|100px]]
+|-
+| rowspan="2" |JHW57
+| rowspan="2" |Toyota
+|[[Toyota Chaser JZX 100]]
+|White
+|[[RR6SPM]]
+|Base code(s): V12A, V19A
+|[[File:1996ToyotaChaserTourerV.jpg|center|100px]]
+| rowspan="2" |[[File:風火輪 Toyota Chaser JZX 100 & 1989 Toyota Supra 豐田 雙車套裝.jpg|center|100px]]
+|-
+|[['89 Toyota Supra|1989 Toyota Supra]]
+|White
+|[[RR6SPM]]
+|''Identical to HRV37''<br>Base code(s): V12A, V19A
+|[[File:ToyotaSupraA70.jpg|center|100px]]
+|-
+|}
+
+==Mix 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JHW52
+| rowspan="2" |McLaren
+|[[McLaren F1 GTR]]
+|White
+|[[RR5SPM]]
+|Base code(s): V30A, V31A
+|[[File:McLarenF1GTRProto.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2026 Mix 4 McLaren F1 GTR & McLaren P1 GTR Thailand JHW52.jpg|center|100px]]
+|-
+|[[McLaren P1 GTR]]
+|White
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): V28A, V30A, V31A
+|[[File:McLarenP1GTR.jpg|center|100px]]
+|-
+| rowspan="2" |JHW53
+| rowspan="2" |''Cyberpunk 2077''
+|[[Porsche 911 Turbo (930)]]
+|Silver
+|[[RRLW5]]
+|''Similar to HCP04''<br>Base code(s): V28A, V30A
+|[[File:2022HWE-Porsche930 (Large).JPG|center|100px]]
+| rowspan="2" |[[File:2026 JHW53 Cyberpunk 2077 r1.jpg|center|100px]]
+|-
+|[[Quadra Turbo-R V-Tech]]
+|Black
+|[[RRA]] & [[RR6SPM]]
+|''Similar to JBL58''<br>Base code(s): V30A, V31A
+|[[File:Quadra.jpg|center|100px]]
+|-
+| rowspan="2" |JHW56
+| rowspan="2" |Black Hole Racing
+|[[Plymouth Duster Funny Car]]
+|Black
+|[[RR5SP]] & [[RRDragD]]
+|Base code(s): V28A, V31A
+|[[File:INA.jpg|center|100px]]
+| rowspan="2" |[[File:2026 JHW56 Black Hole Racing Gasser r1.jpg|center|100px]]
+|-
+|[['65 Mercury Comet Cyclone]]
+|Black
+|[[RRWSP]] & [[RRDragD]]
+|''Identical to GMH42''<br>Base code(s): V28A, V30A, V31A
+|[[File:71QvvM%2BKpBL._AC_SL1500_.jpg|center|100px]]
+|-
+|}
+
+{{CarCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:Car Culture]]
+[[Category:Car Culture by Year]]
+[[Category:Hot Wheels by Series]]
+[[Category:2026 Hot Wheels]]

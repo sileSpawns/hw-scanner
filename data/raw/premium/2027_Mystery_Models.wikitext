@@ -1,0 +1,109 @@
+==Series 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" | '''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo'''
+! style="border-style: none none solid solid" |'''Sticker'''
+|-
+|1
+|[[Mazda MX-5 Miata (2025)|Mazda MX-5 Miata]]
+|Day-glo yellow
+|JRN16
+|
+|[[File:Mystery Model Mazda Miata MX-5.jpg|center|100px]]
+|[[File:2027 MMs1 01 Miata rSTICKER.jpg|center|100px]]
+|-
+|2
+|[['72 Stingray Convertible]]
+|Black
+|JRN25
+|
+|[[File:2027 MMs1 02 '72 Stingray o4.jpg|center|100px]]
+|[[File:2027 MMs1 02 '72 Stingray rSTICKER.jpg|center|100px]]
+|-
+|3
+|[[Porsche 911 Carrera RS 2.7]]
+|Metalflake silver
+|JRN14
+|
+|[[File:2027 MMs1 03 RS 2.7 o4.jpg|center|100px]]
+|[[File:2027 MMs1 03 RS 2.7 oSTICKER.jpg|center|100px]]
+|-
+|4
+|[[Bone Shaker]]
+|Metalflake olive
+|JRN17
+|''Identical to DHP82''
+|[[File:67873846 2140142139616800 2183669696656572416 n.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|5
+|[[Mach It Go]]
+|Clear blue
+|JRN18
+|''Identical to HCT42''
+|[[File:MachItGo.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|6
+|[[Rollin' Solo]]
+|Moonstone blue
+|JRN19
+|''Identical to HTD93''
+|[[File:2024 Rollin Solo 2.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|7
+|[[Electro Silhouette]]
+|Dark purple
+|JRN20
+|''Identical to X6999''
+|[[File:Electrosilhouttepurple2021.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|8
+|[[Power Pistons]]
+|Translucent blue
+|JRN21
+|''Similar to HFV81''
+|[[File:INA.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|9
+|[[Driftsta]]
+|Red
+|JRN22
+|''Identical to FKT52''
+|[[File:Driftsta 2018 City 5 pack.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|10
+|[[Cosmic Coupe]]
+|Transparent blue
+|JRN23
+|''Identical to HCX18''
+|[[File:2022-122 HCX18 Cosmic Coupe Glow Blue open-1.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+<gallery>
+Mystery Models 2027 s1 Y8127 Display Box r1.jpg|'''Series 1''' display box
+Mystery Models 2027 s1 Y8127 Display Box r1T.jpg|'''Series 1''' display box
+Mystery Models 2027 s1 Y8127 Display Box r1RT.jpg|'''Series 1''' display box
+Mystery Models 2027 s1 Y8127 Display Box r1L.jpg|'''Series 1''' display box
+Mystery Models 2027 s1 Y8127 Display Box rL.jpg|'''Series 1''' display box
+Mystery Models 2027 s1 Y8127 Display Box r2.jpg|'''Series 1''' display box
+2027 MMs1 01 Miata o33.jpg
+2027 MMs1 02 '72 Stingray o33.jpg
+2027 MMs1 03 RS 2.7 o33.jpg
+2027 MMs1 03 RS 2.7 r1.jpg
+</gallery>
+
+{{MysteryModels}}
+{{DEFAULTSORT:2020s}}
+[[Category:Hot Wheels by Series]]
+[[Category:Mystery Models]]

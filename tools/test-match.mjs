@@ -120,5 +120,31 @@ check("„1/2500” nu e număr de colecție", readCollectionNumber("1/2500") ==
   check("lotul A 2026 are TH #9 și STH #13", sc[0].th.some((c) => c.n === 9) && sc[0].sth.some((c) => c.n === 13));
 }
 
+// 8) serii premium (app/premium.json): citiri OCR reale de pe pozele cartonașelor de pe wiki
+{
+  const { setPremium, analyzePremium } = await import("../app/premium.js");
+  setPremium(JSON.parse(readFileSync(new URL("../app/premium.json", import.meta.url), "utf8")));
+  const mainHas = (k) => M.byKey.has(k);
+  const Y5 = new Set([2023, 2024, 2025, 2026, 2027]);
+  const w = (text, x0, y0) => ({ text, bbox: box(x0, y0, x0 + text.length * 12, y0 + 20) });
+  // Car Culture 2026 Thrill Climbers: „CULTURE” + „METAL [METAL] Real Riders” pe cartonaș
+  const cc = analyzePremium({ words: [w("CULTURE", 100, 40)], lines: [{ text: "SUBARU IMPREZA WRX", bbox: box(100, 600, 400, 620) }, { text: "METAL [METAL] [Rez] Riders)", bbox: box(100, 640, 400, 660) }] }, Y5, mainHas);
+  check("premium: Subaru Impreza WRX pe cartonaș Car Culture -> CC 2026 Thrill Climbers", cc[0]?.car.li === "cc" && cc[0]?.car.set === "Thrill Climbers", cc.map((p) => p.car.li + " " + p.car.y + " " + p.car.set).join("; "));
+  // același nume fără niciun semn de premium: rămâne mainline-ului
+  const none = analyzePremium({ words: [], lines: [{ text: "SUBARU IMPREZA WRX", bbox: box(100, 600, 400, 620) }] }, Y5, mainHas);
+  check("premium: nume din mainline fără semne de premium -> nimic", none.length === 0, none.map((p) => p.car.li).join(","));
+  // F&F 2026: mașina 1/5 a fiecărui mix e chase-ul (Spectraflame), fără variantă normală -> CHASE
+  const ff = analyzePremium({ words: [w("FURIOUS", 100, 40)], lines: [{ text: "1995 MITSUBISHI ECLIPSE", bbox: box(100, 600, 400, 620) }, { text: "METAL [METAL", bbox: box(100, 640, 300, 660) }] }, Y5, mainHas);
+  check("premium: F&F 2026 Eclipse -> CHASE", ff[0]?.car.li === "ff" && ff[0].car.l === "CHASE", ff.map((p) => p.car.li + " " + p.car.l).join("; "));
+  // Car Culture: același nume ca normal și ca chase, fără „0/5” citit -> varianta normală + „posibil CHASE”
+  const sky = analyzePremium({ words: [], lines: [{ text: "LB-KAIDO WORKS NISSAN R32 SKYLINE GT-R", bbox: box(100, 600, 500, 620) }, { text: "MOUNTAIN DRIFTERS", bbox: box(100, 40, 350, 60) }] }, Y5, mainHas);
+  check("premium: CC nume normal+chase fără număr -> „posibil CHASE”", sky[0] && sky[0].car.l !== "CHASE" && sky[0].chaseAlt?.l === "CHASE", sky.map((p) => p.car.set + " " + p.car.sn + " " + p.car.l + " alt=" + p.chaseAlt?.l).join("; "));
+  const sky3 = analyzePremium({ words: [w("3/5", 380, 60)], lines: [{ text: "LB-KAIDO WORKS NISSAN R32 SKYLINE GT-R", bbox: box(100, 600, 500, 620) }, { text: "MOUNTAIN DRIFTERS", bbox: box(100, 40, 350, 60) }] }, Y5, mainHas);
+  check("premium: același nume cu „3/5” citit -> normală, fără chase", sky3[0]?.car.sn === 3 && !sky3[0].chaseAlt, sky3.map((p) => p.car.sn + " " + p.car.l).join("; "));
+  // Car Culture: „0/5” lângă nume = chase sigur
+  const z = analyzePremium({ words: [w("0/5", 380, 60)], lines: [{ text: "DATSUN 510 WAGON", bbox: box(100, 600, 400, 620) }, { text: "JAPAN HISTORICS 5", bbox: box(100, 40, 350, 60) }] }, Y5, mainHas);
+  check("premium: Datsun 510 Wagon + „0/5” + set -> CHASE", z[0]?.car.l === "CHASE" && !z[0].chaseAlt, z.map((p) => p.car.set + " " + p.car.sn + " " + p.car.l).join("; "));
+}
+
 console.log(`\n${n - fail}/${n} teste trecute`);
 process.exit(fail ? 1 : 0);

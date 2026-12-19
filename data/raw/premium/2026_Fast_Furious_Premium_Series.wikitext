@@ -1,0 +1,310 @@
+Chases are added for 2026 to celebrate the franchise's 25th anniversary. Each is numbered 1/5 and is painted in [[Spectraflame]] paint; only one is packed in each case, with a third example of one of the other cars in the mixes packed in as filler.
+== Mix 1 ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|JHW68
+|[['95 Mitsubishi Eclipse|1995 Mitsubishi Eclipse]]
+|[[Spectraflame]] green
+|[[RR10SPM]]
+|''The Fast and the Furious''
+|''Chase''<br>Base code(s): U38A, U39A, U40A
+|[[File:JHW68.jpg|100px]]
+|[[File:Premium Fast & Furious 2026 Mix 1 1995 Mitsubishi Eclipse Thailand JHW68.jpg|100px]]
+|-
+|2/5
+|JHW67
+|[[Mercedes-Benz 500 SEL]]
+|Silver
+|[[RR6SPM]]
+|''The Fast & the Furious: Tokyo Drift''
+|''Identical to HRT94''<br>Base code(s): U38A,  U39A, U39I, U40A, U48A
+|[[File:Mercedes-Benz500SEL.jpg|100px]]
+|[[File:Premium Fast & Furious 2026 Mix 1 Mercedes-Benz 500 SEL Thailand JHW67.jpg|100px]]
+|-
+|3/5
+|JHW72
+|[['69 Ford Mustang Boss 302|1969 Ford Mustang Boss 302]]
+|White
+|[[RR5SP]]
+|''Fast & Furious 6''
+|''Identical to GBW89''<br>Base code(s): U39A, U40A, U41A
+|[[File:FordBoss302.jpg|100px]]
+|[[File:Premium Fast & Furious 2026 Mix 1 1969 Ford Mustang Boss 302 Thailand JHW72.jpg|100px]]
+|-
+|4/5
+|JHW70
+|[[W Motors Lykan HyperSport]]
+|Red
+|[[RR10SPM]]
+|''Furious 7''
+|''Identical to GRL70''<br>Base code(s): U39A, U40A
+|[[File:LykanThumbNail.jpg|100px]]
+|[[File:Premium Fast & Furious 2026 Mix 1 W Motors Lykan Hypersport Thailand JHW70.jpg|100px]]
+|-
+|5/5
+|JHW69
+|[[Toyota FJ Cruiser]]
+|Matte black
+|[[RR8DOT|ORRR8DOT]]
+|''Fast X''
+|''Identical to HRT99''<br>Base code(s): U39A, U40A
+|[[File:ToyotaFJCruiser.jpg|100px]]
+|[[File:Premium Fast & Furious 2026 Mix 1 Toyota FJ Cruiser Thailand JHW69.jpg|100px]]
+|-
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|JHW71
+|[['95 Mazda RX-7|1995 Mazda RX-7]]
+|[[Spectraflame]] red
+|[[MCRR]]
+|''The Fast and the Furious''
+|''Chase''<br>Base code(s): U48A, U52A
+|[[File:1995RX-7R2.jpg|100px]]
+|[[File:Premium Fast & Furious 2026 Mix 2 1995 Mazda RX-7 Thailand JHW71.jpg|100px]]
+|-
+|2/5
+|JHW61
+|[[1967 Chevy Custom C-10]]
+|Orange
+|[[DDRR]]/[[RRPrf]]
+|''Fast & Furious''
+|''New Casting''<br>Base code(s): U47A, U49A, U50A, V03A
+|[[File:1967ChevroletC10Custom.jpg|100px]]
+|[[File:Premium Fast & Furious 2026 Mix 2 1967 Chevy Custom C-10 Thailand JHW61.jpg|100px]]
+|-
+|3/5
+|JHW63
+|[[1994 Honda del Sol]]
+|''Frost White''
+|[[RR10SPM]]
+|''The Fast and the Furious''
+|''New Casting''<br>Base code(s): U47A, U48A, U52A
+|[[File:HondaCR-XdelSol.jpg|100px]]
+|[[File:Premium Fast & Furious 2026 Mix 2 1994 Honda Del Sol Thailand JHW63.jpg|100px]]
+|-
+|4/5
+|JHW73
+|[[1970 Chevrolet Chevelle SS]]
+|Red
+|[[RR10SPM]]
+|''The Fast and the Furious''
+|''Identical to GBW90''<br>Base code(s): U48A, U49A
+|[[File:JHW73-LOOSE.jpg|100px]]
+|[[File:Premium Fast & Furious 2026 Mix 2 1970 Chevrolet Chevelle SS Thailand JHW73.jpg|100px]]
+|-
+|5/5
+|JHW77
+|[[Lamborghini Aventador LP 700-4|Lamborghini Aventador Coupé]]
+|Matte ''Nero Nemesis''
+|[[RR5SPM]]
+|''Furious 7''
+|''Similar to GXV65''<br>Base code(s): U46A, U49A, U52A, V03A
+|[[File:Aventador JHW77.png|100px]]
+|[[File:Premium Fast & Furious 2026 Mix 2 Lamborghini Aventador Coupe Thailand JHW77.jpg|100px]]
+|-
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|JHW74
+|[['70 Dodge Charger R/T|1970 Dodge Charger R/T]]
+|[[Spectraflame]] black
+|[[RR5SP]]
+|''The Fast and the Furious''
+|''Chase''<br>Base code(s): V09A, V12A, V13A, V16A
+|[[File:1970ChargerRT.jpg|100px]]
+|[[File:風火輪 1970 Dodge Charger RT 道奇 肌肉車 唐老大 玩命關頭 金標 2026 MIX3 1號-1.jpg|100px]]
+|-
+|2/5
+|JHW64
+|[[1970 Dodge Challenger R/T]]
+|''Hemi Orange''
+|[[RR5SP]]
+|''2 Fast 2 Furious''
+|''New Casting''<br>Base code(s): V06A, V09A, V12A, V17A, V18A, V19A
+|[[File:1970DodgeChallenger.jpg|100px]]
+|[[File:風火輪 1970 Dodge Challenger RT 道奇 肌肉車 玩命關頭 金標 2026 MIX3 2號.jpg|100px]]
+|-
+|3/5
+|JHW75
+|[[2003 Honda NSX Type-R]]
+|Black
+|[[RR6SPM]]
+|''Fast Five''
+|''Identical to GJR80''<br>Base code(s): V09A, V11A, V19A
+|[[File:2003HondaNSX.jpg|100px]]
+|[[File:風火輪 2003 Honda NSX Type-R 本田 東灜戰神 玩命關頭 金標 2026 MIX3 3號-1.jpg|100px]]
+|-
+|4/5
+|JHW62
+|[[2010 BMW M5]]
+|Black
+|[[RR10SPM]]
+|''Fast & Furious 6''
+|''New Casting''<br>Base code(s): V05A, V06A, V08A, V09A, V10A, V12A, V19A
+|[[File:2010BMWM5.jpg|100px]]
+|[[File:風火輪 2010 BMW M5 寶馬 玩命關頭 金標 2026 MIX3 4號.jpg|100px]]
+|-
+|5/5
+|JHW76
+|[[Toyota Land Cruiser FJ60]]
+|Tan
+|[[RR8DOT]]
+|''Fast & Furious Presents: Hobbs & Shaw''
+|''Identical to HNW53''<br>Base code(s): V06A, V12A, V19A
+|[[File:Toyota_Land_Cruiser_FJ60_(1a)_FF_RR_-_HotWheels.jpg|100px]]
+|[[File:風火輪 Toyota Land Cruiser 豐田 陸地巡洋艦 越野休旅車 玩命關頭 金標 2026 MIX3 5號.jpg|100px]]
+|-
+|}
+
+==Mix 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|JHW78
+|[[Toyota Supra]]
+|[[Spectraflame]] orange
+|[[RREx]]
+|''The Fast and the Furious''
+|''Chase''<br>Base code(s): V21A, V26A, V29A
+|[[File:1994ToyotaSupraA80.jpg|100px]]
+|[[File:風火輪 Toyota Supra 豐田 牛魔王 玩命關頭 金標 2026 MIX4 1號-1.jpg|100px]]
+|-
+|2/5
+|JHW65
+|[[Mercedes-Benz SLS AMG Coupe Black Series|Mercedes-Benz SLS AMG Coupé Black Series]]
+|''Designo Mystic White''
+|[[RR10SPM]]
+|''Furious 7''
+|''New Casting''<br>Base code(s): V23A, V26A, V29A
+|[[File:Mercedes-BenzSLSAMG.jpg|100px]]
+|[[File:風火輪 Mercedes SLS AMG Black Series 賓士 玩命關頭 金標 2026 MIX4 2號-1.jpg|100px]]
+|-
+|3/5
+|JHW66
+|[[Lexus LFA]]
+|''Pearl Grey''
+|[[RRSPLIT6]]
+|''Fast Five''
+|Base code(s): V21A, V26A, V28A
+|[[File:2011LexusLFA.jpg|100px]]
+|[[File:風火輪 Lexus LFA 凌志 玩命關頭 金標 2026 MIX4 3號-1.jpg|100px]]
+|-
+|4/5
+|JHW79
+|[[Nissan 350Z Custom]]
+|Gray
+|[[RR5SPM]]
+|''The Fast and the Furious: Tokyo Drift''
+|''Identical to JFL99''<br>Base code(s): V26A, V28A
+|[[File:2003Nissan350ZCustom.jpg|100px]]
+|[[File:風火輪 Nissan 350Z Custom 日產 玩命關頭 金標 2026 MIX4 4號-1.jpg|100px]]
+|-
+|5/5
+|JHW80
+|[[McLaren 720S]]
+|''Saros''
+|[[RR10SPM]]
+|''Fast & Furious Presents: Hobbs & Shaw''
+|''Identical to GPK54''<br>Base code(s): V26A, V28A
+|[[File:F&F_McLaren_720s_2020.jpg|100px]]
+|[[File:風火輪 McLaren 720S 麥拉倫 玩命關頭 金標 2026 MIX4 5號-1.jpg|100px]]
+|-
+|}
+
+==Brian O'Conner Bundle==
+{| class="wikitable sortable" width="100%" style="font-size: 85%; text-align: left;"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Boxed'''
+|-
+|rowspan="5"|JMN13
+|[[Ford F-150 SVT Lightning|1999 Ford F-150 SVT Lightning]]
+|Red
+|[[RRMag]]
+|''The Fast and the Furious''
+|''Identical to HYP75''<br>Base code(s): V21A
+|[[File:1999FordLightningTruck.jpg|center|100px]]
+|rowspan="5"|[[File:Image Not Available.jpg|center|100px]]<br>[[File:Image Not Available.jpg|center|100px]]
+|-
+|[[Nissan Skyline GT-R V·Spec II (BNR34)]]
+|''Bayside Blue''
+|[[RRSPLIT6]]
+|''Fast & Furious 4''
+|''Pack exclusive''<br>Base code(s): V21A
+|[[File:2000NissanGT-R.jpg|center|100px]]
+|-
+|[[1971 Nissan Skyline H/T 2000 GT-R|1971 Nissan Skyline HT 2000 GT-R]]
+|Black
+|[[RR8SP]]
+|''Fast Five''
+|''New Die-Cast Chassis''<br>''Pack exclusive''<br>Base code(s): V20A
+|[[File:1971NissanGT-R.jpg|center|100px]]
+|-
+|[['70 Ford Escort RS1600|1970 Ford Escort RS1600]]
+|Light blue
+|[[RR8SP]]
+|''Fast & Furious 6''
+|''Identical to GBW80''<br>Base code(s): V21A
+|[[File:Ford Escort 1600 RS (FF2019).JPG|center|100px]]
+|-
+|[[Toyota Supra]]
+|White
+|[[RR10SPM]]
+|''Furious 7''
+|''Pack exclusive''<br>Base code(s): V21A
+|[[File:1995ToyotaSupra.jpg|center|100px]]
+|}
+
+{{F&FPremium}}
+{{DEFAULTSORT:2020s}}
+[[Category:2026 Hot Wheels]]
+[[Category:Fast & Furious Series]]

@@ -1,0 +1,286 @@
+For 2027, each mix has four pairings with a case containing one pairing each as opposed to previously containing three pairings and a second example of one pairing packed as filler.
+
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JRP56
+| rowspan="2" |#98
+|[[Fleet Street]]
+|White
+|[[RR6SPM]]
+|Base code(s): V36A 
+|[[File:Image Not Available.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport 2027 Mix 1 '95 Mazda RX-7 & Fleet Street Thailand JRP56.jpg|100px]]
+|-
+|[['95 Mazda RX-7]]
+|White
+|[[RR5SPM]]
+|Base code(s):
+|[[File:Image Not Available.jpg|100px]]
+|-
+| rowspan="3" |JRP61
+| rowspan="3" |#99
+|[['88 Chevy Silverado 3500|'88 Chevrolet Silverado 3500]]
+|Red
+|[[RRPrf]]
+|Base code(s): V35A, V36A 
+|[[File:Image Not Available.jpg|100px]]
+| rowspan="3" |[[File:Car Culture No99. IrocZ Silverado.jpg|100px]]
+|-
+|[[HW Rally Trailer]]
+|Black
+|[[RR8SP]]
+|Base code(s): V34A, V36A
+|[[File:Image Not Available.jpg|100px]]
+|-
+|[['85 Chevrolet Camaro IROC-Z|1985 Chevrolet Camaro IROC-Z]]
+|Red
+|[[RRMag]]
+|Base code(s):
+|[[File:Image Not Available.jpg|100px]]
+|-
+| rowspan="2" |JRP57
+| rowspan="2" |#100
+|[[Retro Rig|HW Retro Rig]]
+|Orange
+|[[RR5SP]]
+|Base code(s): V35A, V36A
+|[[File:Image Not Available.jpg|100px]]
+| rowspan="2" |[[File:Car Culture No100. Vega RetroRig.jpg|100px]]
+|-
+|[['74 Chevrolet Vega Pro Stock]]
+|White
+|[[RRMag]]/[[RRDragS]]
+|Base code(s): 
+|[[File:Image Not Available.jpg|100px]]
+|-
+| rowspan="2" |JRP58
+| rowspan="2" |#101
+|[[Terra-Torque]]
+|Royal blue
+|[[RRBL10SP|ORRRBL10SP]]
+|Base code(s): V33A
+|[[File:Image Not Available.jpg|100px]]
+| rowspan="2" |[[File:Car Culture No101. Datsun TerraTorque.jpg|100px]]
+|-
+|[[Datsun King Cab Baja Custom]]
+|Royal blue
+|[[RR8DOT|ORRR8DOT]]
+|Base code(s): 
+|[[File:Image Not Available.jpg|100px]]
+|-
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JRP59
+| rowspan="2" |#102
+|[[Fiat 642 RN2 Bartoletti Transporter]]<!-- do not add French name -->
+|Blue
+|[[RRDragS]]
+|Base code(s): 
+|[[File:Image Not Available.jpg|100px]]
+| rowspan="2" |[[File:Image Not Available.jpg|100px]]
+|-
+|[[1964 Shelby Cobra Daytona Coupe]]
+|Blue
+|[[RR10SP]]
+|''New Casting''<br>Base code(s):
+|[[File:Image Not Available.jpg|100px]]
+|-
+| rowspan="3" |JRP55
+| rowspan="3" |#103
+|[['71 Plymouth Satellite|1971 Plymouth Satellite]]
+|''Ivy Green''
+|[[SRR]]
+|''Modified casting''<br>Base code(s): 
+|[[File:Image Not Available.jpg|100px]]
+| rowspan="3" |[[File:Image Not Available.jpg|100px]]
+|-
+|[[HW Rally Trailer]]
+|Black
+|[[RR8SP]]
+|Base code(s):
+|[[File:Image Not Available.jpg|100px]]
+|-
+|[[1970 Dodge Challenger R/T|1970 Dodge Challenger RT]]
+|Black
+|[[RRPrf]]
+|Base code(s):
+|[[File:Image Not Available.jpg|100px]]
+|-
+| rowspan="2" |JRP64
+| rowspan="2" |#104
+|[[Euro Hauler]]
+|Dark blue
+|[[MD]]
+|Base code(s): 
+|[[File:Image Not Available.jpg|100px]]
+| rowspan="2" |[[File:Image Not Available.jpg|100px]]
+|-
+|[[Nissan Skyline GT-R (R32) Pandem]]
+|Blue
+|[[RRSPLIT6]]
+|Base code(s):
+|[[File:Image Not Available.jpg|100px]]
+|-
+| rowspan="3" |JRP62
+| rowspan="3" |#105
+|[[2008 Porsche Cayenne]]
+|''Crystal Silver''
+|[[RRA|ORRRA]]
+|Base code(s): 
+|[[File:Image Not Available.jpg|100px]]
+| rowspan="3" |[[File:Image Not Available.jpg|100px]]
+|-
+|[[Open Trailer]]
+|White
+|[[MiniRR6SPM]]
+|Base code(s):
+|[[File:Image Not Available.jpg|100px]]
+|-
+|[[Porsche 904 Carrera GTS]]
+|Red
+|[[SRR]]
+|''New Die-Cast Chassis''<br>Base code(s):
+|[[File:Image Not Available.jpg|100px]]
+|-
+|}
+
+==Future==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JRP70
+| rowspan="2" |#106
+|[['69 Ford Torino Talladega]]
+|White
+|[[SRR]]
+|Base code(s): 
+|[[File:Image Not Available.jpg|100px]]
+| rowspan="2" |[[File:Image Not Available.jpg|100px]]
+|-
+|[[Carry On]]
+|White
+|[[SRR]]
+|Base code(s):
+|[[File:Image Not Available.jpg|100px]]
+|-
+| rowspan="2" |JRP60
+| rowspan="2" |#107
+|[[Aero Lift]]
+|Black
+|[[RRA]]
+|Base code(s): 
+|[[File:Image Not Available.jpg|100px]]
+| rowspan="2" |[[File:Image Not Available.jpg|100px]]
+|-
+|[[Honda S2000]]
+|Orange
+|[[RRSPLIT6]]
+|Base code(s):
+|[[File:Image Not Available.jpg|100px]]
+|-
+| rowspan="3" |JRP65
+| rowspan="3" |#108
+|[[HW Rally Hauler]]
+|Black
+|[[RR8SP]]
+|Base code(s): 
+|[[File:Image Not Available.jpg|100px]]
+| rowspan="3" |[[File:Image Not Available.jpg|100px]]
+|-
+|[[HW Rally Trailer]]
+|Gold
+|[[RR8SP]]
+|Base code(s):
+|[[File:Image Not Available.jpg|100px]]
+|-
+|[['80 Mercedes-Benz 500 SLC Rallye|1980 Mercedes-Benz 500 SLC Rallye]]
+|Black
+|[[RREURO]]
+|Base code(s):
+|[[File:Image Not Available.jpg|100px]]
+|-
+| rowspan="2" |JRP66
+| rowspan="2" |#109
+|[[Sakura Sprinter]]
+|Blue
+|[[SRR]]
+|Base code(s): 
+|[[File:Image Not Available.jpg|100px]]
+| rowspan="2" |[[File:Image Not Available.jpg|100px]]
+|-
+|[[Porsche 917K]]
+|Blue
+|[[RR5SPM]]
+|Base code(s):
+|[[File:Image Not Available.jpg|100px]]
+|-
+|}
+
+== Walmart Legends Tour Exclusive==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JTK32
+| rowspan="2" |N/A
+|[[Horizon Hauler]]
+|Silver
+|[[SRR]]
+|Base code(s): 
+|[[File:Image Not Available.jpg|100px]]
+| rowspan="2" |[[File:Image Not Available.jpg|100px]]
+|-
+|[['69 Nissan Skyline Van]]
+|Silver
+|[[RR8SP]]
+|Base code(s): 
+|[[File:Image Not Available.jpg|100px]]
+|}
+
+{{CarCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:Car Culture]]
+[[Category:Car Culture by Year]]
+[[Category:2026 Hot Wheels]]
+[[Category:Hot Wheels by Series]]
+[[Category:Racing Vehicles]]
+[[Category:Transport Vehicles]]
+[[Category:Vehicles with Movable Parts]]
+[[Category:Off-Road Vehicles]]

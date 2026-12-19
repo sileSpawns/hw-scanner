@@ -1,0 +1,447 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Tampos'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|HKD22
+|[['95 Mazda RX-7|Mazda RX-7 FD]]
+|White
+|Detailed headlamps and taillamps, "HKS Power" on sides
+|[[RR5SPM]]
+|''The Fast and the Furious''
+|Base code(s): R44, R47
+|[[File:20230623161427.jpg|center|100px]]
+|[[File:Mazda RX-7 FD Fast & Furious Premium Series 2023.jpg|center|100px]]
+|-
+|2/5
+|HNW47
+|[['67 Off Road Camaro|1967 Chevy Camaro Offroad]]
+|Matte Silver
+|Detailed headlamps and taillamps, black racing stripes
+|[[RR8DOT]]
+|''Furious 7''
+|Base code(s): R43
+|[[File:0230623161435.jpg|center|100px]]
+|[[File:1967 Chevy Camaro Offroad Fast & Furious Premium Series 2023.jpg|center|100px]]
+|-
+|3/5
+|HNW48
+|[[2019 Jeep Grand Cherokee Trackhawk|Jeep Grand Cherokee Trackhawk]]
+|Matte Gray
+|Detailed headlamps and taillamps
+|[[RR5SPM]]
+|''F9''
+|Base code(s): R41, R43, R46, R47
+|[[File:0230628185301.jpg|center|100px]]
+|[[File:Jeep Grand Cherokee Trackhawk Fast & Furious Premium Series 2023.jpg|center|100px]]
+|-
+|4/5
+|HKD20
+|[[Porsche 718 Cayman GT4]]
+|''Carrara White''
+|Detailed headlamps and taillamps, badging
+|[[RR5SPM]] Black
+|''Fast & Furious''
+|''New Casting''<br />Base code(s): R42, R43, R44, R49
+|[[File:Porsche718GT4.jpg|center|100px]]
+|[[File:Porsche 718 Cayman GT4 Fast & Furious Premium Series 2023.jpg|center|100px]]
+|-
+|5/5
+|HKD21
+|[[Nissan Skyline GT-R (BNR34)]]
+|Orange
+|Detailed headlamps and tailamps, gladiator deco
+|[[RR6SPM]]
+|Deco inspired by the [[Toyota Supra]] from ''The Fast and the Furious''
+|Base code(s): R44, R47
+|[[File:R34Henshin.jpg|center|100px]]
+|[[File:Nissan Skyline GT-R (BNR34) Fast & Furious Premium Series 2023.jpg|center|100px]]
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Tampos'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|HKD24
+|[['69 Camaro|1969 Chevy Camaro]]
+|Metalflake blue
+|Detailed headlights and taillights, white trim
+|[[RR5SP]]
+|''2 Fast 2 Furious''
+|Base code(s): S10
+|[[File:F&F Premium 69 Camaro.jpg|center|100px]]
+|[[File:Fast & Furious Premium 2023 Mix 2 1969 Chevy Camaro MF Blue Thailand HKD24.jpg|center|100px]]
+|-
+|2/5
+|HNW53
+|[[Toyota Land Cruiser FJ60]]
+|Tan
+|Detailed headlights, taillights and trim
+|[[RR8DOT|ORRR8DOT]]
+|''Fast & Furious Presents: Hobbs & Shaw''
+|Base code(s): S10, S11
+|[[File:Toyota Land Cruiser FJ60 (1a) FF RR - HotWheels.jpg|center|100px]]
+|[[File:Fast & Furious Premium 2023 Mix 2 Toyota Land Cruiser FJ60 Tan Thailand HNW53.jpg|center|100px]]
+|-
+|3/5
+|HNW49
+|[[W Motors Lykan HyperSport]]
+|Metalflake red
+|Detailed headlights and taillights
+|[[RR10SPM]]
+|''Furious 7''
+|''Identical to GRL70''<br>Base code(s): S11
+|[[File:LykanThumbNail.jpg|center|100px]]
+|[[File:Fast & Furious Premium 2023 Mix 2 W Motors Lykan HyperSport MF Red Thailand HNW49.jpg|center|100px]]
+|-
+|4/5
+|HNW55
+|[['71 Plymouth GTX|1971 Plymouth GTX]]
+|Black
+|Detailed headlights and taillights, white stripes
+|[[RR10SP]]
+|''The Fate of the Furious''
+|''Identical to GJR42''<br>Base code(s): S11, S13
+|[[File:HNW55.jpg|center|100px]]
+|[[File:Fast & Furious Premium 2023 Mix 2 1971 Plymouth GTX Black Thailand HNW55.jpg|center|100px]]
+|-
+|5/5
+|HNW50
+|[['20 Dodge Charger Hellcat|Dodge Charger SRT Hellcat Widebody]]
+|Black
+|Detailed headlights and taillights, black stripes
+|[[RR5SPM]]
+|''F9''
+|''Identical to GRL82''<br>Base code(s): S11
+|[[File:DodgeChargerSRTHellCatWidebodyFleet.jpg|center|100px]]
+|[[File:Fast & Furious Premium 2023 Mix 2 Dodge Charger SRT Hellcat Widebody Black Thailand HNW50.jpg|center|100px]]
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Tampos'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|HKD27
+|[[Custom Acura Integra Sedan GSR]]
+|Light blue
+|Detailed headlights and taillights, design on side
+|[[RR6SPM]]
+|''The Fast and The Furious''
+|''New Casting''<br />Base code(s): S25, S26
+|[[File:HondaIntegraSedan.jpg|center|100px]]
+|[[File:HKD27.jpg|center|100px]]
+|-
+|2/5
+|HKD23
+|[[1999 Nissan Maxima]]
+|Dark blue
+|Detailed headlights and taillights, design on side
+|[[RR5SPM]]
+|''The Fast and The Furious''
+|''New Casting''<br />Base code(s): S25, S26
+|[[File:NissanMaxima.jpg|center|100px]]
+|[[File:HKD23.jpg|center|100px]]
+|-
+|3/5
+|HNW52
+|[[BMW M3 E46]]
+|White
+|Detailed headlights and taillights
+|[[RR10SPM]]
+|''Furious 7''
+|''Identical to GPK52''<br>Base code(s): S24, S26
+|[[File:2023-FnF 7 HNW46 BMW M3 E46 White open-1.jpg|center|100px]]
+|[[File:Premium Fast & Furious 2023 Mix 3 BMW M3 E46 White Thailand HNW52.jpg|center|100px]]
+|-
+|4/5
+|HNW51
+|[[Ford Shelby GT350R|Custom Mustang]]
+|Metalflake ''Deep Impact Blue''
+|Detailed headlights and taillights, white stripe down body
+|[[RR10SPM]]
+|''F9''
+|''Identical to GRK56''<br>Base code(s): S26
+|[[File:FordMystangShelbyGT350RFleet.jpg|center|100px]]
+|[[File:Premium Fast & Furious 2023 Mix 3 Custom Mustang Deep Blue Thailand HNW51.jpg|center|100px]]
+|-
+|5/5
+|HKD29
+|[[Alfa Romeo Giulia Sprint GTA]]
+|Orange
+|Detailed headlights and taillights, black stripe down body
+|[[RRSteelie]]
+|''Fast X''
+|Base code(s): S26
+|[[File:231120141031.jpg|center|100px]]
+|[[File:Premium Fast & Furious 2023 Mix 3 Alfa Romeo Giulia Sprint GTA Orange Thailand HKD29.jpg|center|100px]]
+|-
+|}
+
+==Mix 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Tampos'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|HKD25
+|[[Toyota Supra]]
+|Silver
+|Detailed headlights and taillights, stripe design on side
+|[[RR6SPM]]
+|Deco inspired by the [[Nissan Skyline GT-R]] from ''2 Fast 2 Furious''
+|Base code(s): S34, S36, S37, S38
+|[[File:R34Supra.jpg|center|100px]]
+|[[File:Premium Fast & Furious 2023 Mix 4 Toyota Supra Thailand HKD25.jpg|center|100px]]
+|-
+|2/5
+| HKD26
+|[[Land Rover Defender 110 Hard Top|Land Rover Defender 110]]
+|Matte Eastnor Green
+|Detailed headlights and taillights
+|[[RR8DOT]]
+|''Fast & Furious 6''
+|Base code(s): S35, S36, S37, S38,
+|[[File:1226173309.jpg|center|100px]]
+|[[File:Premium Fast & Furious 2023 Mix 4 Land Rover Defender 110 Thailand HKD26.jpg|center|100px]]
+|-
+|3/5
+|HNW54
+|[[1970 Chevrolet Nova SS]]
+|Silver
+|Detailed headlights and taillights, black stripes down middle
+|[[RR5SP]]
+|''F9''
+|''Identical to GRK50''<br>Base code(s): S34, S36, S37
+|[[File:231226173329.jpg|center|100px]]
+|[[File:Premium Fast & Furious 2023 Mix 4 1970 Chevrolet Nova SS Thailand HNW54.jpg|center|100px]]
+|-
+|4/5
+|HKD28
+|[[1991 BMW M5]]
+|Black
+|Detailed headlights and taillights
+|[[RR10SPM]]
+|''Fast X''
+|''New casting''<br>Base code(s): S34, S35, S36, S37, S40
+|[[File:'91BMWM5.jpg|center|100px]]
+|[[File:HKD28.jpg|center|100px]]
+|-
+|5/5
+|HMG52
+|[[Lamborghini Gallardo LP 570-4 Superleggera]]
+|Polished gold
+|Detailed headlights, taillights and trim
+|[[RR10SP]]
+|''Fast X''
+|Base code(s): S34, S35, S36, S37
+|[[File:LamborghiniGallardoSuperleggera.jpg|center|100px]]
+|[[File:Premium Fast & Furious 2023 Mix 4 Lamborghini Gallardo LP 570-4 Superleggera Thailand HMG52.jpg|center|100px]]
+|-
+|}
+
+==''Fast & Furious'' Premium Bundle 1==
+{| class="wikitable sortable" width="100%" style="font-size: 85%; text-align: left;"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Tampos'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Boxed'''
+|-
+|rowspan="5"|HJC15
+|[[1970 Chevrolet Chevelle SS|'70 Chevelle SS]]
+|Red
+|Black Stripes
+|[[RR5SP]]
+|''The Fast and the Furious''
+|Base code(s): R19
+|[[File:JHW73-LOOSE.jpg|center|100px]]
+|rowspan="5"|[[File:0230131123041.jpg|center|100px]]<br>[[File:225124738.jpg|center|100px]]<br>[[File:230131123030.jpg|center|100px]]
+|-
+|[[Nissan Skyline GT-R (BNR34)]]
+|Metalflake Blue
+|Detailed headlamps & taillamps
+|[[RR10SPM]]
+|''Fast & Furious''
+|Base code(s): R19
+|[[File:230225124754.jpg|center|100px]]
+|-
+|[[W Motors Lykan HyperSport|Lykan HyperSport]]
+|Red
+|Detailed headlamps & taillamps
+|[[RR10SPM]]
+|''Furious 7''
+|Base code(s): R19
+|[[File:0230225124759.jpg|center|100px]]
+|-
+|[[2019 Jeep Grand Cherokee Trackhawk|'19 Jeep Grand Cherokee Trackhawk]]
+|Metalflake gray
+|Detailed headlamps & taillamps
+|[[RR5SPM]]
+|''F9''
+|Base code(s): R19
+|[[File:0230225124810.jpg|center|100px]]
+|-
+|[[2021 Toyota GR Supra|'21 Toyota GR Supra]]
+|Matte Orange
+|Detailed headlamps & taillamps, black stripe down hood
+|[[RR10SPM]]
+|''F9''
+|Base code(s): R20
+|[[File:0230225124805.jpg|center|100px]]
+|}
+
+==''Fast & Furious'' Premium Bundle 2==
+{| class="wikitable sortable" width="100%" style="font-size: 85%; text-align: left;"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Tampos'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Boxed'''
+|-
+|rowspan="5" |HKF07
+|[['66 Nova|'66 Chevy Nova]]
+|Metalflake gold
+|Silver trim, door handles
+|[[RR5SP]]
+|''Fast Five''
+|Base code(s):
+|[[File:0230708174305.jpg|center|100px]]
+|rowspan="5" |[[File:0230708174331.jpg|center|100px]][[File:230708174327.jpg|center|100px]][[File:20230708174322.jpg|center|100px]]
+|-
+|[[Custom Corvette Stingray Coupe|'65 Corvette Stingray Coupe]]
+|Red
+|Detailed indicators and taillights
+|[[RR5SP]]
+|''The Fate of the Furious''
+|Base code(s):
+|[[File:230708174314.jpg|center|100px]]
+|-
+|[[Hummer H1]]
+|Matte tan 
+|Detailed headlights and taillights
+|[[RR8DOT]]
+|''Furious 7''
+|Base code(s):
+|[[File:0230708174300.jpg|center|100px]]
+|-
+|[['61 Impala]]
+|Red
+|Detailed headlights and taillights, trim
+|[[RR5SP]]
+|''The Fate of the Furious''
+|Base code(s):
+|[[File:0230708174318.jpg|center|100px]]
+|-
+|[['69 Ford Mustang Boss 302]]
+|White
+|Detailed headlights and taillights, black stripes
+|[[RR5SP]]
+|''Fast & Furious 6''
+|Base code(s): S05
+|[[File:20230708174309.jpg|center|100px]]
+|}
+
+==''Fast & Furious'' Premium Bundle 3==
+{| class="wikitable sortable" width="100%" style="font-size: 85%; text-align: left;"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Tampos'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Boxed'''
+|-
+|rowspan="5" |HKF08
+|[[Nissan 240SX (S14)]]
+|Burgundy
+|Details, Toyo Tires, #9, Surfer on sides, and DT on hood
+|[[RR6SPM]]
+|''The Fast and The Furious''
+|Base code(s): S32
+|[[File:Nissan Silvia 240SX (S14) (1a1) FF RR - HotWheels.jpg|center|100px]]
+|rowspan="5" |[[File:Fast and Furious Premium Bundle 3 - 2023 1.jpg|center|100px]]<br>[[File:Fast and Furious Premium Bundle 3 - 2023 3.jpg|center|100px]]<br>[[File:Fast and Furious Premium Bundle 3 - 2023 2.jpg|center|100px]]
+|-
+|[[Nissan Skyline GT-R R33|Nissan Skyline GT-R (BCNR33)]]
+|Yellow
+|Gray "ancient swordsman" tampo on sides. "7" Head and tail lights detail
+|[[RR10SP]]
+|''The Fast and The Furious''
+|Base code(s): S32
+|[[File:Nissan Skyline GT-R R33 (1e1) FF RR - HotWheels.jpg|center|100px]]
+|-
+|[[Volkswagen Jetta MK3]]
+|White
+|Original movie "Rocketman", "Sparco", "Toyo Tires", "4"
+|[[RR6SPM]]
+|''The Fast and The Furious''
+|Base code(s): S32
+|[[File:VW Jetta III 1995 (1a1) FF RR - HotWheels.jpg|center|100px]]
+|-
+|[[1999 Nissan Maxima]]
+|Dark blue
+| Detailed headlights and taillights, design on side
+|[[RR5SPM]]
+|''The Fast and The Furious''
+|Base code(s): S32
+|[[File:Nissan Maxima 1999 (1b) FF RR - HotWheels.jpg|center|100px]]
+|-
+|[[Ford F-150 SVT Lightning]]
+|Red
+|White "The Racers Edge, High Performance Auto Parts", detailed headlights and taillights
+|[[RRMag]]
+|''The Fast and The Furious''
+|Base code(s): S32
+|[[File:Ford F-150 SVT Lightning (1b1) FF RR - HotWheels.jpg|center|100px]]
+|}
+
+{{F&FPremium}}
+{{DEFAULTSORT:2020s}}
+[[Category:2023 Hot Wheels]]
+[[Category:Fast & Furious Series]]

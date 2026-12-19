@@ -1,0 +1,353 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JBL55
+|[[Aston Martin Vanquish]]
+|''Die Another Day''
+|''Tungsten Silver''
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): T38, T42, T43 
+|[[File:AstonMartinV12Vanquish.jpg|100px]]
+|[[File:JBL55.jpg|100px]]
+|-
+|JBL63
+|[[The Mystery Machine]]
+|''Scooby-Doo''
+|Turquoise
+|[[RRMag]]
+|''Identical to HCP18''<br>Base code(s): T38, T42I, T43I, T44I
+|[[File:TheMysteryMachine.jpg|100px]]
+|[[File:Premium Pop Culture 2025 Mix 1 The Mystery Machine Turquoise Indonesia JBL63.jpg|100px]]
+|-
+|JBL66
+|[[1968 Mazda Cosmo Sport]]
+|''Jay Leno's Garage''
+|White
+|[[SRR]]
+|''Similar to GJP82''<br>Base code(s): T39, T40, T41I, T43
+|[[File:1968MazdaCosmo.jpg|100px]]
+|[[File:JBL66.jpg|100px]]
+|-
+|JBL68
+|[[Kool Kombi]]
+|[[Mattel 80th Anniversary]]
+|Red
+|[[RR10SP]]
+|''Two different card variations''<br>Base code(s): T39, T42, T43, T45, U07
+|[[File:MattelKombi.jpg|100px]]
+|[[File:JBL68.jpg|100px]]<br>[[File:Image Not Available.jpg|100px]]
+|-
+|JBL71
+|[[K.I.T.T.]]
+|''Knight Rider''
+|Black
+|[[MD]]
+|''Identical to GRL67''<br>Base code(s): T38, T40I, T43, T49
+|[[File:KITT25.jpg|100px]]
+|[[File:JBL71.jpg|100px]]
+|-
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JBL65
+|[[Back to the Future Time Machine]]
+|''Back to the Future''
+|[[ZAMAC]]
+|[[TRR]]
+|''Identical to DJF49''<br>Base code(s): T49, T50I 
+|[[File:BTTF DMC.png|center|100px]]
+|[[File:Premium Pop Culture 2025 Mix 2 Back To The Future Time Machine ZAMAC Indonesia JBL65.jpg|100px]]
+|-
+|JBL74
+|[[The Beatles Yellow Submarine]]
+|''Yellow Submarine''
+|Yellow
+|[[Micro5SP]]
+|''Identical to FYP71''<br>Base code(s): T49, T50 
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Premium Pop Culture 2025 Mix 2 The Beatles Yellow Submarine Yellow Indonesia JBL74.jpg|100px]]
+|-
+|JBL79
+|[[1956 Corvette]]
+|''Barbie''
+|Barbie pink
+|[[DDRR|WWDDRR]]
+|''Identical to HRL24''<br>Base code(s): T47I, T49, T49I, T50I 
+|[[File:Corvette EV 1956Style Barbie.png|100x100px]]
+|[[File:Premium Pop Culture 2025 Mix 2 1956 Corvette Barbie Pink Indonesia JBL79.jpg|100px]]
+|-
+|JBL80
+|[[Mutt Cutts Van]]
+|''Dumb and Dumber''
+|Textured tan
+|[[RRSteelie]]
+|''Identical to HVJ35''<br>Base code(s): T45, T49, T50
+|[[File:Shaggin'Wagon.jpg|100px]]
+|[[File:Premium Pop Culture 2025 Mix 2 Mutt Cutts Van Tan Indonesia JBL80.jpg|100px]]
+|-
+|JBL81
+|[[Ghost Rider Charger]]
+|''Ghost Rider''
+|Black
+|[[RR5SP]]
+|Base code(s): T47I, T49, T50I, T51I 
+|[[File:Ghost Rider 2025.jpg|center|100x100px]]
+|[[File:Premium Pop Culture 2025 Mix 2 Ghost Rider Charger Matte Black Indonesia JBL81.jpg|100px]]
+|-
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HVJ38
+|[[1979 Dodge Ram Van]]
+|''Old School''
+|Black
+|[[RRMag]]
+|Base code(s): U02I
+|[[File:1979DodgeVan.jpg|100px]]
+|[[File:Premium Pop Culture 2025 Mix 3 1979 Dodge Ram Van Black Indonesia HVJ38.jpg|100px]]
+|-
+|HKC28
+|[[Nissan Skyline GT-R (BNR34)]]
+|''Gran Turismo 7''
+|White
+|[[RR6SPM]]
+|''Same as 2024''<br>Base code(s): U02I, U08I 
+|[[File:R34PaceCar.jpg|100px]]
+|[[File:Premium Pop Culture 2025 Mix 3 Nissan Skyline GT-R (BNR34) White Indonesia HKC28.jpg|100px]]
+|-
+|JBL69
+|[['66 Dodge A100]]
+|''Masters of the Universe''
+|Neon green
+|[[RRSteelie]]
+|Base code(s): U02I
+|[[File:JBL69.jpg|100px]]
+|[[File:Premium Pop Culture 2025 Mix 3 '66 Dodge A100 Neon Green Indonesia JBL69.jpg|100px]]
+|-
+|JBL70
+|[[Deadpool Scooter]]
+|''Deadpool''
+|Red
+|[[RRMC5]]
+|''Similar to GRL78''<br>Base code(s): U02I, U07I
+|[[File:DeadpoolScooter.jpg|100px]]
+|[[File:Premium Pop Culture 2025 Mix 3 Deadpool Scooter Red Indonesia JBL70.jpg|100px]]
+|-
+|JBL82
+|[[Ford Super De Luxe]]
+|''Back to the Future''
+|Black
+|[[SRR|WWSRR]]
+|''Similar to BDV06''<br>''Has a detachable pile of brown manure''<br>Base code(s): U02I, U03I, U07I 
+|[[File:HW-Entertainment_Series-Ford_Super_De_Luxe-Back_to_the_Future.jpg|100px]]
+|[[File:Premium Pop Culture 2025 Mix 3 Ford Super De Luxe Black Indonesia JBL82.jpg|100px]]
+|-
+|}
+
+==Mix 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JBL59
+|[['92 Jeep Wrangler Sahara]]
+|''Jurassic Park''
+|Gray
+|[[RRBL10SP|ORRRBL10SP]]
+|''Modified Casting''<br>Base code(s): U08I, U09I, U31I, U32I 
+|[[File:JP Jeep JP18 2025 cropped.jpg|100px]]
+|[[File:JP Jeep 18 2025 card.jpg|100px]]
+|-
+|HXF04
+|[[TMNT Party Wagon|Party Wagon]]
+|''Teenage Mutant Ninja Turtles''
+|Yellow
+|[[MD]]
+|''Identical to GJR50''<br>Base code(s): U08I, U09I, U10I, U14I, U17I
+|[[File:TMNT Party Wagon 2025 Cropped.jpg|100px]]
+|[[File:TMNT PW 2025 card.jpg|100px]]
+|-
+|JBL62
+|[['71 Porsche 911]]
+|''Top Gun: Maverick''
+|Silver
+|[[RRLW5]]
+|Base code(s): U08I, U09I, U16I, U17I
+|[[File:TG Porsche 911 silver 2025 cropped.jpg|100px]]
+|[[File:TG Porsche 2025 card.jpg|100px]]
+|-
+|JBL64
+|[[HW Tour Bus]]
+|''Headbangers Ball''
+|Black
+|[[MiniRR6SPM]]
+|Base code(s): U07I, U09I, U22I 
+|[[File:Tour Bus HB 2025 cropped.jpg|100px]]
+|[[File:HB HWTB 2025 card.jpg|100px]]
+|-
+|JBL77
+|[[Grumman F-14 Tomcat|Combat Jet Skystriker (Grumman F-14 Tomcat)]]
+|''G.I. Joe''
+|Ivory
+|None
+|Base code(s): U08I, U09I 
+|[[File:CJS aka Grumman F-14 Tomcat 100 2025 cropped.jpg|100px]]
+|[[File:CJS aka F-14 Gijoe 2025 card.jpg|100px]]
+|-
+|}
+
+==Mix 5==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JBL58
+|[[2021 BMW M5]]
+|''Mission Impossible: Dead Reckoning''
+|''Singapore Grey Metallic''
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): U19I, U23I, U26I
+|[[File:2021BMWM5.jpg|100px]]
+|[[File:20250708211418.jpg|100px]]
+|-
+|HVJ50
+|[[Action Comics 1 Sedan|Action Comics #1 - Action Sedan]]
+|''Action Comics #1''
+|Green
+|[[RRSteelie|RRS]]
+|Base code(s): U23I, U24I
+|[[File:2024PC-ActionSedan (Large).JPG|100px]]
+|[[File:Premium Pop Culture 2025 Mix 5 Action Comics 1 - Action Sedan Indonesia HVJ50.jpg|100px]]
+|-
+|JBL67
+|[[2016 Ford GT Race]]<!-- "Course" is French for race -->
+|''Forza''
+|Black
+|[[RR10SP]]
+|Base code(s): U21I, U23I
+|[[File:ForzaFordGTLMGTE.jpg|100px]]
+|[[File:20250708211406.jpg|100px]]
+|-
+|JBL75
+|[[Lamborghini Huracán LP 620-2 Super Trofeo]]
+|''Gran Turismo''
+|Metalflake Gold
+|[[RR10SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): U21I, U23I, U26I
+|[[File:LamborghiniHuracánGT3.jpg|100px]]
+|[[File:0250708211412.jpg|100px]]
+|-
+|JBL76
+|[[Back to the Future - 1955|Back to the Future Time Machine - 1955]]
+|''Back to the Future Part III''
+|Metalflake Silver
+|[[BTTFRW]]
+|''Identical to HCP22''<br>Base code(s): U23I, U26I 
+|[[File:2025 BTTF 50s.jpg|100px]]
+|[[File:20250708211400.jpg|100px]]
+|-
+|}
+
+==Mix 6==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JBL56
+|[[Airwolf Helicopter]]
+|''Airwolf''
+|Black
+|None
+|''New Casting''<br>Base code(s): U33I, U34I
+|[[File:Airwolf.jpg|100px]]
+|[[File:Premium Pop Culture 2025 Mix 6 Airwolf Helicopter Indonesia JBL56.jpg|100px]]
+|-
+|JBL57
+|[[Quadra Turbo-R V-Tech]]
+|''Cyberpunk 2077''
+|Black
+|[[RRA]]/[[RR6SPM]]
+|''New Casting''<br>Base code(s): U31I, U33I, U34I
+|[[File:Quadra.jpg|100px]]
+|[[File:JBL57.jpg|100px]]
+|-
+|JBL78
+|[[Citroën H Van|Citroën Type H]]
+|''The Nightmare Before Christmas''
+|Purple
+|[[RR8SP]]
+|Base code(s): U31I, U33I, U34I
+|[[File:NightmareVan.jpg|100px]]
+|[[File:JBL78.jpg|100px]]
+|-
+|JBL83
+|[[TV Series Batmobile]]
+|''Batman''
+|Metalflake midnight blue
+|[[RR5SPM]]
+|''Identical to HCP10''<br>Base code(s): U33I, U34I
+|[[File:TVBatmobile.jpg|100px]]
+|[[File:JBL83.jpg|100px]]
+|-
+|JBL84
+|[[Snoopy]]
+|''Peanuts''
+|Red
+|[[RR5SP]]
+|''Identical to HVJ42''<br>Base code(s): U31I, U33I, U34I
+|[[File:2025 JBL84 o4.jpg|100px]]
+|[[File:JBL84 r1.jpg|100px]]
+|-
+|}
+
+{{PopCulture}}
+[[Category:Pop Culture]]
+[[Category:Hot Wheels Premium Series/ Sets]]
+[[Category:2025 Hot Wheels]]
+{{DEFAULTSORT:2020s}}

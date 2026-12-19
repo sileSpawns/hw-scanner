@@ -1,0 +1,72 @@
+==Vehicles==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid;  |'''Toy #'''
+! style="border-style: none none solid solid;  |'''Casting Name'''
+! style="border-style: none none solid solid;  |'''Color'''
+! style="border-style: none none solid solid;  |'''Tampo'''
+! style="border-style: none none solid solid;  |'''Wheel Type'''
+! style="border-style: none none solid solid;  |'''Notes'''
+! style="border-style: none none solid solid;  |'''Photo Loose'''
+! style="border-style: none none solid solid;  |'''Photo Carded'''
+|-
+|JTG67
+|[[2001 BMW M3 GTR]]
+|[[Spectraflame]] blue
+|Detailed headlights and taillights, blue, white and orange diagonals, Hot Wheels logo "1" on sides
+|[[RR10SPM]]
+|
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|JTG68
+|[['69 COPO Corvette]]
+|[[Spectraflame]] blue
+|Detailed headlights and taillights, blue, white and orange diagonals, Hot Wheels logo "2" on sides
+|[[RR10SP]]
+|
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|
+|[[2023 Nissan Z GT4]]
+|[[ZAMAC]]
+|Detailed headlights and taillights, blue, white and orange diagonals, Hot Wheels logo "3" on sides
+|[[RR10SPM]]
+|
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|
+|
+|
+|
+|
+|
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|
+|[[Porsche 935 (2022)|Porsche 935]]
+|[[Spectraflame]] blue
+|Detailed headlights and taillights, blue, white and orange diagonals, Hot Wheels logo "5" on sides
+|[[RR]]
+|
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|
+|
+|
+|
+|
+|
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|}
+
+{{Mail-In/CollectorEdition}}
+[[Category:2027 Hot Wheels]]
+[[Category:Mail-in Promotions]]
+[[Category:Hot Wheels by Series]]

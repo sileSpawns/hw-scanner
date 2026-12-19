@@ -1,0 +1,239 @@
+==Mountain Drifters==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JRP82
+|1/5
+|[[Nissan Silvia (S13)]]
+|Royal blue
+|[[RR6SPM]]
+|Base code(s): V35A, V38A
+|[[File:ItashaSilvia.jpg|center|100px]]
+|[[File:Car Culture 2027 Mountain Drifters Nissan Silvia (S13) Thailand JRP82.jpg|center|100px]]
+|-
+|JRP71
+|2/5
+|[[1995 Mitsubishi Lancer Evolution III]]
+|''Scotia White''
+|[[RR5SPM]]
+|''New Casting''<br>Base code(s): V35A, V38A
+|[[File:MitsubishiLancerEvolutionIII.jpg|center|100px]]
+|[[File:Car Culture 2027 Mountain Drifters 1995 Mitsubishi Lancer Evolution III Thailand JRP71.jpg|center|100px]]
+|-
+|JRP81
+|3/5
+|[[LB-Kaido Works Nissan R32 Skyline GT-R]]
+|White
+|[[RRY7]]
+|Base code(s): V35A, V38A
+|[[File:LiquiMolyGT-R.jpg|center|100px]]
+|[[File:Car Culture 2027 Mountain Drifters LB-Kaido Works Nissan R32 Skyline GT-R Thailand JRP81.jpg|center|100px]]
+|-
+|JRP80
+|4/5
+|[[Mazda RX7 FC Pandem]]
+|Orange
+|[[MiniRR5SPM]]
+|Base code(s): V35A, V38A
+|[[File:MazdaPandem.jpg|center|100px]]
+|[[File:Car Culture 2027 Mountain Drifters Mazda RX7 FC Pandem Thailand JRP80.jpg|center|100px]]
+|-
+|JRP83
+|5/5
+|[[Toyota Stout Drift Truck]]
+|White
+|[[MiniC4SP]]
+|Base code(s): V35A, V38A
+|[[File:TRDStoutDrift.jpg|center|100px]]
+|[[File:Car Culture 2027 Mountain Drifters Toyota Stout Drift Truck Thailand JRP83.jpg|center|100px]]
+|-
+|JRP84
+|0/5
+|[[LB-Kaido Works Nissan R32 Skyline GT-R]]
+|Matte black
+|[[RRY7]]
+|''Chase''<br>Base code(s): V36A
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|}
+
+==Exotic Envy==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JRP72
+|1/5
+|[[1999 Pagani Zonda C12 S]]
+|''Grigio Montecarlo''
+|[[RRSPLIT6]]
+|''New Casting''<br>Base code(s): V44A, V45A
+|[[File:PaganiZondaC12S.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRP73
+|2/5
+|[[Ferrari F40 (2027)|Ferrari F40]]
+|''Rosso Corsa''
+|[[RRE]]
+|''New Casting''<br>Base code(s): V43A, V45A
+|[[File:FerrariF40.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRP85
+|3/5
+|[['94 Bugatti EB110 SS]]
+|''Giallo Bugatti''
+|[[RR6SPM]]
+|Base code(s): V44A
+|[[File:1994BugattiEB110.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRP86
+|4/5
+|[[1997 Porsche 911 GT1|'97 Porsche 911 GT1]]
+|''Fern White''
+|[[RRY7]]
+|Base code(s): V43A, V45A
+|[[File:1997Porsche911GT1.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRP87
+|5/5
+|[['92 Dodge Viper RT/10|Dodge Viper RT/10]]
+|''Viper Blue''
+|[[RR3SP]]
+|''New Die-Cast Chassis''<br>Base code(s): V43A, V45A
+|[[File:1992DodgeViperRT10.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRP88
+|0/5
+|[[Ferrari F40 (2027)|Ferrari F40]]
+|Matte ''Nero''
+|[[RRE]]
+|''Chase''<br>Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|}
+
+==Canyon Warriors==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JRP89
+|1/5
+|[[2023 Toyota GR Corolla|'23 Toyota GR Corolla]]
+|''Heavy Metal''
+|[[RR10SPM]]
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRP90
+|2/5
+|[['24 Honda Civic Type-R|'24 Honda Civic Type R]]
+|''Boost Blue''
+|[[RR6SPM]]
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRP91
+|3/5
+|[[2022 Porsche 911 GT3 RS]]
+|''Python Green''
+|[[RR5SPM]]
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRP92
+|4/5
+|[[2012 Mercedes-Benz C 63 AMG Coupe Black Series|2012 Mercedes-Benz C 63 AMG Coupé Black Series]]
+|''Diamond White''
+|[[RR5SPM]]
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JWV22
+|5/5
+|[[2016 BMW M2]]
+|''Sunset Orange''
+|[[RR10SPM]]
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRP93
+|0/5
+|[[2022 Porsche 911 GT3 RS]]
+|Matte black
+|[[RR5SPM]]
+|''Chase''<br>Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+==Modern Classics==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JRP96
+|?/5
+|[['89 Porsche 944 Turbo]]
+|Cream
+|[[RRLW5]]
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRP95
+|?/5
+|[[1995 Toyota MR2 TRD 2000 GT]]
+|Red
+|[[RR6SPM]]
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+{{CarCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:Car Culture]]
+[[Category:Car Culture by Year]]
+[[Category:Hot Wheels by Series]]

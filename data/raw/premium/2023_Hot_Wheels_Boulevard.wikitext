@@ -1,0 +1,318 @@
+== Mix 1 ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|HKF14
+|66
+|[[2020 Ford Mustang Shelby GT500|'20 Ford Shelby GT500]]
+|''Oxford White''
+|[[RR10SPM]]
+|''New Die-cast Chassis''<br>Base code(s): R51, S01
+|[[File:'20FordShelbyGT500.jpg|center|100px]]
+|[[File:HKF14.jpg|center|100px]]
+|-
+|HKF13
+|67
+|[[Volkswagen Caddy]]
+|Red
+|[[MiniC4SP]]
+|Base code(s): R51, S02
+|[[File:VWCaddyTruck.jpg|center|100px]]
+|[[File:HKF13.jpg|center|100px]]
+|-
+|HKF15
+|68
+|[[Dodge Van]]
+|Black
+|[[RR5SP]]
+|''New Die-cast Chassis''<br>Base code(s): R51, S02
+|[[File:1994DodgeRamVan.jpg|center|100px]]
+|[[File:HKF15.jpg|center|100px]]
+|-
+|HKF16
+|69
+|[['98 Subaru Impreza 22B STi-Version]]
+|Metalflake yellow
+|[[RR5SPM|GRR5SPM]]
+|Base code(s): R51, S01, S02
+|[[File:Subaru22B.jpg|center|100px]]
+|[[File:HKF16.jpg|center|100px]]
+|-
+|HKF21
+|70
+|[[LB-ER34 Super Silhouette Nissan Skyline]]
+|White
+|[[RR5SPM]]
+|Base code(s): R51, S01, S02
+|[[File:LBWKR34.jpg|center|100px]]
+|[[File:HKF21.jpg|center|100px]]
+|-
+|}
+
+== Mix 2 ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|HKF17
+|71
+|[['93 Ford Escort RS Cosworth]]
+|''Diamond White''
+|[[RRA]]
+|''New Casting''<br>Base code(s): S10, S11
+|[[File:'93FordEscortRSCosworth.jpg|center|100px]]
+|[[File:HKF17.jpg|center|100px]]
+|-
+|HKF18
+|72
+|[[Volkswagen T1 Panel Bus]]
+|Teal
+|[[RRLW5]]
+|Base code(s): S10, S11
+|[[File:VWT1Panel.jpg|center|100px]]
+|[[File:HKF18.jpg|center|100px]]
+|-
+|HKF19
+|73
+|[['99 Honda Civic Type R (EK9)]]
+|''Championship White''
+|[[RR6SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): S10, S11
+|[[File:HondaEK9.jpg|center|100px]]
+|[[File:HKF19.jpg|center|100px]]
+|-
+|HKF20
+|74
+|[['96 Chevrolet Impala SS|'96 Chevy Impala SS]]
+|Black
+|[[RR5SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): S10, S11
+|[[File:'96ChevyImpala.jpg|center|100px]]
+|[[File:HKF20.jpg|center|100px]]
+|-
+|HKF22
+|75
+|[['04 Mazda Mazdaspeed Miata]]
+|''Classic Red''
+|[[MiniRR5SPM]]
+|''New Casting''<br>Base codes: S10, S11, S12
+|[[File:'04MazdaMX-5.jpg|center|100px]]
+|[[File:HKF22.jpg|center|100px]]
+|-
+|}
+
+== Mix 3 ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|HKF23
+|76
+|[[2012 Mercedes-Benz C 63 AMG Coupe Black Series|'12 Mercedes-Benz C 63 AMG Coupe Black Series]]
+|''Solarbeam Yellow''
+|[[RR5SPM]]
+|Base code(s): S17
+|[[File:C63AMG.jpg|center|100px]]
+|[[File:HKF23.jpg|center|100px]]
+|-
+|HKF12
+|77
+|[['77 Holden Torana A9X]]
+|White
+|[[MiniRR6SPM]]
+|''New Casting''<br>Base code(s): S17, S18
+|[[File:HoldenToranaA9X.jpg|center|100px]]
+|[[File:HKF12.jpg|center|100px]]
+|-
+|HKF28
+|78
+|[[Toyota AE86 Sprinter Trueno]]
+|Black
+|[[MiniRR6SPM]]
+|Base code(s): 
+S17, S18
+|[[File:ADVANAE86.jpg|center|100px]]
+|[[File:HKF28.jpg|center|100px]]
+|-
+|HKF26
+|79
+|[[Mitsubishi Lancer Evolution VI]]
+|Red
+|[[RR10SPM]]
+|Base code(s): S16
+|[[File:EvoVITMEdition.jpg|center|100px]]
+|[[File:HKF26.jpg|center|100px]]
+|-
+|HKF24
+|80
+|[['91 GMC Syclone]]
+|Celeste
+|[[RRPrf]]
+|Base code(s): S16
+|[[File:GMCSyclone.jpg|center|100px]]
+|[[File:HKF24.jpg|center|100px]]
+|-
+|}
+
+== Mix 4 ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|HKF30
+|81
+|[[Audi S4 quattro]]
+|''Pearlescent White''
+|[[RR10SPM|BRR10SPM]]
+|Base code(s): S33, S36
+|[[File:2000AudiS4.jpg|center|100px]]
+|[[File:HKF30.jpg|center|100px]]
+|-
+|HKF34
+|82
+|[[Porsche 911 Turbo (930)]]
+|Yellow
+|[[RRE]]
+|Base code(s): S32, S34, S35
+|[[File:Porsche930.jpg|center|100px]]
+|[[File:HKF34.jpg|center|100px]]
+|-
+|HKF25
+|83
+|[['70 Dodge Hemi Challenger]]
+|Black
+|[[RRSteelie]]
+|Base code(s): S32, S36
+|[[File:HemiChallenger.jpg|center|100px]]
+|[[File:HKF25.jpg|center|100px]]
+|-
+|HWW12
+|84
+|[[Mercedes-Benz 190 E 2.5-16]]
+|Evergreen
+|[[RREx]]
+|Base code(s): S32, S34, S36
+|[[File:Mercedes190E.jpg|center|100px]]
+|[[File:HWW12.jpg|center|100px]]
+|-
+|HKF31
+|85
+|[[Nissan Silvia (S15)|Nissan Silvia (S15 NISMO R-Tune Proto)]]
+|Silver
+|[[RR5SPM]]
+|Base code(s): S33, S36
+|[[File:NISMOS15.jpg|center|100px]]
+|[[File:HKF31.jpg|center|100px]]
+|-
+|}
+
+== Mix 5 ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid; |'''Toy #'''
+! style="border-style: none none solid solid; |'''Series #'''
+! style="border-style: none none solid solid; |'''Casting Name'''
+! style="border-style: none none solid solid; |'''Body Color'''
+! style="border-style: none none solid solid; |'''Wheel Type'''
+! style="border-style: none none solid solid; |'''Notes'''
+! style="border-style: none none solid solid; |'''Photo Loose'''
+! style="border-style: none none solid solid; |'''Photo Carded'''
+|-
+|HKF32
+|86
+|[['67 Ford Anglia Racer]]
+|Pearl blue
+|[[C4SPRR]]
+|''New Casting''<br>Base code(s): S42, S43, S44
+|[[File:FordAngliaRacer.jpg|center|100px]]
+|[[File:HKF32.jpg|center|100px]]
+|-
+|HKF36
+|87
+|[[Porsche 935 (2022)|Porsche 935]]
+|Red
+|[[RRA]]
+|Base code(s): S41
+|[[File:Salzburg935.jpg|center|100px]]
+|[[File:HKF36.jpg|center|100px]]
+|-
+|HKF27
+|88
+|[['96 Honda Accord]]
+|Red
+|[[RR5SPM]]
+|''New Casting''<br>Base code(s): S41, S43
+|[[File:HondaAccordJTCC.jpg|center|100px]]
+|[[File:HKF27.jpg|center|100px]]
+|-
+|HKF33
+|89
+|[['95 Toyota Celica GT-Four]]
+|White
+|[[RR6SPM]]
+|Base code(s): S41
+|[[File:ToyotaCelicaGT-FourTRD.jpg|center|100px]]
+|[[File:HKF33.jpg|center|100px]]
+|-
+|HYF05
+|90
+|[[2023 Nissan Z|'23 Nissan Z]]
+|''Seiran Blue''
+|[[RR10SPM]]
+|Base code(s): S41
+|[[File:NissanRZ34.jpg|center|100px]]
+|[[File:HYF05.jpg|center|100px]]
+|-
+|}
+
+==Boxed Set==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Cover'''
+! style="border-style: none none solid solid" |'''Inside Cover'''
+! style="border-style: none none solid solid" |'''Display'''
+! style="border-style: none none solid solid" |'''Back'''
+|-
+|HKF11
+|
+|[[File:Image Not Available.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|}
+
+{{Boulevard}}
+{{DEFAULTSORT:2020s}}
+[[Category:Hot Wheels Boulevard]]
+[[Category:Hot Wheels Boulevard by Year]]
+[[Category:Hot Wheels by Series]]

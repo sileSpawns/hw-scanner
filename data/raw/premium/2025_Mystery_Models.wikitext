@@ -1,0 +1,245 @@
+==Series 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" | '''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Photo'''
+! style="border-style: none none solid solid" |'''Sticker'''
+|-
+|1
+|[[Porsche 911 Carrera RS 2.7]]
+|Light Blue
+|JCL00
+|[[File:Porsche 911 Carrera RS (2025).jpg|center|100px]]
+|[[File:2025-MMs1 JCL00 RS 2.7 sticker.jpg|center|100px]]
+|-
+|2
+|[[Nissan Skyline RS (KDR30)]]
+|White
+|JCL03
+|[[File:Nissan Skyline Mystery Models 2025.jpg|center|100px]]
+|[[File:Nissan Skyline Sticker.jpg|center|100px]]
+|-
+|3
+|[[Mini Cooper|Morris Mini]]
+|Green 
+|JCL02
+|[[File:Morris Mini Mystery Models 2025.jpg|center|100px]]
+|[[File:Morris Mini Sticker.jpg|center|100px]]
+|-
+|4
+|[[Amazoom]]
+|Light Gray 
+|JCK95
+|[[File:Amazoom Mystery Models 2025.jpg|center|100px]]
+|[[File:Amazoom Sticker.jpg|center|100px]]
+|-
+|5
+|[[Track Ripper]]
+|Teal
+|JCK98
+|[[File:Mm1 25 5.png|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|6
+|[[Electro Silhouette]]
+|Gold/Champagne
+|JCK96
+|[[File:Mm1 25 6.png|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|7
+|[[Gruppo x24]]
+|Green 
+|JCL01
+|[[File:Mm1 25 7.png|center|100px]]
+|[[File:2025 Mystery sticker Gruppie.JPG|center|100px]]
+|-
+|8
+|[[Formul8r]]
+|Magenta
+|JCK99
+|[[File:Mm1 25 8.png|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|9
+|[[Count Muscula]]
+|Burgundy 
+|JCK97
+|[[File:Mm1 25 9.png|center|100px]]
+|[[File:2025 Mystery sticker Count.JPG|center|100px]]
+|-
+|10
+|[[Hot Wired]]
+|Orange 
+|JCL04
+|[[File:Mm1 25 10.png|center|100px]]
+|[[File:DSC01218.jpg|center|100px]]
+|}
+
+==Series 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" | '''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Photo'''
+! style="border-style: none none solid solid" |'''Sticker'''
+|-
+|1
+|[[VW Bug|Volkswagen Beetle]]
+|Dark Green
+|JCL13
+|[[File:Volkswagen Beetle 2025 Mystery Models Mix 2.jpg|center|100px]]
+|[[File:Volkswagen Beetle Sticker.jpg|center|100px]]
+|-
+|2
+|[['72 Stingray Convertible]]
+|Blue
+|JCL14
+|[[File:'72 Stingray Convertible Mystery Model 2025 Mix 2.jpg|center|100px]]
+|[[File:'72 Stingray Convertible Mystery Model 2025 Mix 2 Sticker.jpg|center|100px]]
+|-
+|3
+|[['33 Ford Lo Boy]]
+|Black
+|JCL05
+|[[File:'33 Ford Lo Boy Mystery Model 2025 Mix 2.jpg|center|100px]]
+|[[File:'33 Ford Lo Boy Mystery Model 2025 Mix 2 Sticker.jpg|center|100px]]
+|-
+|4
+|[[Bone Shaker]]
+|Tan
+|JCL08
+|[[File:Bone Shaker Mystery Model 2025 Mix 2.jpg|center|100px]]
+|[[File:Bone Shaker Mystery Model 2025 Mix 2 Sticker.jpg|center|100px]]
+|-
+|5
+|[[Pharodox]]
+|Blue
+|JCL10
+|[[File:Pharadox 25.jpg|center|100px]]
+|[[File:Pharadox 25 sticker.jpg|center|100px]]
+|-
+|6
+|[[Track Hammer]]
+|Slate
+|JCL12
+|[[File:2025 Track Hammer.jpg|center|100px]]
+|[[File:Track Hammer sticker.jpg|center|100px]]
+|-
+|7
+|[[Project Speeder]]
+|Metalflake byzantium
+|JCL11
+|[[File:2025HWMysteryModelsSeries2Num7 ProjectSpeeder.jpg|center|100px]]
+|[[File:2025HWMysteryModelsSeries2Num7 ProjectSpeederSticker.jpg|center|100px]]
+|-
+|8
+|[[Speed Spider]]
+|Gold
+|JCL06
+|[[File:speed spider 25.jpg|center|100px]]
+|[[File:speed spider 25 sticker.jpg|center|100px]]
+|-
+|9
+|[[Maximum Leeway]]
+|Red
+|JCL07
+|[[File:Max lee 25.jpg|center|100px]]
+|[[File:Max lee 25 sticker.jpg|center|100px]]
+|-
+|10
+|[[Fangster]]
+|Ivory glow-in-the-dark
+|JCL09
+|[[File:Fangster 2025.JPG|center|100px]][[File:Fangster 2025 Glow.JPG|center|100px]]
+|[[File:Fangster 2025 Sticker.jpg|center|100px]]
+|-
+|}
+
+==Series 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" | '''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Photo'''
+! style="border-style: none none solid solid" |'''Sticker'''
+|-
+|1
+|[[Lamborghini Aventador J]]
+|''Arancio Xanto''
+|JCL23
+|[[File:2025 Mystery Models AventadorJ front.jpg|center|100px]]
+|[[File:2025 Mystery Models AventadorJ sticker.jpg|center|100px]]
+|-
+|2
+|[[Aston Martin Valhalla Concept]]
+|Metalflake dark green pearl
+|JCL22
+|[[File:2025 Valhalla Concept.jpg|center|100px]]
+|[[File:2025 Valhalla Concept sticker.jpg|center|100px]]
+|-
+|3
+|[[Lotus Emira]]
+|Metalflake ''Shadow Grey''
+|JCL19
+|[[File:Lotus Emira Mystery 2025 Ser3.png|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|4
+|[[Mach It Go]]
+|Clear black
+|JCL21
+|[[File:2025S304 Mach It Go.jpg|center|100px]]
+|[[File:2025S304 sticker.jpg|center|100px]]
+|-
+|5
+|[[Driftsta]]
+|Teal
+|JCL15
+|[[File:2025S305 Driftsta.jpg|center|100px]]
+|[[File:2025S305 sticker.jpg|center|100px]]
+|-
+|6
+|[[HW Warp Speeder]]
+|Navy blue
+|JCL24
+|[[File:2025S306 HW Warp Speeder.jpg|center|100px]]
+|[[File:2025S306 sticker.jpg|center|100px]]
+|-
+|7
+|[[Mach Speeder]]
+|White
+|JCL17
+|[[File:2025S307 Mach Speeder.jpg|center|100px]][[File:2025 Mach Speeder Glow.JPG|center|100px]]
+|[[File:2025S307 sticker.jpg|center|100px]]
+|-
+|8
+|[[DAVancenator]]
+|Black
+|JCL18
+|[[File:2025S308 DAVancenator.jpg|center|100px]][[File:Davancentor Mystery Glow.JPG|center|100px]]
+|[[File:2025S308 sticker.jpg|center|100px]]
+|-
+|9
+|[[Cosmic Coupe]]
+|Navy blue
+|JCL20
+|[[File:2025S309 Cosmic Coupe.jpg|center|100px]][[File:Cosmic Coupe Mystery Glow.JPG|center|100px]]
+|[[File:2025S309 sticker.jpg|center|100px]]
+|-
+|10
+|[[Rollin' Solo]]
+|Violet
+|JCL16
+|[[File:2025S310 Rollin' Solo.jpg|center|100px]][[File:Rollin' Solo Mystery Glow.JPG|center|100px]]
+|[[File:2025S310 sticker.jpg|center|100px]]
+|-
+|}
+{{MysteryModels}}
+{{DEFAULTSORT:2020s}}
+[[Category:Hot Wheels by Series]]
+[[Category:Mystery Models]]

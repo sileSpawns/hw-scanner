@@ -1,0 +1,153 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JRN76
+| rowspan="2" |Ferrari
+|[[Ferrari GTO]]
+|''Rosso Corsa''
+|[[RRE]]
+|''New Casting''<br>Base code(s): V37A, V38A
+|[[File:Ferrari288GTO.jpg|center|100px]]
+| rowspan="2" |[[File:Image Not Available.jpg|center|100px]]
+|-
+|[[Ferrari 250 GTO (2025)|Ferrari 250 GTO]]
+|''Rosso Corsa''
+|[[RREURO]]
+|Base code(s): V37A, V38A
+|[[File:1962Ferrari250GTO.jpg|center|100px]]
+|-
+| rowspan="2" |JRN77
+| rowspan="2" |Performance Sedans
+|[[Mercedes-Benz 500 E]]
+|Black
+|[[RRE]]
+|Base code(s): V38A
+|[[File:Image Not Available.jpg|center|100px]]
+| rowspan="2" |[[File:Image Not Available.jpg|center|100px]]
+|-
+|[[1991 BMW M5|'91 BMW M5]]
+|Red
+|[[RRE]]
+|Base code(s): V38A
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+| rowspan="2" |JRN86
+| rowspan="2" |BRE
+|[[Fairlady 2000|Datsun Fairlady 2000]]
+|White
+|[[RR8SP]]
+|Base code(s): V36A, V37A, V38A
+|[[File:Image Not Available.jpg|center|100px]]
+| rowspan="2" |[[File:Image Not Available.jpg|center|100px]]
+|-
+|[[Custom Datsun 240Z]]
+|White
+|[[C4SPRR]]
+|Base code(s): V37A, V38A
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JRN82
+| rowspan="2" |Audi Avant
+|[[2001 Audi RS4 Avant]]
+|''Nogaro Blue''
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+| rowspan="2" |[[File:Image Not Available.jpg|center|100px]]
+|-
+|[[Audi RS 6 Avant]]
+|''Nardo Grey''
+|[[RR10SPM]]
+|Base code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+| rowspan="2" |JRN80
+| rowspan="2" |Acura NSX
+|[[Acura NSX GT3]]
+|White
+|[[RR6SPM]]
+|Base code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+| rowspan="2" |[[File:Image Not Available.jpg|center|100px]]
+|-
+|[[Acura NSX]]
+|White
+|[[RR5SPM]]
+|Base code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+| rowspan="2" |JRN81
+| rowspan="2" |Ford F-Series
+|[[Ford F-150 SVT Lightning|'99 Ford F-150 SVT Lightning]]
+|''Bright Amber Metallic''
+|[[RR5SPM]]
+|Base code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+| rowspan="2" |[[File:Image Not Available.jpg|center|100px]]
+|-
+|[['49 Ford F1]]
+|Blue
+|[[RR5SP]]
+|Base code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JRN84
+| rowspan="2" |Pontiac Firebird
+|[[Custom '67 Pontiac Firebird]]
+|''Regimental Red''
+|[[RR6SPM]]
+|Base code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+| rowspan="2" |[[File:Image Not Available.jpg|center|100px]]
+|-
+|[[2002 Pontiac Firebird]]
+|Black
+|[[RREURO]]
+|Base code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+{{CarCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:Car Culture]]
+[[Category:Car Culture by Year]]
+[[Category:Hot Wheels by Series]]
+[[Category:2027 Hot Wheels]]

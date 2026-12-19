@@ -1,0 +1,326 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Tampos'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|JBL94
+|[[1970 Chevrolet Chevelle SS|1970 Chevelle SS]]
+|Matte gray
+|Detailed headlights, taillights and trim
+|[[RR5SP]]
+|''Fast & Furious''
+|''Identical to GBW86''<br>Base code(s): T38, T39
+|[[File:1970ChevelleSS.jpg|100px]]
+|[[File:Premium Fast & Furious 2025 Mix 1 1970 Chevelle SS Matte Gray Thailand JBL94.jpg|100px]]
+|-
+|2/5
+|JBL85
+|[[2003 Dodge Viper SRT-10|2003 Dodge Viper SRT 10]]
+|''Viper Red''
+|Detailed headlights, taillights and trim
+|[[RR10SPM]]
+|''The Fast & the Furious: Tokyo Drift''
+|''New Casting''<br>Base code(s): T38, T39
+|[[File:2003DodgeViper.jpg|100px]]
+|[[File:Premium Fast & Furious 2025 Mix 1 2003 Dodge Viper SRT10 Viper Red Thailand JBL85.jpg|100px]]
+|-
+|3/5
+|JBL91
+|[[Nissan 370Z]]
+|Silver
+|Detailed headlights, carbon fiber details on hood, Nissan Z emblem on sides
+|[[RR10SPM]]
+|''Fast Five''
+|''New Die-Cast Chassis''<br>Base code(s): T38, T39
+|[[File:2010Nissan370Z.jpg|100px]]
+|[[File:Premium Fast & Furious 2025 Mix 1 Nissan 370Z Silver Thailand JBL91.jpg|100px]]
+|-
+|4/5
+|JBL98
+|[[Land Rover Defender 110 Hard Top|Land Rover Defender 110]]
+|Matte black
+|Detailed Lights, "FNF110" rear license plate
+|[[RR8DOT|ORRR8DOT]]
+|''The Fate of the Furious''
+|''Identical to GBW97''<br>Base code(s): T38, T39, T44
+|[[File:LandRover110.jpg|100px]]
+|[[File:Premium Fast & Furious 2025 Mix 1 Land Rover Defender 110 Matte Black Thailand JBL98.jpg|100px]]
+|-
+|5/5
+|JBL92
+|[[McLaren Senna]]
+|''Delta Red''
+|Detailed headlights, taillights and trim
+|[[RR10SP]]
+|''Fast X''
+|Base code(s): T38, T39
+|[[File:2019McLarenSenna.jpg|100px]]
+|[[File:Premium Fast & Furious 2025 Mix 1 McLaren Senna Vermillion Red Thailand JBL92.jpg|100px]]
+|-
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Tampos'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|JBL93
+|[['95 Mazda RX-7|Mazda RX-7 FD]]
+|White
+|Detailed taillights and trim, HKS logo on sides
+|[[RR5SPM]]
+|''The Fast and the Furious''
+|''Identical to HKD22''<br>Base code(s): T50A, U03A, U06A
+|[[File:MazdaRX-7HKS.jpg|100px]]
+|[[File:Premium Fast & Furious 2025 Mix 2 Mazda RX-7 FD White Thailand JBL93.jpg|100px]]
+|-
+|2/5
+|JBL97
+|[[Nissan Skyline GT-R (BNR32)]]
+|Black
+|Detailed headlights, taillights and trim
+|[[RR6SPM]]
+|''Furious 7''
+|''Identical to GBW79''<br>Base code(s): T50A, U04A
+|[[File:20250711102652.jpg|100x100px]]
+|[[File:Premium Fast & Furious 2025 Mix 2 Nissan Skyline GT-R (BNR32) Black Thailand JBL97.jpg|100px]]
+|-
+|3/5
+|JBL96
+|[['20 Dodge Charger Hellcat|2020 Dodge Charger Hellcat]]
+|Gray
+|Detailed headlights, taillights and trim
+|[[RR6SPM]]
+|''Fast X''
+|Base code(s): T50A
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Premium Fast & Furious 2025 Mix 2 2020 Dodge Charger Hellcat Gray Thailand JBL96.jpg|100px]]
+|-
+|4/5
+|JBM04
+|[[Alfa Romeo Giulia Sprint GTA]]
+|Orange
+|Detailed headlights and taillights, black stripe down body
+|[[SRR]]
+|''Fast X''
+|''Identical to HKD29''<br>Base code(s): T50A, U06N, U09N
+|[[File:JBM04.jpg|100px]]
+|[[File:Premium Fast & Furious 2025 Mix 2 Alfa Romeo Giulia Sprint GTA Orange Thailand JBM04.jpg|100px]]
+|-
+|5/5
+|JBL95
+|[[1966 Chevy Impala]]
+|Lavender
+|Detailed headlights, taillights and trim
+|[[RR5SP]]
+|''Fast X''
+|Base code(s): T50A, U03A, U06A
+|[[File:JBL95.jpg|100px]]
+|[[File:Premium Fast & Furious 2025 Mix 2 1966 Chevy Impala Lavender Thailand JBL95.jpg|100px]]
+|-
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Tampos'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|JBL99
+|[[Nissan 240SX (S14)]]
+|Burgundy
+|Detailed headlights, taillights and trim, Toyo Tires logo, "9", surfer, and dark yellow stripe on sides, "DT" on hood, dark yellow accents on sides & hood, "4CBD626" on rear white California license plate
+|[[RR10SPM]]
+|''The Fast and the Furious''
+|''Similar to GBW84''<br>Base code(s): U20A, U21A
+|[[File:1998Nissan240SX.jpg|100px]]
+|[[File:JBL99.jpg|100px]]
+|-
+|2/5
+|JBL86
+|[[Lamborghini LM002]]
+|Black
+|Detailed headlights, taillights and trim, "Lamborghini" on sides, Lamborghini logo on hood
+|[[RRBL10SP|ORRRBL10SP]]
+|''Fast & Furious''
+|''New Casting''<br>Base code(s): U20A, U21A
+|[[File:LamborghiniLM002.jpg|100px]]
+|[[File:JBL86.jpg|100px]]
+|-
+|3/5
+|JBL88
+|[[Koenigsegg CCXR]]
+|''Storm Black''
+|Detailed headlights, taillights and badging
+|[[RR10SPM]]
+|''Fast Five''
+|''New Casting''<br>Base code(s): U20A, U21A
+|[[File:KoenigseggCCXR.jpg|100px]]
+|[[File:JBL88.jpg|100px]]
+|-
+|4/5
+|JBL87
+|[[1970 Custom Plymouth Roadrunner]]
+|''Hemi Orange''
+|Detailed headlights and taillights, matte black hood, silver window trim, "440" on either side of hood scoop
+|[[RRPrf]]
+|''Furious 7''
+|''New Casting''<br>Base code(s): U18A, U20A, U21A
+|[[File:1970RoadrunnerCustom.jpg|100px]]
+|[[File:JBL87.jpg|100px]]
+|-
+|5/5
+|JBM00
+|[[2021 Toyota GR Supra]]
+|Glossy orange
+|Detailed headlights, taillights & badging, black stripes on sides & hood, "Supra" on rear
+|[[RR10SPM]]
+|''F9''
+|''Similar to GRL80''<br>Base code(s): U20A, U21A
+|[[File:2021ToyotaGRSupra.jpg|100px]]
+|[[File:JBM00.jpg|100px]]
+|}
+
+==Mix 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Tampos'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|JBL90
+|[[1993 Honda Civic Coupe EX EJ1]]
+|Black
+|Detailed headlights and taillights
+|[[RR10SPM]]
+|''The Fast and the Furious''
+|''New Casting''<br>Base code(s): U28A, U34A
+|[[File:1993HondaCivicEX.jpg|100px]]
+|[[File:JBL90.jpg|100px]]
+|-
+|2/5
+|JBM02
+|[[Lancer Evolution IX]]
+|Red
+|Detailed headlights, taillights and trim, black and silver graphics
+|[[RR5SPM]]
+|''The Fast and the Furious: Tokyo Drift''
+|''New Die-Cast Chassis''<br>Base code(s): U28A, U34A
+|[[File:2006MitsubishiLancerEvolutionIX.jpg|100px]]
+|[[File:JBM02.jpg|100px]]
+|-
+|3/5
+|JBM03
+|[[Porsche 911 Carrera RS 3.8]]
+|Silver
+|Detailed headlights, taillights and trim
+|[[RRLW5]]
+|''The Fast and the Furious: Tokyo Drift''
+|''Identical to HRT97''<br>Base code(s): U28A, U30A, U34A
+|[[File:1993PorscheRS.jpg|100px]]
+|[[File:JBM03.jpg|100px]]
+|-
+|4/5
+|JBL89
+|[[Toyota Chaser JZX 100]]
+|Yellow
+|Detailed headlights and taillights, black scallop on sides
+|[[RR10SPM]]
+|''The Fast and the Furious: Tokyo Drift''
+|''New Casting''<br>Base code(s): U28A, U34A
+|[[File:ToyotaChaserCustom.jpg|100px]]
+|[[File:JBL89.jpg|100px]]
+|-
+|5/5
+|JBM01
+|[[Lamborghini Gallardo LP 570-4 Superleggera]]
+|Polished gold
+|Detailed headlights, taillights and trim
+|[[RR10SP]]
+|''Fast X''
+|''Identical to HMG52''<br>Base code(s): U28A, U34A
+|[[File:LamborghiniGallardo.jpg|100px]]
+|[[File:JBM01.jpg|100px]]
+|-
+|}
+
+==''Tokyo Drift'' Bundle==
+{| class="wikitable sortable" width="100%" style="font-size: 85%; text-align: left;"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Boxed'''
+|-
+|rowspan="5"|JFL99
+|[[Nissan 350Z Custom]]
+|Flat gray
+|[[RR5SPM]]
+|''Pack exclusive''<br>Base code(s): 
+|[[File:2003Nissan350ZCustom.jpg|center|100px]]
+|rowspan="5"|[[File:Premium Fast & Furious 2025 Tokyo Drift Set Thailand JFL99.jpg|center|100px]]<br>[[File:Premium Fast & Furious 2025 Tokyo Drift Set Thailand JFL99 Back of Box.jpg|center|100px]]
+|-
+|[[Nissan Silvia (S15)]]
+|Blue
+|[[RR6SPM]]
+|''Identical to GBW76''<br>Base code(s): 
+|[[File:MonaLisaSilvia.jpg|center|100px]]
+|-
+|[['96 Nissan 180SX Type X|1996 Nissan 180 SX Type X]]
+|Metalflake blue
+|[[RR5SPM]]
+|''Identical to HVR62''<br>Base code(s): 
+|[[File:Nissan180SX.jpg|center|100px]]
+|-
+|[[Toyota AE86 Sprinter Trueno]]
+|Metalflake gray
+|[[RR8SP]]
+|''Identical to HVR61''<br>Base code(s): 
+|[[File:1985ToyotaTrueno.jpg|center|100px]]
+|-
+|[[Toyota Soarer]]
+|Red
+|[[RR5SPM]]
+|''Identical to HRT95''<br>Base code(s): 
+|[[File:1991ToyotaSoarer.jpg|center|100px]]
+|}
+
+{{F&FPremium}}
+{{DEFAULTSORT:2020s}}
+[[Category:2024 Hot Wheels]]
+[[Category:Fast & Furious Series]]

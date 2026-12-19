@@ -1,0 +1,282 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JHX87
+| rowspan="2" |#86
+|[[Fleet Street]]
+|Burnt yellow
+|[[TRR]]
+|Base code(s): U35A, U40A, V01A
+|[[File:PapHauler.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport 2026 Mix 1 '20 Toyota GR Supra & Fleet Street Thailand JHX87.jpg|100px]]
+|-
+|[['20 Toyota GR Supra]]
+|''Lightning Yellow''
+|[[RR5SPM]]
+|Base code(s): U35A, U40A, V01A
+|[[File:AasbøSupra.jpg|100px]]
+|-
+| rowspan="2" |JHX88
+| rowspan="2" |#87
+|[[Horizon Hauler]]
+|White
+|[[SRR]]
+|Base code(s): U35A, U39A, U41A, U45A, U48A, V01A
+|[[File:2026 TeamTransport-87 HorizonHauler.jpg|100px]]
+| rowspan="2" |[[File:風火輪 汽車文化：運輸車隊 -87 Car Culture Team Transport-1.jpeg|100px]]
+|-
+|[['61 Impala]]
+|White
+|[[SRR]]
+|Base code(s): U35A, U39A, U41A, U45A, U48A, V01A
+|[[File:JHX88-LOOSE-impala.jpg|100px]]
+|-
+| rowspan="2" |JHX89
+| rowspan="2" |#88
+|[[Fleet Flyer]]
+|Blue
+|[[RR6SPM]]
+|Base code(s): U39A, U46A, V01A
+|[[File:Fleet Flyer Ford MOTORSPORT 2026 blue.jpg|100px]]
+| rowspan="2" |[[File:風火輪 汽車文化：運輸車隊 -88 Car Culture Team Transport-1.jpeg|100px]]
+|-
+|[[Ford Capri Gr.5|Ford Capri GR5]]
+|Blue
+|[[RR8SP]]
+|Base code(s): U35A, U39A, U46A, V01A
+|[[File:JHX89-LOOSE-capri.jpg|100px]]
+|-
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JHX90
+| rowspan="2" |#89
+|[[1955 Mercedes-Benz "Blaues Wunder"|Mercedes-Benz Renntransporter]]
+|Silver
+|[[SRR]]
+|Base code(s): U50A, U51A
+|[[File:DasSilberWunder.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport 2026 Mix 2 Mercedes-Benz 300 SLR & Mercedes-Benz Renntransporter Thailand JHX90.jpg|100px]]
+|-
+|[[Mercedes-Benz 300 SLR]]
+|Metalflake silver
+|[[D7RR]]
+|''New Casting''<br>Base code(s): U50A, U51A
+|[[File:Mercedes-Benz300SLR.jpg|100px]]
+|-
+| rowspan="2" |JHX92
+| rowspan="2" |#90
+|[[Aero Lift]]
+|Black
+|[[TRR]]
+|Base code(s): U44A, U50A, U51A
+|[[File:RTRHauler.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport 2026 Mix 2 2024 Ford Mustang RTR Spec 5-FD & Aero Lift Thailand JHX92.jpg|100px]]
+|-
+|[[2024 Ford Mustang RTR Spec 5-FD]]
+|Silver
+|[[RR5SPM]]
+|Base code(s): U44A, U50A, U51A 
+|[[File:2024DriftStang.jpg|100px]]
+|-
+| rowspan="2" |JHX91
+| rowspan="2" |#91
+|[['72 Chevy Ramp Truck]]
+|White
+|[[RRMag]]
+|Base code(s): U45A, U50A, V01A
+|[[File:Chevy Ramp Truck Yenko 2026 white.jpg|100x100px]]
+| rowspan="2" |[[File:Car Culture Team Transport 2026 Mix 2 '66 Chevrolet Corvair Yenko Stinger & '72 Chevy Ramp Truck Thailand JHX91.jpg|100px]]
+|-
+|[['66 Chevrolet Corvair Yenko Stinger]]
+|Red
+|[[RR8SP]]
+|Base code(s): U45A, U50A 
+|[[File:Yenko Stinger 6 2026 red.jpg|100x100px]]
+|-
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JHX93
+| rowspan="2" |#92
+|[[Terra-Torque]]
+|Silver
+|[[RRBL10SP|ORRRBL10SP]]
+|''New Casting''<br>Base code(s): V08A, V09A, V10A, V17A
+|[[File:Terra-Torque.jpg|100px]]
+| rowspan="2" |[[File:風火輪 汽車文化：運輸車隊 -92 Car Culture Team Transport 卡瑪洛.jpg|100px]]
+|-
+|[['67 Off Road Camaro]]
+|Silver
+|[[RR8DOT|ORRR8DOT]]
+|Base code(s): V08A, V09A, V10A, V17A
+|[[File:Off-RoadCamaro.jpg|100px]]
+|-
+| rowspan="2" |JHX94
+| rowspan="2" |#93
+|[[Kousoku Hauler]]
+|White
+|[[RRA]]
+|Base code(s): V08A, V09A, V10A, V11A, V18A
+|[[File:BrideHauler.jpg|100px]]
+| rowspan="2" |[[File:風火輪 汽車文化：運輸車隊 -93 Car Culture Team Transport 喜美.jpg|100px]]
+|-
+|[['07 Honda Civic Type R]]
+|''Championship White''
+|[[RR10SPM]]
+|Base code(s): V08A, V09A, V10A, V11A, V18A
+|[[File:2007HondaFD2R.jpg|100px]]
+|-
+| rowspan="2" |JHX95
+| rowspan="2" |#94
+|[[Retro Rig]]
+|White
+|[[RR5SP]]
+|Base code(s): V08A, V09A, V10A, V11A, V12A, V13A
+|[[File:CorradoRig.jpg|100px]]
+| rowspan="2" |[[File:風火輪 汽車文化：運輸車隊 -94 Car Culture Team Transport 福斯.jpg|100px]]
+|-
+|[[Volkswagen Corrado VR6]]
+|Blue
+|[[RR10SPM]]
+|Base code(s): V08A, V09A, V10A, V11A, V12A, V13A
+|[[File:VWCorradoCustom.jpg|100px]]
+|-
+|}
+
+==Mix 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="3" |JHX96
+| rowspan="3" |#95
+|[[2008 Porsche Cayenne]]
+|''Meteor Grey Metallic''
+|[[RRA|ORRRA]]
+|''New Casting''<br>Base code(s): V24A, V25A, V26A, V27A, V28A, V31A
+|[[File:PorscheCayenne.jpg|100px]]
+| rowspan="3" |[[File:風火輪 汽車文化：運輸車隊 -95 Car Culture Team Transport 保時捷-1.jpg|100px]]
+|-
+|[[HW Rally Trailer]]
+|Gray
+|[[SRR]]
+|Base code(s): V24A, V25A, V26A, V27A, V31A
+|[[File:CayenneTrailer.jpg|100px]]
+|-
+|[['89 Porsche 944 Turbo]]
+|Yellow
+|[[RRLW5]]
+|Base code(s): V24A, V25A, V26A
+|[[File:ShellPorsche.jpg|100px]]
+|-
+| rowspan="3" |JHX97
+| rowspan="3" |#96
+|[['17 Ford F-150 Raptor]]
+|''Oxford White Metallic''
+|[[RRBL10SP|ORRRBL10SP]]
+|''Modified casting''<br>Base code(s): V24A, V25A, V26A
+|[[File:2017FordRaptorPickup.jpg|100px]]
+| rowspan="3" |[[File:風火輪 汽車文化：運輸車隊 -96 Car Culture Team Transport 福特-1.jpg|100px]]
+|-
+|[[Open Trailer]]
+|White
+|[[MiniRR6SPM]]
+|Base code(s): V24A, V25A, V26A
+|[[File:DragTrailer.jpg|100px]]
+|-
+|[[Rob'n Pinks]]
+|White
+|[[RRDragS]]/[[Mini RRDragD]]
+|Base code(s): V24A, V25A, V26A
+|[[File:LongBeachHustler.jpg|100px]]
+|-
+| rowspan="2" |JHX98
+| rowspan="2" |#97
+|[[Fleet Flyer]]
+|White
+|[[RRPICKUP]]
+|Base code(s): V24A, V27A
+|[[File:RexyHauler.jpg|100px]]
+| rowspan="2" |[[File:風火輪 汽車文化：運輸車隊 -97 Car Culture Team Transport 保時捷 綠龍-1.jpg|100px]]
+|-
+|[[Porsche 911 GT3 R (992)]]
+|Green
+|[[RR10SPM]]
+|Base code(s): V26A
+|[[File:ToothyRexy.jpg|100px]]
+|-
+|}
+
+== Walmart Legends Tour Exclusive==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JMN15
+| rowspan="2" |N/A
+|[[Kousoku Hauler]]
+|White
+|[[RRA]]
+|Base code(s): U51A, V04A, V05A, V07A, V12A
+|[[File:LT 2026 A.jpg|100px]]
+| rowspan="2" |[[File:風火輪 汽車文化：運輸車隊 傳奇巡迴 Car Culture Team Transport 本田-1.jpg|100px]]
+|-
+|[['24 Honda Civic Type-R|'24 Honda Civic Type R]]
+|''Championship White''
+|[[RR10SPM]]
+|Base code(s): V04A, V05A
+|[[File:LT 2026 B.jpg|100px]]
+|}
+
+{{CarCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:Car Culture]]
+[[Category:Car Culture by Year]]
+[[Category:2026 Hot Wheels]]
+[[Category:Hot Wheels by Series]]

@@ -1,0 +1,90 @@
+==Vehicles==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid;  |'''Toy #'''
+! style="border-style: none none solid solid;  |'''Casting Name'''
+! style="border-style: none none solid solid;  |'''Color'''
+! style="border-style: none none solid solid;  |'''Tampo'''
+! style="border-style: none none solid solid;  |'''Wheel Type'''
+! style="border-style: none none solid solid;  |'''Notes'''
+! style="border-style: none none solid solid;  |'''Photo Loose'''
+! style="border-style: none none solid solid;  |'''Photo Carded'''
+|-
+|JCB41
+|[[Mercedes-Benz Unimog U 1300 L]]
+|[[Spectraflame]] green
+|Detailed grill and trim, white, yellow, green and black striping, "1" on front and sides, Unimog wordmark and Michelin & Hot Wheels logos on cargo box
+|[[RR8DOT|ORRR8DOT]]
+|Dollar General Mail-In
+|[[File:JCB41 Unimog o1.jpg|100px]]
+|[[File:JCB41 Unimog r1.jpg|100px]]
+|-
+|JCB42
+|[[Fiat 131 Abarth]]
+|[[Spectraflame]] green
+|Detailed headlights, taillights and trim, white, yellow and black striping, "2" & Hot Wheels logo on hood and doors, Fiat logo on rear fenders
+|[[RR8SP]]
+|Kroger Mail-In
+|[[File:2025 Collector 2.jpg|100px]]
+|[[File:Collector Edition Mail-In 2025 Fiat 131 Abarth Malaysia JCB42.jpg|100px]]
+|-
+|JCB38
+|[['04 Mazda Mazdaspeed Miata]]
+|[[ZAMAC]]
+|Detailed headlights, taillights and trim, Mazda wordmark and logo on front fenders and license plate, yellow, black and green striping, Hot Wheels logo and "3" on hood and sides
+|[[RR8SP]]
+|Wal-Mart Exclusive
+|[[File:2025collectormazdaspeedmiata.png|100px]]
+|[[File:2025collectormazdaspeedmiatabox.png|100px]]
+|-
+|JCB39
+|[['66 Chevelle]]
+|[[Spectraflame]] green
+|Detailed headlights and taillights, white, yellow and black striping, "4" and Hot Wheels logo on hood and sides, Chevrolet wordmark and Goodyear logo on sides
+|[[RR8SP]]
+|Dollar Tree/Family Dollar Mail-In
+|[[File:2025 Collector Chevy.jpg|100px]]
+|[[File:2024 No4 Chevy Card 2.jpg|100px]]
+|-
+|JCB40
+|[[Porsche 911 GT3]]
+|[[Spectraflame]] green
+|Detailed headlights, taillights and trim, white, yellow and black striping, "5"  and Hot Wheels logo on sides
+|[[RR6SPM]]
+|Target Mail-In
+|[[File:JCB40 GT3 o1.jpg|100px]]
+|[[File:JCB40 GT3 r1.jpg|100px]]
+|-
+|JCB43
+|[['91 Nissan Sentra SE-R]]
+|[[Spectraflame]] green
+|Detailed headlights, taillights and trim, white, yellow and black striping, "6", Brembo, Sparco and Hot Wheels logos on hood and sides
+|[[MiniRR6SPM]]
+|Kroger Mail-In
+|[[File:1991Sentra.jpg|100px]]
+|[[File:JCB43.jpg|100px]]
+|-
+|}
+A Walmart promotion between February 22nd to April 4th had the [[2023 Collector Edition]] [[Jaguar Lightweight E-Type]] or the [[2022 Collector Edition]] [[Nissan Skyline C210]] as gift for spending $20.
+
+{{Mail-In/CollectorEdition}}
+
+== Gallery ==
+<gallery>
+2025 Collector Edition Walmart Ad.jpg|2025 Collector Edition Walmart Promotion Ad
+JCB40 GT3 Z.jpg|Target
+2025 Collector 911 top.jpg
+JCB40 GT3 r2.jpg|JCB40
+JCB41 Unimog r2.jpg|JCB41 Dollar General
+DJI 20250524144218 0069 D.jpg
+JCB41 Unimog o2r.jpg
+JCB41 Unimog Z.jpg
+2024 No4 Chevy Card 1.jpg|Chevy Back of Card (Hong Kong ver.)
+2025-CE ZAMAK JCB38 MIATA r1.jpg|JCB38
+2025-CE ZAMAK JCB38 MIATA r1C.jpg
+2025-CE ZAMAK JCB38 MIATA r2.jpg|JCB38
+</gallery>
+
+[[Category:2025 Hot Wheels]]
+[[Category:Mail-in Promotions]]
+[[Category:Hot Wheels by Series]]

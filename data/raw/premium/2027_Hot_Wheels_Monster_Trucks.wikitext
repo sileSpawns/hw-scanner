@@ -1,0 +1,127 @@
+==Monster Trucks==
+{| class="wikitable sortable" style="font-size: 100%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Series'''
+! style="border-style: none none solid solid" |'''Set #'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded''' 
+|-
+|JRK44
+|[[Pantheress]]
+|Beast Bashers
+|1/12
+|''Mix 1''
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRK66
+|[[Concrete Crusher]]
+|Champion Crashers
+|5/8
+|''Mix 1''
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRK80
+|[[Torquetilla]]
+|Snack Pack
+|4/4
+|''Mix 1''
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRK88
+|[[Rodger Dodger (Monster Truck)|Rodger Dodger Fire Chief]]
+|Champion Crashers
+|7/8
+|''Mix 1''
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRK93
+|[[Great Bite]]
+|Freestyle Wreckers
+|4/6
+|''Mix 1''
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JKJ93
+|[[Bone Shaker (Monster Truck)|Bone Shaker]]
+|Hot Wheels Monster Trucks Live
+|1/8
+|''Mix 1''
+|[[File:Bone Shaker GWK02 03.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JCD74
+|[[Rageasaur]]
+|N/A
+|N/A
+|''Mix 1''
+|[[File:Rageasaur.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JHY26
+|[[Wreckin' Wolf]]
+|N/A
+|N/A
+|''Mix 1''
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|}
+
+==Monster Trucks Demolition Doubles==
+{| class="wikitable sortable" style="font-size: 100%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Photo'''
+|-
+|
+|[[Great Bite]] vs. [[Tiger Shark|HW Tiger Shark]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|
+|[[He-Man (Monster Truck)|He-Man]] vs. [[Skeletor (Monster Truck)|Skeletor]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|
+|[[Hot Wheels Fire Rescue]] vs. [[Hot Wheels Fire Department]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|
+|[[Ramblin' Wrecker (Monster Truck)|Ramblin' Wrecker]] vs. [[Piran-AHHHH]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|
+|[[The 909]] vs. [[Pure Muscle]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|
+|[[Town Hauler]] vs. [[Night Shifter (Monster Truck)|Night Shifter]]
+|[[File:Image Not Available.jpg|center|100px]]
+|}
+
+==Playsets==
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Name'''
+! style="border-style: none none solid solid" |'''Contents'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo'''
+|-
+|
+|[[Skelesaurus Boneyard Challenge]]
+|[[Mega-Wrex (Monster Trucks)|Mega-Wrex]], [[Scoopa Di Fuego]]
+|
+|[[File:Image Not Available.jpg|center|100px]]
+|}
+
+{{HWMT}}
+{{DEFAULTSORT:2020s}}
+[[Category:2027 Hot Wheels]]
+[[Category:Hot Wheels Monster Trucks]]

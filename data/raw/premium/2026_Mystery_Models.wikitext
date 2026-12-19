@@ -1,0 +1,210 @@
+==Series 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" | '''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo'''
+! style="border-style: none none solid solid" |'''Sticker'''
+|-
+|1
+|[['16 Bugatti Chiron]]
+|''Nocturne Black''
+|[[10SP]]
+|JKC23
+|
+|[[File:16 Bugatti Chiron.jpg|center|100px]]
+|[[File:01 '16 Bugatti Chiron.jpg|center|99x99px]]
+|-
+|2
+|[[Nissan Fairlady Z]]
+|Metalflake dark green
+|[[MC5]]
+|JKC22
+|
+|[[File:NissanFairladyZ2026MM.jpg|center|100px]]
+|[[File:02 Nissan Fairlady Z.jpg|center|100x100px]]
+|-
+|3
+|[[Ford Shelby GT350R]]
+|Gray
+|[[PR5]]
+|JKC24
+|
+|[[File:2026MysteryShelby350GT.JPG|center|100px]]
+|[[File:03 Ford Shelby GT350R.jpg|center|100x100px]]
+|-
+|4
+|[[Bone Shaker]]
+|Black
+|[[5SP]]
+|JKC25
+|''Similar to J3247''
+|[[File:ClassicBoneShaker.jpg|center|100px]]
+|[[File:2026-MM s1-04 JKC25 Bone Shaker rSticker.jpg|center|100px]]
+|-
+|5
+|[[Maximum Leeway]]
+|Black
+|[[MC5 (muscle)|MC5]]
+|JKC26
+|''Similar to BFD39''
+|[[File:20260505173523.jpg|center|100x100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|6
+|[[HW-4-TRAC]]
+|Dark blue
+|[[AeroDisc]]
+|JKC27
+|''Identical to HKG50''
+|[[File:HW-4-Trac.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|7
+|[[Cyber Speeder]]
+|Purple
+|[[RA6]]
+|JKC28
+|''Identical to FJV64''
+|[[File:CyberSpeeder (1).JPG|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|8
+|[[Muscle and Blown]]
+|Matte "moody" blue
+|[[AeroDisc]]/[[PR5]]
+|JKC29
+|''Identical to GRX50''
+|[[File:2021NM31_(Large).JPG|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|9
+|[[Max Steel]]
+|Matte "moody" blue
+|[[5SP]]/[[SK5SP]]
+|JKC30
+|''Identical to HCT29''
+|[[File:MaxSteel.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|10
+|[[Rollin' Solo]]
+|Metalflake silver
+|[[RA6]]
+|JKC31
+|''Identical to HKG41''
+|[[File:Rollin'Solo.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+==Series 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" | '''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo'''
+! style="border-style: none none solid solid" |'''Sticker'''
+|-
+|1
+|[['90 Acura NSX]]
+|Black
+|[[E10SP]]
+|JKC33
+|
+|[[File:01 '90 Acura NSX.jpg|center|100px]]
+|[[File:01 '90 Acura NSX sticker.jpg|center|100px]]
+|-
+|2
+|[[Corvette Stingray (1996)|Corvette Stingray]]
+|White
+|[[RSW]]
+|JKC32
+|
+|[[File:02 Corvette Stingray.jpg|center|100px]]
+|[[File:02 Corvette Stingray sticker.jpg|center|100px]]
+|-
+|3
+|[[Porsche 911 GT2]]
+|Ivory
+|[[MC5 (muscle)|MC5]]
+|JKC34
+|
+|[[File:03 Porsche 911 GT2.jpg|center|100px]]
+|[[File:03 Porsche 911 GT2 sticker.jpg|center|100px]]
+|-
+|4
+|[[F1 Racer]]
+|Blue
+|[[OH5]]
+|JKC35
+|''Similar to R7574''
+|[[File:F1racer_HWracing_blue.JPG|center|100px]]
+|[[File:2026 2 F1 Racer - Sticker.jpg|center|100x100px]]
+|-
+|5
+|[[Speed Trap]]
+|White
+|[[PR5]]
+|JKC36
+|''Similar to T9685''
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|6
+|[[Mod Rod]]
+|Matte "moody" blue
+|[[AeroDisc]]/[[DD8]]
+|JKC37
+|''Similar to FYB61''
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|7
+|[[Exotique]]
+|Satin blue
+|[[RA6]]
+|JKC38
+|''Identical to FJV81''
+|[[File:18NMExotque.JPG|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|8
+|[[Lindster Prototype]]
+|Clear red
+|[[PR5]]
+|JKC39
+|''Identical to GHB78''
+|[[File:2020NM25_(Large).JPG|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|9
+|[[Mach It Go]]
+|Clear blue
+|[[AeroDisc]]
+|JKC40
+|''Identical to HCT42''
+|[[File:MachItGo.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|10
+|[[Glory Chaser]]
+|Seafoam green
+|[[5SP]]
+|JKC41
+|''Identical to HCT28''
+|[[File:GloryChaser.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+{{MysteryModels}}
+{{DEFAULTSORT:2020s}}
+[[Category:Hot Wheels by Series]]
+[[Category:Mystery Models]]

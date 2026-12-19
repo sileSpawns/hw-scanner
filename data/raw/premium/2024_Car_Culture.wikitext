@@ -1,0 +1,495 @@
+==Exotic Envy==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKC80
+|1/5
+|[['71 Porsche 911]]
+|Yellow
+|[[RRLW5]]
+|Base code(s): T01, T03
+|[[File:Porsche911Classic.jpg|100px]]
+|[[File:2024-ExoticEnvy 1-5 HKC80 '71 911 ref-1.jpg|100px]]
+|-
+|HKC76
+|2/5
+|[[Lamborghini Reventón Roadster]]
+|''Arancio Argos''
+|[[RR5SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): S51, T01, T03
+|[[File:LamborghiniReventónRoadster.jpg|100px]]
+|[[File:HKC76.jpg|100px]]
+|-
+|HKC79
+|3/5
+|[[BMW M1 Procar]]
+|Red
+|[[RREURO]]
+|Base code(s): T02, T03, T05
+|[[File:BMWProcar.jpg|100px]]
+|[[File:HKC79.jpg|100px]]
+|-
+|HKC78
+|4/5
+|[[Aston Martin V12 Speedster]]
+|''British Racing Green''
+|[[RR6SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): T01, T02, T03
+|[[File:AMV12Speedster.jpg|100px]]
+|[[File:HKC78.jpg|100px]]
+|-
+|HKC77
+|5/5
+|[[McLaren F1]]
+|''Dark Burgundy''
+|[[RR10SPM]]
+|Base code(s): T02, T03
+|[[File:RowanMcLarenF1.jpg|100px]]
+|[[File:HKC77.jpg|100px]]
+|-
+|HKC81
+|0/5
+|[['71 Porsche 911]]
+|Black
+|[[RRLW5]]
+|''Chase''<br>Base code(s): S50
+|[[File:2024-ExoticEnvy 0-5 HKC81 '71 911 Chase o-4.jpg|100px]]
+|[[File:2024-ExoticEnvy 0-5 HKC81 '71 911 Chase ref-1.jpg|100px]]
+|-
+|}
+
+==Slide Street 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKC86
+|1/5
+|[[2023 Nissan Z]]
+|Black
+|[[RR5SPM]]
+|Base code(s): T13, T14, T16, T18
+|[[File:ForsbergZ.jpg|100px]]
+|[[File:HKC86.jpg|100px]]
+|-
+|HKC84
+|2/5
+|[[LB-WORKS Lamborghini Huracán Coupé|LB-WORKS Lamborghini Huracán]]
+|Glossy gray
+|[[RRA]]/[[RR8DOT]]
+|''New Die-Cast Chassis''<br>Base code(s):  T11, T12, T13
+|[[File:NIMBUL.jpg|100px]]
+|[[File:HKC84.jpg|100px]]
+|-
+|HKC82
+|3/5
+|[[2023 Toyota GR Corolla]]
+|Yellow
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): T14, T15, T16
+|[[File:ToyotaGRCorolla.jpg|100px]]
+|[[File:HKC82.jpg|100px]]
+|-
+|HKC83
+|4/5
+|[[Nissan 240SX (S14)]]
+|Gray
+|[[RR5SPM]]
+|Base code(s): T11, T12, T13
+|[[File:Jimmy240SX.jpg|100px]]
+|[[File:HKC83.jpg|100px]]
+|-
+|HKC85
+|5/5
+|[['18 Ford Mustang RTR Spec 5|2018 Ford Mustang RTR Spec 5]]
+|''Leadfoot Gray''
+|[[RR10SPM]]
+|Base code(s): T13, T15
+|[[File:2018MustangRTR.jpg|100px]]
+|[[File:HKC85.jpg|100px]]
+|-
+|HKC87
+|0/5
+|[[2023 Toyota GR Corolla]]
+|Black
+|[[RR6SPM]]
+|''Chase''<br>Base code(s): T14
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Premium Car Culture 2024 Slide Street 2 2023 Toyota GR Corolla Black Chase Thailand HKC87.jpg|100px]]
+|-
+|}
+
+==World Tour==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HRV80
+|1/5
+|[[Alfa Romeo GTV6 3.0]]
+|''Rosso Alfa''
+|[[RR8SP]]
+|''New Die-Cast Chassis''<br>Base code(s): T17, T18, T20
+|[[File:1983AlfaRomeoGTV6.jpg|100px]]
+|[[File:HRV80.jpg|100px]]
+|-
+|HRV97
+|2/5
+|[['82 Toyota Supra]]
+|White
+|[[RR10SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): T17, T18
+|[[File:ToyotaCelicaSupra.jpg|100px]]
+|[[File:HRV97.jpg|100px]]
+|-
+|HRV79
+|3/5
+|[[Volkswagen Golf Mk7]]
+|''Mystic Blue Pearl''
+|[[RR6SPM]]
+|Base code(s): T17, T18
+|[[File:2016VWGolf.jpg|100px]]
+|[[File:HRV79.jpg|100px]]
+|-
+|HRV82
+|4/5
+|[[Volkswagen Brasília]]
+|Harlequin
+|[[C4SPRR]]
+|''New Die-Cast Chassis''<br>Base code(s): T17, T18
+|[[File:VWBrasília.jpg|100px]]
+|[[File:HRV82.jpg|100px]]
+|-
+|HRV81
+|5/5
+|[[Audi S4 quattro]]
+|''Light Silver Metallic''
+|[[RR5SPM]]
+|Base code(s): T17, T18, T19
+|[[File:2000AudiS4quattro.jpg|100px]]
+|[[File:HRV81.jpg|100px]]
+|-
+|HRV83
+|0/5
+|[[Alfa Romeo GTV6 3.0]]
+|Black
+|[[RR8SP]]
+|''Chase''<br>Base code(s): T17
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Premium Car Culture 2024 World Tour Alfa Romeo GTV6 3.0 Black Chase Thailand HRV83.jpg|100px]]
+|-
+|}
+
+==Japan Historics 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HRV70
+|1/5
+|[['64 Prince Skyline GT]]
+|Blue
+|[[RR8SP|MicroRR8SP]]
+|''New Casting''<br>Base code(s): T25, T26, T27, T28
+|[[File:PrinceSkyline.jpg|100px]]
+|[[File:HRV70.jpg|100px]]
+|-
+|HRV69
+|2/5
+|[['72 Toyota Corolla Levin]]
+|Orange
+|[[RR8SP|MicroRR8SP]]
+|''New Casting''<br>Base code(s): T25, T26, T27, T28
+|[[File:'72ToyotaCorollaLevin.jpg|100px]]
+|[[File:HRV69.jpg|100px]]
+|-
+|HRV86
+|3/5
+|[[Nissan Fairlady Z]]
+|Dark blue
+|[[RR6SPM]]
+|Base code(s): T25, T27, T28
+|[[File:NissanS30Z.jpg|100px]]
+|[[File:HRV86.jpg|100px]]
+|-
+|HRV85
+|4/5
+|[['73 Honda Civic Custom]]
+|Burnt red
+|[[RR8SP|MicroRR8SP]]
+|''New Die-Cast Chassis''<br>Base code(s): T25, T26, T28
+|[[File:1973CivicSB.jpg|100px]]
+|[[File:HRV85.jpg|100px]]
+|-
+|HRV84
+|5/5
+|[[Mazda RX-3]]
+|Yellow
+|[[C4SPRR]]
+|Base code(s): T25, T26, T27, T28
+|[[File:1978MazdaRX-3.jpg|100px]]
+|[[File:HRV84.jpg|100px]]
+|-
+|HRV87
+|0/5
+|[['64 Prince Skyline GT]]
+|Black
+|[[RR8SP|MicroRR8SP]]
+|''Chase''<br>Base code(s): T26
+|[[File:Image Not Available.jpg|100px]]
+|[[File:風火輪 '64 Prince Skyline GT 汽車文化 Japan Historics 4 0號-1 (1).jpg|100px]]
+|}
+
+==Terra Trek==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HRV90
+|1/5
+|[[Hummer H1]]
+|Brushed silver
+|[[RR8DOT|ORRR8DOT]]
+|Base code(s): T28, T30, T32
+|[[File:2002HummerH1.jpg|100px]]
+|[[File:HRV90.jpg|100px]]
+|-
+|HRV91
+|2/5
+|[['20 Jeep Gladiator|2020 Jeep Gladiator]]
+|Metalflake blue
+|[[RRF52T|ORRRF52T]]
+|Base code(s): T28, T30, T32
+|[[File:2020JeepGladiator.jpg|100px]]
+|[[File:HRV91.jpg|100px]]
+|-
+|HRV71
+|3/5
+|[[Datsun King Cab Baja Custom]]
+|White
+|[[RR8DOT|ORRR8DOT]]
+|''New Casting''<br>Base code(s): T28, T29, T30
+|[[File:DatsunKingCabRacer.jpg|100px]]
+|[[File:HRV71.jpg|100px]]
+|-
+|HRV88
+|4/5
+|[[Toyota Land Cruiser FJ60]]
+|Dark green
+|[[RR6SPM|ORRR6SPM]]
+|Base code(s): T28, T30, T31
+|[[File:ToyotaLC60.jpg|100px]]
+|[[File:HRV88.jpg|100px]]
+|-
+|HRV89
+|5/5
+|[[Mitsubishi Pajero Evolution]]
+|Red
+|[[RR6SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): T28, T29, T30
+|[[File:MitsubishiPajero.jpg|100px]]
+|[[File:HRV89.jpg|100px]]
+|-
+|HRV92
+|0/5
+|[[Datsun King Cab Baja Custom]]
+|Black
+|[[RRBL10SP|ORRRBL10SP]]
+|''Chase''<br>Base code(s):
+|[[File:Datsun King Cab Baja Custom chase.jpg|100px]]
+|[[File:Datsun King Cab Baja Custom chase carded.jpg|100px]]
+|-
+|}
+
+==Race Day==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HRV72
+|1/5
+|[[Porsche 911 GT3 R (992)|"Rexy" Porsche 911 GT3 R (992)]]
+|Green
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): T32, T33, T34, T35, T38
+|[[File:RexyPorsche.jpg|100px]]
+|[[File:HRV72.jpg|100px]]
+|-
+|HRV95
+|2/5
+|[[Corvette C8.R]]
+|Silver
+|[[RR10SPM]]
+|Base code(s): T32, T33, T34
+|[[File:ChevroletCorvetteC8.R.jpg|100px]]
+|[[File:HRV95.jpg|100px]]
+|-
+|HRV93
+|3/5
+|[[2018 Bentley Continental GT3]]
+|White
+|[[RR10SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): T32, T33, T34
+|[[File:BentleyContinentalGT3.jpg|100px]]
+|[[File:HRV93.jpg|100px]]
+|-
+|HRV73
+|4/5
+|[[2023 Nissan Z GT4]]
+|White
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): T32, T33, T34, T36
+|[[File:NissanZGT4.jpg|100px]]
+|[[File:HRV73.jpg|100px]]
+|-
+|HRV94
+|5/5
+|[[BMW 320 Group 5]]
+|Orange
+|[[RR8SP]]
+|Base code(s): T32, T33, T34, T35, T38
+|[[File:BMW320GP5.jpg|100px]]
+|[[File:HRV94.jpg|100px]]
+|-
+|HRV96
+|0/5
+|[[Porsche 911 GT3 R (992)|"Roxy" Porsche 911 GT3 R (992)]]
+|Pink
+|[[RR10SPM]]
+|''Chase''<br>Base code(s): T29, T30, T33
+|[[File:RoxyPorsche.jpg|100px]]
+|[[File:HRV96.jpg|100px]]
+|-
+|}
+
+==Modern Classics==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HRV68
+|1/5
+|[[Nissan Skyline GT-R (R32) Pandem]]
+|White
+|[[RR5SPM]]
+|''New Casting''<br>Base code(s): T36, T39, T41, T42
+|[[File:NissanR32Pandem.jpg|100px]]
+|[[File:HRV68.jpg|100px]]
+|-
+|HRV98
+|2/5
+|[[Mercedes-Benz 190 E 2.5-16|1990 Mercedes-Benz 190 E 2.5-16 Evolution II]]
+|[[ZAMAC]]
+|[[RRA]]
+|Base code(s): T36, T39, T41, T42
+|[[File:1990Mercedes190E.jpg|100px]]
+|[[File:HRV98.jpg|100px]]
+|-
+|HRV75
+|3/5
+|[[Nissan SilEighty]]
+|''Metalflake Impact Blue''
+|[[RREURO]]
+|''New Casting''<br>Base code(s): T36, T40
+|[[File:Sileighty.jpg|100px]]
+|[[File:HRV75.jpg|100px]]
+|-
+|HRV99
+|4/5
+|[[Nissan Skyline GT-R (BCNR33)]]
+|White
+|[[RR5SPM]]
+|Base code(s): T36, T48A
+|[[File:GReddyR33.jpg|100px]]
+|[[File:HRV99.jpg|100px]]
+|-
+|HRV74
+|5/5
+|[[Subaru Forester STi]]
+|''WR Blue Mica''
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): T35, T36
+|[[File:2004SubaruForesterSTi.jpg|100px]]
+|[[File:HRV74.jpg|100px]]
+|-
+|HRW01
+|0/5
+|[[Nissan Skyline GT-R (R32) Pandem]]
+|Black
+|[[RR5SPM]]
+|''Chase''<br>Base code(s): T36
+|[[File:R32 pandem chase.jpg|100px]]
+|[[File:Premium Car Culture 2024 Modern Classics Nissan Skyline GT-R (R32) Pandem Black Chase Thailand HRW01.jpg|100px]]
+|-
+|}
+
+==Container Sets==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series'''
+! style="border-style: none none solid solid" |'''Photo Front'''
+! style="border-style: none none solid solid" |'''Photo Back'''
+|-
+|HRW84
+|[[#Japan Historics 4|Japan Historics 4]]
+|[[File:20250708 190142.jpg|center|100x100px]]
+|[[File:20250708 190128.jpg|center|100x100px]]
+|-
+|}
+
+{{CarCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:Car Culture]]
+[[Category:Car Culture by Year]]
+[[Category:Hot Wheels by Series]]

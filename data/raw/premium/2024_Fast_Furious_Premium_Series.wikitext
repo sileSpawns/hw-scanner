@@ -1,0 +1,284 @@
+==Mix 1 ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Tampos'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|HVR61
+|[[Toyota AE86 Sprinter Trueno]]
+|Gray
+|Detailed headlights and taillights, stripe design on side
+|[[RR8SP]]
+|''The Fast & The Furious: Tokyo Drift''
+|Base code(s): S45, S46
+|[[File:1985ToyotaTrueno.jpg|100px]]
+|[[File:Trueno. Gray.jpg|100px]]
+|-
+|2/5
+|HVR60
+|[[Ford RS200]]
+|White
+|Detailed headlights and taillights
+|[[RR6SPM]]
+|''Fast & Furious''
+|Base code(s): S45, S46
+|[[File:1986FordRS200.jpg|100px]]
+|[[File:FordRS200.White.jpg|100px]]
+|-
+|3/5
+|HYP68
+|[['70 Plymouth AAR Cuda|1970 Plymouth AAR Cuda]]
+|Black
+|Matte black hood and AAR Side Stripes
+|[[RR8SP]]
+|''Fast & Furious 6''
+|''Identical to GJR82''<br>Base code(s): S44, S45, S46
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Cuda3of5.Black.jpg|100px]]
+|-
+|4/5
+|HYP69
+|[[Nissan Skyline GT-R (BNR32)]]
+|Black
+|Detailed headlights and taillights
+|[[RR6SPM]]
+|''Furious 7''
+|''Identical to GBW79''<br>Base code(s): S45, S46
+|[[File:1989NissanR32.jpg|100px]]
+|[[File:SkylineBNR32.Black.jpg|100px]]
+|-
+|5/5
+|HYP67
+|[[2003 Honda NSX Type-R|2003 Honda NSX-R]]
+|Black
+| Detailed taillights and trim
+|[[RR6SPM]]
+|''Fast Five''
+|''Identical to GJR80''<br>Base code(s): S45, S46
+|[[File:2003HondaNSX.jpg|100px]]
+|[[File:HondaNSX.Black.jpg|100px]]
+|-
+|}
+
+==Mix 2 ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Tampos'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|HYP73
+|[[Nissan Silvia (S15)]]
+|Blue
+|Detailed headlights and taillights, orange stripe design
+|[[RR6SPM]]
+|''The Fast & The Furious: Tokyo Drift''
+|''Identical to GBW76''<br>Base code(s): T01, T02, T03
+|[[File:MonaLisaSilvia.jpg|100px]]
+|[[File:HYP73.jpg|100px]]
+|-
+|2/5
+|HRT95
+|[[Toyota Soarer]]
+|Red
+|Detailed headlights and taillights, Falken logos on front and sides
+|[[RR6SPM]]
+|''The Fast & The Furious: Tokyo Drift''
+|''New Casting''<br>Base code(s): T01, T02, T03
+|[[File:1991ToyotaSoarer.jpg|100px]]
+|[[File:HRT95.jpg|100px]]
+|-
+|3/5
+|HYP72
+|[['72 Ford Gran Torino Sport|1972 Ford Gran Torino Sport]]
+|Metalflake green
+|White line with blinkers
+|[[RR10SP]]
+|''Fast & Furious''
+|''Identical to GJR70''<br>Base code(s): T01, T02, T03
+|[[File:FordTorinoSport.jpg|100px]]
+|[[File:HYP72.jpg|100px]]
+|-
+|4/5
+|HYP71
+|[['69 Ford Mustang Boss 302|1969 Ford Mustang Boss 302]]
+|White
+|Black stripes
+|[[RR5SP]]
+|''Fast & Furious 6''
+|''Identical to GBW89''<br>Base code(s): T01, T02, T03
+|[[File:FordBoss302.jpg|100px]]
+|[[File:HYP71.jpg|100px]]
+|-
+|5/5
+|HYP70
+|[[BMW M3 E46|BMW M3]]
+|White
+|Detailed headlights and taillights
+|Aqua [[RR10SPM]]
+|''Furious 7''
+|''Identical to GPK52''<br>Base code(s): T01, T03
+|[[File:BMWM3.jpg|100px]]
+|[[File:HYP70.jpg|100px]]
+|-
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Tampos'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|JDJ13
+|[[Custom Acura Integra Sedan GSR]]
+|Light blue
+|Detailed headlights and taillights, design on side
+|[[MiniRR6SPM]]
+|''The Fast & the Furious''
+|''Identical to HKD27''<br>Base code(s): T14, T21, T22
+|[[File:AcuraIntegraGSR.jpg|100px]]
+|[[File:JDJ13.jpg|100px]]
+|-
+|2/5
+|HRT94
+|[[Mercedes-Benz 500 SEL]]
+|Silver
+|Detailed headlights, taillights and trim
+|[[RR6SPM]]
+|''The Fast & the Furious: Tokyo Drift''
+|''New Casting''<br>Base code(s): T13, T14, T15, T16, T22
+|[[File:Mercedes-Benz500SEL.jpg|100px]]
+|[[File:HRT94.jpg|100px]]
+|-
+|3/5
+|HRT97
+|[[Porsche 911 Carrera RS 3.8]]
+|Metalflake silver
+|Detailed headlights, taillights and trim
+|[[RRLW5]]
+|''The Fast & the Furious: Tokyo Drift''
+|''New Casting''<br>Base code(s): T13, T14, T18, T21, T22
+|[[File:Porsche911RS3.8.jpg|100px]]
+|[[File:HRT97.jpg|100px]]
+|-
+|4/5
+|HRT96
+|[[Toyota Land Cruiser FJ43]]
+|Red
+|Detailed headlights, taillights and trim
+|[[RR8DOT|ORRR8DOT]]
+|''The Fate of the Furious''
+|''New Casting''<br>Base code(s): T13, T14, T15, T16, T21, T22
+|[[File:ToyotaFJ43.jpg|100px]]
+|[[File:HRT96.jpg|100px]]
+|-
+|5/5
+|HYP74
+|[[Land Rover Defender 90]]
+|Black
+|Detailed headlights, taillights and trim
+|[[RR6SPM|ORRR6SPM]]
+|''F9 The Fast Saga''
+|''Identical to GRK58''<br>Base code(s): T13, T14, T17, T18, T22
+|[[File:LandRoverDefender.jpg|100px]]
+|[[File:HYP74.jpg|100px]]
+|-
+|}
+
+==Mix 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid" |'''Col #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Color'''
+! style="border-style: none none solid solid" |'''Tampos'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Film'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|HYP75
+|[[Ford F-150 SVT Lightning]]
+|Bright red
+|White "The Racers Edge, High Performance Auto Parts", detailed headlights
+|[[RRMag]]
+|''The Fast & the Furious''
+|''Identical to GJR68''<br>Base code(s): T28, T29, T35
+|[[File:1999FordLightningTruck.jpg|100px]]
+|[[File:HYP75.jpg|100px]]
+|-
+|2/5
+|HVR62
+|[['96 Nissan 180SX Type X|1996 Nissan 180SX Type X]]
+|Metalflake blue
+|Detailed headlights, taillights and trim
+|[[RR5SPM]]
+|''The Fast & the Furious: Tokyo Drift''
+|Base code(s): T27, T28, T35
+|[[File:Nissan180SX.jpg|100px]]
+|[[File:HVR63.jpg|100px]]
+|-
+|3/5
+|HRT98
+|[[1987 Chevy Caprice]]
+|Gray
+|Detailed headlights, taillights and trim
+|[[RRPrf]]
+|''Furious 7''
+|''New Casting''<br>Base code(s): T27, T28, T29, T35
+|[[File:1987ChevroletCapriceClassic.jpg|100px]]
+|[[File:HRT98.jpg|100px]]
+|-
+|4/5
+|HVR63
+|[[2018 Bentley Continental GT3]]
+|White
+|Detailed headlights, taillights and trim, red accents
+|[[RR10SPM]]
+|''The Fate of the Furious'' ("Race Inspired")
+|Base code(s): T27, T28, T29, T35
+|[[File:2018BentleyRacer.jpg|100px]]
+|[[File:HVR62.jpg|100px]]
+|-
+|5/5
+|HRT99
+|[[Toyota FJ Cruiser]]
+|Matte black
+|Detailed headlights, taillights and trim
+|[[RR8SP|ORRR8SP]]
+|''Fast X''
+|''New Casting''<br>Base code(s): T27, T29, T35
+|[[File:ToyotaFJCruiser.jpg|100px]]
+|[[File:HRT99.jpg|100px]]
+|-
+|}
+
+{{F&FPremium}}
+{{DEFAULTSORT:2020s}}
+[[Category:2024 Hot Wheels]]
+[[Category:Fast & Furious Series]]

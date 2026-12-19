@@ -1,0 +1,433 @@
+==Speed Machines==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKC44
+|1/5
+|[[Porsche 911 GT3]]
+|''Shark Blue''
+|[[CM6]]
+|''New Die-Cast Chassis''<br />Base code(s): S02, S06
+|[[File:Porsche992GT3SM.jpg|100px]]
+|[[File:HKC44.jpg|100px]]
+|-
+|HKC43
+|2/5
+|[[McLaren 720S]]
+|''Ventura Orange''
+|[[CM6]]
+|Base code(s): S03, S06
+|[[File:McLaren720SSM.jpg|100px]]
+|[[File:HKC43.jpg|100px]]
+|-
+|HKC42
+|3/5
+|[[Pagani Zonda R]]
+|''Argento Liquido''
+|[[CM6]]
+|''New Die-Cast Chassis''<br />Base code(s): S03, S06
+|[[File:PaganiZondaRSM.jpg|100px]]
+|[[File:HKC42.jpg|100px]]
+|-
+|HKC46
+|4/5
+|[[Ford GT]]
+|''Centennial White''
+|[[CM6]]
+|Base code(s): S02, S06
+|[[File:FordGTGT1SM.jpg|100px]]
+|[[File:HKC46.jpg|100px]]
+|-
+|HKC41
+|5/5
+|[[Lamborghini Veneno]]
+|''Rosso Mars''
+|[[CM6]]
+|Base code(s): S03, S05, S06
+|[[File:LamborghiniVenenoSM.jpg|100px]]
+|[[File:HKC41.jpg|100px]]
+|-
+|HKC45
+|0/5
+|[[Porsche 911 GT3]]
+|''Jet Black''
+|[[CM6]]
+|''Chase''<br />Base code(s): R51, S01
+|[[File:2023-Car Culture Speed Machines 0-5 Chase Porsche 911 GT3 open-1.jpg|100px]]
+|[[File:Car Culture- Speed Machines 2023 Porsche 911 GT3 Chase.jpg|100px]]
+|-
+|}
+
+==Spettacolare==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKC48
+|1/5
+|[[Alfa Romeo 155 V6 TI]]
+|White
+|[[RR6SPM]]
+|Base code(s): S14, S15, S17
+|[[File:Martini155.jpg|100px]]
+|[[File:HKC48.jpg|100px]]
+|-
+|HKC49
+|2/5
+|[[Lancia Stratos]]
+|''Monza Red''
+|[[RRPrf]]
+|''New Die-Cast Chassis''<br>Base code(s): S14, S16, S18
+|[[File:LanciaStratos.jpg|100px]]
+|[[File:HKC49.jpg|100px]]
+|-
+|HKC47
+|3/5
+|[[Lamborghini Countach LP 5000 QV]]
+|''Giallo Sole''
+|[[RR8DOT]]
+|Base code(s): S14, S17, S18
+|[[File:LamborghiniCountach5000.jpg|100px]]
+|[[File:HKC47.jpg|100px]]
+|-
+|HKC40
+|4/5
+|[[Lamborghini Countach LPI 800-4]]
+|''Bianco Siderale''
+|[[RR5SPM]]
+|''New Casting''<br>Base code(s): S16, S18, S19
+|[[File:LamborghiniCountachLPI800-4.jpg|100px]]
+|[[File:HKC40.jpg|100px]]
+|-
+|HKC50
+|5/5
+|[[Alfa Romeo Giulia Sprint GTA]]
+|White
+|[[RRSteelie]]
+|Base code(s): S14, S17
+|[[File:AlfaGiuliaGTA.jpg|100px]]
+|[[File:HKC50.jpg|100px]]
+|-
+|HKC51
+|0/5
+|[[Lamborghini Countach LPI 800-4]]
+|''Nero Maia''
+|[[RR5SPM]]
+|''Chase''<br>Base code(s): S15, S16
+|[[File:Lamborghini Countach LPI 800-4 Chase.JPG|100px]]
+|[[File:Premium Car Culture 2023 Spettacolare Lamborghini Countach LPI 800-4 Black Chase Thailand HKC51.jpg|100px]]
+|-
+|}
+
+==Canyon Warriors==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKC52
+|1/5
+|[[2001 BMW M5|'01 BMW M5]]
+|Red
+|[[RR5SPM]]
+|Base code(s): S23, S24
+|[[File:2001BMWM5E39.jpg|100px]]
+|[[File:Premium Car Culture 2023 Canyon Warriors '01 BMW M5 Red Thailand HKC52.jpg|100px]]
+|-
+|HKC54
+|2/5
+|[['87 Ford Sierra Cosworth]]
+|White
+|[[RR10SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): S23, S24
+|[[File:FordSierraRS500Cosworth.jpg|100px]]
+|[[File:Premium Car Culture 2023 Canyon Warriors '87 Ford Sierra Cosworth White Thailand HKC54.jpg|100px]]
+|-
+|HKC56
+|3/5
+|[['89 Porsche 944 Turbo]]
+|Blue
+|[[RRLW5]]
+|''New Die-Cast Chassis''<br>Base code(s): S23, S25
+|[[File:Porsche944Turbo.jpg|100px]]
+|[[File:Premium Car Culture 2023 Canyon Warriors '89 Porsche 944 Turbo Blue Thailand HKC56.jpg|100px]]
+|-
+|HKC53
+|4/5
+|[['73 Volvo 142 GL]]
+|Orange
+|[[RR8SP]]
+|Base code(s): S23, S25
+|[[File:Volvo142.jpg|100px]]
+|[[File:Premium Car Culture 2023 Canyon Warriors '73 Volvo 142 GL Orange Thailand HKC53.jpg|100px]]
+|-
+|HKC55
+|5/5
+|[[Mercedes-Benz 500 E]]
+|Silver
+|[[RRE]]
+|''New Die-Cast Chassis''<br>Base code(s): S23, S25
+|[[File:Mercedes-Benz500E.jpg|100px]]
+|[[File:Premium Car Culture 2023 Canyon Warriors Mercedes-Benz 500-E Silver Thailand HKC55.jpg|100px]]
+|-
+|HKC57
+|0/5
+|[[Mercedes-Benz 500 E]]
+|Black
+|[[RRE]]
+|''Chase''<br>Base code(s): S23
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Premium Car Culture 2023 Canyon Warriors Mercedes-Benz 500-E Black Chase Thailand HKC57.jpg|100px]]
+|-
+|}
+
+==Race Day==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKC59
+|1/5
+|[[Porsche 935 (2022)|Porsche 935]]
+|White
+|[[RRA]]
+|''New Die-Cast Chassis''<br>Base code(s): S27, S28, S29
+|[[File:Porsche935-19.jpg|100px]]
+|[[File:HKC59.jpg|100px]]
+|-
+|HKC60
+|2/5
+|[[Aston Martin Vantage GTE]]
+|''Lime Essence''
+|[[RR10SPM]]
+|''New Die-Cast Chassis''<br>Base code(s): S27, S28
+|[[File:AstonMartinVantageAMR.jpg|100px]]
+|[[File:HKC60.jpg|100px]]
+|-
+|HKC61
+|3/5
+|[[Audi R8 LMS]]
+|White
+|[[RR10SPM]]
+|Base code(s): S27, S28
+|[[File:AudiR8LMSGT3.jpg|100px]]
+|[[File:HKC61.jpg|100px]]
+|-
+|HKC58
+|4/5
+|[[Ford Capri Gr.5]]
+|White
+|[[RR8SP]]
+|''New Casting''<br>Base code(s): S27, S28
+|[[File:FordCapriTurboGroup5.jpg|100px]]
+|[[File:HKC58.jpg|100px]]
+|-
+|HKC62
+|5/5
+|[[1994 AMG-Mercedes C-Class DTM Touring Car|'94 AMG-Mercedes C-Class DTM Touring Car]]
+|Yellow
+|[[RREURO]]
+|Base code(s): S27, S28, S29
+|[[File:AMGCKlasse.jpg|100px]]
+|[[File:HKC62.jpg|100px]]
+|-
+|HKC63
+|0/5
+|[[Porsche 935 (2022)|Porsche 935]]
+|Black
+|[[RRA]]
+|''Chase''<br>Base code(s): S26
+|[[File:2023-Race Day HKC63 Chase Porsche 935 open-1.jpg|100px]]
+|[[File:Porsche_935_Car_Culture_-_Race_Day_-_Chase_Car.jpg|100px]]
+|-
+|}
+
+==Modern Classics==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKC67
+|1/5
+|[[Honda Civic EG]]
+|Yellow
+|[[RR6SPM]]
+|Base code(s): S36, S38
+|[[File:SpoonCivic.jpg|100px]]
+|[[File:HKC67.jpg|100px]]
+|-
+|HKC66
+|2/5
+|[['98 Toyota Altezza]]
+|Silver
+|[[RR5SPM]]
+|''New Casting''<br>Base code(s): S33, S37, S38
+|[[File:'98ToyotaAltezza.jpg|100px]]
+|[[File:HKC66.jpg|100px]]
+|-
+|HKC64
+|3/5
+|[[Fiat 131 Abarth]]
+|Red
+|[[MiniC4SP]]
+|''New Casting''<br>Base code(s): S36, S38
+|[[File:FiatAbarth131.jpg|100px]]
+|[[File:HKC64.jpg|100px]]
+|-
+|HKC65
+|4/5
+|[[Volkswagen Corrado VR6]]
+|Royal violet
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): S36, S38
+|[[File:VolkswagenCorradoVR6.jpg|100px]]
+|[[File:HKC65.jpg|100px]]
+|-
+|HKC68
+|5/5
+|[['91 Mazda MX-5 Miata]]
+|Artichoke green
+|[[RR8SP]]
+|''New Die-Cast Chassis''<br>Base code(s): S36, S38
+|[[File:MazdaMiata.jpg|100px]]
+|[[File:HKC68.jpg|100px]]
+|-
+|HKC69
+|0/5
+|[['98 Toyota Altezza]]
+|Black
+|[[RR5SPM]]
+|''Chase''<br>Base code(s): S36, S41
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Premium Car Culture 2023 Modern Classics '98 Toyota Altezza Black Chase Thailand HKC69.jpg|100px]]
+|-
+|}
+
+==HW Off Road==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKC70
+|1/5
+|[[2005 Toyota Land Cruiser Prado]]
+|Metalflake Gray
+|[[RR8DOT|ORRR8DOT]]
+|''New Casting''<br>Base code(s): S41, S42
+|[[File:2005ToyotaPrado.jpg|100px]]
+|[[File:HKC70.jpg|100px]]
+|-
+|HKC73
+|2/5
+|[['18 Toyota 4Runner|2018 Toyota 4Runner]]
+|''Cavalry Blue''
+|[[RR6SPM|ORRR6SPM]]
+|Base code(s): S41, S42, S44
+|[[File:Toyota4Runner.jpg|100px]]
+|[[File:HKC73.jpg|100px]]
+|-
+|HKC72
+|3/5
+|[[1991 Mercedes-Benz G-Class|1993 Mercedes-Benz G-Class]]
+|Black
+|[[RR8DOT|ORRR8DOT]]
+|Base code(s): S41, S42, S44
+|[[File:IWCGWagen.jpg|100px]]
+|[[File:HKC72.jpg|100px]]
+|-
+|HKC74
+|4/5
+|[[Big-Air Bel-Air]]
+|Two-tone white and turquoise
+|[[RR8DOT|ORRR8DOT]]
+|''New Die-Cast Chassis''<br>Base code(s): S41, S42
+|[[File:BigAirBelAir.jpg|100px]]
+|[[File:HKC74.jpg|100px]]
+|-
+|HKC71
+|5/5
+|[[Range Rover Classic]]
+|Yellow
+|[[RRBL10SP|ORRRBL10SP]]
+|''New Die-Cast Chassis''<br>Base code(s): S42
+|[[File:RangeRoverBaja.jpg|100px]]
+|[[File:HKC71.jpg|100px]]
+|-
+|HKC75
+|0/5
+|[[2005 Toyota Land Cruiser Prado]]
+|Black
+|[[RR5SPM|ORRR5SPM]]
+|''Chase''<br>Base code(s):
+|[[File:2005 Toyota Prada Chase.jpeg|100px]]
+|[[File:Toyota Prado Chase.jpeg|100px]]
+|-
+|}
+
+==Container Sets==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series'''
+! style="border-style: none none solid solid" |'''Photo Front'''
+! style="border-style: none none solid solid" |'''Photo Back'''
+|-
+|HKD98
+|[[#Speed Machines|Speed Machines]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|HKD99
+|[[#Spettacolare|Spettacolare]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+{{CarCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:Car Culture]]
+[[Category:Car Culture by Year]]
+[[Category:Hot Wheels by Series]]

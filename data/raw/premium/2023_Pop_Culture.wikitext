@@ -1,0 +1,258 @@
+== Disney 100 ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1
+|HCN85
+|[[Citroën H Van|Citroën Type H]]
+|''Mickey Mouse''
+|Metalflake powder blue
+|[[RR8SP]]
+|''New Casting''<br>Base Code(s): R45
+|[[File:TypeH.Disney100(large).jpg|100px]]
+|[[File:Premium Pop Culture 2023 Disney 100 Citroen Type H Indonesia HCN85.jpg|100px]]
+|-
+|2
+|HKC89
+|[[Deco Delivery]]
+|''Alice in Wonderland''
+|Metalflake powder blue
+|[[RR5SP]]
+|Base Code(s): R45
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Premium Pop Culture 2023 Disney 100 Deco Delivery Indonesia HKC89.jpg|100px]]
+|-
+|3
+|HKC88
+|[[1985 Chevy Astro Van]]
+|''The Lion King''
+|Metalflake powder blue
+|[[MD]]
+|Base Code(s): R45 
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Premium Pop Culture 2023 Disney 100 1985 Chevy Astro Van Indonesia HKC88.jpg|100px]]
+|-
+|4
+|HKC92
+|[[Hiway Hauler (1992)|Hiway Hauler]]
+|''Toy Story''
+|Metalflake powder blue
+|[[RRMag]]
+|Base Code(s): R45 
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Premium Pop Culture 2023 Disney 100 Hiway Hauler Indonesia HKC92.jpg|100px]]
+|-
+|5
+|HKC91
+|[[Dream Van XGW]]
+|''Finding Dory''
+|Metalflake powder blue 
+|[[RRLW5]]
+|Base Code(s): R45 
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Premium Pop Culture 2023 Disney 100 Dream Van XGW Indonesia HKC91.jpg|100px]]
+|}
+
+==''The Mandalorian'' Concept Art ==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|HKC96
+|[['59 Chevy Delivery]]
+|Grogu Scene
+|Ochre
+|[[RRLW5|WLRRLW5]]
+|Base code(s): S04, S05
+|[[File:30325175835.jpg|100px]]
+|[[File:0230325175753.jpg|100px]]
+|-
+|2/5
+|HKC95
+|[['71 El Camino]]
+|Moff Gideon Scene
+|Matte powder blue
+|[[RRSteelie]]
+|Base code(s): S04, S05
+|[[File:0230615225141.jpg|100x100px]]
+|[[File:230325175821.jpg|100px]]
+|-
+|3/5
+|HKD04
+|[['70 Chevelle SS Wagon|'70 Chevelle Delivery]]
+|Boba Fett Scene
+|Orange
+|[[RRPrf]]
+|Base code(s): S04, S05 
+|[[File:0230325175841.jpg|100px]]
+|[[File:30325175824.jpg|100px]]
+|-
+|4/5
+|HKC94
+|[['64 GMC Panel]]
+|Mandalorian Scene
+|Gray
+|[[RR5SP|RLRR5SP]]
+|Base code(s): S04, S05
+|[[File:0230615225147.jpg|100x100px]]
+|[[File:30325175827.jpg|100px]]
+|-
+|5/5
+|HKC97
+|[['66 Dodge A100]]
+|Luke Skywalker Scene
+|Green
+|[[RRMag]]
+|Base code(s): S04, S05 
+|[[File:HKC97.jpg|100px]]
+|[[File:230325175831.jpg|100px]]
+|}
+
+==Vintage Oil==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|HKD01
+|[[Volkswagen T1 Panel Bus]]
+|Castrol
+|Green
+|[[RRSteelie]]
+|Base code(s): S23, S24, S25
+|[[File:2023-Vintage Oil HKD01 Panel Bus Castrol open-1.jpg|100px]]
+|[[File:Premium Pop Culture 2023 Vintage Oil Volkswagen T1 Panel Bus Green Indonesia HKD01.jpg|100px]]
+|-
+|2/5
+|HKD00
+|[[Custom '62 Chevy|Custom '62 Chevy Pickup]]
+|Lucas Oil
+|Red
+|[[RRSteelie]]
+|Base code(s): S24
+|[[File:20230919152550.jpg|100px]]
+|[[File:Premium Pop Culture 2023 Vintage Oil Custom '62 Chevy Pickup Red Indonesia HKD00.jpg|100px]]
+|-
+|3/5
+|HKC98
+|[[Combat Medic]]
+|Kendall Motor Oil
+|Black
+|[[DDRR]]
+|Base code(s): S24
+|[[File:20230919152555.jpg|100px]]
+|[[File:Premium Pop Culture 2023 Vintage Oil Combat Medic Black Indonesia HKC98.jpg|100px]]
+|-
+|4/5
+|HKD02
+|[[Haulin' Gas]]
+|Union 76
+|Blue & White
+|[[RR10SP]]
+|Base code(s): S24
+|[[File:20230919152520.jpg|100px]]
+|[[File:Premium Pop Culture 2023 Vintage Oil Haulin' Gas Blue Indonesia HKD02.jpg|100px]]
+|-
+|5/5
+|HKC99
+|[[Datsun 620]]
+|Motul
+|Red
+|[[RREURO]]
+|Base code(s): S24, S26
+|[[File:Motul620.jpg|100px]]
+|[[File:Premium Pop Culture 2023 Vintage Oil Datsun 620 Red Indonesia HKC99.jpg|100px]]
+|-
+|}
+
+==Speed Shop==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|1/5
+|HKC93
+|[[Dairy Delivery]]
+|Mooneyes
+|Yellow
+|[[DISH]]
+|Base code(s): S28, S29, S01
+|[[File:DairyDeliveryMoon.jpg|100px]]
+|[[File:Premium Pop Culture 2023 Speed Shop Dairy Delivery Indonesia HKC93.jpg|100px]]
+|-
+|2/5
+|HKD03
+|[[Kool Kombi]]
+|Eibach
+|White
+|[[RRA]]
+|Base code(s): S29, S01
+|[[File:Eibach Kombi.jpg|100px]]
+|[[File:Premium Pop Culture 2023 Speed Shop Kool Kombi Indonesia HKD03.jpg|100px]]
+|-
+|3/5
+|HKD05
+|[['69 Nissan Skyline Van]]
+|Toyo Tires
+|White
+|[[RR8SP]]
+|Base code(s): S29, S30, S32
+|[[File:'69NissanSkylineVan.jpg|100px]]
+|[[File:Premium Pop Culture 2023 Speed Shop '69 Nissan Skyline Van Indonesia HKD05.jpg|100px]]
+|-
+|4/5
+|HKD06
+|[['65 Mercury Comet Cyclone]]
+|American Racing
+|White
+|[[RRMag]] & [[RR5SP]]
+|Base code(s): S29, S31, S33, S34
+|[[File:123757.jpg|100px]]
+|[[File:Premium Pop Culture 2023 Speed Shop '65 Mercury Comet Cyclone Indonesia HKD06.jpg|100px]]
+|-
+|5/5
+|HKD07
+|[[Volvo P220 Amazon Estate]]
+|K&N
+|Black
+|[[RREURO]]
+|Base code(s): S29
+|[[File:VolvoAmazonEstate.jpg|100px]]
+|[[File:Premium Pop Culture 2023 Speed Shop Volvo P220 Amazon Estate Indonesia HKD07.jpg|100px]]
+|-
+|}
+
+{{PopCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:2023 Hot Wheels]]
+[[Category:Pop Culture]]

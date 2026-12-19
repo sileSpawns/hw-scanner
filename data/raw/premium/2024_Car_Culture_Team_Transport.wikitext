@@ -1,0 +1,282 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HRV43
+| rowspan="2" |#62
+|[[Second Story Lorry]]
+|Navy blue
+|[[RRSteelie]]
+|Base code(s): T04, T05, T07, T09
+|[[File:2024 TeamTransport-62 HRV43 Lorry o-1.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport 2024 Mix 1 Fiat 131 Abarth & Second Story Lorry Thailand HRV43.jpg|100px]]
+|-
+|[[Fiat 131 Abarth]]
+|Navy blue
+|[[C4SPRR]]
+|Base code(s): T04, T05, T07, T09
+|[[File:2024 TeamTransport-62 HRV43 Abarth o-1.jpg|100px]]
+|-
+| rowspan="2" |HRV38
+| rowspan="2" |#63
+|[[Sakura Sprinter]]
+|Navy blue
+|[[RRSteelie]]
+|Base code(s): T04, T06, T07, T08
+|[[File:20240411002110.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport 2024 Mix 1 '70 Plymouth AAR Cuda & Sakura Sprinter Thailand HRV38.jpg|100px]]
+|-
+|[['70 Plymouth AAR Cuda]]
+|Navy blue
+|[[RR8SP]]
+|Base code(s): T04, T06, T07, T08 
+|[[File:20240411002115.jpg|100px]]
+|-
+| rowspan="2" |HRV40
+| rowspan="2" |#64
+|[['72 Chevy Ramp Truck]]
+|Blue
+|[[RRMag]]
+|Base code(s): T03, T04, T05, T06, T08
+|[[File:20240410181519.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport 2024 Mix 1 '66 Chevelle & '72 Chevy Ramp Truck Thailand HRV40.jpg|100px]]
+|-
+|[['66 Chevelle]]
+|White
+|[[RRSteelie]]
+|Base code(s): T03, T04, T05, T06, T08 
+|[[File:20240410181525.jpg|100px]]
+|-
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HRV46
+| rowspan="2" |#65
+|[[Fleet Street]]
+|Black
+|[[RRSteelie]]
+|Base code(s): T15, T16
+|[[File:CastrolStreet.jpg|100px]]
+| rowspan="2" |[[File:HRV46.jpg|100px]]
+|-
+|[['96 Honda Accord]]
+|Black
+|[[RR10SPM]]
+|Base code(s): T15, T16
+|[[File:NakakoAccord.jpg|100px]]
+|-
+| rowspan="2" |HRV47
+| rowspan="2" |#66
+|[[Carry On]]
+|White
+|[[SRR]]
+|Base code(s): T14, T15, T16, T17, T18, T19
+|[[File:RenndienstCarrier.jpg|100px]]
+| rowspan="2" |[[File:HRV47.jpg|100px]]
+|-
+|[['66 Porsche 906 Carrera 6]]
+|White
+|[[SRR]]
+|''New Casting''<br>Base code(s): T14, T15, T16, T17, T18, T19
+|[[File:Porsche906.jpg|100px]]
+|-
+| rowspan="2" |HRV41
+| rowspan="2" |#67
+|[[Fleet Flyer]]
+|Black
+|[[RR6SPM]]
+|Base code(s): T14, T15, T16, T17
+|[[File:SauberFlyer.jpg|100px]]
+| rowspan="2" |[[File:HRV41.jpg|100px]]
+|-
+|[[Sauber-Mercedes C9]]
+|Black
+|[[RR6SPM]]
+|Base code(s): T14, T15, T16, T17
+|[[File:SauberC9TestCar.jpg|100px]]
+|-
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="3" |HRV42
+| rowspan="3" |#68
+|[['88 Chevy Silverado 3500]]
+|White
+|[[RRSteelie]]
+|''New Casting''<br>Base code(s): T21, T22, T23, T24
+|[[File:1988ChevroletSilverado3500.jpg|100px]]
+| rowspan="3" |[[File:HRV42.jpg|100px]]
+|-
+|[[HW Rally Trailer]]
+|White
+|[[RR8SP]]
+|Base code(s): T21, T22, T23, T24
+|[[File:SilveradoTrailer.jpg|100px]]
+|-
+|[['63 Chevy Nova]]
+|White
+|[[RRDragS]] & [[RRMag]]
+|Base code(s): T21, T22, T23, T24
+|[[File:ChevroletNovaDrag.jpg|100px]]
+|-
+| rowspan="2" |HRV45
+| rowspan="2" |#69
+|[[Fleet Flyer]]
+|Sky blue
+|[[RR6SPM]]
+|Base code(s): T22, T23
+|[[File:LBHauler.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport 2024 Mix 3 Nissan Skyline 2000GT-R LBWK & Fleet Flyer Thailand HRV45.jpg|100px]]
+|-
+|[[Nissan Skyline 2000GT-R LBWK]]
+|Sky blue
+|[[MiniC4SP]]
+|Base code(s): T22, T23
+|[[File:1973SkylineLB.jpg|100px]]
+|-
+| rowspan="2" |HRV48
+| rowspan="2" |#70
+|[[1955 Mercedes-Benz "Blaues Wunder"|'55 Mercedes-Benz Blaues Wunder]]
+|Blue
+|[[RRSteelie]]
+|Base code(s): T22, T23, T24, T25
+|[[File:Team Transport -70 1.jpg|100x100px]]
+| rowspan="2" |[[File:Car Culture Team Transport 2024 Mix 3 Mercedes-Benz 300 SL & '55 Mercedes-Benz Blaues Wunder Thailand HRV48.jpg|100px]]
+|-
+|[[Mercedes-Benz 300 SL]]
+|Silver
+|[[RRSteelie]]
+|Base code(s): T22, T23, T24, T25
+|[[File:Team Transport -70 2.jpg|100x100px]]
+|-
+|}
+
+==Mix 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HRV39
+| rowspan="2" |#71
+|[[Fleet Street]]
+|White
+|[[TRR]]
+|Base code(s): T33, T34
+|[[File:TRDHauler.jpg|100px]]
+| rowspan="2" |[[File:Car Culture Team Transport 2024 Mix 4 Fleet Street & Toyota Off-Road Truck Thailand HRV39.jpg|100px]]
+|-
+|[[Toyota Off-Road Truck]]
+|White
+|[[RR8DOT|ORRR8DOT]]
+|''New Die-Cast Chassis''<br>Base code(s): T33, T34
+|[[File:TRDTruck.jpg|100px]]
+|-
+| rowspan="3" |HRV37
+| rowspan="3" |#72
+|[['18 Toyota 4Runner]]
+|''Lunar Rock''
+|[[RRBL10SP]]
+|''Modified casting''<br>Base code(s): T34, T37
+|[[File:Toyota4RunnerHauler.jpg|100px]]
+| rowspan="3" |[[File:HRV37.jpg|100px]]
+|-
+|[[Open Trailer]]
+|[[ZAMAC]]
+|[[RR6SPM]]
+|''New Casting''<br>Base code(s): T34, T37
+|[[File:OpenTrailer.jpg|100px]]
+|-
+|[['89 Toyota Supra]]
+|White
+|[[RR6SPM]]
+|''New Casting''<br>Base code(s): T34, T37
+|[[File:ToyotaSupraA70.jpg|100px]]
+|-
+| rowspan="2" |HRV44
+| rowspan="2" |#73
+|[[Euro Hauler]]
+|Red
+|[[RR8DOT]]
+|Base code(s): T34, T37
+|[[File:NissanHauler.jpg|100px]]
+| rowspan="2" |[[File:HRV44.jpg|100px]]
+|-
+|[['94 Nissan 300ZX GTS|'94 Nissan 300 ZX GTS]]
+|Red
+|[[RREURO]]
+|''New Casting''<br>Base code(s): T34, T37
+|[[File:Nissan300ZXIMSAGTS.jpg|100px]]
+|-
+|}
+
+== Walmart Legends Tour Exclusive==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HWV66
+| rowspan="2" |N/A
+|[[Aero Lift]]
+|Black
+|[[TRR]]
+|Base code(s): T13, T18
+|[[File:Image Not Available.jpg|100px]]
+| rowspan="2" |[[File:Image Not Available.jpg|100px]]
+|-
+|[[Nissan Laurel 2000 SGX]]
+|Black
+|[[RR5SPM]]
+|Base code(s): T13, T18
+|[[File:Image Not Available.jpg|100px]]
+|}
+
+{{CarCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:Car Culture]]
+[[Category:Car Culture by Year]]
+[[Category:2024 Hot Wheels]]
+[[Category:Hot Wheels by Series]]

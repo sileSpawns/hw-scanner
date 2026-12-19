@@ -1,0 +1,225 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JRP31
+|[['92 Jeep Wrangler Sahara]]
+|''Jurassic World''
+|Metalflake gray
+|[[RR10SPM|ORRR10SPM]]
+|Base code(s): V33I
+|[[File:1992 Jeep Wrangler Sahara JRP31.JPG|100px]]
+|[[File:1992 Jeep Wrangler Sahara JRP31 Carded.jpg|100px]]
+|-
+|JRP33
+|[[Custom GMC Panel Van]]
+|''The A-Team''
+|Black
+|[[TRR]]
+|Base code(s): 
+|[[File:ATeamGMCPanel.jpeg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HVJ37
+|[[F/A-18E Super Hornet]]
+|''Top Gun: Maverick''
+|Off-white
+|None
+|''Identical to 2024 release''<br>Base code(s): 
+|[[File:FA-18ESuperHornet.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|JHW89
+|[['64 Lincoln Continental (2007)|'64 Lincoln Continental]]
+|''The Matrix''
+|Glossy black
+|[[D7RR]]
+|''Identical to HCP06''<br>Base code(s): 
+|[[File:Image Not Available.jpg|100px]]
+|[[File:20261201 113939.jpg|100px]]
+|-
+|JRP34
+|[[K.I.T.T.]]
+|''Knight Rider 40th Anniversary''
+|Black
+|[[DDRR]]
+|''Identical to JBL71''<br>Base code(s): 
+|[[File:KITT25.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JRP25
+|[[Jerry's Station Wagon]]
+|''Rick and Morty''
+|Seafoam green
+|[[SRR]]
+|''New Casting''<br>Base code(s): 
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|JRP50
+|[[Hiway Hauler (1992)|Hiway Hauler]]
+|''Avengers: Doomsday''
+|Matte black
+|[[RRPrf]]
+|Base code(s): 
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|JRP35
+|[[Pizza Planet Truck]]
+|''Toy Story''
+|Yellow
+|[[SRR]]
+|''Similar to FYP65''<br>Base code(s): 
+|[[File:Pizza-planet-truck-19-replicaentertainment-toystory-1200pxotd.png|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|JRP37
+|[[Deadpool Chimichanga Truck]]
+|''Deadpool''
+|Yellow
+|[[DDRR]]
+|''Similar to FLD27''<br>Base code(s): 
+|[[File:Deadpool_Chimi_Van_Side.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|JRP38
+|[[Ford GT]]
+|''Gran Turismo 7''
+|Black
+|[[D7RR]]
+|''Similar to DXY40''<br>Base code(s): 
+|[[File:Ford_GT_LM_-_16_Ent_Gran_Turismo_600pxOTD.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JRP26
+|[[SS Georgie]]
+|''It''
+|Faded yellow
+|[[MC1]]
+|''New Casting''<br>Base code(s): 
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|JRP29
+|[[Cobra Rattler]]
+|''G.I. Joe''
+|Navy blue
+|None
+|''New Casting''<br>Base code(s): 
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|HVJ36
+|[[Aston Martin V8]]
+|''No Time To Die''
+|''Cumberland Grey''
+|[[RREURO]]
+|''Identical to 2024 release''<br>Base code(s): 
+|[[File:AstonMartinV8.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|JRP41
+|[[McLaren F1]]
+|''Jay Leno's Garage''
+|''Jet Black''
+|[[RR5SPM]]
+|''Similar to HCK08''<br>Base code(s): 
+|[[File:'94McLarenF1.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|JRP43
+|[[Citroën H Van]]
+|''Frankenstein''
+|Gray
+|[[RR8SP]]
+|Base code(s): 
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|}
+
+==''Herbie''==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan = "4" | JNR93
+|[[VW Bug|Volkswagen Beetle]]
+|''The Love Bug''
+|Off-white
+|[[DDRR]]
+|Base code(s): V31I
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|[[VW Bug|Volkswagen Beetle]]
+|''Herbie Rides Again''
+|Off-white
+|[[DDRR]]
+|Base code(s): V31I 
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|[[VW Bug|Volkswagen Beetle]]
+|''Herbie Goes to Monte Carlo''
+|Off-white
+|[[DDRR]]
+|Base code(s): V31I
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|[[VW Bug|Volkswagen Beetle]]
+|''Herbie Goes Bananas''
+|Brown
+|[[DDRR]]
+|Base code(s): V31I 
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|}
+
+{{PopCulture}}
+[[Category:Pop Culture]]
+[[Category:Hot Wheels Premium Series/ Sets]]
+[[Category:2027 Hot Wheels]]
+{{DEFAULTSORT:2020s}}

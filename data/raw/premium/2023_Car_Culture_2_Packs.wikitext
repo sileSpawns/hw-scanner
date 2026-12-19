@@ -1,0 +1,241 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HKF49
+| rowspan="2" |Silhouettes
+|[[Nissan Skyline Silhouette]]
+|Red
+|[[RR6SPM]]
+|''Identical to FYN66''<br>Base code(s): S07, S08
+|[[File:NissanSkylineSilhouette.jpg|center|100px]]
+| rowspan="2" |[[File:HKF49.jpg|center|100px]]
+|-
+|[[LB-ER34 Super Silhouette Nissan Skyline]]
+|Red
+|[[RR5SPM]]
+|''Identical to HCJ81''<br>Base code(s): S07, S08
+|[[File:LBSSR34.jpg|center|100px]]
+|-
+| rowspan="2" |HKF51
+| rowspan="2" |Race Cars
+|[[Pandem Subaru BRZ]]
+|Blue
+|[[RR6SPM]]
+|''Identical to FYN76''<br>Base code(s): S08
+|[[File:PandemSubaruBRZ.jpg|center|100px]]
+| rowspan="2" |[[File:HKF51.jpg|center|100px]]
+|-
+|[[Lexus RC F GT3]]
+|Matte black
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): S07, S08
+|[[File:LexusRCFGT3.jpg|center|100px]]
+|-
+| rowspan="2" |HKF56
+| rowspan="2" |Classic Muscle
+|[['63 Plymouth Belvedere 426 Max Wedge|'63 Plymouth Belvedere 426 Wedge]]
+|White
+|[[RRSteelie]]
+|Base code(s): S07, S08, S10, S16
+|[[File:HKF56-plymouth.jpg|center|100px]]
+| rowspan="2" |[[File:20230611174907.jpg|center|100px]]
+|-
+|[['65 Dodge Coronet]]
+|Light Yellow
+|[[DDRR]] & [[RRPrf]]
+|''Similar to FVN72''<br>Base code(s): S07, S08, S10, S16
+|[[File:HKF56-dodge.jpg|center|100px]]
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HKF53
+| rowspan="2" |HKS
+|[[MBK Van]]
+|Black
+|[[RR10SPM]]
+|''Identical to GRL42''<br>Base code(s): S29 
+|[[File:MBKVan.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack Mix 2 MBK Van & Nissan Skyline GT-R (BCNR33) Thailand HKF53.jpg|center|100px]]
+|-
+|[[Nissan Skyline GT-R (BCNR33)]]
+|Black
+|[[RR6SPM]]
+|Base code(s): S29
+|[[File:HKSR33.jpg|center|100px]]
+|-
+| rowspan="2" |HKF54
+| rowspan="2" |Toyota Supra
+|[[2021 Toyota GR Supra]]
+|Orange
+|[[RR10SPM]]
+|''Identical to GRL80''<br>to Base code(s): S27, S29 
+|[[File:11195932.jpg|center|100x100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2023 Mix 2 2021 Toyota GR Supra & Toyota Supra Thailand HKF54.jpg|center|100px]]
+|-
+|[[Toyota Supra]]
+|Orange
+|[[RR6SPM]]
+|''Identical to GMH41''<br>Base code(s): S27, S29
+|[[File:1111195923.jpg|center|100px]]
+|-
+| rowspan="2" |HKF58
+| rowspan="2" |Ford Mustang
+|[['69 Ford Mustang Boss 302|1969 Ford Mustang Boss 302]]
+|Gulf Racing Blue
+|[[RR8SP]]
+|''Identical to GFY03''<br>Base code(s): S27, S28
+|[[File:195928.jpg|center|100x100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack Mix 2 1969 Ford Mustang Boss 302 & 2014 Custom Mustang Thailand HKF58.jpg|center|100px]]
+|-
+|[[2014 Custom Mustang]]
+|Gulf Racing Blue
+|[[RR5SPM]]
+|Base code(s): S27, S28, S29
+|[[File:11195939.jpg|center|100px]]
+|-
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HKF55
+| rowspan="2" |BMW
+|[['73 BMW 3.0 CSL Race Car]]
+|White
+|[[RREURO|GYERREURO]]
+|Base code(s): S39, S40
+|[[File:BMWCSL.jpg|center|100px]]
+| rowspan="2" |[[File:HKF55.jpg|center|100px]]
+|-
+|[[BMW 320 Group 5]]
+|White
+|[[RR8SP]]
+|''New Casting''<br>Base code(s): S39, S40
+|[[File:BMW320TurboGroup5.jpg|center|100px]]
+|-
+| rowspan="2" |HKF50
+| rowspan="2" |Holden
+|[['73 Holden Monaro GTS]]
+|''Indy Orange Metallic''
+|[[RRLW5]]
+|''Identical to HCR02''<br>Base code(s): S38, S39 
+|[[File:20240327104107.jpg|center|100x100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2023 Mix 3 '73 Holden Monaro GTS & '77 Holden Torano A9X Thailand HKF50.jpg|center|100px]]
+|-
+|[['77 Holden Torana A9X]]
+|White
+|[[RR8SP]]
+|Base code(s): S38, S39
+|[[File:77 Holden Torana A9X 2PK.JPG|center|100x100px]]
+|-
+| rowspan="2" |HKF59
+| rowspan="2" |Mitsubishi
+|[[Mitsubishi Lancer Evolution VI]]
+|Blue
+|[[RR10SPM]]
+|''Identical to GRJ89''<br>Base code(s): S38
+|[[File:MitsubishiEvoVI.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2023 Mix 3 Mitsubishi Lancer Evolution VI & '95 Mitsubishi Eclipse Thailand HKF59.jpg|center|100px]]
+|-
+|[['95 Mitsubishi Eclipse]]
+|Red
+|[[RR6SPM]]
+|Base code(s): S38 
+|[[File:MitsubishiEclipse.jpg|center|100px]]
+|-
+|}
+
+==Mix 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |HKF52
+| rowspan="2" |Bugatti
+|[[Bugatti Veyron]]
+|''Ebony Metallic''
+|[[RR10SP]]
+|''New Die-Cast Chassis''<br>Base code(s): S47, S48
+|[[File:2023-Car Culture 2pk HKF52 Bugatti Veyron open-4.jpg|center|100px]]
+| rowspan="2" |[[File:2023-Car Culture 2pk HKF52 Bugatti ref-1.jpg|center|100px]]
+|-
+|[['16 Bugatti Chiron]]
+|Two-tone silver and black
+|[[RR5SPM]]
+|Base code(s): S47, S48
+|[[File:2023-Car Culture 2pk HKF52 Bugatti Chiron open-4.jpg|center|100px]]
+|-
+| rowspan="2" |HKF60
+| rowspan="2" |Subaru
+|[[2016 Subaru WRX STI|'16 Subaru WRX STI]]
+|Dark blue
+|[[RR10SPM]]
+|''Identical to GRL97''<br>Base code(s): S47, S48 
+|[[File:20240406092219.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2023 Mix 4 Subaru Impreza WRX & '16 Subaru WRX STI Thailand HKF60.jpg|center|100px]]
+|-
+|[[Subaru Impreza WRX]]
+|Silver
+|[[RR10SPM]]
+|Base code(s): S47, S48
+|[[File:20240406092214.jpg|center|100px]]
+|-
+| rowspan="2" |HYF04
+| rowspan="2" |Nissan
+|[['91 Nissan Sentra SE-R]]
+|Metallic silver
+|[[MiniRR6SPM]]
+|Base code(s): S47, S48 
+|[[File:0240406092152.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2023 Mix 4 '91 Nissan Sentra SE-R & Nissan Silvia (S13) Thailand HYF04.jpg|center|100px]]
+|-
+|[[Nissan Silvia (S13)]]
+|Light green
+|[[RR5SPM]]
+|Base code(s): S48, S49
+|[[File:240406092207.jpg|center|100px]]
+|-
+|}
+
+{{CarCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:Car Culture]]
+[[Category:Car Culture by Year]]
+[[Category:Hot Wheels by Series]]
+[[Category:2023 Hot Wheels]]

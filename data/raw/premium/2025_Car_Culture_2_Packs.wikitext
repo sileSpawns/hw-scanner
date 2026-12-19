@@ -1,0 +1,243 @@
+A smaller blister is now used as the cars are placed horizontally instead of diagonally. The second holding piece is also simplified and no longer hinged.
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JBL06
+| rowspan="2" |AMC
+|[['71 AMC Javelin]]
+|Metalflake light orange
+|[[RR5SPM]]
+|Base code(s): T46, T47A 
+|[[File:JBL06-javelin.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2025 Mix 1 '71 AMC Javelin & AMC Rebel Machine Thailand JBL06.jpg|center|100px]]
+|-
+|[[AMC Rebel Machine]]
+|White
+|[[SRR]]
+|''Identical to HCR38''<br>Base code(s): T46, T47A, T49
+|[[File:JBL06-rebel.jpg|center|100px]]
+|-
+| rowspan="2" |JBK96
+| rowspan="2" |Nissan Silvia
+|[['96 Nissan 180SX Type X]]
+|Gloss black
+|[[RRE]]
+|''Similar to FYN78''<br>Base code(s): T46, T47A 
+|[[File:'96Nissan180SX.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2025 Mix 1 '96 Nissan 180SX Type X & Nissan SilEighty Thailand JBK96.jpg|center|100px]]
+|-
+|[[Nissan SilEighty]]
+|White
+|[[RR6SPM]]
+|Base code(s): T42, T46, T47A
+|[[File:NissanSileighty.jpg|center|100px]]
+|-
+| rowspan="2" |JBK97
+| rowspan="2" |Mini
+|[[Mini Cooper|Morris Mini]]
+|Red
+|[[MiniC4SP]]
+|Base code(s): T45, T48A, T52A 
+|[[File:2025CarCulture.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2025 Mix 1 Morris Mini & '67 Austin Mini Pickup Thailand JBK97.jpg|center|100px]]
+|-
+|[['67 Austin Mini Pickup]]
+|British Racing Green
+|[[RRA]]
+|''Similar to HCR03''<br>Base code(s): T45, T48A, T52A
+|[[File:486801600 10162519816565482 191991796942963987 n.jpg|center|100px]]
+|-
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JBL02
+| rowspan="2" |[[wikipedia:Marcello Gandini|Marcello Gandini]]
+|[[Lamborghini Countach LP 5000 QV|Lamborghini Countach LP5000 QV]]
+|''Rosso Siviglia''
+|[[RR8SP]]
+|''Similar to HCK09''<br>Base code(s): T51A, T52A, U02, U05A
+|[[File:GandiniLambo.jpg|center|100px]]
+| rowspan="2" |[[File:JBL02.jpg|center|100px]]
+|-
+|[[Lancia Stratos Zero]]
+|Silver
+|[[RRA]]
+|Base code(s): T51A, T52A, U02A, U05A
+|[[File:Stratos0.jpg|center|100px]]
+|-
+| rowspan="2" |JBK99
+| rowspan="2" |BMW Race Cars
+|[[BMW 320 Group 5]]
+|White
+|[[RR8SP]]
+|''Identical to HKF55''<br>Base code(s): T52, U03A, U05A
+|[[File:BMWGroup5.jpg|center|100px]]
+| rowspan="2" |[[File:JBK99.jpg|center|100px]]
+|-
+|[[2001 BMW M3 GTR]]
+|White
+|[[RREURO]]
+|''New Casting''<br>Base code(s): U02A, U05A
+|[[File:BMWM3GTR.jpg|center|100px]]
+|-
+| rowspan="2" |JBL00
+| rowspan="2" |Spoon Honda
+|[['99 Honda Civic Type R (EK9)]]
+|Yellow
+|[[RR5SPM]]
+|Base code(s): U02A
+|[[File:SpoonEK9.jpg|center|100px]]
+| rowspan="2" |[[File:JBL00.jpg|center|100px]]
+|-
+|[['24 Honda Civic Type-R|Honda Civic Type R]]
+|Yellow
+|[[RR5SPM]]
+|''Identical to HRT61''<br>Base code(s): U02A
+|[[File:SpoonFL5.jpg|center|100px]]
+|-
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JBK98
+| rowspan="2" |Off-Road
+|[[Subaru Crosstrek]]
+|''Pure Red''
+|[[RRA|ORRRA]]
+|''New Casting''<br>Base code(s): U22A, U24A
+|[[File:SubaruCrosstrek.jpg|center|100px]]
+| rowspan="2" |[[File:JBK98.jpg|center|100px]]
+|-
+|[['18 Toyota 4Runner|2018 Toyota 4Runner]]
+|''Super White''
+|[[RR6SPM|ORRR6SPM]]
+|''Identical to GRM08''<br>Base code(s): U22A, U24A
+|[[File:Toyota4RunnerTRD.jpg|center|100px]]
+|-
+| rowspan="2" |JBL01
+| rowspan="2" |Snake
+|[['72 Plymouth Cuda FC]]
+|White
+|[[RRDragS]] & [[RR5SP|MiniRR5SP]]
+|''Similar to HCR40''<br>Base code(s): U22A, U23A, U24A, U25A
+|[[File:SnakeFC.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2025 Mix 3 '72 Plymouth Cuda FC & Rob'N Pinks Thailand JBL01.jpg|center|100px]]
+|-
+|[[Rob'n Pinks]]
+|Yellow
+|[[RRDragS]] & [[Mini RRDragD]]
+|''New Casting''<br>Base code(s): U22A, U24A, U25A
+|[[File:Robbin'Pinks.jpg|center|100px]]
+|-
+| rowspan="2" |JBL03
+| rowspan="2" |Toyota
+|[[Toyota 2000GT]]
+|White
+|[[RR10SP]]
+|''Identical to GRJ98''<br>Base code(s): U21A
+|[[File:Toyota2000GTRace.jpg|center|100px]]
+| rowspan="2" |[[File:JBL03.jpg|center|100px]]
+|-
+|[[Toyota Supra]]
+|White
+|[[RR6SPM]]
+|Base code(s): U22A
+|[[File:ToyotaSupraCustom.jpg|center|100px]]
+|-
+|}
+
+==Mix 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Casting'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+| rowspan="2" |JBL04
+| rowspan="2" |''[[wikipedia:Spectre (2015 film)|Spectre]]''
+|[[Aston Martin DB10]]
+|Pearlescent ''Spectre Silver''
+|[[RR10SPM]]
+|''Similar to FYP63''<br>Base code(s): U31A, U33A, U34A
+|[[File:AMRDB10.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2025 Mix 4 Aston Martin DB10 & Jaguar C-X75 Thailand JBL04.jpg|center|100px]]
+|-
+|[[Jaguar C-X75]]
+|''Firesand''
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): U31A, U33A
+|[[File:JaguarC-X75.jpg|center|100px]]
+|-
+| rowspan="2" |JBK95
+| rowspan="2" |Alfa Romeo
+|[[Alfa Romeo 155 V6 TI]]
+|Matte black
+|[[RR10SPM]]
+|Base code(s): U31A, U34A
+|[[File:Alfa155TI.jpg|center|100px]]
+| rowspan="2" |[[File:Premium Car Culture 2-Pack 2025 Mix 4 Alfa Romeo 155 V6 TI & '69 Alfa Romeo 33 Stradale Thailand JBK95.jpg|center|100px]]
+|-
+|[['69 Alfa Romeo 33 Stradale]]
+|''Rosso Alfa''
+|[[RR8SP]]
+|''Identical to GJT78''<br>Base code(s): U31A, U34A
+|[[File:1969AlfaRomeo33Stradale.jpg|center|100px]]
+|-
+| rowspan="2" |JBL05
+| rowspan="2" |Nissan GT-R
+|[[Nissan GT-R NISMO GT3]]
+|White
+|[[RR6SPM]]
+|Base code(s): U31A
+|[[File:NISMOGT-RGT3.jpg|center|100px]]
+| rowspan="2" |[[File:JBL05.jpg|center|100px]]
+|-
+|[['17 Nissan GT-R (R35)|Nissan GT-R (R35)]]
+|''Millenium Jade''
+|[[RR10SPM]]
+|Base code(s): U31A
+|[[File:JadeR35.jpg|center|100px]]
+|-
+|}
+
+{{CarCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:Car Culture]]
+[[Category:Car Culture by Year]]
+[[Category:Hot Wheels by Series]]
+[[Category:2025 Hot Wheels]]

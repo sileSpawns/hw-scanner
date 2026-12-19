@@ -1,0 +1,73 @@
+==Vehicles==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+|-
+! style="border-style: none none solid solid;  |'''Toy #'''
+! style="border-style: none none solid solid;  |'''Casting Name'''
+! style="border-style: none none solid solid;  |'''Color'''
+! style="border-style: none none solid solid;  |'''Tampo'''
+! style="border-style: none none solid solid;  |'''Wheel Type'''
+! style="border-style: none none solid solid;  |'''Notes'''
+! style="border-style: none none solid solid;  |'''Photo Loose'''
+! style="border-style: none none solid solid;  |'''Photo Carded'''
+|-
+|HTF93
+|[[Nissan Silvia (CSP311)]]
+|[[Spectraflame]] red
+|Hot Wheels logo, white striping, "1" on sides
+|[[C4SPRR]]
+|Dollar General Mail-In
+|[[File:Nissan-Silvia-CSP311-Collectors-2024.jpg|100px]]
+|[[File:2024 Nissan Sikvia CSPRR311 Collector Edition -1.jpg|100px]]
+|-
+|HTF95
+|[[Porsche 356 Outlaw]]
+|[[Spectraflame]] red
+|Hot Wheels logo, white striping, "2" on sides
+|[[C4SPRR]]
+|Kroger Mail-In
+|[[File:Porsche-356A-Outlaw-1-2024.jpg|100px]]
+|[[File:2024-CollEd HTF95 356 Outlaw r-1.jpg|100px]]
+|-
+|HTF91
+|[[Custom '70 Chevy Nova]]
+|[[ZAMAC]]
+|Hot Wheels logo, striping, "3" on sides
+|[[RR5SPM]]
+|Walmart Mail-In
+|[[File:Zamaccustomchevy.jpg|100px]]
+|[[File:2024 Legends Charlotte Epilogue (9).JPG|100px]]
+|-
+|HTF94
+|[['65 Dodge Coronet]]
+|[[Spectraflame]] red
+|Hot Wheels logo, white striping, "4" on sides
+|[[RRSteelie]]
+|Dollar Tree/Family Dollar Mail-In
+|[[File:Image Not Available.jpg|100px]]
+|[[File:2024_(-4)_Collector_Edition_'65_Dodge_Coronet_(Red).jpg|100px]]
+|-
+|HTF96
+|[[Alfa Romeo 155 V6 TI]]
+|[[Spectraflame]] red
+|Hot Wheels logo, white striping, "5" on sides
+|[[RR5SPM]]
+|Target Mail-In
+|[[File:2024 Romeo 155.jpg|100x100px]]
+|[[File:Alfa_Romeo_155_V6_Ti.jpg|100px]]
+|-
+|HTF92
+|[['70 Ford Escort RS1600]]
+|[[Spectraflame]] red
+|Hot Wheels logo, white striping, "6" on sides
+|[[C4SPRR]]
+|Kroger Mail-In
+|[[File:Collectors24Escort1600.png|100px]]
+|[[File:Collectors24Escort1600Box.webp|100px]]
+|-
+|}
+A Walmart promotion between November 28th to January 5th, if you spent $20 you could receive one of two cars; the [[2022 Collector Edition]] [['85 Ford Bronco]] or the [[Subaru Impreza WRX]].
+<center>
+{{Mail-In/CollectorEdition}}
+[[Category:2024 Hot Wheels]]
+[[Category:Mail-in Promotions]]
+[[Category:Hot Wheels by Series]]

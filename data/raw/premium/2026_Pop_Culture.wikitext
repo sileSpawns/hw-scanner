@@ -1,0 +1,353 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JHW81
+|[[1983 BMW 733i]]
+|''Stranger Things''
+|Maroon
+|[[RREURO]]
+|''New Casting''<br>Base code(s): U34I, U40I, U41I
+|[[File:1983BMW733i.jpg|100px]]
+|[[File:Premium Pop Culture 2026 Mix 1 1983 BMW 733i Indonesia JHW81.jpg|100px]]
+|-
+|JHW90
+|[[Nissan Skyline GT-R (BNR34)]]
+|''Godzilla''
+|Off-white
+|[[RR6SPM]]
+|Base code(s): U40I
+|[[File:GojiraR34.jpg|100px]]
+|[[File:Premium Pop Culture 2026 Mix 1 Nissan Skyline GT-R (BNR34) Indonesia JHW90.jpg|101px]]
+|-
+|JHW88
+|[[Batman: The Animated Series Batmobile|Batman The Animated Series Batmobile]]
+|''Batman: The Animated Series''
+|Matte black
+|[[RRA]]
+|Base code(s): U39I, U40I
+|[[File:Snoutmobile.jpg|100px]]
+|[[File:JHW88 r1.jpg|100px]]
+|-
+|JHW87
+|[[Reptar Wagon (2021)|Reptar Wagon]]
+|''Rugrats''
+|Green
+|[[DDRR]]
+|''Identical to GRL61''<br>Base code(s): U39I, U40I 
+|[[File:JHW87 o4u.jpg|100px]]
+|[[File:JHW87 r1.jpg|100px]]
+|-
+|JHW89
+|[['64 Lincoln Continental (2007)|'64 Lincoln Continental]]
+|''The Matrix''
+|Black
+|[[RREURO]]
+|''Identical to HCP06''<br>Base code(s): U40I 
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Premium Pop Culture 2026 Mix 1 '64 Lincoln Continental Indonesia JHW89.jpg|100px]]
+|-
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JHW82
+|[[2022 Porsche 911 GT3 RS]]
+|''Gran Turismo''
+|White
+|[[RR10SPM]]
+|''New Casting''<br>Base code(s): U43I, U44I, U47I, U48I
+|[[File:2022Porsche911GT3RS.jpg|100px]]
+|[[File:Premium_Pop_Culture_2026_Mix_2_2022_Porsche_911_GT3_RS_Indonesia_JHW82.jpg|100px]]
+|-
+|JHW93
+|[['84 Corvette]]
+|MTV
+|White
+|[[RRA]]
+|''New Die-Cast Chassis''<br>Base code(s): U43I, U44I
+|[[File:MTVCorvette.jpg|100px]]
+|[[File:Premium Pop Culture 2026 Mix 2 '84 Corvette Indonesia JHW93.jpg|100px]]
+|-
+|JHW94
+|[[Back to the Future - 1955|Back to the Future Time Machine - 1955]]
+|''Back to the Future Part III''
+|Polished Silver
+|[[DDRR]]
+|Base code(s): U44I
+|[[File:JHW94.jpg|100px]]
+|[[File:Premium Pop Culture 2026 Mix 2 Back to the Future Time Machine - 1955 Indonesia JHW94.jpg|100px]]
+|-
+|JHW95
+|[[Rick's Ship]]
+|''Rick and Morty''
+|Light Metallic Grey
+|None
+|''Identical to GJR47''<br>Base code(s): U44I, U48I
+|[[File:Rick's_Ship_2020.JPG|100px]]
+|[[File:Premium Pop Culture 2026 Mix 2 Rick's Ship Indonesia JHW95.jpg|100px]]
+|-
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JHW83
+|[[Cobra H.I.S.S.]]
+|''G.I. Joe''
+|Matte Black
+|[[Micro5SP]]
+|''New Casting''<br>Base code(s): U50I, U51I
+|[[File:HISSTank.jpg|100px]]
+|[[File:Premium Pop Culture 2026 Mix 3 Cobra H.I.S.S. Indonesia JHW83.jpg|100px]]
+|-
+|JBL56
+|[[Airwolf Helicopter]]
+|''Airwolf''
+|Black
+|None
+|''Identical to 2025 release''<br>Base code(s): U50I, U51I 
+|[[File:Airwolf.jpg|100px]]
+|[[File:Premium Pop Culture 2026 Mix 3 Airwolf Helicopter Indonesia JBL56.jpg|100px]]
+|-
+|JHW97
+|[['66 Porsche 906 Carrera 6]]
+|''Forza''
+|Orange
+|[[SRR]]
+|Base code(s): U50I, V01I 
+|[[File:JHW97 o1.jpg|100px]]
+|[[File:JHW97.jpg|100px]]
+|-
+|JHW98
+|[[Custom GMC Panel Van]]
+|''Barbie''
+|Blue
+|[[RRMag]]
+|Base code(s): U48I, U50I, U51I
+|[[File:BarbieVan.jpg|100px]]
+|[[File:Premium Pop Culture 2026 Mix 3 Custom GMC Panel Van Indonesia JHW98.jpg|100px]]
+|-
+|JHX06
+|[[Spider-Mobile|Spider-Mobile Dead-Buggy]]
+|''Deadpool''
+|Matte Red
+|[[DISH]]
+|Base code(s): U47I, U49I, U50I, U51I
+|[[File:DeadBuggy.jpg|100px]]
+|[[File:Premium Pop Culture 2026 Mix 3 Spider-Mobile Dead-Buggy Indonesia JHX06.jpg|100px]]
+|-
+|}
+
+==Mix 4==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JHX01
+|[[Kool Kombi]]
+|''Dracula''
+|Matte black
+|[[DISH]]
+|Base code(s): V10I, V12I, V14I, V15I
+|[[File:DracKombi.jpg|100px]]
+|[[File:JHX01.jpg|100px]]
+|-
+|JHX05
+|[[Audi 90 quattro]]
+|''Forza''
+|White
+|[[RRA]]
+|''New Die-Cast Chassis''<br>Base code(s): 
+|[[File:AudiGTO.jpg|100px]]
+|[[File:風火輪 AUDI 90 QUATTRO 奧迪 極限競速 流行文化 金標 2026 MIX4.jpg|100px]]
+|-
+|JBL77
+|[[Grumman F-14 Tomcat|Combat Jet Skystriker (Grumman F-14 Tomcat)]]
+|''G.I. Joe''
+|Ivory
+|None
+|''Identical to 2025 release''<br>Base code(s): 
+|[[File:CJS_aka_Grumman_F-14_Tomcat_100_2025_cropped.jpg|100px]]
+|[[File:風火輪 COMBAT JET SKYSTRIKER 特種部隊 F-14 Tomcat 流行文化 金標 2026 MIX4.jpg|100px]]
+|-
+|JHW91
+|[[Masters of the Universe Wind Raider]]
+|''Masters of the Universe''
+|Metalflake olive green
+|[[Micro5SP]]
+|''Similar to GJR36''<br>Base code(s): V10I 
+|[[File:WindRaider.jpg|100px]]
+|[[File:風火輪 WIND RAIDER 太空超人 飛船 流行文化 金標 2026 MIX4.jpg|100px]]
+|-
+|JHX00
+|[[RC Car]]
+|''Toy Story''
+|Green
+|[[RR5SP]]
+|''Identical to FYP68''<br>Base code(s): V10I 
+|[[File:FYP68_-_RC_Car-2.jpg|100px]]
+|[[File:風火輪 RC CAR 玩具總動員 遙控車(無遙控功能) 流行文化 金標 2026 MIX4.jpg|100px]]
+|-
+|}
+
+==Mix 5==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JHW86
+|[[1985 Chevrolet K5 Blazer]]
+|''Stranger Things''
+|Metalflake Tan
+|[[RR8DOT|ORR8DOT]]
+|''New Casting''<br>Base code(s): V16I, V21I, V22I
+|[[File:1985ChevyBlazer.jpg|100px]]
+|[[File:Premium Pop Culture 2026 Mix 5 1985 Chevrolet K5 Blazer Indonesia JHW86.jpg|100px]]
+|-
+|JHW96
+|[[Pizza Planet Truck]]
+|''The Good Dinosaur''
+|Gray
+|[[SRR]]
+|Base code(s): V21I
+|[[File:StoneTruck.jpg|100px]]
+|[[File:Premium Pop Culture 2026 Mix 5 Pizza Planet Truck Indonesia JHW96.jpg|100px]]
+|-
+|JHW99
+|[[Guinevere|Guinevere Van]]
+|''Onward''
+|Matte indigo
+|[[RRMag]]/[[SRR]]
+|''Identical to HCP09''<br>Base code(s): V21I, V22I
+|[[File:Guinevere.jpg|100px]]
+|[[File:Premium Pop Culture 2026 Mix 5 Guinevere Van Indonesia JHW99.jpg|100px]]
+|-
+|JHX09
+|[[The Simpsons Family Car]]
+|''The Simpsons''
+|Pearl Pink
+|[[SRR]]
+|''Similar to DWJ90''<br>Base code(s): V19I, V21I, V22I
+|[[File:2026 JHX09 Pink Sedan o4.jpg|100px]]
+|[[File:Premium Pop Culture 2026 Mix 5 The Simpsons Family Car Indonesia JHX09.jpg|100px]]
+|-
+|JHW97
+|[['66 Porsche 906 Carrera 6]]
+|''Forza''
+|Orange
+|[[SRR]]
+|Base code(s): U50I, V01I, V22I 
+|[[File:JHW97 o1.jpg|100px]]
+|[[File:Premium Pop Culture 2026 Mix 5 '66 Porsche 906 Carrera 6 Indonesia JHW97.jpg|100px]]
+|-
+|}
+
+==Mix 6==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Theme'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JHW84
+|[[Lotus Esprit Turbo]]
+|''For Your Eyes Only''
+|''Fire Bronze''
+|[[RREURO]]
+|''New Casting''<br>Base code(s): V24I, V26I, V27I
+|[[File:LotusEspritTurbo.jpg|100px]]
+|[[File:風火輪 LOTUS ESPRIT TURBO 007最高機密 蓮花跑車 流行文化 金標 2026 MIX6.jpg|100px]]
+|-
+|JHW92
+|[['69 Chevelle SS 396]]
+|''Talladega Nights: The Ballad of Ricky Bobby''
+|Black
+|[[RR5SP]]
+|Base code(s): V27I
+|[[File:RickyBobbyTalladega.jpg|100px]]
+|[[File:風火輪 '69 CHEVELLE SS 396 王牌飆風 雪佛蘭肌肉車 流行文化 金標 2026 MIX6.jpg|100px]]
+|-
+|JHX02
+|[[2024 Toyota Land Cruiser|'24 Toyota Land Cruiser]]
+|''Forza Horizon 6''
+|''Heritage Blue''
+|[[RRBL10SP|ORRRBL10SP]]
+|<br>Base code(s): V27I
+|[[File:Tich3e Forza Horizon 6 Toyota Land.jpg|100px]]
+|[[File:風火輪 2024 TOYOTA LAND CRUISER Forza Horizon 流行文化 金標 2026 MIX6.jpg|100px]]
+|-
+|JHX08
+|[['77 Pontiac Firebird T/A|'77 Pontiac Firebird TA]]
+|''Old School''
+|''Buccaneer Red''
+|[[RR10SP]]
+|Base code(s): V25I, V26I
+|[[File:OldSchoolFirebird.jpg|100px]]
+|[[File:風火輪 '77 PONTIAC FIREBIRD TA 重返校園 龐帝克火鳥 流行文化 金標 2026 MIX6.jpg|100px]]
+|-
+|JHX03
+|[['75 Chevy Blazer Custom]]
+|''Jaws''
+|Tan
+|[[DDRR|ORDDRR]]
+|''Identical to HKC24''<br>Base code(s): V27I
+|[[File:JawsBlazer.jpg|100px]]
+|[[File:風火輪 '75 CHEVY BLAZER CUSTOM 大白鯊 雪佛蘭改裝休旅車 流行文化 金標 2026 MIX6.jpg|100px]]
+|-
+|}
+
+==Gallery==
+<gallery>
+JHW87 33.jpg
+JHW87 r2.jpg|JHW87 Reptor Wagon
+JHW88 r2.jpg|JHW88
+JHW97 r2.jpg|JHW97 FORZA
+JHX01 r2.jpg|JHX01 Dracula Kombi
+</gallery>
+
+{{PopCulture}}
+[[Category:Pop Culture]]
+[[Category:Hot Wheels Premium Series/ Sets]]
+[[Category:2026 Hot Wheels]]
+{{DEFAULTSORT:2020s}}
