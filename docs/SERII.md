@@ -1,6 +1,6 @@
 # Seriile Hot Wheels din afara mainline-ului (premium, colecționari, chase)
 
-Baza de date are acum, pe lângă mainline-ul cu cartonaș scurt (`app/db.json`, 1.320 de mașini 2024–2027),
+Baza de date are acum, pe lângă mainline-ul cu cartonaș scurt (`app/db.json`, 1.734 de mașini 2023–2027; 2023 adăugat pe 20.12.2026 pentru stocul vechi),
 **1.892 de mașini din 11 alte linii, 2023–2027** (`app/premium.json`, ~560 KB). Sursa e
 [Hot Wheels Wiki](https://hotwheels.fandom.com) (CC BY-SA), aceeași ca la mainline.
 

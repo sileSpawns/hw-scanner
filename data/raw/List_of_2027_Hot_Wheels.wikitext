@@ -15,7 +15,7 @@ For 2027, the Hot Wheels mainline is numbered 1 through 250 with color variation
 |[[1989 Batmobile|Batmobile]]
 |bgcolor="black" |[[Batman Mini Collection (2027)|<font color="white">Batman</font>]]
 |1/5
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:PurpleBatmobile.jpg|center|75px]]
 |-
 |JNY02
 |002
@@ -36,14 +36,14 @@ For 2027, the Hot Wheels mainline is numbered 1 through 250 with color variation
 |[[McLaren F1]]
 |bgcolor="#89CFF0" |[[HW Fan Driven Mini Collection (2027)|<font color="white">HW Fan Driven</font>]]
 |1/5
-|[[File:McLaren F1 2027 - HW Fan Driven.jpg|center|75px]]
+|[[File:1995McLarenF1.jpg|center|75px]]
 |-
 |JNX83
 |004
 |[[Porsche 911 GT3 RS (2016)|Porsche 911 GT3 RS]]
 |bgcolor="#89CFF0" |[[HW Fan Driven Mini Collection (2027)|<font color="white">HW Fan Driven</font>]]
 |2/5
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:Porsche991GT3RS.jpg|center|75px]]
 |-
 |JPD61
 |004
@@ -78,7 +78,7 @@ For 2027, the Hot Wheels mainline is numbered 1 through 250 with color variation
 |[[Drift-Ender]]
 |bgcolor="#90EE90" |[[Circuit Breakers Mini Collection (2027)|<font color="white">Circuit Breakers</font>]]
 |1/5
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:DriftEnder.jpeg|center|75px]]
 |-
 |JPD67
 |007
@@ -92,7 +92,7 @@ For 2027, the Hot Wheels mainline is numbered 1 through 250 with color variation
 |[[Kowloon'd Hypervan]]
 |bgcolor="#FFF979" |[[HW Heavyweights Mini Collection (2027)|<font color="black">HW Heavyweights</font>]]
 |1/5
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:KowloondHypervan27.jpeg|center|75px]]
 |-
 |JNX88
 |009
@@ -137,12 +137,19 @@ Cruisers</font>]]<br>{{NM|2027}}
 |3/10
 |[[File:1968Lotus49.jpg|center|75px]]
 |-
+|
+|011
+|[['67 Lotus Type 49|'68 Lotus Type 49]] (2nd Color)
+|bgcolor="#FFD300" |[[Throwback Cruisers Mini Collection (2027)|<font color="black">Throwback Cruisers</font>]]
+|3/10
+|[[File:Image Not Available.jpg|center|75px]]
+|-
 |JNX90
 |012
 |[[Night Shifter]]
 |bgcolor="#E60026" |[[Nightspeed Mini Collection (2027)|<font color="black">Nightspeed</font>]]
 |1/10
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:NightShifter.jpg|center|75px]]
 |-
 |JNX91
 |013
@@ -219,7 +226,7 @@ Cruisers</font>]]<br>{{NM|2027}}
 |[[Celero GT]]
 |bgcolor="#BE0032" |[[HW Hall of Famers Mini Collection (2027)|<font color="white">HW Hall of Famers</font>]]
 |2/5
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:HoFCelero.jpg|center|75px]]
 |-
 |JPD40
 |019
@@ -247,7 +254,7 @@ Cruisers</font>]]<br>{{NM|2027}}
 |[[Raijin Express]]
 |bgcolor="#002E63" |[[HW Sketch Mode Mini Collection (2027)|<font color="white">HW Sketch Mode</font>]]
 |1/5
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:TigerRaijin.jpg|center|75px]]
 |-
 |JPD59
 |022
@@ -261,14 +268,14 @@ Cruisers</font>]]<br>{{NM|2027}}
 |[[Limited Grip]]
 |bgcolor="#002E63" |[[HW Sketch Mode Mini Collection (2027)|<font color="white">HW Sketch Mode</font>]]
 |2/5
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:SketchGrip.jpg|center|75px]]
 |-
 |JNX99
 |024
 |[['15 Dodge Challenger SRT]]
 |bgcolor="#006400" |[[Speed Blur Mini Collection (2027)|<font color="white">Speed Blur</font>]]
 |1/5
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:BlurChallenger.jpg|center|75px]]
 |-
 |JPD43
 |024
@@ -333,6 +340,13 @@ Cruisers</font>]]<br>{{NM|2027}}
 |5/10
 |[[File:MaseratiTipo61.jpg|center|75px]]
 |-
+|
+|030
+|[[Maserati Tipo 61]] (2nd Color)
+|bgcolor="#FFD300" |[[Throwback Cruisers Mini Collection (2027)|<font color="black">Throwback Cruisers</font>]]
+|5/10
+|[[File:Image Not Available.jpg|center|75px]]
+|-
 |JNY08
 |031
 |[[Mazda RX-7]]
@@ -396,6 +410,13 @@ Cruisers</font>]]<br>{{NM|2027}}
 |1/5
 |[[File:2020JeskoAttack.jpg|center|75px]]
 |-
+|
+|036
+|[[2020 Koenigsegg Jesko]] (2nd Color)
+|bgcolor="#28AADE" |[[Factory Fresh Mini Collection (2027)|<font color="black">Factory Fresh</font>]]
+|1/5
+|[[File:Image Not Available.jpg|center|75px]]
+|-
 |JNY13
 |037
 |[[VW ID. Buzz Bomb]]
@@ -443,7 +464,7 @@ Cruisers</font>]]<br>{{NM|2027}}
 |[[Pagani Zonda Cinque (Tooned)|Pagani Zonda Cinque]]
 |bgcolor="#F9C62C" |[[HW Euro Mini Collection (2027)|<font color="black">HW Euro</font>]]
 |3/10
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:LimeCinque.jpg|center|75px]]
 |-
 |JPD72
 |042
@@ -606,12 +627,19 @@ Cruisers</font>]]<br>{{NM|2027}}
 |?/12
 |[[File:Image Not Available.jpg|center|75px]]
 |-
+|
+|060
+|[[Nissan Skyline GT-R (BNR34) (police)|Nissan Skyline GT-R (BNR34)]] (3rd Color)
+|bgcolor="#54CBF5" |[[HW J-Imports Mini Collection (2027)|<font color="black">HW J-Imports</font>]]<br>{{NM|2027}}
+|1/10
+|[[File:Image Not Available.jpg|center|75px]]
+|-
 |JNY30
 |061
 |[[Mighty K]]
 |bgcolor="#54CBF5" |[[HW J-Imports Mini Collection (2027)|<font color="black">HW J-Imports</font>]]
 |2/10
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:ImportK.jpg|center|75px]]
 |-
 |JNY31
 |062
@@ -702,7 +730,7 @@ Cruisers</font>]]<br>{{NM|2027}}
 |[[Formula 1 (2027)|Scuderia Ferrari HP]]
 |bgcolor="#232122" |[[Formula 1 Mini Collection (2027)|<font color="white">Formula 1</font>]]<br>{{NM|2027|white}}
 |2/5
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:ScuderiaFerrariSF-26.jpg|center|75px]]
 |-
 |JPD12
 |073
@@ -723,28 +751,28 @@ Cruisers</font>]]<br>{{NM|2027}}
 |[[Draguar]]
 |bgcolor="#000080" |[[Drag Racers Mini Collection (2027)|<font color="white">Drag Racers</font>]]<br>{{NM|2027|white}}
 |1/10
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:Draguar.jpg|center|75px]]
 |-
 |JNY43
 |076
 |[[Mid Mill]]
 |bgcolor="#000080" |[[Drag Racers Mini Collection (2027)|<font color="white">Drag Racers</font>]]
 |2/10
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:PistonMill.jpg|center|75px]]
 |-
 |JNY44
 |077
 |[['69 Dodge Coronet Superbee]]
 |bgcolor="#000080" |[[Drag Racers Mini Collection (2027)|<font color="white">Drag Racers</font>]]
 |3/10
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:StingassicSix.jpg|center|75px]]
 |-
 |JNY45
 |078
 |[['87 Dodge D100]]
 |bgcolor="#BA6E11" |[[HW Dirt Mini Collection (2027)|<font color="white">HW Dirt</font>]]
 |6/10
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:1987DodgeD100.jpg|center|75px]]
 |-
 |JPD28
 |078
@@ -758,14 +786,14 @@ Cruisers</font>]]<br>{{NM|2027}}
 |[[Tyco Turbo Hopper]]
 |bgcolor="#BA6E11" |[[HW Dirt Mini Collection (2027)|<font color="white">HW Dirt</font>]]<br>{{NM|2027|white}}
 |7/10
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:TycoTurboHopper.jpg|center|75px]]
 |-
 |JNY46
 |080
 |[[Chevy Silverado Off Road]]
 |bgcolor="#BA6E11" |[[HW Dirt Mini Collection (2027)|<font color="white">HW Dirt</font>]]
 |8/10
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:2015Silverado.jpg|center|75px]]
 |-
 |JNY47
 |081
@@ -779,32 +807,39 @@ Cruisers</font>]]<br>{{NM|2027}}
 |[['95 Mazda RX-7 Drift]]
 |bgcolor="#89CFF0" |[[HW Fan Driven Mini Collection (2027)|<font color="white">HW Fan Driven</font>]]
 |3/5
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:1999MazdaRX-7Drift.jpg|center|75px]]
 |-
 |JPD13
 |083
 |[[Custom '72 Chevy LUV]]
 |bgcolor="#90EE90" |[[Circuit Breakers Mini Collection (2027)|<font color="white">Circuit Breakers</font>]]<br>{{TH|2027}}
 |4/5
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:1972ChevroletLUV.jpg|center|75px]]
 |-
 |JNY50
 |084
 |[[Cool-One]]
 |bgcolor="#FFF979" |[[HW Heavyweights Mini Collection (2027)|<font color="black">HW Heavyweights</font>]]
 |3/5
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:KrangOne.jpg|center|75px]]
 |-
 |JNY51
 |085
 |[[Fiat Beast of Turin]]
 |bgcolor="#FFD300" |[[Throwback Cruisers Mini Collection (2027)|<font color="black">Throwback Cruisers</font>]]
 |7/10
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:FiatBeastS76.jpg|center|75px]]
 |-
 |JNX44
 |086
 |[[Starting Bloc]]
+|bgcolor="#FFD300" |[[Throwback Cruisers Mini Collection (2027)|<font color="black">Throwback Cruisers</font>]]<br>{{NM|2027}}
+|8/10
+|[[File:StartingBloc.jpg|center|75px]]
+|-
+|
+|086
+|[[Starting Bloc]] (2nd Color)
 |bgcolor="#FFD300" |[[Throwback Cruisers Mini Collection (2027)|<font color="black">Throwback Cruisers</font>]]<br>{{NM|2027}}
 |8/10
 |[[File:Image Not Available.jpg|center|75px]]
@@ -814,25 +849,39 @@ Cruisers</font>]]<br>{{NM|2027}}
 |[['17 Acura NSX]]
 |bgcolor="#54CBF5" |[[HW J-Imports Mini Collection (2027)|<font color="black">HW J-Imports</font>]]
 |4/10
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:2017HondaNSX.jpg|center|75px]]
 |-
 |JNY53
 |089
 |[[Porsche 934 Turbo RSR]]
 |bgcolor="#E60026" |[[Nightspeed Mini Collection (2027)|<font color="black">Nightspeed</font>]]
 |8/10
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:1976PorscheRSR.jpg|center|75px]]
 |-
 |JNY55
 |090
 |[[2020 Ram 1500 Rebel]]
 |bgcolor="#F36C2A" |[[Truckin' Along Mini Collection (2027)|<font color="white">Truckin' Along</font>]]
 |1/10
+|[[File:2020RamRebel.jpg|center|75px]]
+|-
+|
+|090
+|[[2020 Ram 1500 Rebel]] (2nd Color)
+|bgcolor="#F36C2A" |[[Truckin' Along Mini Collection (2027)|<font color="white">Truckin' Along</font>]]
+|1/10
 |[[File:Image Not Available.jpg|center|75px]]
 |-
 |JNY56
 |091
-|[['17 Ford F-150 Raptor]]
+|[['17 Ford F-150 Raptor]] 
+|bgcolor="#F36C2A" |[[Truckin' Along Mini Collection (2027)|<font color="white">Truckin' Along</font>]]
+|2/10
+|[[File:2017FordF-150RaptorPickup.jpg|center|75px]]
+|-
+|
+|091
+|[['17 Ford F-150 Raptor]] (2nd Color)
 |bgcolor="#F36C2A" |[[Truckin' Along Mini Collection (2027)|<font color="white">Truckin' Along</font>]]
 |2/10
 |[[File:Image Not Available.jpg|center|75px]]
@@ -842,28 +891,28 @@ Cruisers</font>]]<br>{{NM|2027}}
 |[[Ford Escort RS2000]]
 |bgcolor="#F9C62C" |[[HW Euro Mini Collection (2027)|<font color="black">HW Euro</font>]]
 |5/10
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:EuroEscort.jpg|center|75px]]
 |-
 |JNY58
 |093
 |[[2024 Aston Martin Vantage GT3]]
 |bgcolor="#F9C62C" |[[HW Euro Mini Collection (2027)|<font color="black">HW Euro</font>]]
 |6/10
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:VantageGT3.jpg|center|75px]]
 |-
 |JNY37
 |094
 |[[Rodger Dodger 2.0]]
 |bgcolor="#EB1D25" |[[Then and Now Mini Collection (2027)|<font color="black">Then and Now</font>]]
 |6/10
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:RodgerEV.jpg|center|75px]]
 |-
 |JNY59
 |095
 |[['70 Buick GSX]]
 |bgcolor="#EB1D25" |[[Then and Now Mini Collection (2027)|<font color="black">Then and Now</font>]]
 |7/10
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:ClassicGSX.jpg|center|75px]]
 |-
 |JNY62
 |098
@@ -877,14 +926,14 @@ Cruisers</font>]]<br>{{NM|2027}}
 |[[Radford Type 62-2 Roadster]]
 |bgcolor="#7851A9" |[[Mid-Engines Mini Collection (2027)|<font color="white">Mid-Engines</font>]]<br>{{NM|2027|white}}
 |4/5
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:RadfordRoadster.jpg|center|75px]]
 |-
 |JNY40
 |100
 |[[Scorpedo]]
 |bgcolor="#6CB4EE" |[[Street Beasts Mini Collection (2027)|<font color="black">Street Beasts</font>]]
 |2/5
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:Scorpinkdo.jpg|center|75px]]
 |-
 |JNX75
 |101
@@ -898,11 +947,18 @@ Cruisers</font>]]<br>{{NM|2027}}
 |[['09 Corvette ZR1]]
 |bgcolor="#89CFF0" |[[HW Fan Driven Mini Collection (2027)|<font color="white">HW Fan Driven</font>]]
 |4/5
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:2009Corvette.jpg|center|75px]]
 |-
 |JNX54
 |108
 |[['24 Toyota GR86 Pandem]]
+|bgcolor="#54CBF5" |[[HW J-Imports Mini Collection (2027)|<font color="black">HW J-Imports</font>]]<br>{{NM|2027}}
+|5/10
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|
+|108
+|[['24 Toyota GR86 Pandem]] (2nd Color)
 |bgcolor="#54CBF5" |[[HW J-Imports Mini Collection (2027)|<font color="black">HW J-Imports</font>]]<br>{{NM|2027}}
 |5/10
 |[[File:Image Not Available.jpg|center|75px]]
@@ -912,11 +968,18 @@ Cruisers</font>]]<br>{{NM|2027}}
 |[[Custom 2020 Honda e]]
 |bgcolor="#54CBF5" |[[HW J-Imports Mini Collection (2027)|<font color="black">HW J-Imports</font>]]
 |7/10
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:2020Hondae.jpg|center|75px]]
 |-
 |JNX46
 |113
 |[[Ferrari 296 GTS]]
+|bgcolor="#D40000" |[[Ferrari Mini Collection (2027)|<font color="black">Ferrari</font>]]<br>{{NM|2027}}
+|3/5
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|
+|113
+|[[Ferrari 296 GTS]] (2nd Color)
 |bgcolor="#D40000" |[[Ferrari Mini Collection (2027)|<font color="black">Ferrari</font>]]<br>{{NM|2027}}
 |3/5
 |[[File:Image Not Available.jpg|center|75px]]
@@ -926,6 +989,13 @@ Cruisers</font>]]<br>{{NM|2027}}
 |[[Deora Too'nd]]
 |bgcolor="#F36C2A" |[[Truckin' Along Mini Collection (2027)|<font color="white">Truckin' Along</font>]]
 |3/10
+|[[File:LegendsDeoraToo'nd.jpg|center|75px]]
+|-
+|JNY74
+|116
+|[[Corvette Stingray (1996)|Corvette Stingray]]
+|bgcolor="#F07121"|[[Trophy Case Mini Collection (2027)|<font color="white">Trophy Case</font>]]
+|3/5
 |[[File:Image Not Available.jpg|center|75px]]
 |-
 |JNY76
@@ -1027,6 +1097,13 @@ These are numbered releases that are confirmed but information is unclear. <!-- 
 |-
 |JNXxx
 |
+|[['24 Aston Martin Valiant]]
+|TBD<br>{{NM|2027}}
+|
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|JNXxx
+|
 |[[CadZZilla]]
 |TBD<br>{{NM|2027}}
 |
@@ -1039,7 +1116,7 @@ These are numbered releases that are confirmed but information is unclear. <!-- 
 |?/5
 |[[File:Image Not Available.jpg|center|75px]]
 |-
-|JPD34
+|JPC34
 |
 |[[Ferrari 12Cilindri]]
 |bgcolor="#D40000" |[[Ferrari Mini Collection (2027)|<font color="black">Ferrari</font>]]<br>{{STH|2027}}
@@ -1062,6 +1139,34 @@ These are numbered releases that are confirmed but information is unclear. <!-- 
 |-
 |
 |
+|[['98 Toyota Altezza]]
+|TBD<br>{{NIM}}
+|
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|
+|
+|[['98 Toyota Altezza]]
+|TBD<br>{{NIM}}<br>{{STH|2027}}
+|
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|
+|
+|[['16 Bugatti Chiron]]
+|TBD
+|
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|
+|
+|[['16 Bugatti Chiron]]
+|TBD<br>{{STH|2027}}
+|
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|
+|
 |[[Gazella R]]
 |TBD<br>{{TH|2027}}
 |
@@ -1071,6 +1176,20 @@ These are numbered releases that are confirmed but information is unclear. <!-- 
 |
 |[[Tooned Purple Passion]]
 |TBD<br>{{TH|2027}}
+|
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|
+|
+|[['04 Mazda Mazdaspeed Miata]]
+|TBD<br>{{NIM}}
+|
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|
+|
+|[[De Tomaso Pantera]]
+|TBD<br>{{NIM}}
 |
 |[[File:Image Not Available.jpg|center|75px]]
 |-
@@ -1104,7 +1223,21 @@ These are numbered releases that are confirmed but information is unclear. <!-- 
 |-
 |
 |
+|[[Custom '62 Chevy|Custom '62 Chevy Pickup]]
+|TBD
+|
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|
+|
 |[[Dino 206 GT]]
+|TBD
+|
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|
+|
+|[[Mercedes-Benz CLA HW]] 
 |TBD
 |
 |[[File:Image Not Available.jpg|center|75px]]
@@ -1130,6 +1263,13 @@ These are numbered releases that are confirmed but information is unclear. <!-- 
 |
 |[[File:Image Not Available.jpg|center|75px]]
 |-
+|
+|
+|[[Porsche 908-3]] (2nd Color)
+|TBD
+|
+|[[File:Image Not Available.jpg|center|75px]]
+|-
 |JNY97
 |
 |[[SRT Viper GTS-R]]
@@ -1141,6 +1281,13 @@ These are numbered releases that are confirmed but information is unclear. <!-- 
 |
 |[[Subaru WRX STI]]
 |TBD
+|
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|
+|
+|[[Subaru WRX STI]] (2nd Color - Zamac)
+|TBD<br>{{WM|2027}}
 |
 |[[File:Image Not Available.jpg|center|75px]]
 |-

@@ -6,7 +6,7 @@ Scanner pentru mașinuțe Hot Wheels **mainline, cartonaș scurt (Europa)**: pui
 
 | Fișier | Ce conține |
 |---|---|
-| `hotwheels-mainline.json` | Toate mașinile mainline 2024–2027 (1454 intrări): baza folosită de aplicație |
+| `hotwheels-mainline.json` | Toate mașinile mainline 2023–2027 (1454 intrări): baza folosită de aplicație |
 | `hotwheels-mainline.csv` | Același conținut, se deschide în Excel |
 | `rare.csv` | Doar Treasure Hunt + Super Treasure Hunt (99 de mașini) |
 | `watchlist.json` | Reguli **editabile** pentru modele căutate (JDM, Porsche, VW…) |
