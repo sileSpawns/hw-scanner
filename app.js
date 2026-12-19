@@ -16,7 +16,6 @@ const LABEL_RANK = { "SUPER TREASURE HUNT": 3, "TREASURE HUNT": 2, "Căutat": 1 
 
 let DB, M;
 let years = new Set(store.get("hw.years", [2026, 2027]));
-let soundOn = store.get("hw.sound", true);
 let recOn = store.get("hw.rec", true); // fiecare sesiune de cameră e înregistrată (rămâne pe telefon)
 let found = store.get("hw.found", []);
 
@@ -103,7 +102,6 @@ async function openStream(deviceId) {
   });
 }
 async function startCamera() {
-  unlockAudio();
   try {
     const saved = TEST_VIDEO ? null : store.get("hw.cam", null);
     state.stream = await openStream(saved).catch(() => openStream(null));
@@ -344,7 +342,6 @@ async function loop() {
 
 // ---------------- poză ----------------
 async function scanPhoto(fileOrUrl) {
-  unlockAudio();
   if (state.mode === "live") stopCamera();
   state.mode = "photo";
   const img = $("#photo");
@@ -511,26 +508,7 @@ $("#overlay").addEventListener("click", (e) => {
 });
 
 // ---------------- alerte ----------------
-let audio;
-function unlockAudio() {
-  try { if (!state.speechReady && window.speechSynthesis) { speechSynthesis.speak(new SpeechSynthesisUtterance("")); state.speechReady = true; } } catch {}
-  try { audio = audio || new (window.AudioContext || window.webkitAudioContext)(); audio.resume(); } catch {}
-}
-function beep(freqs, dur = 0.12) {
-  if (!soundOn || !audio) return;
-  let t = audio.currentTime;
-  for (const f of freqs) {
-    const o = audio.createOscillator(), g = audio.createGain();
-    o.type = "square"; o.frequency.value = f;
-    g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.25, t + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
-    o.connect(g).connect(audio.destination); o.start(t); o.stop(t + dur + 0.02);
-    t += dur + 0.04;
-  }
-}
-function say(text) {
-  if (!soundOn || !window.speechSynthesis) return;
-  try { const u = new SpeechSynthesisUtterance(text); u.lang = "ro-RO"; speechSynthesis.speak(u); } catch {}
-}
+// fără sunete: semnalul e vizual (încercuire pe ecran, flash pe margine) și vibrația
 function maybeAlert(d) {
   const dl = displayLabel(d);
   if (!dl.label) return;
@@ -542,11 +520,6 @@ function maybeAlert(d) {
   const fl = $("#flash");
   fl.style.borderColor = color; fl.classList.add("go");
   setTimeout(() => fl.classList.remove("go"), 700);
-  const tones = { sth: [880, 1175, 1568, 2093], th: [784, 1047, 1319], want: [700] }[kind];
-  // TH/STH: alertă completă de fiecare dată, și când citirea e nesigură sau poate fi mașina obișnuită
-  // (verificarea „dud sau nu” o face omul). Doar „Căutat” nesigur primește alertă scurtă.
-  const rare = kind === "sth" || kind === "th";
-  beep(dl.maybe && !rare ? tones.slice(0, 2) : tones);
   navigator.vibrate?.(kind === "want" ? 80 : [120, 60, 120]);
   if (!dl.maybe) addFound(d.casting, dl.label);
   else pushRecent(dl.alt || d.casting, dl); // la citire nesigură arătăm varianta rară posibilă
@@ -718,7 +691,6 @@ function addToSession(d) {
     announceLot(session.year);
   } else saveSession();
   if (!wasDud && isDud()) {
-    beep([392, 330], 0.15);
     setStatus(`Posibil DUD: niciun TH/STH printre ${session.names.length} mașini citite`);
   }
   renderLotBar();
@@ -735,14 +707,6 @@ function announceLot(y) {
   window.__testLog?.push({ t: +(TEST_VIDEO?.currentTime ?? 0).toFixed(1), lotAnnounced: y, names: session.names.length });
   if (!years.has(y)) { years.add(y); store.set("hw.years", [...years]); renderYears(); renderHunt(); } // recunoaștem și mașinile anului lotului
   const { sth, th } = lotLists(y);
-  beep([523, 659, 784, 1047], 0.1);
-  if (soundOn && window.speechSynthesis) {
-    try {
-      const u = new SpeechSynthesisUtterance(`Lot din ${y}. Caută ${th.length} Treasure Hunt și ${sth.length} Super Treasure Hunt.`);
-      u.lang = "ro-RO";
-      speechSynthesis.speak(u);
-    } catch {}
-  }
   openLotSheet(y, true);
 }
 
@@ -833,8 +797,6 @@ $("#yearsList").addEventListener("click", (e) => {
 });
 $("#yearsBtn").onclick = () => { $("#yearsPop").hidden = !$("#yearsPop").hidden; };
 $("#yearsClose").onclick = () => { $("#yearsPop").hidden = true; };
-$("#soundOn").checked = soundOn;
-$("#soundOn").onchange = (e) => { soundOn = e.target.checked; store.set("hw.sound", soundOn); unlockAudio(); };
 $("#recOn").checked = recOn;
 $("#recOn").onchange = (e) => {
   recOn = e.target.checked; store.set("hw.rec", recOn);
