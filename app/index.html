@@ -27,6 +27,8 @@
   <p class="pop-title">Ce ani sunt acum pe raft?</p>
   <div id="yearsList" class="years"></div>
   <label class="toggle"><input type="checkbox" id="soundOn" checked> Sunet la mașini rare</label>
+  <label class="toggle"><input type="checkbox" id="recOn" checked> Înregistrează fiecare sesiune de cameră (rămâne pe telefon)</label>
+  <button class="btn ghost" id="recsBtn">Înregistrări</button>
   <p class="hint">Mai puțini ani = mai puține confuzii între mașini cu același număr.</p>
   <button class="btn ghost" id="yearsClose">Gata</button>
 </div>
@@ -61,6 +63,7 @@
       </div>
     </div>
     <div class="scanbar">
+      <span id="recDot" class="recdot" hidden title="Sesiunea se înregistrează">● REC</span>
       <span id="status" class="status">Pregătit</span>
       <label class="mini" for="photoInput2">Poză</label>
       <input id="photoInput2" type="file" accept="image/*" capture="environment" hidden>

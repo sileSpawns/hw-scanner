@@ -138,6 +138,21 @@ ale unor numere vechi apar în loturi mai noi.
 Ce nu e încă folosit: **logo-ul seriei** ca imagine (doar numele seriei apare ca text vertical, rar citit
 împreună cu „N/5”) și recunoașterea mașinii doar din formă, fără text.
 
+## Înregistrările din magazin (material de antrenament)
+
+Din 20.12.2026 aplicația înregistrează fiecare pornire a camerei (`app/rec.js`, MediaRecorder, ~4 Mbit/s,
+≈ 30 MB pe minut). Se salvează în IndexedDB, pe telefon, și pleacă de acolo doar când utilizatorul apasă
+„Trimite / salvează” (meniul de partajare: Drive, Fișiere). Fiecare înregistrare are două fișiere:
+- `hw-sesiune-AAAA-LL-ZZ_HH-MM-SS.mp4` (pe iPhone H.264: merge direct ca „cameră falsă”, fără conversie);
+- `….json`: camera folosită, anii activi, ciclul de treceri OCR, apoi pentru fiecare cadru citit
+  `{t, ms, pass, dets, onScreen}` și pentru fiecare detecție `{t, y, n, name, how, text, sure, label, vis, alts}`
+  (t = secunda din clip), plus rezumatul de la final (lot, loturi pe raft, TH/STH văzute).
+
+Cum le folosim: clipul se rulează pas cu pas pe calculator (`?fakecam=…&step=0.5`) cu versiuni diferite
+ale aplicației, iar jurnalul arată ce a văzut telefonul în magazin și **după câte secunde** (timpul real
+pe cadru al telefonului, nu al calculatorului). Clipurile și jurnalele sunt doar material de test:
+nu se urcă în depozit și nu se publică.
+
 ## Limitări cunoscute
 
 - **Cartonașele albastre văzute din față** (IMG_2693): numărul și seria sunt mici; trebuie să te

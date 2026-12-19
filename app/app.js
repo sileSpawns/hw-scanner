@@ -1,5 +1,6 @@
 import { createMatcher, analyze, castingOf, normName, similarity, lotYear, readCollectionNumber, readSeriesNumber, shelfCases } from "./match.js";
 import { estimateSkew, prepCanvas, colorSig, sigSimilarity } from "./vision.js";
+import { SessionRecorder, listRecs, getRec, deleteRec, storageInfo, recName } from "./rec.js";
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -15,6 +16,7 @@ const LABEL_RANK = { "SUPER TREASURE HUNT": 3, "TREASURE HUNT": 2, "Căutat": 1 
 let DB, M;
 let years = new Set(store.get("hw.years", [2026, 2027]));
 let soundOn = store.get("hw.sound", true);
+let recOn = store.get("hw.rec", true); // fiecare sesiune de cameră e înregistrată (rămâne pe telefon)
 let found = store.get("hw.found", []);
 
 const state = { pass: 0, mode: "idle", worker: null, workerReady: null, stream: null, tracks: new Map(), alerted: new Map(), busy: false };
@@ -132,7 +134,34 @@ async function startCamera() {
   state.tracks.clear();
   ensureWorker();
   loop();
+  startRecording();
 }
+
+// ---------------- înregistrarea sesiunii ----------------
+function startRecording() {
+  if (!recOn || state.rec || !state.stream) return;
+  if (TEST_VIDEO && new URLSearchParams(location.search).get("rec") !== "1") return; // în teste doar la cerere
+  try {
+    const cam = (state.cams || []).find((d) => d.deviceId === state.camId);
+    state.rec = new SessionRecorder(state.stream, { cam: cam ? cam.label : null, years: [...years], screen: [innerWidth, innerHeight], passes: OCR_PASSES });
+    $("#recDot").hidden = false;
+  } catch (e) { console.warn("înregistrare indisponibilă", e); state.rec = null; }
+}
+function stopRecording() {
+  const r = state.rec;
+  state.rec = null;
+  $("#recDot").hidden = true;
+  if (!r) return;
+  r.log.end = { lot: session.year, names: session.names.length, rare: session.rare || [], cases: shelfCases(session.cards || [], M).map((g) => g.y + g.cs) };
+  r.stop().then((rec) => {
+    if (rec) setStatus(`Sesiune înregistrată: ${Math.round(rec.dur)} s, ${(rec.size / 1048576).toFixed(0)} MB (Ani › Înregistrări)`);
+  }).catch((e) => setStatus("Nu am putut salva înregistrarea: " + e.message));
+}
+// aplicația ascunsă (iPhone oprește camera): salvăm ce s-a înregistrat; la revenire pornim o înregistrare nouă
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) stopRecording();
+  else if (state.mode === "live") startRecording();
+});
 
 // „Cam”: trece la următoarea cameră din spate și o ține minte (implicit: lentila principală, 1x)
 async function switchCamera() {
@@ -142,6 +171,7 @@ async function switchCamera() {
   const next = cams[(i + 1) % cams.length];
   try {
     const s = await openStream(next.deviceId);
+    stopRecording();
     state.stream?.getTracks().forEach((t) => t.stop());
     state.stream = s;
     state.camId = next.deviceId;
@@ -152,9 +182,11 @@ async function switchCamera() {
     state.tracks.clear();
     $("#camBtn").textContent = camName(next);
     setStatus(`Cameră: ${next.label}`);
+    startRecording();
   } catch { setStatus("Nu pot porni camera aceea"); }
 }
 function stopCamera() {
+  stopRecording();
   state.mode = "idle";
   state.stream?.getTracks().forEach((t) => t.stop());
   state.stream = null;
@@ -297,6 +329,7 @@ async function loop() {
     updateTracks(dets, f.toScreen, true, f.thumb);
     refineTracks();
     const n = [...state.tracks.values()].filter((t) => !t.stale).length;
+    state.rec?.frame({ ms: Math.round(performance.now() - t0), pass: state.pass, dets: dets.length, onScreen: n });
     setStatus(`${((performance.now() - t0) / 1000).toFixed(1)} s/cadru · ${n ? n + " recunoscute" : "caut numărul „N/250”…"}`);
   } catch (e) {
     console.error(e);
@@ -359,6 +392,7 @@ function displayLabel(det) {
 
 const weakRead = (t) => t.det.how === "număr" && !t.det.evidence && t.hits < 2;
 function logDet(d, weak = false) {
+  state.rec?.det({ y: d.casting.y, n: d.casting.n, name: d.casting.name, how: d.how + (weak ? " (o citire)" : ""), text: d.text, sure: d.sure, label: displayLabel(d).label, vis: d.visual, alts: d.alternatives.map((a) => a.y + "#" + a.n), lot: session.year });
   if (window.__testLog) window.__testLog.push({ t: +(TEST_VIDEO?.currentTime ?? 0).toFixed(1), y: d.casting.y, n: d.casting.n, name: d.casting.name, how: d.how + (weak ? " (o citire)" : ""), text: d.text, sure: d.sure, label: displayLabel(d).label, maybe: displayLabel(d).maybe, vis: d.visual, alts: d.alternatives.map((a) => a.y + "#" + a.n), lot: session.year });
 }
 function updateTracks(dets, toScreen, live, thumb = null) {
@@ -695,6 +729,7 @@ function lotLists(y) {
 }
 
 function announceLot(y) {
+  state.rec?.det({ lotAnnounced: y });
   window.__testLog?.push({ t: +(TEST_VIDEO?.currentTime ?? 0).toFixed(1), lotAnnounced: y, names: session.names.length });
   if (!years.has(y)) { years.add(y); store.set("hw.years", [...years]); renderYears(); renderHunt(); } // recunoaștem și mașinile anului lotului
   const { sth, th } = lotLists(y);
@@ -798,6 +833,70 @@ $("#yearsBtn").onclick = () => { $("#yearsPop").hidden = !$("#yearsPop").hidden;
 $("#yearsClose").onclick = () => { $("#yearsPop").hidden = true; };
 $("#soundOn").checked = soundOn;
 $("#soundOn").onchange = (e) => { soundOn = e.target.checked; store.set("hw.sound", soundOn); unlockAudio(); };
+$("#recOn").checked = recOn;
+$("#recOn").onchange = (e) => {
+  recOn = e.target.checked; store.set("hw.rec", recOn);
+  if (!recOn) stopRecording(); else if (state.mode === "live") startRecording();
+};
+$("#recsBtn").onclick = () => { $("#yearsPop").hidden = true; openRecs(); };
+
+// ---------------- lista înregistrărilor ----------------
+const mb = (b) => (b / 1048576).toFixed(b < 10485760 ? 1 : 0) + " MB";
+const fmtDur = (s) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, "0")}`;
+async function openRecs() {
+  let recs = [];
+  try { recs = await listRecs(); } catch (e) { setStatus("Nu pot citi înregistrările: " + e.message); }
+  const st = await storageInfo();
+  const total = recs.reduce((s, r) => s + r.size, 0);
+  $("#sheetContent").innerHTML = `
+    <h2>Înregistrări (${recs.length})</h2>
+    <p class="hint">Fiecare pornire a camerei e înregistrată, cu jurnalul a ce a recunoscut aplicația și după cât timp. Rămân doar pe telefon până le trimiți tu (de ex. în Google Drive) ca să fie folosite la îmbunătățirea vitezei de detectare.</p>
+    <p class="sub">Ocupat: ${mb(total)}${st && st.quota ? ` · spațiu disponibil pentru aplicație ≈ ${mb(st.quota)}` : ""}. iPhone poate șterge singur datele site-urilor nefolosite mult timp: trimite-le din când în când.</p>
+    <div class="list recs">${recs.length ? recs.map((r) => {
+      const d = new Date(r.date);
+      const found = [...new Set((r.log?.dets || []).filter((x) => x.sure && x.name).map((x) => x.name))];
+      return `<div class="rec-row" data-id="${r.id}">
+        <div class="t1">${d.toLocaleDateString("ro-RO")} ${d.toLocaleTimeString("ro-RO", { hour: "2-digit", minute: "2-digit" })} · ${fmtDur(r.dur)} · ${mb(r.size)}</div>
+        <div class="t2">${(r.log?.frames || []).length} cadre citite · ${found.length} mașini sigure${r.log?.end?.lot ? " · lot " + r.log.end.lot : ""}${found.length ? ": " + esc(found.slice(0, 4).join(", ")) + (found.length > 4 ? "…" : "") : ""}</div>
+        <div class="acts"><button class="btn primary" data-act="share">Trimite / salvează</button><button class="btn ghost" data-act="del">Șterge</button></div>
+      </div>`;
+    }).join("") : `<p class="empty">Nicio înregistrare încă. Pornește camera: sesiunea se înregistrează singură (vezi „● REC” jos).</p>`}</div>
+    ${recs.length > 1 ? `<div class="acts"><button class="btn ghost" id="recsDelAll">Șterge toate</button></div>` : ""}`;
+  $("#sheetContent").querySelectorAll(".rec-row button").forEach((b) => {
+    b.onclick = async () => {
+      const id = +b.closest(".rec-row").dataset.id;
+      if (b.dataset.act === "share") shareRec(id);
+      else if (confirm("Ștergi înregistrarea? Nu poate fi recuperată.")) { await deleteRec(id); openRecs(); }
+    };
+  });
+  const all = $("#recsDelAll");
+  if (all) all.onclick = async () => {
+    if (!confirm(`Ștergi toate cele ${recs.length} înregistrări (${mb(total)})? Nu pot fi recuperate.`)) return;
+    for (const r of recs) await deleteRec(r.id);
+    openRecs();
+  };
+  $("#sheet").hidden = false;
+}
+async function shareRec(id) {
+  const r = await getRec(id);
+  if (!r) return;
+  const base = recName(r);
+  const ext = r.mime.includes("mp4") ? "mp4" : "webm";
+  const video = new File([r.blob], `${base}.${ext}`, { type: r.mime });
+  const log = new File([JSON.stringify({ ...r.log, dur: r.dur, mime: r.mime }, null, 1)], `${base}.json`, { type: "application/json" });
+  const files = [video, log];
+  if (navigator.canShare && navigator.canShare({ files })) {
+    try { await navigator.share({ files, title: base }); return; }
+    catch (e) { if (e.name === "AbortError") return; }
+  }
+  // fără meniu de partajare: descărcăm cele două fișiere
+  for (const f of files) {
+    const u = URL.createObjectURL(f);
+    const l = document.createElement("a");
+    l.href = u; l.download = f.name; document.body.append(l); l.click(); l.remove();
+    setTimeout(() => URL.revokeObjectURL(u), 60000);
+  }
+}
 
 $("#clearFound").onclick = (e) => {
   if (e.target.dataset.confirm) { found = []; store.set("hw.found", found); renderFound(); e.target.textContent = "Șterge lista"; delete e.target.dataset.confirm; return; }
