@@ -138,6 +138,24 @@ ale unor numere vechi apar în loturi mai noi.
 Ce nu e încă folosit: **logo-ul seriei** ca imagine (doar numele seriei apare ca text vertical, rar citit
 împreună cu „N/5”) și recunoașterea mașinii doar din formă, fără text.
 
+## IMG_2749 (20.12.2026, 34 s, cutie cu mașini ținute în mână)
+
+Pas cu pas (0,5 s): 69 cadre, lot 2026 la 11,5 s, loturi pe raft ’26 B,C,D. Recunoscute corect 7:
+Pass'n Gasser (#102), Lotus Cortina (#67), McLaren W1 (#74), '64 Impala (#95), Quick Chat (#49),
+La Liebre (#31), Toyota Prius Custom (#60).
+
+Ratate, deși sunt în bază (2026): Rapid Pulse #83, Volvo 240 Drift Wagon #69, Corvette Grand Sport #97,
+Lucid Air #59, Honda galbenă de pe fundul cutiei. Cauze văzute în cadre: cartonaș înclinat mult
+(>30°) sau mișcat (neclar), mâna peste nume, nume foarte mic (mașini din fundul cutiei).
+
+**Fals pozitiv important:** '64 Impala #95 e numărul unui STH din 2026, dar mașina filmată e cea
+obișnuită (roți albe de plastic, fără flacăra aurie). Aplicația a pus-o la „TH/STH găsite” ca sigură.
+De făcut: un STH să fie trecut ca găsit doar cu dovadă vizuală (flacăra aurie în cerc / roți de cauciuc);
+fără ea, rămâne galben „posibil SUPER TH ?”.
+
+Alte îmbunătățiri sugerate de clip: o trecere OCR pe cartonașul rotit ±20–35° (nu doar ±90°)
+pentru cartonașele ținute oblic; sărirea cadrelor neclare (măsura clarității înainte de OCR).
+
 ## Înregistrările din magazin (material de antrenament)
 
 Din 20.12.2026 aplicația înregistrează fiecare pornire a camerei (`app/rec.js`, MediaRecorder, ~4 Mbit/s,
