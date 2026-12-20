@@ -21,7 +21,7 @@ let years = new Set(store.get("hw.years", [2026, 2027]));
 let recOn = store.get("hw.rec", true); // fiecare sesiune de cameră e înregistrată (rămâne pe telefon)
 let found = store.get("hw.found", []);
 
-const state = { pass: 0, mode: "idle", worker: null, workerReady: null, stream: null, tracks: new Map(), ptracks: new Map(), alerted: new Map(), busy: false };
+const state = { pass: 0, mode: "idle", workerReady: null, stream: null, tracks: new Map(), ptracks: new Map(), alerted: new Map() };
 
 // ---------------- baza de date ----------------
 async function loadDB() {
@@ -37,22 +37,31 @@ async function loadDB() {
 }
 
 // ---------------- OCR ----------------
+// Mai mulți cititori OCR în paralel (fiecare e un Web Worker separat, pe alt nucleu al telefonului):
+// cât timp unul citește un cadru, următorul cadru e deja în lucru la altul => de ~2× mai multe cadre pe secundă.
+// &workers=1 în URL: un singur cititor, ca înainte (pentru comparații).
+const POOL_N = Math.max(1, Math.min(3, +new URLSearchParams(location.search).get("workers") || 2));
+const pool = []; // { w, tm, busy }
+async function makeWorker(first) {
+  const w = await Tesseract.createWorker("eng", 1, first ? {
+    logger: (m) => {
+      if (m.status && m.progress != null && m.status !== "recognizing text") setStatus(`Pregătesc OCR: ${Math.round(m.progress * 100)}%`);
+    },
+  } : {});
+  await w.setParameters({
+    tessedit_pageseg_mode: "11", // text răzleț: potrivit pentru cartonașe
+    // fără whitelist de caractere: în teste a stricat citirea lui „6/250” și a numelui
+  });
+  return { w, tm: null, busy: false };
+}
 function ensureWorker() {
   if (state.workerReady) return state.workerReady;
-  state.workerReady = (async () => {
-    setStatus("Încarc cititorul de text (prima dată ~10 MB)…");
-    const w = await Tesseract.createWorker("eng", 1, {
-      logger: (m) => {
-        if (m.status && m.progress != null && m.status !== "recognizing text") setStatus(`Pregătesc OCR: ${Math.round(m.progress * 100)}%`);
-      },
-    });
-    await w.setParameters({
-      tessedit_pageseg_mode: "11", // text răzleț: potrivit pentru cartonașe
-      // fără whitelist de caractere: în teste a stricat citirea lui „6/250” și a numelui
-    });
-    state.worker = w;
-    return w;
-  })();
+  setStatus("Încarc cititorul de text (prima dată ~10 MB)…");
+  state.workerReady = makeWorker(true).then((e) => { pool.push(e); return e; });
+  // ceilalți pornesc după primul (fișierele OCR sunt deja în cache), ca să nu încetinească prima pornire
+  state.workerReady.then(async () => {
+    for (let i = 1; i < POOL_N; i++) { try { pool.push(await makeWorker(false)); } catch (e) { console.warn("cititor OCR suplimentar indisponibil", e); break; } }
+  });
   return state.workerReady;
 }
 
@@ -74,10 +83,14 @@ const OCR_PASSES = [
   { side: 2000, mode: "red", tm: "0", turn: 90 },
 ];
 
-async function ocr(canvas, tm = "0") {
-  const w = await ensureWorker();
-  if (state.tm !== tm) { await w.setParameters({ thresholding_method: tm }); state.tm = tm; }
-  const { data } = await w.recognize(canvas);
+async function ocr(canvas, tm = "0", ent = null) {
+  ent ||= await ensureWorker();
+  ent.busy = true;
+  let data;
+  try {
+    if (ent.tm !== tm) { await ent.w.setParameters({ thresholding_method: tm }); ent.tm = tm; }
+    ({ data } = await ent.w.recognize(canvas));
+  } finally { ent.busy = false; }
   // numerele „N/250” și „N/5” au des încredere mică, dar forma lor e strictă: le păstrăm (un număr singur e crezut abia din al doilea cadru)
   const pick = (a) => (a || []).filter((x) => x.confidence > 25 || readCollectionNumber(x.text) || readSeriesNumber(x.text)).map((x) => ({ text: x.text, bbox: x.bbox }));
   return { words: pick(data.words), lines: pick(data.lines) };
@@ -135,6 +148,7 @@ async function startCamera() {
   state.mode = "live";
   state.tracks.clear();
   state.ptracks.clear();
+  state.frameIv = state.lastDone = 0;
   ensureWorker();
   loop();
   startRecording();
@@ -223,7 +237,7 @@ async function grabFrame() {
   const thumb = makeThumb(src, cx, cy, cw, ch, sw, sh);
   src.close?.();
   const toScreen = (b) => { const q = backBox(b); return { x0: (q.x0 + zx) * scale, x1: (q.x1 + zx) * scale, y0: (q.y0 + zy) * scale, y1: (q.y1 + zy) * scale }; };
-  return { canvas, toScreen, tm: pass.tm, thumb };
+  return { canvas, toScreen, tm: pass.tm, thumb, pass: state.pass };
 }
 
 // Copie mică, color, a ce e pe ecran (coordonate ecran × k), pentru compararea culorilor cu pozele din bază.
@@ -316,16 +330,28 @@ function refineTracks() {
   if (changed) renderTags();
 }
 
+// Planificatorul: dă un cadru nou fiecărui cititor OCR liber, la cel puțin GAP ms după cadrul precedent
+// (cadre puțin diferite => fiecare cititor vede altceva). În modul de test pas cu pas: un cadru odată (rezultate reproductibile).
+const GAP = 250;
 async function loop() {
   if (state.mode !== "live") return;
-  if ((document.hidden && !TEST_STEP) || state.busy) { setTimeout(loop, 400); return; }
+  if (document.hidden && !TEST_STEP) { setTimeout(loop, 400); return; }
+  await ensureWorker();
+  const free = pool.find((p) => !p.busy);
+  const inflight = pool.some((p) => p.busy);
+  if (!free || (TEST_STEP && inflight) || performance.now() - (state.lastGrab || 0) < GAP) { setTimeout(loop, 40); return; }
   if (TEST_STEP && !(await testStep())) return;
-  const f = await grabFrame();
-  if (!f) { setTimeout(loop, 200); return; }
-  state.busy = true;
+  free.busy = true; // rezervat până termină cadrul
+  state.lastGrab = performance.now();
+  frameJob(free);
+  setTimeout(loop, 40);
+}
+async function frameJob(ent) {
   const t0 = performance.now();
   try {
-    const res = await ocr(f.canvas, f.tm);
+    const f = await grabFrame();
+    if (!f) return;
+    const res = await ocr(f.canvas, f.tm, ent);
     if (state.mode !== "live") return;
     let dets = analyze(res, M, years, yearBonus);
     applyVisual(dets, f.toScreen, f.thumb);
@@ -334,16 +360,23 @@ async function loop() {
     updateTracks(dets, f.toScreen, true, f.thumb);
     refineTracks();
     const n = [...state.tracks.values()].filter((t) => !t.stale).length;
-    state.rec?.frame({ ms: Math.round(performance.now() - t0), pass: state.pass, dets: dets.length, onScreen: n });
-    setStatus(`${((performance.now() - t0) / 1000).toFixed(1)} s/cadru · ${n ? n + " recunoscute" : "caut numărul „N/250”…"}`);
+    const now = performance.now();
+    // ritmul real de cadre citite (toți cititorii la un loc): după el se calculează cât rămâne încercuită o mașină
+    if (state.lastDone) state.frameIv = state.frameIv ? state.frameIv * 0.8 + (now - state.lastDone) * 0.2 : now - state.lastDone;
+    state.lastDone = now;
+    state.rec?.frame({ ms: Math.round(now - t0), pass: f.pass, dets: dets.length, onScreen: n, workers: pool.length });
+    const fps = state.frameIv ? (1000 / state.frameIv).toFixed(1) : "–";
+    setStatus(`${fps} cadre/s · ${n ? n + " recunoscute" : "caut numele sau „N/250”…"}`);
   } catch (e) {
     console.error(e);
     setStatus("Eroare OCR: " + e.message);
   } finally {
-    state.busy = false;
-    setTimeout(loop, 0); // nu requestAnimationFrame: acela se oprește când pagina nu e în față
+    ent.busy = false;
   }
 }
+// Cât timp rămâne o mașină pe ecran după ultima citire: cel puțin 1,5 s / 4 s, dar mai mult dacă telefonul
+// citește rar (fiecare cartonaș e prins doar de unele treceri, deci poate lipsi câteva cadre la rând).
+const keepMs = () => { const iv = state.frameIv || 1000; return { stale: Math.max(1500, iv * 4), drop: Math.max(4000, iv * 8) }; };
 
 // ---------------- poză ----------------
 async function scanPhoto(fileOrUrl) {
@@ -428,8 +461,8 @@ function updateTracks(dets, toScreen, live, thumb = null) {
   }
   if (live) {
     for (const [k, t] of state.tracks) {
-      if (now - t.seen > 4000) state.tracks.delete(k);
-      else if (now - t.seen > 1500) t.stale = true;
+      if (now - t.seen > keepMs().drop) state.tracks.delete(k);
+      else if (now - t.seen > keepMs().stale) t.stale = true;
     }
   }
   renderTags();
@@ -453,11 +486,26 @@ function cardRegion(t, W, H) {
   return { x0: Math.max(0, r.x0), y0: Math.max(0, r.y0), x1: Math.min(W, r.x1), y1: Math.min(H, r.y1) };
 }
 
+// Încercuim doar textul citit (numele de jos sau numărul din colț), cu o margine mică:
+// o zonă estimată pentru tot cartonașul acoperea vecinii când erau multe mașini pe ecran.
+function textRegion(b, W, H) {
+  const p = Math.max(6, (b.y1 - b.y0) * 0.35);
+  return { x0: Math.max(0, b.x0 - p), y0: Math.max(0, b.y0 - p), x1: Math.min(W, b.x1 + p), y1: Math.min(H, b.y1 + p) };
+}
+// cipurile mici stau deasupra textului încercuit; dacă se suprapun cu altele, le urcăm
+function chipPos(reg, top, chips) {
+  const x = Math.max(4, reg.x0);
+  let y = Math.max(top, reg.y0 - 24);
+  for (const p of chips) if (Math.abs(p.x - x) < 160 && Math.abs(p.y - y) < 22) y = Math.max(top, p.y - 24);
+  chips.push({ x, y });
+  return `left:${x}px;top:${y}px`;
+}
+
 function renderTags() {
   const ov = $("#overlay");
   const W = ov.clientWidth, H = ov.clientHeight;
   const top = $("#lotBar").hidden ? 70 : 124;
-  const placed = [];
+  const placed = [], chips = [];
   const html = [];
   const list = [...state.tracks.entries()].sort((a, b) => a[1].box.y0 - b[1].box.y0);
   for (const [key, t] of list) {
@@ -468,17 +516,17 @@ function renderTags() {
     const unsure = !d.sure || weakRead(t); // un număr citit o singură dată, fără nume: „?” până se confirmă
     const hot = !!dl.label;
     const rareMaybe = unsure && (dl.label === "SUPER TREASURE HUNT" || dl.label === "TREASURE HUNT");
-    const reg = cardRegion(t, W, H);
+    const reg = textRegion(t.box, W, H);
     html.push(`<div class="hl ${unsure ? "hl-maybe" + (rareMaybe ? " rare" : "") : hot ? "hl-ok" : "hl-no"} ${t.stale ? "stale" : ""}" style="left:${reg.x0}px;top:${reg.y0}px;width:${reg.x1 - reg.x0}px;height:${reg.y1 - reg.y0}px"></div>`);
 
     if (unsure && !rareMaybe) {
       const opts = [c, ...d.alternatives].slice(0, 3).map((a) => "’" + String(a.y).slice(2)).join("/");
-      html.push(`<div class="chip-maybe ${t.stale ? "stale" : ""}" data-key="${esc(key)}" style="left:${Math.max(4, reg.x0 + 6)}px;top:${Math.max(top, reg.y0 + 6)}px">? ${esc(c.name)} · ${opts}${hot ? " · posibil " + esc(LABEL_SHORT[dl.label]) : ""}</div>`);
+      html.push(`<div class="chip-maybe ${t.stale ? "stale" : ""}" data-key="${esc(key)}" style="${chipPos(reg, top, chips)}">? ${esc(c.name)} · ${opts}${hot ? " · posibil " + esc(LABEL_SHORT[dl.label]) : ""}</div>`);
       continue;
     }
     if (!hot) {
       // mașină fără interes: doar un cip mic în colțul zonei roșii
-      html.push(`<div class="chip-no ${t.stale ? "stale" : ""}" data-key="${esc(key)}" style="left:${Math.max(4, reg.x0 + 6)}px;top:${Math.max(top, reg.y0 + 6)}px">#${c.n} ${esc(c.name)}${d.sure ? "" : "?"}</div>`);
+      html.push(`<div class="chip-no ${t.stale ? "stale" : ""}" data-key="${esc(key)}" style="${chipPos(reg, top, chips)}">#${c.n} ${esc(c.name)}${d.sure ? "" : "?"}</div>`);
       continue;
     }
     const cls = rareMaybe ? "l-maybe" : "l-" + LABEL_CLASS[dl.label];
@@ -513,6 +561,8 @@ function renderTags() {
     for (const p of placed) if (Math.abs(p.x - x) < 200 && Math.abs(p.y - y) < 70) y = p.y + 72;
     placed.push({ x, y });
     const lineName = PREM.P.byLine.get(c.li).name;
+    const preg = textRegion(t.box, W, H);
+    html.push(`<div class="hl ${rare ? "hl-chase" : "hl-prem"} ${t.stale ? "stale" : ""}" style="left:${preg.x0}px;top:${preg.y0}px;width:${preg.x1 - preg.x0}px;height:${preg.y1 - preg.y0}px"></div>`);
     html.push(`<div class="tag ${rare ? "l-chase" : "l-prem"} ${t.sure ? "" : "maybe"} ${t.stale ? "stale" : ""}" data-p="${c.i}" style="right:${x}px;top:${y}px">
       ${c.img ? `<img src="${esc(c.img)}" alt="" loading="lazy">` : `<div class="noimg"></div>`}
       <div>
@@ -565,8 +615,8 @@ function updatePremium(res, dets, toScreen, live) {
     }
   }
   if (live) for (const [k, t] of state.ptracks) {
-    if (now - t.seen > 6000) state.ptracks.delete(k);
-    else if (now - t.seen > 2500) t.stale = true;
+    if (now - t.seen > keepMs().drop * 1.5) state.ptracks.delete(k);
+    else if (now - t.seen > keepMs().stale * 1.6) t.stale = true;
   }
   return dets;
 }

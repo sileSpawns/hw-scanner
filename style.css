@@ -141,7 +141,7 @@ main{position:fixed;inset:0;bottom:calc(64px + var(--safe-b))}
 .lotbar .ld{font-size:13px;color:var(--mute)}
 
 /* strat AR: cartonașul se colorează după ce a fost citit */
-.hl{position:absolute;border-radius:14px;border:3px solid;transition:all .25s;pointer-events:none}
+.hl{position:absolute;border-radius:8px;border:3px solid;transition:all .25s;pointer-events:none}
 .hl-no{border-color:#ff3b30;background:#ff3b3033}
 .hl-ok{border-color:#34c759;background:#34c75938;box-shadow:0 0 24px #34c759aa;animation:pulse 1.2s ease-in-out infinite}
 @keyframes pulse{50%{box-shadow:0 0 6px #34c75955}}
@@ -152,6 +152,8 @@ main{position:fixed;inset:0;bottom:calc(64px + var(--safe-b))}
 /* galben „?”: mașina e citită, dar nu știm încă sigur care e (an / variantă) => nici valoarea */
 .hl-maybe{border-color:#ffcc00;border-style:dashed;background:#ffcc0030}
 .hl-maybe.rare{box-shadow:0 0 18px #ffcc00aa}
+.hl-prem{border-color:#8fa3c7;background:#8fa3c733}
+.hl-chase{border-color:#a45cff;background:#a45cff38;box-shadow:0 0 20px #a45cffaa}
 .chip-maybe{position:absolute;pointer-events:auto;cursor:pointer;max-width:55vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
   background:#ffcc00;color:#1a1a1a;font:italic 800 14px/1 "Saira Condensed",sans-serif;padding:5px 8px;border-radius:8px}
 .chip-maybe.stale{opacity:.4}
