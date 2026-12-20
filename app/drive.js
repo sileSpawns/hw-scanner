@@ -3,7 +3,7 @@
 // jeton de o oră, cu dreptul „drive.file”: vede și scrie DOAR fișierele create de ea, nimic altceva din Drive.
 // Client ID-ul OAuth nu e secret (e public în orice aplicație web); îl creează proprietarul în Google Cloud.
 
-export const GOOGLE_CLIENT_ID = ""; // se completează după crearea lui (vezi docs/DRIVE.md)
+export const GOOGLE_CLIENT_ID = "464402901776-tsan5kvq9mr33g2hkte51f64uml62a8j.apps.googleusercontent.com";
 const SCOPE = "https://www.googleapis.com/auth/drive.file";
 const FOLDER_NAME = "HW Scanner – sesiuni";
 const CHUNK = 8 * 1024 * 1024; // urcare în bucăți de 8 MB: o întrerupere nu o ia de la zero
