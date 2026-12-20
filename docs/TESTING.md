@@ -180,3 +180,19 @@ nu se urcă în depozit și nu se publică.
 - **Coșuri și lăzi cu mașini amestecate** (IMG_2700): reflexii, unghiuri haotice, puține citiri.
 - **Un cadru durează 1–5 s**, deci mișcă telefonul încet, câte ~1 s pe fiecare rând.
 - Pe iPhone viteza n-a fost măsurată încă; testele de mai sus sunt pe calculator.
+
+## Viteză: 2 cititori OCR în paralel (20 dec 2026)
+
+Pe raft scanarea părea lentă și prindea puține mașini deodată: un singur Tesseract citea un cadru la ~2 s,
+iar o mașină dispărea de pe ecran după 4 s fără citire (fiecare cartonaș e prins doar de unele treceri).
+Acum: 2 cititori (Web Workers) lucrează pe cadre diferite, pornite la ≥250 ms unul după altul; timpul cât rămâne
+încercuită o mașină se adaptează ritmului real (stale 4×, ștearsă 8× intervalul dintre cadre, minim 1,5 s / 4 s).
+Încercuirea e doar pe textul citit (nume / „N/250”), nu pe zona estimată a cartonașului.
+
+| v2691, timp real, rate 0.25 | cadre | mașini |
+|---|---|---|
+| `&workers=1` (ca înainte) | 34 | 12 |
+| `&workers=2` (implicit) | 55 (+62%) | 14 (+Punk Rod, PT Fast) |
+
+Pas cu pas (`&step=0.5`) rămâne un cadru odată, deci comparațiile între versiuni sunt la fel ca înainte
+(v2691: aceleași 12 mașini, lot 2026).
