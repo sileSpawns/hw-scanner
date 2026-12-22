@@ -190,3 +190,10 @@ details.pset[open]{padding:0 6px 2px}
 .ychips{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
 .ychips button{flex:none;min-height:36px;padding:0 12px;border-radius:18px;border:1px solid var(--line);background:var(--panel);color:var(--mute);font-weight:600;cursor:pointer}
 .ychips button[aria-pressed="true"]{background:var(--ink);color:#111;border-color:var(--ink)}
+/* preț eBay pe fișă */
+.sheet .price-box{background:#43a8ff14;border:1px solid #43a8ff66;border-radius:12px;padding:10px 12px;margin:12px 0}
+.sheet .price-box h3{margin:0 0 6px;font-size:14px;opacity:.85}
+.sheet .pr{display:flex;justify-content:space-between;align-items:baseline;font-size:16px;margin-top:6px}
+.sheet .pr b{font-size:20px}
+.sheet .pr-d{margin:2px 0 0;font-size:13px;opacity:.7}
+.sheet .pr-w{margin:2px 0 0;font-size:13px;color:var(--sth)}
