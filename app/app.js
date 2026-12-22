@@ -750,6 +750,7 @@ function openPremium(i) {
   };
   $("#sheetContent").querySelectorAll(".row[data-p]").forEach((r) => { r.onclick = () => openPremium(+r.dataset.p); });
   $("#sheet").hidden = false;
+  fillPrices((P) => [[c.l === "CHASE" ? "Chase" : "Mașina", P.p[c.id]]]);
 }
 
 for (const id of ["#huntList", "#foundList"]) {
@@ -767,6 +768,35 @@ for (const id of ["#huntList", "#foundList"]) {
   });
 }
 $("#q").addEventListener("input", renderHunt);
+
+// ---------------- prețuri eBay (vândute) ----------------
+// prices.json e făcut de tools/build-prices.mjs din data/prices: m["an-număr"] = { sth, th }, p[id premium] = {...}
+let PRICES = null;
+const loadPrices = () => (PRICES ??= fetch("prices.json").then((r) => r.json()).catch(() => { PRICES = null; return null; }));
+function priceLine(label, x) {
+  if (!x) return "";
+  if (x.r == null) return `<div class="pr"><span>${esc(label)}</span><b>–</b></div>${x.w ? `<p class="pr-w">${esc(x.w)}</p>` : ""}`;
+  const few = x.k < 6 ? ` · <i>doar ${x.k} vânzări</i>` : ` · ${x.k} vânzări`;
+  return `<div class="pr"><span>${esc(label)}</span><b>~$${x.r}</b></div>
+    <p class="pr-d">între $${x.mn} și $${x.mx}${few}</p>${x.w ? `<p class="pr-w">${esc(x.w)}</p>` : ""}`;
+}
+// Pune caseta de preț în fișa deschisă (înaintea butoanelor), dacă avem preț pentru ea.
+const fmtDay = (d) => { const m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(d || ""); return m ? `${+m[3]} ${["ian","feb","mar","apr","mai","iun","iul","aug","sep","oct","nov","dec"][m[2] - 1]} ${m[1]}` : (d || ""); };
+let priceSeq = 0;
+async function fillPrices(get) {
+  const sheet = $("#sheetContent");
+  const my = ++priceSeq;
+  const P = await loadPrices();
+  if (!P || my !== priceSeq) return; // între timp s-a deschis altă fișă
+  const rows = get(P).filter(([, x]) => x).map(([l, x]) => priceLine(l, x)).join("");
+  if (!rows) return;
+  sheet.querySelector(".price-box")?.remove();
+  const box = document.createElement("div");
+  box.className = "price-box";
+  box.innerHTML = `<h3>Preț eBay (vândute, în blister)</h3>${rows}
+    <p class="pr-d">Media ultimelor vânzări noi din SUA, fără transport și fără extreme. Verificat: ${esc(fmtDay(P.checked))}.</p>`;
+  sheet.querySelector(".acts")?.before(box);
+}
 
 // ---------------- fișa mașinii ----------------
 function openSheet(c, alternatives) {
@@ -802,6 +832,7 @@ function openSheet(c, alternatives) {
     r.onclick = () => { const a = alternatives.find((x) => x.key === r.dataset.key); if (a) openSheet(a, [c, ...alternatives.filter((x) => x !== a)]); };
   });
   $("#sheet").hidden = false;
+  fillPrices((P) => { const e = P.m[`${c.y}-${c.n}`] || {}; return [["Super Treasure Hunt", sth && e.sth], ["Treasure Hunt", th && e.th]]; });
 }
 function closeSheet() { $("#sheet").hidden = true; }
 

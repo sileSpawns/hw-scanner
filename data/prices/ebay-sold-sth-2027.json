@@ -1,0 +1,107 @@
+{
+ "checked": "2026-12-22",
+ "currency": "USD",
+ "cars": [
+  {
+   "n": 38,
+   "name": "'64 Lincoln Continental",
+   "p": [
+    57.47,
+    53,
+    53,
+    69.99,
+    64.99,
+    41,
+    55,
+    48,
+    48,
+    48
+   ],
+   "note": "scoase perechile „STH & Regular”",
+   "median": 53,
+   "clean": 53.85,
+   "min": 41,
+   "max": 69.99
+  },
+  {
+   "n": 59,
+   "name": "Aston Martin DB5 Safari Edition",
+   "p": [
+    57.76,
+    70,
+    134.22,
+    95,
+    75.99,
+    76.9,
+    76.9,
+    30,
+    95,
+    75.99
+   ],
+   "note": "Short Card / card internațional: ~95 $",
+   "median": 76.445,
+   "clean": 84.2,
+   "min": 30,
+   "max": 134.22
+  },
+  {
+   "n": 63,
+   "name": "BMW M4 GT3",
+   "p": [
+    57.76,
+    70,
+    61,
+    77,
+    67,
+    169.55,
+    57.76,
+    75,
+    70,
+    74.88
+   ],
+   "note": "Short Card: 170 $",
+   "median": 70,
+   "clean": 67.82,
+   "min": 57.76,
+   "max": 169.55
+  },
+  {
+   "n": 78,
+   "name": "'87 Dodge D100",
+   "p": [
+    75,
+    90,
+    90,
+    79.99,
+    139.99,
+    68,
+    73.88,
+    81.95
+   ],
+   "note": "scoase 2 vânzări cu blister/carton deteriorat (47 $, 63 $); Short Card: 140 $",
+   "median": 80.97,
+   "clean": 87.35,
+   "min": 68,
+   "max": 139.99
+  },
+  {
+   "n": 118,
+   "name": "'88 Mitsubishi Starion",
+   "p": [
+    114.55,
+    68.33,
+    75,
+    70,
+    85,
+    75,
+    70,
+    85
+   ],
+   "note": "scoase 2 vânzări cu carton deteriorat; Short Card: 115 $",
+   "median": 75,
+   "clean": 80.36,
+   "min": 68.33,
+   "max": 114.55
+  }
+ ]
+}

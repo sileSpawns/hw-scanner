@@ -1,0 +1,992 @@
+{
+ "source": "eBay.com, Sold + Completed, sortate după dată; doar New, fără loturi / variante obișnuite / alt an",
+ "checked": "2026-12-22",
+ "currency": "USD",
+ "note": "chase-uri premium: 49 din 49 căutate (2 fără date sigure)",
+ "cars": [
+  {
+   "li": "cc",
+   "y": 2022,
+   "name": "Corvette C8.R",
+   "p": [
+    69.99,
+    64.99,
+    104.99,
+    65,
+    51,
+    70,
+    45,
+    55,
+    69.99,
+    80
+   ],
+   "median": 67.495,
+   "clean": 67.6,
+   "min": 45,
+   "max": 104.99
+  },
+  {
+   "li": "cc",
+   "y": 2022,
+   "name": "'12 Mercedes-Benz C63 AMG Coupe Black Series",
+   "p": [
+    104.99,
+    79.99,
+    85,
+    90,
+    70,
+    79.99,
+    84.99,
+    100,
+    94.99,
+    102
+   ],
+   "median": 87.5,
+   "clean": 89.2,
+   "min": 70,
+   "max": 104.99
+  },
+  {
+   "li": "cc",
+   "y": 2022,
+   "name": "LB-ER34 Super Silhouette Nissan Skyline",
+   "p": [
+    255,
+    250,
+    250,
+    299,
+    229.99,
+    295,
+    249.99,
+    240,
+    233.93,
+    300
+   ],
+   "median": 250,
+   "clean": 260.29,
+   "min": 229.99,
+   "max": 300
+  },
+  {
+   "li": "cc",
+   "y": 2022,
+   "name": "Lamborghini Essenza SCV12",
+   "p": [
+    120,
+    130,
+    120,
+    120,
+    134.99,
+    127.5,
+    89,
+    61.82,
+    125,
+    129.99
+   ],
+   "median": 122.5,
+   "clean": 115.83,
+   "min": 61.82,
+   "max": 134.99
+  },
+  {
+   "li": "cc",
+   "y": 2022,
+   "name": "Lamborghini Countach LP 5000 QV",
+   "p": [
+    84,
+    75,
+    35,
+    59.99,
+    50,
+    57.99,
+    60,
+    48,
+    59.99,
+    40
+   ],
+   "median": 58.99,
+   "clean": 57,
+   "min": 35,
+   "max": 84
+  },
+  {
+   "li": "cc",
+   "y": 2022,
+   "name": "'73 Volvo 142 GL",
+   "p": [
+    35.95,
+    55,
+    39.99,
+    50,
+    34.99,
+    36.99,
+    39.99,
+    49.87,
+    40,
+    39.99
+   ],
+   "median": 39.99,
+   "clean": 42.28,
+   "min": 34.99,
+   "max": 55
+  },
+  {
+   "li": "cc",
+   "y": 2022,
+   "name": "Mazda RX7 FC Pandem",
+   "p": [
+    80,
+    74.99,
+    79.99,
+    74.95,
+    65,
+    60,
+    55,
+    50,
+    103.78,
+    70
+   ],
+   "median": 72.475,
+   "clean": 71.37,
+   "min": 50,
+   "max": 103.78
+  },
+  {
+   "li": "cc",
+   "y": 2022,
+   "name": "'33 Willys",
+   "p": [
+    35,
+    35,
+    39.88,
+    32,
+    25.12,
+    44.99,
+    30,
+    84.31,
+    35,
+    51.08
+   ],
+   "median": 35,
+   "clean": 36.45,
+   "min": 25.12,
+   "max": 84.31
+  },
+  {
+   "li": "cc",
+   "y": 2023,
+   "name": "Porsche 911 GT3",
+   "p": [
+    119.99,
+    114.95,
+    135,
+    103.84,
+    120,
+    102.5,
+    110,
+    120,
+    112.5,
+    124.95
+   ],
+   "median": 117.47,
+   "clean": 116.37,
+   "min": 102.5,
+   "max": 135
+  },
+  {
+   "li": "cc",
+   "y": 2023,
+   "name": "Lamborghini Countach LPI 800-4",
+   "p": [
+    75,
+    72.06,
+    65,
+    53,
+    42,
+    41,
+    49,
+    73.99,
+    74.99,
+    68.99
+   ],
+   "median": 66.995,
+   "clean": 61.5,
+   "min": 41,
+   "max": 75
+  },
+  {
+   "li": "cc",
+   "y": 2023,
+   "name": "Mercedes-Benz 500 E",
+   "p": [
+    55.99,
+    45,
+    50,
+    55,
+    64.99,
+    106.95,
+    50,
+    47.99,
+    50.3,
+    69.99
+   ],
+   "median": 52.65,
+   "clean": 54.36,
+   "min": 45,
+   "max": 106.95
+  },
+  {
+   "li": "cc",
+   "y": 2023,
+   "name": "Porsche 935",
+   "p": [
+    89.99,
+    84.99,
+    114.94,
+    63,
+    99.99,
+    80,
+    69.99,
+    79.95,
+    81,
+    80
+   ],
+   "median": 80.5,
+   "clean": 84.39,
+   "min": 63,
+   "max": 114.94
+  },
+  {
+   "li": "cc",
+   "y": 2023,
+   "name": "'98 Toyota Altezza",
+   "p": [
+    105.93,
+    65,
+    65,
+    84,
+    65,
+    85,
+    56,
+    80,
+    59.99,
+    74.9
+   ],
+   "median": 69.95,
+   "clean": 74.08,
+   "min": 56,
+   "max": 105.93
+  },
+  {
+   "li": "cc",
+   "y": 2023,
+   "name": "2005 Toyota Land Cruiser Prado",
+   "p": [
+    15,
+    40,
+    34.99,
+    50,
+    40,
+    44.99,
+    44.9,
+    55.99,
+    37,
+    41.74
+   ],
+   "median": 40.870000000000005,
+   "clean": 43.29,
+   "min": 15,
+   "max": 55.99
+  },
+  {
+   "li": "cc",
+   "y": 2024,
+   "name": "'71 Porsche 911",
+   "p": [
+    90,
+    121.93,
+    104.98,
+    86.34,
+    95,
+    89.4,
+    99.99,
+    87.99,
+    94.99,
+    94.51
+   ],
+   "median": 94.75,
+   "clean": 96.51,
+   "min": 86.34,
+   "max": 121.93
+  },
+  {
+   "li": "cc",
+   "y": 2024,
+   "name": "2023 Toyota GR Corolla",
+   "p": [
+    75,
+    79.99,
+    75,
+    68,
+    50,
+    58,
+    82.49,
+    72.99,
+    97.29,
+    36
+   ],
+   "median": 73.995,
+   "clean": 73.2,
+   "min": 36,
+   "max": 97.29
+  },
+  {
+   "li": "cc",
+   "y": 2024,
+   "name": "Alfa Romeo GTV6 3.0",
+   "p": [
+    30,
+    35.99,
+    39.88,
+    38,
+    49.95,
+    72.52,
+    27,
+    29.99,
+    26,
+    27.99
+   ],
+   "median": 32.995000000000005,
+   "clean": 33.87,
+   "min": 26,
+   "max": 72.52
+  },
+  {
+   "li": "cc",
+   "y": 2024,
+   "name": "'64 Prince Skyline GT",
+   "p": [
+    50,
+    49.99,
+    43.99,
+    44.99,
+    36,
+    47.5,
+    53.99,
+    45.99,
+    49.99,
+    36
+   ],
+   "median": 46.745000000000005,
+   "clean": 45.84,
+   "min": 36,
+   "max": 53.99
+  },
+  {
+   "li": "cc",
+   "y": 2024,
+   "name": "Datsun King Cab Baja Custom",
+   "p": [
+    35,
+    34,
+    39.99,
+    38.99,
+    39.99,
+    35,
+    34,
+    44.56,
+    38.3,
+    43.99
+   ],
+   "median": 38.644999999999996,
+   "clean": 38.38,
+   "min": 34,
+   "max": 44.56
+  },
+  {
+   "li": "cc",
+   "y": 2024,
+   "name": "\"Roxy\" Porsche 911 GT3 R (992)",
+   "p": [
+    560,
+    492.48,
+    500,
+    749.97,
+    699.99,
+    645.99,
+    589.99,
+    600,
+    620,
+    720
+   ],
+   "note": "scoase 2 vânzări CUSTOM (făcute de fani, 153 $ și 166 $)",
+   "median": 610,
+   "clean": 617.84,
+   "min": 492.48,
+   "max": 749.97
+  },
+  {
+   "li": "cc",
+   "y": 2024,
+   "name": "Nissan Skyline GT-R (R32) Pandem",
+   "p": [
+    149.97,
+    149.99,
+    129.74,
+    95.79,
+    159,
+    140,
+    149.99,
+    144.49,
+    127.5,
+    149.99
+   ],
+   "median": 147.23000000000002,
+   "clean": 139.65,
+   "min": 95.79,
+   "max": 159
+  },
+  {
+   "li": "cc",
+   "y": 2025,
+   "name": "Lancia Stratos Zero",
+   "p": [
+    20.5,
+    15.5,
+    28,
+    39.99,
+    40,
+    34.99,
+    25,
+    33.99,
+    38,
+    32.42
+   ],
+   "median": 33.205,
+   "clean": 32.54,
+   "min": 15.5,
+   "max": 40
+  },
+  {
+   "li": "cc",
+   "y": 2025,
+   "name": "LB-WORKS McLaren 720S",
+   "p": [
+    84,
+    104.95,
+    87,
+    112.34,
+    90.2,
+    53.5,
+    119.99,
+    95.99,
+    70.09,
+    109.99
+   ],
+   "median": 93.095,
+   "clean": 92.81,
+   "min": 53.5,
+   "max": 119.99
+  },
+  {
+   "li": "cc",
+   "y": 2025,
+   "name": "2024 Toyota Land Cruiser",
+   "p": [
+    38.25,
+    45,
+    45,
+    50,
+    45,
+    44.99,
+    45,
+    55,
+    54.99,
+    55
+   ],
+   "median": 45,
+   "clean": 47.82,
+   "min": 38.25,
+   "max": 55
+  },
+  {
+   "li": "cc",
+   "y": 2025,
+   "name": "Audi RS 6 Avant",
+   "p": [
+    67.5,
+    76.57,
+    70,
+    93.09,
+    74.75,
+    80,
+    65,
+    99.95,
+    79.99,
+    70
+   ],
+   "median": 75.66,
+   "clean": 77.69,
+   "min": 65,
+   "max": 99.95
+  },
+  {
+   "li": "cc",
+   "y": 2026,
+   "name": "LB-ER34 Super Silhouette Nissan Skyline (auriu)",
+   "p": [
+    260,
+    214.99,
+    250,
+    227.53,
+    259.99,
+    244.5,
+    232.45,
+    250,
+    149.9,
+    205.99
+   ],
+   "median": 238.475,
+   "clean": 229.54,
+   "min": 149.9,
+   "max": 260
+  },
+  {
+   "li": "cc",
+   "y": 2025,
+   "name": "Ferrari 499P",
+   "p": [
+    143.5,
+    133.5,
+    255.44,
+    190,
+    165.74,
+    135,
+    161.5,
+    149.97,
+    155,
+    151
+   ],
+   "median": 153,
+   "clean": 164.06,
+   "min": 133.5,
+   "max": 255.44
+  },
+  {
+   "li": "cc",
+   "y": 2025,
+   "name": "Bugatti Bolide",
+   "p": [
+    38.94,
+    139.99,
+    75,
+    45.43,
+    75,
+    79.99,
+    67.49,
+    38.93,
+    32.45,
+    99.95
+   ],
+   "note": "toate anunțurile sunt chase-ul corect; prețul chiar variază mult",
+   "median": 71.245,
+   "clean": 73.41,
+   "min": 32.45,
+   "max": 139.99
+  },
+  {
+   "li": "cc",
+   "y": 2025,
+   "name": "'07 Honda Civic Type R",
+   "p": [
+    86,
+    99.99,
+    85.55,
+    95.79,
+    83.02,
+    100,
+    149.99,
+    109.99,
+    80,
+    115
+   ],
+   "median": 97.89,
+   "clean": 100.53,
+   "min": 80,
+   "max": 149.99
+  },
+  {
+   "li": "cc",
+   "y": 2025,
+   "name": "Nissan Skyline GT-R V·Spec II (BNR34)",
+   "p": [
+    220.99,
+    215.88,
+    162.19,
+    171.2,
+    200,
+    181.9,
+    249.99,
+    182.5,
+    152.5,
+    143.5
+   ],
+   "note": "doar Timeless Icons; scoase anunțurile Aero Styles (alt set)",
+   "median": 182.2,
+   "clean": 188.06,
+   "min": 143.5,
+   "max": 249.99
+  },
+  {
+   "li": "cc",
+   "y": 2026,
+   "name": "Datsun 510 Wagon (auriu)",
+   "p": [
+    84.5,
+    90,
+    73.99,
+    94.99,
+    89.95,
+    80,
+    82.6,
+    79.99,
+    75,
+    75
+   ],
+   "median": 81.3,
+   "clean": 82.6,
+   "min": 73.99,
+   "max": 94.99
+  },
+  {
+   "li": "cc",
+   "y": 2026,
+   "name": "'55 Chevy Bel Air Gasser (auriu)",
+   "p": [
+    105,
+    68.97,
+    100,
+    100,
+    89.99,
+    66,
+    99.95,
+    94.99,
+    89.99,
+    71.39
+   ],
+   "median": 92.49,
+   "clean": 88.63,
+   "min": 66,
+   "max": 105
+  },
+  {
+   "li": "cc",
+   "y": 2026,
+   "name": "'92 BMW M3 (auriu)",
+   "p": [
+    80.46,
+    108.88,
+    62.58,
+    99.95,
+    66,
+    94.99,
+    89,
+    202.1,
+    89,
+    100
+   ],
+   "median": 91.995,
+   "clean": 87.87,
+   "min": 62.58,
+   "max": 202.1
+  },
+  {
+   "li": "cc",
+   "y": 2026,
+   "name": "Mercedes-Benz 190 E 2.5-16 Evo II (auriu)",
+   "p": [
+    171.2,
+    93.71,
+    89.99,
+    99.99,
+    84.99,
+    82.61,
+    202.1,
+    95,
+    75,
+    138.99
+   ],
+   "median": 94.35499999999999,
+   "clean": 103.5,
+   "min": 75,
+   "max": 202.1
+  },
+  {
+   "li": "cc",
+   "y": 2026,
+   "name": "Nissan Skyline GT-R (BNR32) Vintage Racing (auriu)",
+   "p": [
+    144.95,
+    160,
+    185,
+    150,
+    160,
+    179.99,
+    174.99,
+    179.99,
+    159.99,
+    162
+   ],
+   "median": 161,
+   "clean": 165.69,
+   "min": 144.95,
+   "max": 185
+  },
+  {
+   "li": "cc",
+   "y": 2026,
+   "name": "2018 Toyota 4Runner (auriu)",
+   "p": [
+    74.99,
+    59.99,
+    39.99,
+    78,
+    66.99,
+    89.99,
+    75,
+    75,
+    74.99,
+    86.97
+   ],
+   "median": 74.995,
+   "clean": 72.19,
+   "min": 39.99,
+   "max": 89.99
+  },
+  {
+   "li": "cc",
+   "y": 2026,
+   "name": "Porsche 911 GT3 R Deutschland Design (auriu)",
+   "p": [
+    275,
+    250,
+    233.5,
+    236.5,
+    218.5,
+    212.5,
+    247,
+    256,
+    181.71,
+    237.5
+   ],
+   "median": 237,
+   "clean": 234.82,
+   "min": 181.71,
+   "max": 275
+  },
+  {
+   "li": "cc",
+   "y": 2027,
+   "name": "LB-Kaido Works Nissan R32 Skyline GT-R",
+   "p": [
+    199.99,
+    249.99,
+    279.69,
+    199.99,
+    199.99,
+    149.99,
+    215,
+    249.99,
+    189.37,
+    279.99
+   ],
+   "median": 207.495,
+   "clean": 221.4,
+   "min": 149.99,
+   "max": 279.99
+  },
+  {
+   "li": "cc",
+   "y": 2027,
+   "name": "Ferrari F40 (negru mat)",
+   "p": [],
+   "note": "NECONFIRMAT: anunțurile găsite spun „F40 Black Chase”, fără an și fără „matte”, deci pot fi de la un Exotic Envy mai vechi"
+  },
+  {
+   "li": "cc",
+   "y": 2027,
+   "name": "2022 Porsche 911 GT3 RS (Canyon Warriors)",
+   "p": [],
+   "note": "nicio vânzare încă; apare doar chase-ul GT3 RS din Deutschland Design, alt set"
+  },
+  {
+   "li": "ff",
+   "y": 2026,
+   "name": "1995 Mitsubishi Eclipse",
+   "p": [
+    40.99,
+    39.99,
+    34.99,
+    38.99,
+    40,
+    26,
+    36,
+    27.99,
+    34.99,
+    42.49
+   ],
+   "median": 37.495000000000005,
+   "clean": 36.24,
+   "min": 26,
+   "max": 42.49
+  },
+  {
+   "li": "ff",
+   "y": 2026,
+   "name": "1995 Mazda RX-7",
+   "p": [
+    35,
+    31.92,
+    38.32,
+    30,
+    28.99,
+    35,
+    36,
+    30,
+    28,
+    35
+   ],
+   "median": 33.46,
+   "clean": 32.82,
+   "min": 28,
+   "max": 38.32
+  },
+  {
+   "li": "ff",
+   "y": 2026,
+   "name": "1970 Dodge Charger R/T",
+   "p": [
+    24,
+    68.48,
+    21.5,
+    63.13
+   ],
+   "note": "INCERT: doar 4 anunțuri cu 2026/25th/1/5 în titlu, iar prețurile sunt foarte diferite (21–68 $); celelalte pot fi chase-uri F&F mai vechi",
+   "median": 43.565,
+   "clean": 51.87,
+   "min": 21.5,
+   "max": 68.48
+  },
+  {
+   "li": "ff",
+   "y": 2026,
+   "name": "Toyota Supra",
+   "p": [
+    51,
+    59.99,
+    49.95,
+    53.5,
+    54.41,
+    54,
+    60,
+    51.99,
+    49.99,
+    72.99
+   ],
+   "median": 53.75,
+   "clean": 55.78,
+   "min": 49.95,
+   "max": 72.99
+  },
+  {
+   "li": "rlc",
+   "y": 2022,
+   "name": "Custom Camaro",
+   "p": [
+    69.95,
+    41,
+    64.2,
+    39.99
+   ],
+   "note": "INCERT: anunțurile spun „Holo Foil”, nu „Shadowchrome”; doar 4 vânzări",
+   "median": 52.6,
+   "clean": 53.79,
+   "min": 39.99,
+   "max": 69.95
+  },
+  {
+   "li": "rlc",
+   "y": 2026,
+   "name": "Porsche 911 Turbo 3.3 Targa (crom)",
+   "p": [
+    417.67,
+    389.95,
+    399.99,
+    350,
+    399.99,
+    390,
+    390
+   ],
+   "note": "scoase anunțurile NON CHASE (45–55 $) și „sealed”, unde chase-ul nu e sigur",
+   "median": 390,
+   "clean": 391.09,
+   "min": 350,
+   "max": 417.67
+  },
+  {
+   "li": "rlc",
+   "y": 2026,
+   "name": "1948 Chevrolet Fleetline (crom)",
+   "p": [
+    145,
+    159.99,
+    269.32
+   ],
+   "note": "doar 3 vânzări sigure de chase; multe anunțuri erau NON CHASE (42–59 $)",
+   "median": 159.99,
+   "clean": 191.44,
+   "min": 145,
+   "max": 269.32
+  },
+  {
+   "li": "rlc",
+   "y": 2026,
+   "name": "'21 Ford Bronco (crom)",
+   "p": [
+    99.99,
+    175,
+    114.99,
+    100,
+    110,
+    110,
+    100
+   ],
+   "note": "scoase anunțurile cu „chance of chase” și versiunea roșie normală",
+   "median": 110,
+   "clean": 115.71,
+   "min": 99.99,
+   "max": 175
+  },
+  {
+   "li": "rlc",
+   "y": 2026,
+   "name": "Datsun 240Z (crom)",
+   "p": [
+    137.5,
+    154.99,
+    114,
+    155,
+    149.99,
+    150,
+    150,
+    154.99,
+    165
+   ],
+   "note": "scoasă varianta aqua normală",
+   "median": 150,
+   "clean": 147.94,
+   "min": 114,
+   "max": 165
+  }
+ ]
+}

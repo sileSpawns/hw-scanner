@@ -1,0 +1,76 @@
+{
+ "checked": "2026-12-22",
+ "currency": "USD",
+ "cars": [
+  {
+   "n": 18,
+   "name": "El Segundo Coupe",
+   "p": [
+    5.57,
+    13.49,
+    5.1,
+    5.49,
+    3.99,
+    1.5,
+    2.99,
+    2.99,
+    4.25,
+    3.18
+   ],
+   "median": 4.12,
+   "clean": 4.2,
+   "min": 1.5,
+   "max": 13.49
+  },
+  {
+   "n": 49,
+   "name": "High-Tail Chaser",
+   "p": [
+    5.56,
+    4.87,
+    5.49,
+    9,
+    12.99,
+    8.99,
+    5.49,
+    13.99,
+    2.64,
+    6.96
+   ],
+   "note": "12,99 $ pe Short Card",
+   "median": 6.26,
+   "clean": 6.62,
+   "min": 2.64,
+   "max": 13.99
+  },
+  {
+   "n": 73,
+   "name": "GT Hunter",
+   "p": [
+    6.32,
+    3.96,
+    10,
+    6.99,
+    6.99,
+    10.5
+   ],
+   "note": "doar 6 vânzări",
+   "median": 6.99,
+   "clean": 7.46,
+   "min": 3.96,
+   "max": 10.5
+  },
+  {
+   "n": 83,
+   "name": "Custom '72 Chevy LUV",
+   "p": [
+    6.32
+   ],
+   "note": "doar 1 vânzare, deci prețul nu e sigur",
+   "median": 6.32,
+   "clean": 6.32,
+   "min": 6.32,
+   "max": 6.32
+  }
+ ]
+}
