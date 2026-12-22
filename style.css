@@ -154,6 +154,8 @@ main{position:fixed;inset:0;bottom:calc(64px + var(--safe-b))}
 .hl-maybe.rare{box-shadow:0 0 18px #ffcc00aa}
 .hl-prem{border-color:#8fa3c7;background:#8fa3c733}
 .hl-chase{border-color:#a45cff;background:#a45cff38;box-shadow:0 0 20px #a45cffaa}
+.hl{display:flex;align-items:center;justify-content:center}
+.hl-price{font:italic 800 clamp(16px,3.4vw,24px)/1 "Saira Condensed",sans-serif;color:#fff;white-space:nowrap;padding:3px 7px;border-radius:6px;background:#000b;text-shadow:0 1px 2px #000}
 .chip-maybe{position:absolute;pointer-events:auto;cursor:pointer;max-width:55vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
   background:#ffcc00;color:#1a1a1a;font:italic 800 14px/1 "Saira Condensed",sans-serif;padding:5px 8px;border-radius:8px}
 .chip-maybe.stale{opacity:.4}

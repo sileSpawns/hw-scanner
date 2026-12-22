@@ -33,6 +33,7 @@ async function loadDB() {
   renderHunt();
   renderFound();
   setStatus(`Bază: ${DB.cars.length} mașini · pregătit`);
+  loadPrices();
   loadPremium().then((pj) => { setStatus(`Bază: ${DB.cars.length} mainline + ${pj.cars.length} din alte serii · pregătit`); renderHunt(); }).catch(() => {});
 }
 
@@ -517,7 +518,10 @@ function renderTags() {
     const hot = !!dl.label;
     const rareMaybe = unsure && (dl.label === "SUPER TREASURE HUNT" || dl.label === "TREASURE HUNT");
     const reg = textRegion(t.box, W, H);
-    html.push(`<div class="hl ${unsure ? "hl-maybe" + (rareMaybe ? " rare" : "") : hot ? "hl-ok" : "hl-no"} ${t.stale ? "stale" : ""}" style="left:${reg.x0}px;top:${reg.y0}px;width:${reg.x1 - reg.x0}px;height:${reg.y1 - reg.y0}px"></div>`);
+    // preț doar pentru mașinile valoroase (STH/TH, sigure sau posibile); pentru varianta rară dintr-un alt an, prețul ei
+    const priceCar = dl.alt && dl.label !== "Căutat" ? dl.alt : c;
+    const hp = hot && (!unsure || rareMaybe) ? hlPrice(mainPriceOf(priceCar, dl.label), unsure || dl.maybe) : "";
+    html.push(`<div class="hl ${unsure ? "hl-maybe" + (rareMaybe ? " rare" : "") : hot ? "hl-ok" : "hl-no"} ${t.stale ? "stale" : ""}" style="left:${reg.x0}px;top:${reg.y0}px;width:${reg.x1 - reg.x0}px;height:${reg.y1 - reg.y0}px">${hp}</div>`);
 
     if (unsure && !rareMaybe) {
       const opts = [c, ...d.alternatives].slice(0, 3).map((a) => "’" + String(a.y).slice(2)).join("/");
@@ -549,7 +553,7 @@ function renderTags() {
         <div class="t1">${d.sure ? "" : "? "}${esc(shown.name)}</div>
         <div class="t2">${shown.y} · #${shown.n}/250 · ${esc(shown.s)} ${shown.sn ? shown.sn + "/" + shown.st : ""}</div>
         ${alts}
-        ${(() => { const rare = dl.label !== "Căutat"; const m = dl.maybe || !d.sure; return `<span class="b ${m ? "b-maybe" : "b-" + LABEL_CLASS[dl.label]}">${m ? "Posibil " : ""}${esc(LABEL_SHORT[dl.label])}${m ? " ?" : rare ? " · verifică" : ""}</span>`; })()}
+        ${(() => { const rare = dl.label !== "Căutat"; const m = dl.maybe || !d.sure; return `<span class="b ${m ? "b-maybe" : "b-" + LABEL_CLASS[dl.label]}">${m ? "Posibil " : ""}${esc(LABEL_SHORT[dl.label])}${m ? " ?" : rare ? " · verifică" : ""}${mainPrice(shown, dl.label)}</span>`; })()}
       </div></div>`);
   }
   // seriile premium (Car Culture, Boulevard…): mov pentru CHASE / chase posibil în set, albastru-gri pentru restul
@@ -562,16 +566,16 @@ function renderTags() {
     placed.push({ x, y });
     const lineName = PREM.P.byLine.get(c.li).name;
     const preg = textRegion(t.box, W, H);
-    html.push(`<div class="hl ${rare ? "hl-chase" : "hl-prem"} ${t.stale ? "stale" : ""}" style="left:${preg.x0}px;top:${preg.y0}px;width:${preg.x1 - preg.x0}px;height:${preg.y1 - preg.y0}px"></div>`);
+    html.push(`<div class="hl ${rare ? "hl-chase" : "hl-prem"} ${t.stale ? "stale" : ""}" style="left:${preg.x0}px;top:${preg.y0}px;width:${preg.x1 - preg.x0}px;height:${preg.y1 - preg.y0}px">${t.chaseAlt ? hlPrice(PRICE_DATA?.p[t.chaseAlt.id], true) : rare ? hlPrice(PRICE_DATA?.p[c.id], !t.sure) : ""}</div>`);
     html.push(`<div class="tag ${rare ? "l-chase" : "l-prem"} ${t.sure ? "" : "maybe"} ${t.stale ? "stale" : ""}" data-p="${c.i}" style="right:${x}px;top:${y}px">
       ${c.img ? `<img src="${esc(c.img)}" alt="" loading="lazy">` : `<div class="noimg"></div>`}
       <div>
         <div class="t1">${t.sure ? "" : "? "}${esc(c.name)}</div>
         <div class="t2">${esc(lineName)} ${c.y}${c.set ? " · " + esc(c.set) : ""}${c.sn != null && c.st ? " · " + c.sn + "/" + c.st : ""}</div>
         ${t.alts.length ? `<div class="t2 maybe">sau: ${esc(t.alts.slice(0, 2).map((a) => (a.set || PREM.P.byLine.get(a.li).name) + " " + a.y).join(", "))}</div>` : ""}
-        ${t.chaseAlt ? `<span class="b b-chase">Posibil CHASE ?</span><div class="t2 maybe">chase: ${esc(t.chaseAlt.col || "decor diferit")}</div>`
-          : rare ? `<span class="b b-chase">${esc(c.l === "CHASE" ? "CHASE" : "TREASURE HUNT")}${t.sure ? " · verifică" : " ?"}</span>`
-          : chaseInSet ? `<span class="b b-prem">Setul are CHASE: ${esc(setChase(c)[0].name)}</span>` : `<span class="b b-prem">${esc(lineName)}</span>`}
+        ${t.chaseAlt ? `<span class="b b-chase">Posibil CHASE ?${premPrice(t.chaseAlt)}</span><div class="t2 maybe">chase: ${esc(t.chaseAlt.col || "decor diferit")}</div>`
+          : rare ? `<span class="b b-chase">${esc(c.l === "CHASE" ? "CHASE" : "TREASURE HUNT")}${t.sure ? " · verifică" : " ?"}${premPrice(c)}</span>`
+          : chaseInSet ? `<span class="b b-prem">Setul are CHASE: ${esc(setChase(c)[0].name)}${premPrice(setChase(c)[0])}</span>` : `<span class="b b-prem">${esc(lineName)}</span>`}
       </div></div>`);
   }
   ov.innerHTML = html.join("");
@@ -771,8 +775,18 @@ $("#q").addEventListener("input", renderHunt);
 
 // ---------------- prețuri eBay (vândute) ----------------
 // prices.json e făcut de tools/build-prices.mjs din data/prices: m["an-număr"] = { sth, th }, p[id premium] = {...}
-let PRICES = null;
-const loadPrices = () => (PRICES ??= fetch("prices.json").then((r) => r.json()).catch(() => { PRICES = null; return null; }));
+let PRICES = null, PRICE_DATA = null; // PRICE_DATA: aceleași date, gata încărcate (pentru etichetele de pe cameră)
+const loadPrices = () => (PRICES ??= fetch("prices.json").then((r) => r.json()).then((j) => (PRICE_DATA = j)).catch(() => { PRICES = null; return null; }));
+// „~$21” pentru eticheta de pe cameră, sau "" dacă nu avem preț
+const tagPrice = (x) => (x && x.r != null ? ` · ~$${x.r}` : "");
+const mainPriceOf = (car, label) => {
+  const e = car && PRICE_DATA?.m[`${car.y}-${car.n}`];
+  return label === "SUPER TREASURE HUNT" ? e?.sth : label === "TREASURE HUNT" ? e?.th : null;
+};
+const mainPrice = (car, label) => tagPrice(mainPriceOf(car, label));
+const premPrice = (car) => tagPrice(car && PRICE_DATA?.p[car.id]);
+// prețul scris mare în dreptunghiul de pe cameră (în mijlocul zonei citite)
+const hlPrice = (x, unsure) => (x && x.r != null ? `<span class="hl-price">~$${x.r}${unsure ? "?" : ""}</span>` : "");
 function priceLine(label, x) {
   if (!x) return "";
   if (x.r == null) return `<div class="pr"><span>${esc(label)}</span><b>–</b></div>${x.w ? `<p class="pr-w">${esc(x.w)}</p>` : ""}`;
