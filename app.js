@@ -1,9 +1,9 @@
 import { createMatcher, analyze, castingOf, normName, similarity, lotYear, readCollectionNumber, readSeriesNumber, shelfCases, shelfCasesSplit } from "./match.js";
-import { estimateSkew, prepCanvas, colorSig, sigSimilarity } from "./vision.js";
+import { estimateSkew, prepCanvas, colorSig, sigSimilarity, createMotion } from "./vision.js";
 import { SessionRecorder, listRecs, getRec, deleteRec, storageInfo, recName, markUploaded } from "./rec.js";
 import { loadPremium, renderSeries, searchPremium, premiumRows, premiumSheetHtml, analyzePremium, setChase } from "./premium.js";
 import * as PREM from "./premium.js";
-import { driveConfigured, driveConnected, connectDrive, disconnectDrive, prepareDrive, uploadRecording } from "./drive.js";
+import { driveConfigured, driveConnected, driveWanted, connectDrive, disconnectDrive, prepareDrive, uploadRecording } from "./drive.js";
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -21,7 +21,7 @@ let years = new Set(store.get("hw.years", [2026, 2027]));
 let recOn = store.get("hw.rec", true); // fiecare sesiune de cameră e înregistrată (rămâne pe telefon)
 let found = store.get("hw.found", []);
 
-const state = { pass: 0, mode: "idle", workerReady: null, stream: null, tracks: new Map(), ptracks: new Map(), alerted: new Map() };
+const state = { pass: 0, mode: "idle", workerReady: null, stream: null, tracks: new Map(), ptracks: new Map(), alerted: new Map(), mo: { x: 0, y: 0 }, moR: { x: 0, y: 0 } };
 
 // ---------------- baza de date ----------------
 async function loadDB() {
@@ -184,9 +184,43 @@ async function startCamera() {
   state.tracks.clear();
   state.ptracks.clear();
   state.frameIv = state.lastDone = 0;
+  state.mo = { x: 0, y: 0 }; state.moR = { x: 0, y: 0 }; MOTION.reset();
   ensureWorker();
   loop();
+  motionLoop();
   startRecording();
+}
+
+// ---------------- urmărirea mișcării între citiri ----------------
+// OCR-ul dă poziții noi doar de câteva ori pe secundă și cu întârziere; între timp estimăm, la fiecare cadru video
+// (~20/s), cât s-a mișcat imaginea și mutăm tot stratul cu dreptunghiuri/etichete cu atât (transform, fără redesenare).
+// &motion=0 în URL: fără (comparații). În modul de test pas cu pas nu are sens (clipul sare 0,5 s): oprit.
+const MOTION = createMotion();
+const MOTION_ON = new URLSearchParams(location.search).get("motion") !== "0";
+function motionTick() {
+  const v = $("#video"), st = $("#stage");
+  const vw = v.videoWidth, vh = v.videoHeight;
+  if (!vw || v.readyState < 2) return;
+  const sw = st.clientWidth, sh = st.clientHeight;
+  const scale = Math.max(sw / vw, sh / vh), cw = sw / scale, ch = sh / scale;
+  const t0 = performance.now();
+  const d = MOTION.step(v, (vw - cw) / 2, (vh - ch) / 2, cw, ch);
+  if (window.__testLog) (window.__motionMs ||= []).push(+(performance.now() - t0).toFixed(1));
+  if (!d) return;
+  state.mo.x += d.dx * scale; state.mo.y += d.dy * scale;
+  $("#overlay").style.transform = `translate3d(${(state.mo.x - state.moR.x).toFixed(1)}px,${(state.mo.y - state.moR.y).toFixed(1)}px,0)`;
+}
+function motionLoop() {
+  if (!MOTION_ON || TEST_STEP) return;
+  let last = 0;
+  const v = $("#video");
+  const tick = () => {
+    if (state.mode !== "live") return;
+    const now = performance.now();
+    if (now - last >= 45 && !document.hidden) { last = now; try { motionTick(); } catch (e) { console.warn(e); } }
+    if (v.requestVideoFrameCallback) v.requestVideoFrameCallback(tick); else requestAnimationFrame(tick);
+  };
+  tick();
 }
 
 // ---------------- înregistrarea sesiunii ----------------
@@ -264,6 +298,7 @@ async function grabFrame() {
   const cw = sw / scale, ch = sh / scale;
   const cx = (vw - cw) / 2, cy = (vh - ch) / 2;
   const pass = nextPass();
+  const mo0 = { ...state.mo }; // cât se mișcase imaginea până la acest cadru (vezi motionTick)
   let src = v;
   try { src = await createImageBitmap(v); } catch {}
   const skew = estimateSkew(src, cx, cy, cw, ch);
@@ -273,7 +308,10 @@ async function grabFrame() {
   const thumb = makeThumb(src, cx, cy, cw, ch, sw, sh);
   // imaginea color rămâne deschisă până la zoom-ul țintit (frameJob o închide)
   const toScreen = (b) => { const q = backBox(b); return { x0: (q.x0 + zx) * scale, x1: (q.x1 + zx) * scale, y0: (q.y0 + zy) * scale, y1: (q.y1 + zy) * scale }; };
-  return { canvas, toScreen, tm: pass.tm, thumb, pass: pass.id, rot: !!pass.turn, paint, close: () => src.close?.() };
+  // coordonate „lume”: poziția pe ecran din momentul cadrului, fără mișcarea camerei de până atunci; la desenare se adaugă
+  // mișcarea de acum, deci o citire care vine cu 0,5-1 s întârziere apare unde e cartonașul ACUM, nu unde era
+  const toWorld = (b) => { const q = toScreen(b); return { x0: q.x0 - mo0.x, x1: q.x1 - mo0.x, y0: q.y0 - mo0.y, y1: q.y1 - mo0.y }; };
+  return { canvas, toScreen, toWorld, tm: pass.tm, thumb, pass: pass.id, rot: !!pass.turn, paint, close: () => src.close?.() };
 }
 
 // Copie mică, color, a ce e pe ecran (coordonate ecran × k), pentru compararea culorilor cu pozele din bază.
@@ -357,7 +395,7 @@ function applyVisual(dets, toScreen, thumb) {
 function refineTracks() {
   let changed = false;
   for (const [key, t] of [...state.tracks]) {
-    if (!visualPick(t.det, t.box, t.thumb)) continue;
+    if (!visualPick(t.det, t.gbox || t.box, t.thumb)) continue; // culoarea: pe cadrul (și poziția) în care a fost văzută
     changed = true;
     const nk = t.det.casting.key;
     if (nk !== key) { state.tracks.delete(key); if (!state.tracks.has(nk)) state.tracks.set(nk, t); }
@@ -457,8 +495,8 @@ async function frameJob(ent) {
     if (f.rot && dets.length) state.rotBoost = performance.now() + ROT_BOOST_MS; // text culcat în cadru: mai multe treceri rotite
     applyVisual(dets, f.toScreen, f.thumb);
     if (window.__testLog) { window.__testFrames = (window.__testFrames || 0) + 1; (window.__testMs ||= []).push(Math.round(performance.now() - t0)); (window.__testPass ||= []).push({ t: +(TEST_VIDEO?.currentTime ?? 0).toFixed(1), p: f.pass, ms: Math.round(performance.now() - t0), d: dets.map((d) => d.casting.y + "#" + d.casting.n + (d.sure ? "" : "?")) }); }
-    dets = updatePremium(res, dets, f.toScreen, true);
-    updateTracks(dets, f.toScreen, true, f.thumb);
+    dets = updatePremium(res, dets, f.toWorld, true);
+    updateTracks(dets, f.toWorld, true, f.thumb, f.toScreen);
     refineTracks();
     const n = [...state.tracks.values()].filter((t) => !t.stale).length;
     const now = performance.now();
@@ -493,6 +531,7 @@ async function scanPhoto(fileOrUrl) {
   $("#intro").hidden = true;
   $("#overlay").innerHTML = "";
   state.tracks.clear();
+  state.mo = { x: 0, y: 0 }; state.moR = { x: 0, y: 0 }; // poza nu se mișcă
   setStatus("Citesc poza…");
 
   const iw = img.naturalWidth, ih = img.naturalHeight;
@@ -538,7 +577,7 @@ function logDet(d, weak = false) {
   state.rec?.det({ y: d.casting.y, n: d.casting.n, name: d.casting.name, how: d.how + (weak ? " (o citire)" : ""), text: d.text, sure: d.sure, label: displayLabel(d).label, vis: d.visual, alts: d.alternatives.map((a) => a.y + "#" + a.n), lot: session.year });
   if (window.__testLog) window.__testLog.push({ t: +(TEST_VIDEO?.currentTime ?? 0).toFixed(1), y: d.casting.y, n: d.casting.n, name: d.casting.name, how: d.how + (weak ? " (o citire)" : ""), text: d.text, sure: d.sure, label: displayLabel(d).label, maybe: displayLabel(d).maybe, vis: d.visual, alts: d.alternatives.map((a) => a.y + "#" + a.n), lot: session.year });
 }
-function updateTracks(dets, toScreen, live, thumb = null) {
+function updateTracks(dets, toScreen, live, thumb = null, grabScreen = toScreen) {
   const now = Date.now();
   const better = (a, b) => (a.sure !== b.sure ? a.sure : a.score >= b.score);
   const near = (a, b) => Math.hypot((a.x0 + a.x1 - b.x0 - b.x1) / 2, (a.y0 + a.y1 - b.y0 - b.y1) / 2) < 40;
@@ -555,7 +594,7 @@ function updateTracks(dets, toScreen, live, thumb = null) {
     }
     if (skip) continue;
     const t = state.tracks.get(key) || { first: now, hits: 0 };
-    Object.assign(t, { det: d, box, seen: now, hits: t.hits + 1, stale: false, thumb });
+    Object.assign(t, { det: d, box, gbox: grabScreen(d.box), seen: now, hits: t.hits + 1, stale: false, thumb });
     state.tracks.set(key, t);
     // un număr citit singur (fără nume sau serie) e des o citire greșită: îl credem abia din al doilea cadru
     if (weakRead(t)) { logDet(d, true); continue; }
@@ -607,6 +646,10 @@ function chipPos(reg, top, chips) {
 
 function renderTags() {
   const ov = $("#overlay");
+  // cutiile sunt ținute în coordonate „lume”; pe ecran = lume + mișcarea imaginii de acum
+  const M0 = { ...state.mo };
+  state.moR = M0;
+  const sb = (b) => ({ x0: b.x0 + M0.x, x1: b.x1 + M0.x, y0: b.y0 + M0.y, y1: b.y1 + M0.y });
   const W = ov.clientWidth, H = ov.clientHeight;
   const top = $("#lotBar").hidden ? 70 : 124;
   const placed = [], chips = [];
@@ -620,7 +663,7 @@ function renderTags() {
     const unsure = !d.sure || weakRead(t); // un număr citit o singură dată, fără nume: „?” până se confirmă
     const hot = !!dl.label;
     const rareMaybe = unsure && (dl.label === "SUPER TREASURE HUNT" || dl.label === "TREASURE HUNT");
-    const reg = textRegion(t.box, W, H);
+    const reg = textRegion(sb(t.box), W, H);
     // preț doar pentru mașinile valoroase (STH/TH, sigure sau posibile); pentru varianta rară dintr-un alt an, prețul ei
     const priceCar = dl.alt && dl.label !== "Căutat" ? dl.alt : c;
     const hp = hot && (!unsure || rareMaybe) ? hlPrice(mainPriceOf(priceCar, dl.label), unsure || dl.maybe) : "";
@@ -645,8 +688,8 @@ function renderTags() {
     // eticheta mare, ancorată cu marginea dreaptă la marginea dreaptă a numărului, ca să nu iasă din ecran
     // număr citit: eticheta sub numărul din colț; nume citit: eticheta deasupra numelui (peste mașină)
     const byName = d.how.startsWith("nume");
-    const x = byName ? Math.max(8, W - Math.min(W, (t.box.x0 + t.box.x1) / 2 + 140)) : Math.max(8, W - t.box.x1);
-    let y = Math.min(Math.max(top, byName ? t.box.y0 - 78 : t.box.y1 + 8), H - 70);
+    const x = byName ? Math.max(8, W - Math.min(W, (sb(t.box).x0 + sb(t.box).x1) / 2 + 140)) : Math.max(8, W - sb(t.box).x1);
+    let y = Math.min(Math.max(top, byName ? sb(t.box).y0 - 78 : sb(t.box).y1 + 8), H - 70);
     for (const p of placed) if (Math.abs(p.x - x) < 200 && Math.abs(p.y - y) < 70) y = p.y + 72;
     placed.push({ x, y });
     const alts = others.length ? `<div class="t2 maybe">sau: ${esc(others.slice(0, 2).map((a) => a.name + " (" + a.y + ")").join(", "))}</div>` : "";
@@ -663,12 +706,12 @@ function renderTags() {
   for (const [key, t] of state.ptracks) {
     const c = t.car, rare = c.l === "CHASE" || c.l === "TREASURE HUNT" || !!t.chaseAlt;
     const chaseInSet = !rare && setChase(c).length;
-    const x = Math.max(8, W - Math.min(W, (t.box.x0 + t.box.x1) / 2 + 140));
-    let y = Math.min(Math.max(top, t.box.y0 - 78), H - 70);
+    const x = Math.max(8, W - Math.min(W, (sb(t.box).x0 + sb(t.box).x1) / 2 + 140));
+    let y = Math.min(Math.max(top, sb(t.box).y0 - 78), H - 70);
     for (const p of placed) if (Math.abs(p.x - x) < 200 && Math.abs(p.y - y) < 70) y = p.y + 72;
     placed.push({ x, y });
     const lineName = PREM.P.byLine.get(c.li).name;
-    const preg = textRegion(t.box, W, H);
+    const preg = textRegion(sb(t.box), W, H);
     html.push(`<div class="hl ${rare ? "hl-chase" : "hl-prem"} ${t.stale ? "stale" : ""}" style="left:${preg.x0}px;top:${preg.y0}px;width:${preg.x1 - preg.x0}px;height:${preg.y1 - preg.y0}px">${t.chaseAlt ? hlPrice(PRICE_DATA?.p[t.chaseAlt.id], true) : rare ? hlPrice(PRICE_DATA?.p[c.id], !t.sure) : ""}</div>`);
     html.push(`<div class="tag ${rare ? "l-chase" : "l-prem"} ${t.sure ? "" : "maybe"} ${t.stale ? "stale" : ""}" data-p="${c.i}" style="right:${x}px;top:${y}px">
       ${c.img ? `<img src="${esc(c.img)}" alt="" loading="lazy">` : `<div class="noimg"></div>`}
@@ -682,6 +725,7 @@ function renderTags() {
       </div></div>`);
   }
   ov.innerHTML = html.join("");
+  ov.style.transform = "";
 }
 
 // ---------------- serii premium pe cameră ----------------
@@ -856,7 +900,7 @@ function openPremium(i) {
     closeSheet();
   };
   $("#sheetContent").querySelectorAll(".row[data-p]").forEach((r) => { r.onclick = () => openPremium(+r.dataset.p); });
-  $("#sheet").hidden = false;
+  showSheet();
   fillPrices((P) => [[c.l === "CHASE" ? "Chase" : "Mașina", P.p[c.id]]]);
 }
 
@@ -948,10 +992,22 @@ function openSheet(c, alternatives) {
   $("#sheetContent").querySelectorAll(".alts .row").forEach((r) => {
     r.onclick = () => { const a = alternatives.find((x) => x.key === r.dataset.key); if (a) openSheet(a, [c, ...alternatives.filter((x) => x !== a)]); };
   });
-  $("#sheet").hidden = false;
+  showSheet();
   fillPrices((P) => { const e = P.m[`${c.y}-${c.n}`] || {}; return [["Super Treasure Hunt", sth && e.sth], ["Treasure Hunt", th && e.th]]; });
 }
-function closeSheet() { $("#sheet").hidden = true; }
+// Fișa se deschide ca un „pas” în istoric: butonul Înapoi al telefonului (sau gestul) o închide în loc să iasă din aplicație.
+function showSheet() {
+  $("#sheetContent").scrollTop = 0;
+  if ($("#sheet").hidden && history.state?.sheet !== 1) history.pushState({ sheet: 1 }, "");
+  $("#sheet").hidden = false;
+}
+function closeSheet() {
+  if ($("#sheet").hidden) return;
+  $("#sheet").hidden = true;
+  if (history.state?.sheet === 1) history.back();
+}
+addEventListener("popstate", () => { $("#sheet").hidden = true; });
+addEventListener("keydown", (e) => { if (e.key === "Escape") closeSheet(); });
 
 // ---------------- sesiunea de hunt (lotul) ----------------
 // Fiecare nume citit sigur votează pentru toți anii în care există mașina cu acel nume
@@ -1101,7 +1157,7 @@ function openLotSheet(y, fresh = false) {
   $("#sheetContent").querySelectorAll(".lot .row").forEach((r) => {
     r.onclick = () => { const c = castingByKey(r.dataset.key); if (c) openSheet(c, []); };
   });
-  $("#sheet").hidden = false;
+  showSheet();
 }
 $("#lotBar").onclick = () => openLotSheet(session.year);
 $("#sheetClose").onclick = closeSheet;
@@ -1138,6 +1194,7 @@ async function uploadPending({ interactive = false } = {}) {
   if (!driveConfigured() || state.uploading) return;
   let pending = [];
   try { pending = (await listRecs()).filter((r) => !r.drive && r.blob).sort((a, b) => a.id - b.id); } catch { return; }
+  state.pendingRecs = pending.length;
   if (!pending.length) return;
   if (!driveConnected()) {
     if (!interactive) { setStatus(`${pending.length} sesiuni de urcat în Drive: Ani › Înregistrări › Conectează Drive`); return; }
@@ -1153,6 +1210,7 @@ async function uploadPending({ interactive = false } = {}) {
       });
       await markUploaded(r.id, ids);
       done++;
+      state.pendingRecs = pending.length - done;
     }
     setStatus(`${done} sesiuni urcate în Drive`);
   } catch (e) {
@@ -1215,7 +1273,7 @@ async function openRecs() {
     for (const r of recs) await deleteRec(r.id);
     openRecs();
   };
-  $("#sheet").hidden = false;
+  showSheet();
 }
 async function shareRec(id) {
   const r = await getRec(id);
@@ -1255,8 +1313,21 @@ document.querySelectorAll(".tabs button").forEach((b) => {
 
 // ---------------- pornire ----------------
 function setStatus(s) { $("#status").textContent = s; }
-$("#startBtn").onclick = startCamera;
-$("#stopBtn").onclick = stopCamera;
+// Fiecare sesiune de cameră e înregistrată pe telefon și urcată în Drive. Jetonul Google ține o oră, iar fereastra
+// Google se poate deschide doar dintr-o apăsare: la Pornește/Stop refacem legătura (dacă Drive a fost conectat o dată),
+// ca sesiunea să ajungă în Drive fără să intri în Ani › Înregistrări.
+// Prima dată (Drive neconectat niciodată) întrebăm o singură dată, la Stop, după ce sesiunea s-a terminat.
+function reconnectDrive(onlyIfPending) {
+  if (!driveConfigured() || driveConnected()) return;
+  if (!driveWanted()) {
+    if (onlyIfPending || store.get("hw.driveAsked", false) || !state.rec) return;
+    store.set("hw.driveAsked", true);
+  }
+  if (onlyIfPending && !state.pendingRecs) return;
+  connectDrive().then(() => uploadPending()).catch((e) => setStatus("Drive: " + e.message));
+}
+$("#startBtn").onclick = () => { reconnectDrive(true); startCamera(); };
+$("#stopBtn").onclick = () => { reconnectDrive(false); stopCamera(); };
 $("#camBtn").onclick = switchCamera;
 for (const id of ["#photoInput", "#photoInput2"]) {
   $(id).addEventListener("change", (e) => { const f = e.target.files[0]; if (f) scanPhoto(f); e.target.value = ""; });

@@ -12,6 +12,8 @@ let token = null, tokenExp = 0, tokenClient = null, gisReady = null;
 
 export const driveConfigured = () => !!GOOGLE_CLIENT_ID;
 export const driveConnected = () => !!token && Date.now() < tokenExp - 60000;
+// utilizatorul a conectat Drive cel puțin o dată: legătura (care ține doar o oră) se reface singură la următoarea apăsare
+export const driveWanted = () => localStorage.getItem("hw.driveWanted") === "1";
 
 function loadGIS() {
   if (gisReady) return gisReady;
@@ -38,6 +40,7 @@ export function connectDrive({ silent = false } = {}) {
     tokenClient.callback = (r) => {
       if (r.error) return reject(new Error(r.error_description || r.error));
       token = r.access_token;
+      localStorage.setItem("hw.driveWanted", "1");
       tokenExp = Date.now() + (+r.expires_in || 3600) * 1000;
       resolve();
     };
@@ -49,6 +52,7 @@ export function disconnectDrive() {
   if (token && window.google?.accounts?.oauth2) google.accounts.oauth2.revoke(token, () => {});
   token = null; tokenExp = 0;
   localStorage.removeItem("hw.driveFolder");
+  localStorage.removeItem("hw.driveWanted");
 }
 
 async function api(url, opts = {}) {

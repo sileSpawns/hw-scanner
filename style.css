@@ -41,7 +41,7 @@ main{position:fixed;inset:0;bottom:calc(64px + var(--safe-b))}
 .stage{position:absolute;inset:0;overflow:hidden;background:#05070f}
 #video,#photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #photo{object-fit:contain;background:#05070f}
-.overlay{position:absolute;inset:0;pointer-events:none}
+.overlay{position:absolute;inset:0;pointer-events:none;will-change:transform}
 .flash{position:absolute;inset:0;pointer-events:none;border:0 solid transparent;transition:border-width .25s}
 .flash.go{border-width:10px}
 .intro{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;
@@ -118,9 +118,13 @@ main{position:fixed;inset:0;bottom:calc(64px + var(--safe-b))}
 /* fișa mașinii */
 .sheet{position:fixed;inset:0;z-index:50;background:#0009;display:flex;align-items:flex-end;justify-content:center}
 .sheet[hidden]{display:none}
-.sheet-body{position:relative;width:min(100%,560px);max-height:88vh;overflow-y:auto;background:var(--panel);border-radius:20px 20px 0 0;
+.sheet-body{position:relative;width:min(100%,560px);max-height:88vh;max-height:88dvh;display:flex;flex-direction:column;overflow:hidden;
+  background:var(--panel);border-radius:20px 20px 0 0}
+/* doar conținutul se derulează: X-ul rămâne mereu sus, la îndemână (pe iPhone dispărea odată cu lista) */
+#sheetContent{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;
   padding:20px 18px calc(20px + var(--safe-b))}
-.sheet-x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:#ffffff14;color:var(--ink);font-size:26px}
+.sheet-x{position:absolute;z-index:3;top:10px;right:10px;width:48px;height:48px;border-radius:50%;border:0;background:#2a3346;
+  color:var(--ink);font-size:28px;box-shadow:0 2px 10px #0008;touch-action:manipulation}
 .sheet h2{font:italic 800 32px/1.05 "Saira Condensed",sans-serif;margin:4px 48px 4px 0;text-wrap:balance}
 .sheet .big{width:100%;max-height:230px;object-fit:contain;background:#0b1020;border-radius:14px;margin:10px 0}
 .sheet .facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;font-size:15px}
