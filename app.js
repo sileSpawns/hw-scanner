@@ -32,9 +32,9 @@ async function loadDB() {
   renderYears();
   renderHunt();
   renderFound();
-  setStatus(`Bază: ${DB.cars.length} mașini · pregătit`);
+  setStatus(`Gata · ${DB.cars.length.toLocaleString("ro-RO")} mașini în bază`);
   loadPrices();
-  loadPremium().then((pj) => { setStatus(`Bază: ${DB.cars.length} mainline + ${pj.cars.length} din alte serii · pregătit`); renderHunt(); }).catch(() => {});
+  loadPremium().then((pj) => { setStatus(`Gata · ${(DB.cars.length + pj.cars.length).toLocaleString("ro-RO")} mașini în bază`); renderHunt(); }).catch(() => {});
 }
 
 // ---------------- OCR ----------------
@@ -1180,6 +1180,8 @@ $("#yearsList").addEventListener("click", (e) => {
 });
 $("#yearsBtn").onclick = () => { $("#yearsPop").hidden = !$("#yearsPop").hidden; };
 $("#yearsClose").onclick = () => { $("#yearsPop").hidden = true; };
+// atingere în afara ferestrei de setări: o închide
+document.addEventListener("pointerdown", (e) => { if (!$("#yearsPop").hidden && !e.target.closest("#yearsPop, #yearsBtn")) $("#yearsPop").hidden = true; });
 $("#recOn").checked = recOn;
 $("#recOn").onchange = (e) => {
   recOn = e.target.checked; store.set("hw.rec", recOn);

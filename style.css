@@ -1,213 +1,244 @@
 /*
-VOICE: shop-floor tool, fast and loud only when it matters.
-IDEA: the Hot Wheels blister card itself: blue sky ground, orange flame, the TH circle-flame as alert.
-PICTURE: live camera with sticker-like labels stuck on each card.
-COLOUR: night navy ground, HW orange accent; gold = STH, green = TH, orange = potential STH, blue = wanted.
-TYPE: Saira Condensed italic 800 for names/badges (card lettering), Saira for text.
+Interfață minimalistă (v19): fundal neutru, o singură culoare de accent (portocaliu HW), culoare puternică DOAR pentru ce
+contează la raft: auriu = STH, verde = TH, mov = chase premium, albastru = „Chase” (modele căutate), galben = nesigur.
+Fontul sistemului (fără descărcări, merge offline), ținte de atingere ≥ 44 px, fișe care se închid cu X sau Înapoi.
 */
 :root{
-  --bg:#0b1020; --panel:#141b33; --line:#25305a; --ink:#f3f5ff; --mute:#9aa6d6;
-  --hw:#ff6a00; --blue:#1d6fe0;
-  --sth:#f2c230; --th:#2fd27a; --psth:#ff8a1f; --want:#43a8ff;
+  --bg:#0e0f12; --s1:#16171b; --s2:#1e2025; --line:#2a2c33; --ink:#f3f4f6; --mute:#8d929c; --faint:#5d626c;
+  --accent:#ff6a00; --accent-ink:#fff;
+  --sth:#f5c542; --th:#34c77b; --want:#4ea8ff; --chase:#a970ff; --maybe:#ffd23f; --no:#ff5a52;
+  --r:14px; --r-lg:22px;
   --safe-t:env(safe-area-inset-top,0px); --safe-b:env(safe-area-inset-bottom,0px);
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   color-scheme:dark;
 }
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html,body{height:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Saira,system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
-button,input,label.btn,label.mini{font:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 var(--font);overflow:hidden;-webkit-tap-highlight-color:transparent;
+  -webkit-font-smoothing:antialiased;letter-spacing:-.005em}
+button,input,label{font:inherit;color:inherit}
+button{cursor:pointer}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* ---- bara de sus ---- */
 .top{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:8px;
-  padding:calc(var(--safe-t) + 8px) 14px 8px;background:linear-gradient(#0b1020ee,#0b102000)}
-.brand{display:flex;align-items:center;gap:8px;font:italic 800 22px/1 "Saira Condensed",sans-serif;letter-spacing:.2px}
-.flame{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 50% 70%,#ffd23f 0 28%,var(--hw) 29% 60%,#c63b00 61%)}
-.chip{border:1px solid var(--line);background:#141b33cc;color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px}
+  padding:calc(var(--safe-t) + 8px) 16px 10px;background:linear-gradient(#0e0f12f0 40%,#0e0f1200)}
+.brand{display:flex;align-items:center;gap:8px;font-weight:650;font-size:17px;letter-spacing:-.01em}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px #ff6a0026}
+.pill{border:1px solid var(--line);background:#16171bd9;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  border-radius:999px;padding:0 14px;min-height:38px;font-size:14px;font-weight:550}
 
-.pop{position:fixed;z-index:40;top:calc(var(--safe-t) + 58px);right:12px;left:12px;max-width:380px;margin-left:auto;
-  background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 20px 60px #0009}
-.pop-title{margin:0 0 10px;font-weight:600}
-.years{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
-.years button{min-width:72px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--mute);font-weight:600}
-.years button.on{background:var(--blue);border-color:var(--blue);color:#fff}
-.toggle{display:flex;gap:10px;align-items:center;min-height:44px}
-.toggle input{width:22px;height:22px;accent-color:var(--hw)}
-.hint{color:var(--mute);font-size:14px;margin:6px 0 12px}
+/* ---- setări (ani, înregistrări) ---- */
+.pop{position:fixed;z-index:40;top:calc(var(--safe-t) + 56px);right:12px;left:12px;max-width:380px;margin-left:auto;
+  background:var(--s1);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;box-shadow:0 24px 70px #000c}
+.pop-title{margin:0 0 12px;font-weight:650;font-size:17px}
+.years{display:flex;flex-wrap:wrap;gap:8px}
+.years button{min-width:68px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--mute);font-weight:600}
+.years button.on{background:var(--ink);border-color:var(--ink);color:#111}
+.toggle{display:flex;gap:12px;align-items:center;min-height:48px;font-size:15px;margin-top:4px}
+.toggle input{width:22px;height:22px;accent-color:var(--accent);flex:none}
+.hint{color:var(--mute);font-size:13px;margin:10px 0 4px}
+.pop-acts{display:flex;gap:8px;margin-top:12px}
+.pop-acts .btn{flex:1;width:auto}
 
-main{position:fixed;inset:0;bottom:calc(64px + var(--safe-b))}
+main{position:fixed;inset:0;bottom:calc(62px + var(--safe-b))}
 .tab{position:absolute;inset:0;display:none}
 .tab.active{display:block}
 
+/* ---- butoane ---- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:var(--r);border:0;
+  font-weight:650;font-size:16px;width:min(100%,320px);text-decoration:none;transition:transform .12s,opacity .12s}
+.btn:active{transform:scale(.98)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{background:var(--s2);color:var(--ink);border:1px solid var(--line)}
+.mini,.link-btn{background:none;border:0;color:var(--mute);font-size:14px;min-height:40px;padding:0 6px}
+.mini{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:var(--s1);color:var(--ink)}
+.link-btn:active{color:var(--ink)}
+
 /* ---- scanare ---- */
-.stage{position:absolute;inset:0;overflow:hidden;background:#05070f}
+.stage{position:absolute;inset:0;overflow:hidden;background:#000}
 #video,#photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-#photo{object-fit:contain;background:#05070f}
+#photo{object-fit:contain}
 .overlay{position:absolute;inset:0;pointer-events:none;will-change:transform}
 .flash{position:absolute;inset:0;pointer-events:none;border:0 solid transparent;transition:border-width .25s}
-.flash.go{border-width:10px}
+.flash.go{border-width:8px}
 .intro{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;
-  padding:72px 24px 96px;text-align:center;background:radial-gradient(120% 80% at 50% 0%,#1d6fe0 0%,#0f2a6b 45%,var(--bg) 80%)}
-.intro h1{font:italic 800 clamp(30px,8vw,44px)/1.05 "Saira Condensed",sans-serif;margin:8px 0 0;text-wrap:balance}
-.intro p{margin:0;max-width:34ch;color:#d5dcff}
-.card-art{position:relative;width:min(58vw,230px);aspect-ratio:.86;border-radius:18px;background:linear-gradient(160deg,#4fb2ff,#1d6fe0 55%,#0d3f99);
-  box-shadow:0 24px 50px #0008, inset 0 2px 0 #fff5;overflow:hidden}
-.ca-num{position:absolute;top:10px;right:12px;font:600 15px "Saira Condensed";color:#fff;padding:2px 6px;border:2px solid var(--psth);border-radius:6px}
-.ca-name{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);font:italic 800 22px "Saira Condensed";color:#0d2a7a;background:#fff;padding:0 12px;border-radius:8px;border:2px solid var(--psth)}
-.ca-car{position:absolute;left:12%;right:10%;top:38%;height:26%;border-radius:40% 60% 20% 20%;background:linear-gradient(#7b5cff,#3a1d9e);box-shadow:0 12px 0 -4px #0004}
-.ca-car::before,.ca-car::after{content:"";position:absolute;bottom:-14px;width:30px;height:30px;border-radius:50%;background:#b6f03c;border:5px solid #a24dff}
-.ca-car::before{left:8%}.ca-car::after{right:8%}
-.ca-ring{position:absolute;border:2px solid #ffffff55;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%)}
-.r1{width:120%;aspect-ratio:1;animation:ring 2.4s ease-out infinite}.r2{width:120%;aspect-ratio:1;animation:ring 2.4s 1.2s ease-out infinite}
-@keyframes ring{from{transform:translate(-50%,-50%) scale(.3);opacity:1}to{transform:translate(-50%,-50%) scale(1.1);opacity:0}}
-@media (prefers-reduced-motion:reduce){.ca-ring{animation:none;opacity:0}}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:14px;border:0;font-weight:600;cursor:pointer;width:min(100%,320px)}
-.btn.primary{background:var(--hw);color:#fff;font:italic 800 22px "Saira Condensed",sans-serif;box-shadow:0 10px 30px #ff6a0055}
-.btn.ghost{background:#ffffff14;color:var(--ink);border:1px solid #ffffff33}
-.legend{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:8px}
+  padding:80px 28px 110px;text-align:center;background:radial-gradient(90% 60% at 50% 30%,#1b1d23 0%,var(--bg) 70%)}
+.intro h1{font-size:clamp(28px,7.5vw,36px);line-height:1.1;font-weight:700;letter-spacing:-.025em;margin:14px 0 0}
+.intro p{margin:0 0 10px;max-width:32ch;color:var(--mute);font-size:15px}
+.viewfinder{position:relative;width:min(46vw,170px);aspect-ratio:1}
+.viewfinder span{position:absolute;width:28%;height:28%;border:3px solid var(--ink);opacity:.9}
+.viewfinder span:nth-child(1){top:0;left:0;border-right:0;border-bottom:0;border-top-left-radius:14px}
+.viewfinder span:nth-child(2){top:0;right:0;border-left:0;border-bottom:0;border-top-right-radius:14px}
+.viewfinder span:nth-child(3){bottom:0;left:0;border-right:0;border-top:0;border-bottom-left-radius:14px}
+.viewfinder span:nth-child(4){bottom:0;right:0;border-left:0;border-top:0;border-bottom-right-radius:14px}
+.viewfinder i{position:absolute;left:14%;right:14%;height:2px;top:50%;background:var(--accent);border-radius:2px;box-shadow:0 0 14px var(--accent);animation:sweep 2.6s ease-in-out infinite}
+@keyframes sweep{0%,100%{top:22%}50%{top:78%}}
+@media (prefers-reduced-motion:reduce){.viewfinder i{animation:none}}
+.legend{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:14px 0 0}
 
-.b{display:inline-block;font:italic 800 13px/1 "Saira Condensed",sans-serif;padding:5px 8px;border-radius:6px;color:#111;white-space:nowrap}
-.b-sth{background:linear-gradient(135deg,#ffe58a,var(--sth) 50%,#b8860b)}
+/* insigne */
+.b{display:inline-block;font-weight:700;font-size:12px;line-height:1;padding:5px 8px;border-radius:6px;color:#111;white-space:nowrap;letter-spacing:0}
+.b-sth{background:var(--sth)}
 .b-th{background:var(--th)}
 .b-want{background:var(--want)}
-.b-maybe{background:transparent;color:var(--ink);border:1.5px dashed currentColor}
+.b-maybe{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px currentColor}
+.b-chase{background:var(--chase);color:#fff}
+.b-rlc{background:#ff4d4d;color:#fff}
+.b-prem{background:var(--s2);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
 
-.scanbar{position:absolute;left:0;right:0;bottom:0;z-index:5;display:flex;gap:8px;align-items:center;padding:8px 12px;background:linear-gradient(#0b102000,#0b1020ee)}
-.status{flex:1;font-size:14px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.mini{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:#141b33cc;color:var(--ink);cursor:pointer}
-.recent{position:absolute;left:0;right:0;bottom:56px;z-index:5;display:flex;gap:8px;overflow-x:auto;padding:0 12px;scrollbar-width:none}
+.scanbar{position:absolute;left:0;right:0;bottom:0;z-index:5;display:flex;gap:8px;align-items:center;padding:10px 12px;
+  background:linear-gradient(#0e0f1200,#0e0f12e6 55%)}
+.status{flex:1;font-size:13px;color:#c9ccd3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  background:#16171bc7;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid #ffffff14;border-radius:999px;padding:9px 14px}
+.icon-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;flex:none;
+  border:1px solid #ffffff1f;background:#16171bc7;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:var(--ink)}
+.icon-btn.txt{width:auto;padding:0 14px;border-radius:999px;font-size:13px;font-weight:650}
+.icon-btn.stop{background:var(--ink);color:#111;border-color:var(--ink)}
+.icon-btn.stop svg{fill:currentColor;stroke:none}
+.recent{position:absolute;left:0;right:0;bottom:64px;z-index:5;display:flex;gap:8px;overflow-x:auto;padding:0 12px;scrollbar-width:none}
+.recdot{color:#fff;background:var(--no);font-size:11px;font-weight:800;letter-spacing:.06em;padding:5px 8px;border-radius:6px;flex:none;animation:recblink 1.6s ease-in-out infinite}
+@keyframes recblink{50%{opacity:.5}}
+@media (prefers-reduced-motion:reduce){.recdot{animation:none}}
 
-/* eticheta lipită pe cartonaș */
-.tag{position:absolute;pointer-events:auto;display:flex;gap:8px;align-items:center;width:max-content;max-width:min(72vw,280px);
-  background:#fffffff2;color:#0b1020;border-radius:12px;padding:6px 10px 6px 6px;box-shadow:0 8px 24px #0007;
-  border-left:6px solid #c9cfe6;transition:right .25s,top .25s,opacity .3s;cursor:pointer}
-.tag img,.tag .noimg{width:58px;height:40px;object-fit:contain;border-radius:6px;background:#e8ecf8;flex:none}
-.tag .t1{font:italic 800 17px/1.05 "Saira Condensed",sans-serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.tag .t2{font-size:12px;color:#4a5378;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tag .b{margin-top:3px;font-size:12px}
-.tag.l-sth{border-left-color:var(--sth);outline:3px solid var(--sth)}
-.tag.l-th{border-left-color:var(--th);outline:3px solid var(--th)}
-.tag.l-want{border-left-color:var(--want)}
+/* eticheta de pe cartonaș */
+.tag{position:absolute;pointer-events:auto;display:flex;gap:10px;align-items:center;width:max-content;max-width:min(74vw,290px);
+  background:#fffffff5;color:#111;border-radius:14px;padding:7px 12px 7px 7px;box-shadow:0 10px 30px #0008;
+  transition:right .2s,top .2s,opacity .3s;cursor:pointer}
+.tag img,.tag .noimg{width:56px;height:40px;object-fit:contain;border-radius:8px;background:#eef0f4;flex:none}
+.tag .t1{font-weight:700;font-size:15px;line-height:1.15;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;letter-spacing:-.01em}
+.tag .t2{font-size:12px;color:#5c6270;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tag .b{margin-top:4px}
+.tag.l-sth{box-shadow:0 0 0 3px var(--sth),0 10px 30px #0008}
+.tag.l-th{box-shadow:0 0 0 3px var(--th),0 10px 30px #0008}
+.tag.l-want{box-shadow:0 0 0 2px var(--want),0 10px 30px #0008}
+.tag.l-maybe{box-shadow:0 0 0 2px var(--maybe),0 10px 30px #0008}
+.tag.l-chase{box-shadow:0 0 0 3px var(--chase),0 10px 30px #0008}
+.tag.l-prem{box-shadow:0 0 0 1px #c6cad3,0 10px 30px #0008}
+.tag.maybe{opacity:.92}
 .tag.stale{opacity:.45}
-.tag .maybe{color:#8a2be2}
+.tag .maybe{color:#7a3fd6}
 
-/* liste */
-.pad{position:absolute;inset:0;overflow-y:auto;padding:calc(var(--safe-t) + 64px) 14px 24px}
-.search{width:100%;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:0 14px;font-size:16px}
-.search:focus-visible,button:focus-visible,.btn:focus-visible{outline:3px solid var(--hw);outline-offset:2px}
-.list{display:flex;flex-direction:column;gap:8px;margin-top:12px}
-.list h3{font:italic 800 20px/1.1 "Saira Condensed",sans-serif;margin:14px 0 2px}
-.list .sub{color:var(--mute);font-size:14px;margin:0 0 4px}
-.row{display:grid;grid-template-columns:52px 72px minmax(0,1fr);gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);
-  border-radius:12px;padding:8px;cursor:pointer;color:inherit;text-align:left;width:100%}
-.row .num{font:italic 800 22px/1 "Saira Condensed",sans-serif;text-align:right}
-.row .num small{display:block;font:600 12px Saira;color:var(--mute);font-style:normal}
-.row img,.row .noimg{width:72px;height:48px;object-fit:contain;border-radius:8px;background:#0b1020}
-.row .nm{font-weight:600;line-height:1.2}
-.row .meta{font-size:13px;color:var(--mute)}
-.empty{color:var(--mute);text-align:center;padding:40px 10px}
+/* strat AR: textul citit, încercuit */
+.hl{position:absolute;display:flex;align-items:center;justify-content:center;border-radius:8px;border:2.5px solid;transition:all .2s;pointer-events:none}
+.hl-no{border-color:var(--no);background:#ff5a5222}
+.hl-ok{border-color:var(--th);background:#34c77b2e;box-shadow:0 0 22px #34c77b99;animation:pulse 1.2s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 6px #34c77b55}}
+@media (prefers-reduced-motion:reduce){.hl-ok{animation:none}}
+.hl-maybe{border-color:var(--maybe);border-style:dashed;background:#ffd23f22}
+.hl-maybe.rare{box-shadow:0 0 18px #ffd23f99}
+.hl-prem{border-color:#9aa3b5;background:#9aa3b526}
+.hl-chase{border-color:var(--chase);background:#a970ff2e;box-shadow:0 0 20px #a970ff99}
+.hl.stale{opacity:.4}
+.hl-price{font-weight:800;font-size:clamp(14px,3.2vw,20px);line-height:1;color:#fff;white-space:nowrap;padding:4px 7px;border-radius:6px;background:#000c}
+.chip-no,.chip-maybe{position:absolute;pointer-events:auto;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  font-weight:700;font-size:12.5px;line-height:1;padding:6px 9px;border-radius:8px}
+.chip-no{max-width:46vw;background:var(--no);color:#fff}
+.chip-maybe{max-width:58vw;background:var(--maybe);color:#111}
+.chip-no.stale,.chip-maybe.stale{opacity:.4}
+
+/* bara lotului */
+.lotbar{position:absolute;z-index:6;top:calc(var(--safe-t) + 58px);left:12px;right:12px;margin:0 auto;max-width:460px;display:flex;flex-direction:column;
+  align-items:flex-start;text-align:left;background:#16171bd9;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:var(--ink);
+  border:1px solid #ffffff17;border-radius:16px;padding:10px 14px;min-height:44px}
+.lotbar .ly{font-weight:700;font-size:15px}
+.lotbar .ld{font-size:12.5px;color:var(--mute)}
+.lotbar .sw{display:flex;flex-direction:column;gap:5px;margin-top:8px;width:100%;max-height:28vh;overflow-y:auto}
+.lotbar .sw-g{display:flex;flex-wrap:wrap;gap:4px;align-items:center;font-size:12px}
+.lotbar .sw-g b{font-weight:700;font-size:12.5px;margin-right:2px;color:var(--mute)}
+.lotbar .sw-i{padding:3px 7px;border-radius:6px;background:#ffffff12;white-space:nowrap}
+.lotbar .sw-sth{background:#f5c54229;color:#ffd970}
+.lotbar .sw-th{background:#34c77b26;color:#7fe0ad}
+.lotbar .sw-ok{opacity:.45;text-decoration:line-through}
+
+/* ---- pagini cu liste ---- */
+.pad{position:absolute;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:calc(var(--safe-t) + 60px) 16px 28px}
+.page-title{font-size:28px;font-weight:750;letter-spacing:-.025em;margin:4px 0 14px}
+.search{width:100%;min-height:46px;border-radius:12px;border:1px solid var(--line);background:var(--s1);color:var(--ink);padding:0 14px;font-size:16px;
+  -webkit-appearance:none;appearance:none}
+.search::placeholder{color:var(--faint)}
+.list{display:flex;flex-direction:column;gap:6px;margin-top:14px}
+.list h3{font-size:13px;font-weight:650;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:18px 2px 4px}
+.list .sub{color:var(--mute);font-size:13px;margin:0 2px 6px}
+.list .cnt{font-weight:500;color:var(--faint);text-transform:none;letter-spacing:0}
+.row{display:grid;grid-template-columns:44px 64px minmax(0,1fr);gap:12px;align-items:center;background:var(--s1);border:0;
+  border-radius:var(--r);padding:8px 12px 8px 8px;color:inherit;text-align:left;width:100%;transition:background .12s}
+.row:active{background:var(--s2)}
+.row .num{font-weight:700;font-size:17px;text-align:right;font-variant-numeric:tabular-nums}
+.row .num small{display:block;font-weight:500;font-size:11px;color:var(--faint)}
+.row img,.row .noimg{width:64px;height:44px;object-fit:contain;border-radius:8px;background:#0b0c0f}
+.row .nm{font-weight:600;line-height:1.25}
+.row .meta{font-size:12.5px;color:var(--mute);margin-top:1px}
+.row .b{margin-top:5px}
+.empty{color:var(--mute);text-align:center;padding:48px 16px;font-size:15px}
 .found-head{display:flex;justify-content:space-between;align-items:center}
-.found-head h2{font:italic 800 30px "Saira Condensed",sans-serif;margin:0}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;margin-bottom:12px;background:var(--s1);border-radius:12px}
+.seg button{min-height:38px;border-radius:9px;border:0;background:transparent;color:var(--mute);font-weight:600;font-size:14px}
+.seg button[aria-pressed="true"]{background:var(--s2);color:var(--ink);box-shadow:0 1px 3px #0006}
+.ychips{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.ychips button{flex:none;min-height:34px;padding:0 13px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute);font-weight:600;font-size:13px}
+.ychips button[aria-pressed="true"]{background:var(--ink);color:#111;border-color:var(--ink)}
+details.pset{border-radius:var(--r);background:var(--s1)}
+details.pset>summary{cursor:pointer;padding:12px 14px;font-weight:600;list-style:none;display:flex;gap:10px;align-items:center}
+details.pset>summary::-webkit-details-marker{display:none}
+details.pset>summary::before{content:"";width:7px;height:7px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(-45deg);transition:transform .15s;flex:none}
+details.pset[open]>summary::before{transform:rotate(45deg)}
+details.pset .row{margin:0 0 6px;background:var(--s2)}
+details.pset[open]{padding:0 6px 2px}
 
-/* taburi */
+/* ---- bara de jos ---- */
 .tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:repeat(3,1fr);
-  padding-bottom:var(--safe-b);background:#0b1020;border-top:1px solid var(--line);height:calc(64px + var(--safe-b))}
-.tabs button{background:none;border:0;color:var(--mute);font:italic 800 18px "Saira Condensed",sans-serif;min-height:64px}
-.tabs button.on{color:#fff;box-shadow:inset 0 3px 0 var(--hw)}
-.count{display:inline-block;min-width:20px;padding:1px 6px;border-radius:999px;background:var(--hw);color:#fff;font:600 12px Saira}
+  padding-bottom:var(--safe-b);background:#0e0f12f2;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-top:1px solid #ffffff10;height:calc(62px + var(--safe-b))}
+.tabs button{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;background:none;border:0;color:var(--faint);
+  font-size:11px;font-weight:600;min-height:62px}
+.tabs button.on{color:var(--ink)}
+.tabs button.on svg{color:var(--accent)}
+.count{position:absolute;top:7px;left:calc(50% + 6px);min-width:18px;height:18px;padding:0 5px;border-radius:999px;background:var(--accent);color:#fff;
+  font-size:11px;font-weight:700;line-height:18px;text-align:center}
 .count:empty{display:none}
 
-/* fișa mașinii */
-.sheet{position:fixed;inset:0;z-index:50;background:#0009;display:flex;align-items:flex-end;justify-content:center}
-.sheet[hidden]{display:none}
-.sheet-body{position:relative;width:min(100%,560px);max-height:88vh;max-height:88dvh;display:flex;flex-direction:column;overflow:hidden;
-  background:var(--panel);border-radius:20px 20px 0 0}
-/* doar conținutul se derulează: X-ul rămâne mereu sus, la îndemână (pe iPhone dispărea odată cu lista) */
+/* ---- fișa (mașină, lot, înregistrări): se derulează doar conținutul, X-ul rămâne sus ---- */
+.sheet{position:fixed;inset:0;z-index:50;background:#000a;display:flex;align-items:flex-end;justify-content:center;animation:fade .18s ease-out}
+.sheet-body{position:relative;width:min(100%,560px);max-height:90vh;max-height:90dvh;display:flex;flex-direction:column;overflow:hidden;
+  background:var(--s1);border-radius:var(--r-lg) var(--r-lg) 0 0;box-shadow:0 -10px 50px #0009;animation:rise .22s cubic-bezier(.2,.8,.2,1)}
+@keyframes fade{from{opacity:0}}
+@keyframes rise{from{transform:translateY(40px);opacity:.4}}
+@media (prefers-reduced-motion:reduce){.sheet,.sheet-body{animation:none}}
+.grab{width:38px;height:5px;border-radius:3px;background:#ffffff2e;margin:8px auto 0;flex:none}
 #sheetContent{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;
-  padding:20px 18px calc(20px + var(--safe-b))}
-.sheet-x{position:absolute;z-index:3;top:10px;right:10px;width:48px;height:48px;border-radius:50%;border:0;background:#2a3346;
-  color:var(--ink);font-size:28px;box-shadow:0 2px 10px #0008;touch-action:manipulation}
-.sheet h2{font:italic 800 32px/1.05 "Saira Condensed",sans-serif;margin:4px 48px 4px 0;text-wrap:balance}
-.sheet .big{width:100%;max-height:230px;object-fit:contain;background:#0b1020;border-radius:14px;margin:10px 0}
-.sheet .facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;font-size:15px}
+  padding:10px 18px calc(24px + var(--safe-b))}
+.sheet-x{position:absolute;z-index:3;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:0;background:var(--s2);color:var(--ink);
+  display:flex;align-items:center;justify-content:center;touch-action:manipulation}
+.sheet-x::after{content:"";position:absolute;inset:-6px} /* țintă de atingere mai mare */
+.sheet-x svg{width:18px;height:18px;stroke-width:2.2}
+.sheet h2{font-size:24px;font-weight:750;line-height:1.15;letter-spacing:-.02em;margin:6px 52px 6px 0;text-wrap:balance}
+.sheet .big{width:100%;max-height:220px;object-fit:contain;background:#0b0c0f;border-radius:var(--r);margin:10px 0}
+.sheet .facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;font-size:15px;margin:12px 0}
 .sheet .facts dt{color:var(--mute)}.sheet .facts dd{margin:0}
-.sheet .note{background:#ff8a1f22;border:1px solid var(--psth);border-radius:12px;padding:10px 12px;margin:12px 0;font-size:15px}
-.sheet .note.th{background:#2fd27a1f;border-color:var(--th)}
+.sheet .note{background:var(--s2);border-left:3px solid var(--accent);border-radius:10px;padding:10px 12px;margin:12px 0;font-size:14.5px}
+.sheet .note.th{border-left-color:var(--th)}
+.sheet .note.chase{border-left-color:var(--chase)}
+.sheet .note.drive{border-left-color:var(--want)}
 .sheet .variants{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin:10px 0}
-.sheet .variants figure{margin:0;background:#0b1020;border-radius:10px;padding:6px;font-size:12px;color:var(--mute)}
+.sheet .variants figure{margin:0;background:var(--s2);border-radius:10px;padding:6px;font-size:12px;color:var(--mute)}
 .sheet .variants img{width:100%;height:70px;object-fit:contain}
-.sheet .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.sheet .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.sheet .acts .btn{flex:1 1 140px;width:auto}
 .sheet a{color:var(--want)}
-.sheet .hint{margin-right:48px}
-
-/* bara lotului (sesiunea de hunt) */
-.lotbar{position:absolute;z-index:6;top:calc(var(--safe-t) + 60px);left:12px;right:12px;margin:0 auto;max-width:460px;display:flex;flex-direction:column;align-items:flex-start;gap:0;
-  text-align:left;background:#0b1020e6;color:var(--ink);border:1px solid var(--line);border-left:6px solid var(--hw);border-radius:12px;padding:8px 12px;cursor:pointer;min-height:44px}
-.lotbar .ly{font:italic 800 20px/1.1 "Saira Condensed",sans-serif}
-.lotbar .ld{font-size:13px;color:var(--mute)}
-/* TH/STH posibile din toate cutiile de pe raft */
-.lotbar .sw{display:flex;flex-direction:column;gap:4px;margin-top:6px;width:100%;max-height:30vh;overflow-y:auto}
-.lotbar .sw-g{display:flex;flex-wrap:wrap;gap:4px;align-items:center;font-size:12px}
-.lotbar .sw-g b{font:italic 800 14px/1 "Saira Condensed",sans-serif;margin-right:2px}
-.lotbar .sw-i{padding:2px 6px;border-radius:6px;background:#ffffff14;white-space:nowrap}
-.lotbar .sw-sth{background:#ffcc0033;color:#ffd84d}
-.lotbar .sw-th{background:#c0c8d633;color:#dfe6f0}
-.lotbar .sw-ok{opacity:.5;text-decoration:line-through}
-
-/* strat AR: cartonașul se colorează după ce a fost citit */
-.hl{position:absolute;border-radius:8px;border:3px solid;transition:all .25s;pointer-events:none}
-.hl-no{border-color:#ff3b30;background:#ff3b3033}
-.hl-ok{border-color:#34c759;background:#34c75938;box-shadow:0 0 24px #34c759aa;animation:pulse 1.2s ease-in-out infinite}
-@keyframes pulse{50%{box-shadow:0 0 6px #34c75955}}
-@media (prefers-reduced-motion:reduce){.hl-ok{animation:none}}
-.hl.stale,.chip-no.stale{opacity:.4}
-.chip-no{position:absolute;pointer-events:auto;cursor:pointer;max-width:45vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
-  background:#ff3b30;color:#fff;font:italic 800 14px/1 "Saira Condensed",sans-serif;padding:5px 8px;border-radius:8px}
-/* galben „?”: mașina e citită, dar nu știm încă sigur care e (an / variantă) => nici valoarea */
-.hl-maybe{border-color:#ffcc00;border-style:dashed;background:#ffcc0030}
-.hl-maybe.rare{box-shadow:0 0 18px #ffcc00aa}
-.hl-prem{border-color:#8fa3c7;background:#8fa3c733}
-.hl-chase{border-color:#a45cff;background:#a45cff38;box-shadow:0 0 20px #a45cffaa}
-.hl{display:flex;align-items:center;justify-content:center}
-.hl-price{font:italic 800 clamp(16px,3.4vw,24px)/1 "Saira Condensed",sans-serif;color:#fff;white-space:nowrap;padding:3px 7px;border-radius:6px;background:#000b;text-shadow:0 1px 2px #000}
-.chip-maybe{position:absolute;pointer-events:auto;cursor:pointer;max-width:55vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
-  background:#ffcc00;color:#1a1a1a;font:italic 800 14px/1 "Saira Condensed",sans-serif;padding:5px 8px;border-radius:8px}
-.chip-maybe.stale{opacity:.4}
-.tag.l-maybe{border-left-color:#ffcc00;outline:3px dashed #ffcc00}
-
-/* înregistrare sesiune */
-.recdot{color:#ff3b30;font:800 12px/1 system-ui,sans-serif;letter-spacing:.04em;animation:recblink 1.4s ease-in-out infinite;flex:none}
-@keyframes recblink{50%{opacity:.35}}
-@media (prefers-reduced-motion:reduce){.recdot{animation:none}}
-.recs .rec-row{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0}
-.recs .rec-row .t1{font-weight:700}
-.recs .rec-row .t2{font-size:13px;color:#8d96bd;margin-top:2px}
+.sheet .hint{margin-right:52px}
+.sheet .list h3:first-child{margin-top:4px}
+.sheet .price-box{background:var(--s2);border-radius:var(--r);padding:12px 14px;margin:12px 0}
+.sheet .price-box h3{margin:0 0 6px;font-size:12px;font-weight:650;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+.sheet .pr{display:flex;justify-content:space-between;align-items:baseline;font-size:15px;margin-top:6px}
+.sheet .pr b{font-size:20px;font-variant-numeric:tabular-nums}
+.sheet .pr-d{margin:2px 0 0;font-size:12.5px;color:var(--mute)}
+.sheet .pr-w{margin:2px 0 0;font-size:12.5px;color:var(--sth)}
+.recs .rec-row{background:var(--s2);border-radius:12px;padding:10px 12px;margin:8px 0}
+.recs .rec-row .t1{font-weight:650}
+.recs .rec-row .t2{font-size:12.5px;color:var(--mute);margin-top:2px}
 .recs .rec-row .acts{margin-top:8px}
-
-/* alte serii (premium, chase) */
-.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px}
-.seg button{min-height:42px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--mute);font-weight:600;cursor:pointer}
-.seg button[aria-pressed="true"]{background:var(--hw);border-color:var(--hw);color:#111}
-.b-chase{background:linear-gradient(135deg,#e9c8ff,#a45cff 55%,#6b2fc4);color:#fff}
-.b-rlc{background:#ff3b3b;color:#fff}
-.list .cnt{font:600 13px Saira,sans-serif;color:var(--mute);font-style:normal}
-details.pset{border:1px solid var(--line);border-radius:12px;background:#0f1630}
-details.pset>summary{cursor:pointer;padding:10px 12px;font-weight:600;list-style:none;display:flex;gap:8px;align-items:center}
-details.pset>summary::-webkit-details-marker{display:none}
-details.pset>summary::before{content:"›";display:inline-block;transition:transform .15s;color:var(--mute)}
-details.pset[open]>summary::before{transform:rotate(90deg)}
-details.pset .row{margin:0 0 6px;border-radius:10px}
-details.pset[open]{padding:0 6px 2px}
-.sheet .note.chase{background:#a45cff22;border-color:#a45cff}
-.tag.l-chase{border-color:#a45cff;box-shadow:0 0 0 3px #a45cff66,0 8px 24px #0008}
-.tag.l-prem{border-color:#7f8bb8}
-.tag.maybe{border-style:dashed}
-.b-prem{background:#2a3358;color:#dfe5ff}
-.ychips{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
-.ychips button{flex:none;min-height:36px;padding:0 12px;border-radius:18px;border:1px solid var(--line);background:var(--panel);color:var(--mute);font-weight:600;cursor:pointer}
-.ychips button[aria-pressed="true"]{background:var(--ink);color:#111;border-color:var(--ink)}
-/* preț eBay pe fișă */
-.sheet .price-box{background:#43a8ff14;border:1px solid #43a8ff66;border-radius:12px;padding:10px 12px;margin:12px 0}
-.sheet .price-box h3{margin:0 0 6px;font-size:14px;opacity:.85}
-.sheet .pr{display:flex;justify-content:space-between;align-items:baseline;font-size:16px;margin-top:6px}
-.sheet .pr b{font-size:20px}
-.sheet .pr-d{margin:2px 0 0;font-size:13px;opacity:.7}
-.sheet .pr-w{margin:2px 0 0;font-size:13px;color:var(--sth)}
+/* pe ecranul de start bara lotului rămâne scurtă (lista de TH/STH apare cu camera pornită) */
+.stage:has(.intro:not([hidden])) .lotbar .sw{display:none}
+.stage:has(.intro:not([hidden])) .lotbar{top:auto;bottom:72px}
