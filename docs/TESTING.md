@@ -260,3 +260,15 @@ v2698 5 / 5 / J,A,D,F,H în ambele.
 **Baza.** `fetch-wiki.mjs 2023…2027` + `fetch-premium.mjs`: 2027 are 12 mașini mainline noi (ex. Drift-Ender, Ford GT40,
 Porsche 908-3 a doua culoare), 4 poze noi la STH/TH 2026 și chase-ul Car Culture 2027 „1990 Honda NSX”.
 Eticheta „Căutat” (modele cerute de colecționari, `data/watchlist.json`) apare în aplicație ca „Chase”.
+
+## X-ul fișelor, Drive automat, dreptunghiuri care urmăresc camera (24 dec 2026, v18)
+
+- **X / Înapoi:** pe iPhone, X-ul se derula odată cu lista (fișa mașinii, lista lotului) și nu mai putea fi apăsat. Acum se
+  derulează doar conținutul (`#sheetContent`), X-ul stă fix sus; fișa e un pas în istoric, deci gestul/butonul Înapoi o închide.
+  Verificat la 375×812: după 4144 px de derulare X-ul e tot la 107 px de sus și închide fișa.
+- **Drive:** sesiunile se înregistrau pe telefon, dar se urcau doar cu Drive conectat (jetonul Google ține o oră). Acum, după
+  prima conectare, legătura se reface singură la apăsarea pe Pornește (dacă sunt sesiuni neurcate) și pe Stop.
+- **Mișcare:** `createMotion` (vision.js) estimează la ~20 cadre/s deplasarea imaginii (128 px, gri, potrivire grosier→fin,
+  2-4 ms/cadru); stratul cu dreptunghiuri se mută cu ea, iar citirile OCR (care vin cu 0,5-1 s întârziere) sunt puse unde e
+  cartonașul acum. Test pe imagini deplasate: (12,0)→(16,0), (-20,8)→(-23,8), (35,-15)→(39,-16), (60,30)→(63,31).
+  `&motion=0` = fără. În modul pas cu pas e oprit: v2749 dă aceleași 7 cartonașe ca v17 în aceleași condiții.

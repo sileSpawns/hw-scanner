@@ -113,3 +113,59 @@ export function colorSig(px, w, x0, y0, x1, y1, skipSky = false) {
   return h;
 }
 export const sigSimilarity = (a, b) => { let s = 0; for (let k = 0; k < 13; k++) s += Math.min(a[k], b[k]); return s; };
+
+// Mișcarea imaginii între două cadre video (cât s-a deplasat conținutul, în pixeli ai decupajului), ca dreptunghiurile
+// de pe ecran să urmeze cartonașele ÎNTRE citirile OCR (care vin doar de câteva ori pe secundă). Imagine mică, gri,
+// potrivire prin suma diferențelor absolute: întâi grosier (64 px lățime, ±8 px), apoi fin (128 px, ±2 px).
+// Întoarce null când imaginea n-are destule detalii sau potrivirea e nesigură (atunci dreptunghiurile stau pe loc).
+export function createMotion() {
+  const W = 128;
+  let prev = null, prevS = null, h = 0, c = null, x = null;
+  const half = (g, w, hh) => {
+    const w2 = w >> 1, h2 = hh >> 1, o = new Uint8Array(w2 * h2);
+    for (let y = 0; y < h2; y++) for (let xx = 0; xx < w2; xx++) {
+      const i = (y * 2) * w + xx * 2;
+      o[y * w2 + xx] = (g[i] + g[i + 1] + g[i + w] + g[i + w + 1]) >> 2;
+    }
+    return o;
+  };
+  // cea mai bună deplasare (dx,dy) în [cx-R, cx+R] × [cy-R, cy+R] pentru care cur(x) ≈ old(x - d)
+  const search = (cur, old, w, hh, R, cx, cy, step) => {
+    const m = R + Math.max(Math.abs(cx), Math.abs(cy)) + 1;
+    let best = Infinity, second = Infinity, bx = 0, by = 0, n = 0;
+    for (let dy = cy - R; dy <= cy + R; dy++) for (let dx = cx - R; dx <= cx + R; dx++) {
+      let s = 0; n = 0;
+      for (let y = m; y < hh - m; y += step) {
+        const r = y * w, ro = (y - dy) * w - dx;
+        for (let xx = m; xx < w - m; xx += step) { s += Math.abs(cur[r + xx] - old[ro + xx]); n++; }
+      }
+      if (s < best) { second = best; best = s; bx = dx; by = dy; } else if (s < second) second = s;
+    }
+    return { dx: bx, dy: by, sad: best / Math.max(1, n), second: second / Math.max(1, n) };
+  };
+  return {
+    reset() { prev = null; },
+    // src: video; (sx,sy,sw,sh): zona vizibilă pe ecran. Întoarce {dx,dy} în pixeli ai sursei.
+    step(src, sx, sy, sw, sh) {
+      const nh = Math.max(16, Math.round(W * sh / sw)) & ~1;
+      if (!c || h !== nh) { c = document.createElement("canvas"); c.width = W; c.height = h = nh; x = c.getContext("2d", { willReadFrequently: true }); prev = null; }
+      x.drawImage(src, sx, sy, sw, sh, 0, 0, W, h);
+      const p = x.getImageData(0, 0, W, h).data, g = new Uint8Array(W * h);
+      let mean = 0;
+      for (let i = 0, j = 0; j < g.length; i += 4, j++) { g[j] = (p[i] + 2 * p[i + 1] + p[i + 2]) >> 2; mean += g[j]; }
+      mean /= g.length;
+      let vari = 0; for (let j = 0; j < g.length; j += 7) vari += (g[j] - mean) ** 2;
+      vari /= g.length / 7;
+      const gS = half(g, W, h);
+      const old = prev, oldS = prevS;
+      prev = g; prevS = gS;
+      if (!old || vari < 60) return null; // imagine uniformă (perete, mână peste cameră): nu ghicim
+      const a = search(gS, oldS, W >> 1, h >> 1, 8, 0, 0, 1);
+      const b = search(g, old, W, h, 2, a.dx * 2, a.dy * 2, 2);
+      // vârf clar: cea mai bună potrivire trebuie să fie vizibil mai bună decât a doua (altfel e o textură repetată / neclară)
+      if (b.sad > 28) return null; // cadre prea diferite (mișcare prea mare, neclaritate): nu ghicim
+      const k = sw / W;
+      return { dx: b.dx * k, dy: b.dy * k };
+    },
+  };
+}
