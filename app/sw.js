@@ -1,5 +1,5 @@
 // Offline: aplicația, baza și fișierele OCR rămân în cache după prima deschidere.
-const CACHE = "hw-scanner-v16";
+const CACHE = "hw-scanner-v17";
 const SHELL = ["./", "index.html", "style.css", "app.js", "match.js", "vision.js", "rec.js", "drive.js", "premium.js", "db.json", "premium.json", "prices.json", "manifest.webmanifest", "icon.svg"];
 self.addEventListener("install", (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())));
 self.addEventListener("activate", (e) => e.waitUntil(

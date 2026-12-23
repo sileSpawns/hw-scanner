@@ -245,3 +245,18 @@ așa că pe v2691 15 mașini dădeau 8 cutii. Acum (`shelfCasesSplit`) rămân c
 v2691 → ’26 D,K,J; v2749 → D,B,C; v2698 → F,J. Bara de sus a camerei arată, pentru fiecare cutie, toate STH/TH-urile posibile
 cu număr, nume și preț eBay; TH-urile deja văzute sunt tăiate, STH-urile al căror număr a apărut au „văzut, verifică!”.
 Cutiile cu un singur vot apar în fișa lotului, la „Mai puțin sigure”.
+
+## Imaginea ajunge la OCR fără PNG + baza 2025-2027 reîmprospătată (23 dec 2026, v17)
+
+**Viteză.** tesseract.js primea un `<canvas>`: îl coda în PNG pe firul principal (`toBlob`) și îl decoda din nou în worker.
+Acum `prepCanvas` scrie, în aceeași buclă alb-negru, o imagine PGM (octeții gri, fără compresie), iar `ocr()` o trimite
+direct și cere doar cuvintele/rândurile (fără hOCR/TSV). `&fast=0` în URL = drumul vechi.
+Pe calculator, măsurat pe cadre din clipuri: codarea PNG 30-90 ms + decodarea în worker 40-130 ms => 70-220 ms mai puțin
+pe cadru (~15-25%). (Cu panoul ascuns, `toBlob` e amânat ~1 s de browser, deci acolo diferența pare de 2-3 ori: nu e reală.)
+Același rezultat, pas cu pas (`&step=0.5`): v2749 6 cartonașe / 7 nume / cutii B,C,D în ambele variante;
+v2698 5 / 5 / J,A,D,F,H în ambele.
+Încercat și respins: modelul „tessdata_fast” (30-40% mai rapid, dar pe v2698 n-a mai citit „HONDA CITY”).
+
+**Baza.** `fetch-wiki.mjs 2023…2027` + `fetch-premium.mjs`: 2027 are 12 mașini mainline noi (ex. Drift-Ender, Ford GT40,
+Porsche 908-3 a doua culoare), 4 poze noi la STH/TH 2026 și chase-ul Car Culture 2027 „1990 Honda NSX”.
+Eticheta „Căutat” (modele cerute de colecționari, `data/watchlist.json`) apare în aplicație ca „Chase”.

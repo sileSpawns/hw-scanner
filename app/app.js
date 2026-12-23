@@ -13,7 +13,7 @@ const store = {
 };
 
 const LABEL_CLASS = { "SUPER TREASURE HUNT": "sth", "TREASURE HUNT": "th", "Căutat": "want", CHASE: "chase", RLC: "rlc", "ELITE 64": "rlc" };
-const LABEL_SHORT = { "SUPER TREASURE HUNT": "SUPER TH", "TREASURE HUNT": "TREASURE HUNT", "Căutat": "Căutat", CHASE: "CHASE", RLC: "RLC", "ELITE 64": "ELITE 64" };
+const LABEL_SHORT = { "SUPER TREASURE HUNT": "SUPER TH", "TREASURE HUNT": "TREASURE HUNT", "Căutat": "Chase", CHASE: "CHASE", RLC: "RLC", "ELITE 64": "ELITE 64" };
 const LABEL_RANK = { "SUPER TREASURE HUNT": 3, "TREASURE HUNT": 2, "Căutat": 1 };
 
 let DB, M;
@@ -103,13 +103,28 @@ function nextPass() {
   return { ...OCR_PASSES[state.pass], id: state.pass };
 }
 
+// Imaginea ajunge la cititor ca PGM (octeții gri, fără compresie) în loc de PNG: tesseract.js codează altfel
+// fiecare cadru în PNG pe firul principal și îl decodează în worker. Cerem doar cuvintele/rândurile (fără hOCR/TSV,
+// pe care nu le folosim). &fast=0 în URL: drumul vechi (pentru comparații).
+const FAST_IO = new URLSearchParams(location.search).get("fast") !== "0";
+const OCR_OUT = { text: false, blocks: true, hocr: false, tsv: false };
+function toPGM(canvas) {
+  if (canvas.pgm) return canvas.pgm; // făcut deja de prepCanvas, în bucla alb-negru
+  const { width: w, height: h } = canvas;
+  const px = canvas.getContext("2d", { willReadFrequently: true }).getImageData(0, 0, w, h).data;
+  const head = new TextEncoder().encode(`P5\n${w} ${h}\n255\n`);
+  const out = new Uint8Array(head.length + w * h);
+  out.set(head);
+  for (let i = 0, j = head.length, n = w * h * 4; i < n; i += 4, j++) out[j] = px[i]; // imaginile OCR sunt deja gri: canalul R ajunge
+  return out;
+}
 async function ocr(canvas, tm = "0", ent = null) {
   ent ||= await ensureWorker();
   ent.busy = true;
   let data;
   try {
     if (ent.tm !== tm) { await ent.w.setParameters({ thresholding_method: tm }); ent.tm = tm; }
-    ({ data } = await ent.w.recognize(canvas));
+    ({ data } = FAST_IO ? await ent.w.recognize(toPGM(canvas), {}, OCR_OUT) : await ent.w.recognize(canvas));
   } finally { ent.busy = false; }
   // numerele „N/250” și „N/5” au des încredere mică, dar forma lor e strictă: le păstrăm (un număr singur e crezut abia din al doilea cadru)
   const pick = (a) => (a || []).filter((x) => x.confidence > 25 || readCollectionNumber(x.text) || readSeriesNumber(x.text)).map((x) => ({ text: x.text, bbox: x.bbox }));

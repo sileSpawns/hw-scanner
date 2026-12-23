@@ -74,7 +74,7 @@
 |[[McLaren Solus GT]]
 |''Magnesium Silver''
 |[[RR10SPM]]
-|Base code(s): 
+|Base code(s): V47A, V48A
 |[[File:Image Not Available.jpg|center|100px]]
 |[[File:Image Not Available.jpg|center|100px]]
 |-
@@ -83,7 +83,7 @@
 |[[Nissan Skyline GT-R V·Spec II (BNR34)]]
 |''Millennium Jade''
 |[[RRSPLIT6]]
-|Base code(s): 
+|Base code(s): V47A
 |[[File:Image Not Available.jpg|center|100px]]
 |[[File:Image Not Available.jpg|center|100px]]
 |-
@@ -92,7 +92,7 @@
 |[[1967 Volkswagen Samba Bus]]
 |''Coral Red''
 |[[MD]]
-|Base code(s): 
+|Base code(s): V47A
 |[[File:Image Not Available.jpg|center|100px]]
 |[[File:Image Not Available.jpg|center|100px]]
 |-
@@ -101,7 +101,7 @@
 |[[Honda Civic EG (2025)|Honda Civic EG]]
 |White
 |[[RRA]]
-|Base code(s): 
+|Base code(s): V47A
 |[[File:Image Not Available.jpg|center|100px]]
 |[[File:Image Not Available.jpg|center|100px]]
 |-
@@ -110,7 +110,7 @@
 |[[2021 Jeep Wrangler 392 Rubicon]]
 |''Hella Yella''
 |[[RRBL10SP|ORRRBL10SP]]
-|''New Casting''<br>Base code(s): 
+|''New Casting''<br>Base code(s): V47A
 |[[File:Image Not Available.jpg|center|100px]]
 |[[File:Image Not Available.jpg|center|100px]]
 |-

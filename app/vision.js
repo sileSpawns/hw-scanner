@@ -59,12 +59,17 @@ export function prepCanvas(src, sx, sy, sw, sh, side, rot = 0, mode = "red") {
   x.drawImage(src, sx, sy, sw, sh, -w / 2, -h / 2, w, h);
   x.setTransform(1, 0, 0, 1, 0, 0);
   const d = x.getImageData(0, 0, cw, ch), p = d.data;
-  for (let i = 0; i < p.length; i += 4) {
+  // în aceeași buclă scriem și imaginea PGM (gri, 1 octet/pixel) pe care o primește direct cititorul OCR (app.js)
+  const head = new TextEncoder().encode(`P5\n${cw} ${ch}\n255\n`);
+  const pgm = new Uint8Array(head.length + cw * ch);
+  pgm.set(head);
+  for (let i = 0, j = head.length; i < p.length; i += 4, j++) {
     // red: nume albastre pe alb; inv: numere albe pe albastru (N/250), inversate ca să fie text închis pe fond deschis
-    const v = mode === "red" ? p[i] : mode === "inv" ? 255 - p[i] : 0.299 * p[i] + 0.587 * p[i + 1] + 0.114 * p[i + 2];
-    p[i] = p[i + 1] = p[i + 2] = v;
+    const v = mode === "red" ? p[i] : mode === "inv" ? 255 - p[i] : Math.round(0.299 * p[i] + 0.587 * p[i + 1] + 0.114 * p[i + 2]);
+    p[i] = p[i + 1] = p[i + 2] = pgm[j] = v;
   }
   x.putImageData(d, 0, 0);
+  c.pgm = pgm;
   // punct din canvas -> punct în decupaj (coordonate sursă relative la sx,sy)
   const back = (px, py) => {
     const dx = px - cw / 2, dy = py - ch / 2;

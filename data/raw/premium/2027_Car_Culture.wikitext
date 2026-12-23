@@ -212,8 +212,35 @@
 ! style="border-style: none none solid solid" |'''Photo Loose'''
 ! style="border-style: none none solid solid" |'''Photo Carded'''
 |-
+|JRP76
+|1/5
+|[[2002 Mazda RX-7 Spirit R]]
+|''Titanium Gray Metallic''
+|[[RRY7]]
+|''New Casting''<br>Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRP94
+|2/5
+|[['84 Corvette]]
+|''Medium Blue Metallic''
+|[[RR5SPM]]
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRP95
+|3/5
+|[[1995 Toyota MR2 TRD 2000 GT]]
+|Red
+|[[RR6SPM]]
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
 |JRP96
-|?/5
+|4/5
 |[['89 Porsche 944 Turbo]]
 |Cream
 |[[RRLW5]]
@@ -221,12 +248,21 @@
 |[[File:Image Not Available.jpg|center|100px]]
 |[[File:Image Not Available.jpg|center|100px]]
 |-
-|JRP95
-|?/5
-|[[1995 Toyota MR2 TRD 2000 GT]]
-|Red
-|[[RR6SPM]]
-|Base code(s):
+|JRP75
+|5/5
+|[[1990 Honda NSX]]
+|''Indy Yellow''
+|[[RR5SPM]]
+|''New Casting''<br>Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRP97
+|0/5
+|[[1990 Honda NSX]]
+|Matte ''Berlina Black''
+|[[RR5SPM]]
+|''Chase''<br>Base code(s):
 |[[File:Image Not Available.jpg|center|100px]]
 |[[File:Image Not Available.jpg|center|100px]]
 |-

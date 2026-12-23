@@ -2864,7 +2864,7 @@ For 2026, the Hot Wheels mainline is numbered 1 through 250 with color variation
 |[['94 Toyota Supra (Tooned)|'94 Toyota Supra]]
 |bgcolor="#1EABAF" |[[Tooned Mini Collection (2026)|<font color="black">Tooned</font>]]<br>{{STH|2026}}
 |5/5
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:1994_Toyota_Supra_Tooned_2026_$TH_K_Case_JJM25.jpg|center|75px]]
 |-
 |JJH69
 |223
@@ -2892,7 +2892,7 @@ For 2026, the Hot Wheels mainline is numbered 1 through 250 with color variation
 |[[Nissan Maxima Drift Car]]
 |bgcolor="#FDBD13" |[[Wagons Mini Collection (2026)|<font color="black">Wagons</font>]]<br>{{STH|2026}}
 |10/10
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:NissanMaximaDriftWagonKNSTH.jpg|center|75px]]
 |-
 |JJH71
 |226
@@ -3032,7 +3032,7 @@ For 2026, the Hot Wheels mainline is numbered 1 through 250 with color variation
 |[[Nissan Skyline H/T 2000GT-X|Nissan Skyline HT 2000GT-X]]
 |bgcolor="#2A2673" |[[Screen Time Mini Collection (2026)|<font color="white">Screen Time</font>]]<br>{{TH|2026}}
 |10/10
-|[[File:Image Not Available.jpg|center|75px]]
+|[[File:Nissan Skyline HT 2000GT-X 2026 Regular TH JJM13.jpg|center|75px]]
 |-
 |JJK63
 |245

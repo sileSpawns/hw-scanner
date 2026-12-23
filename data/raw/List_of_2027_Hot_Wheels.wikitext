@@ -87,6 +87,13 @@ For 2027, the Hot Wheels mainline is numbered 1 through 250 with color variation
 |1/12
 |[[File:Image Not Available.jpg|center|75px]]
 |-
+|JPB70
+|007
+|[[Drift-Ender]] (3rd Color)
+|bgcolor="#90EE90" |[[Circuit Breakers Mini Collection (2027)|<font color="white">Circuit Breakers</font>]]
+|1/5
+|[[File:Image Not Available.jpg|center|75px]]
+|-
 |JNX87
 |008
 |[[Kowloon'd Hypervan]]
@@ -248,6 +255,13 @@ Cruisers</font>]]<br>{{NM|2027}}
 |bgcolor="#7851A9" |[[Mid-Engines Mini Collection (2027)|<font color="white">Mid-Engines</font>]]
 |2/5
 |[[File:GT-40.jpeg|center|75px]]
+|-
+|
+|021
+|[[Ford GT-40|Ford GT40]] (2nd Color)
+|bgcolor="#7851A9" |[[Mid-Engines Mini Collection (2027)|<font color="white">Mid-Engines</font>]]
+|2/5
+|[[File:Image Not Available.jpg|center|75px]]
 |-
 |JNX97
 |022
@@ -949,6 +963,20 @@ Cruisers</font>]]<br>{{NM|2027}}
 |4/5
 |[[File:2009Corvette.jpg|center|75px]]
 |-
+|
+|107
+|[[Porsche 908-3]]
+|bgcolor="#FFD300" |[[Throwback Cruisers Mini Collection (2027)|<font color="black">Throwback Cruisers</font>]]
+|9/10
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|JNY69
+|107
+|[[Porsche 908-3]] (2nd Color)
+|bgcolor="#FFD300" |[[Throwback Cruisers Mini Collection (2027)|<font color="black">Throwback Cruisers</font>]]
+|9/10
+|[[File:Image Not Available.jpg|center|75px]]
+|-
 |JNX54
 |108
 |[['24 Toyota GR86 Pandem]]
@@ -969,6 +997,20 @@ Cruisers</font>]]<br>{{NM|2027}}
 |bgcolor="#54CBF5" |[[HW J-Imports Mini Collection (2027)|<font color="black">HW J-Imports</font>]]
 |7/10
 |[[File:2020Hondae.jpg|center|75px]]
+|-
+|JNY71
+|111
+|[[Drift'n Break]]
+|bgcolor="#E60026" |[[Nightspeed Mini Collection (2027)|<font color="black">Nightspeed</font>]]
+|9/10
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|JNX48
+|112
+|[[Cosmic Shifter]]
+|bgcolor="#FFFD37" |[[Experimotors Mini Collection (2026)|<font color="black">Experimotors</font>]]<br>{{NM|2027}}
+|1/5
+|[[File: Image Not Available.jpg|center|75px]]
 |-
 |JNX46
 |113
@@ -991,11 +1033,25 @@ Cruisers</font>]]<br>{{NM|2027}}
 |3/10
 |[[File:LegendsDeoraToo'nd.jpg|center|75px]]
 |-
+|JNY73
+|115
+|[[La Liebre]]
+|bgcolor="#F07121"|[[Trophy Case Mini Collection (2026)|<font color="white">Trophy Case</font>]]
+|2/5
+|[[File:Image Not Available.jpg|center|75px]]
+|-
 |JNY74
 |116
 |[[Corvette Stingray (1996)|Corvette Stingray]]
 |bgcolor="#F07121"|[[Trophy Case Mini Collection (2027)|<font color="white">Trophy Case</font>]]
 |3/5
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|JNY75
+|117
+|[[Cloak and Dagger]]
+|bgcolor="#DC2430"|[[Hot Wheels Let's Race Mini Collection (2027)|<font color="white">Hot Wheels Let's Race</font>]]
+|4/5
 |[[File:Image Not Available.jpg|center|75px]]
 |-
 |JNY76
@@ -1010,6 +1066,34 @@ Cruisers</font>]]<br>{{NM|2027}}
 |[['88 Mitsubishi Starion]]
 |bgcolor="#28AADE" |[[Factory Fresh Mini Collection (2027)|<font color="black">Factory Fresh</font>]]<br>{{STH|2027}}
 |3/5
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|JNY77
+|119
+|[[Glory Chaser]]
+|bgcolor="#FFF979" |[[Best in Class Mini Collection (2027)|<font color="black">Best in Class</font>]]
+|4/5
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|JNY80
+|122
+|[[Lolux]]
+|bgcolor="#BE0032" |[[HW Hall of Famers Mini Collection (2027)|<font color="white">HW Hall of Famers</font>]]
+|4/5
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|JNY81
+|124
+|[[Beat All]]
+|bgcolor="#6CB4EE" |[[Street Beasts Mini Collection (2027)|<font color="black">Street Beasts</font>]]
+|3/5
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|JNY84
+|128
+|[[Project Twin Mill]]
+|bgcolor="#7C0902" |[[HW Future Past Mini Collection (2027)|<font color="white">HW Future Past</font>]]
+|2/10
 |[[File:Image Not Available.jpg|center|75px]]
 |-
 |}
@@ -1032,6 +1116,13 @@ These are numbered releases that are confirmed but information is unclear. <!-- 
 ! style="border-style: none none solid solid; background:" |Series #
 ! style="border-style: none none solid solid; background:" |Photo
 |-
+|JNY41
+|
+|[[Formula 1 (2027)|Atlassian Williams F1 Team]]
+|bgcolor="#232122" |[[Formula 1 Mini Collection (2027)|<font color="white">Formula 1</font>]]<br>{{NM|2027|white}}
+|3/5
+|[[File:Image Not Available.jpg|center|75px]]
+|-
 |JNX49
 |
 |[[2026 Morgan Super Sport]]
@@ -1045,13 +1136,6 @@ These are numbered releases that are confirmed but information is unclear. <!-- 
 |bgcolor="#000080" |[[Drag Racers Mini Collection (2027)|<font color="white">Drag Racers</font>]]<br>{{NM|2027|white}}
 |?/10
 |[[File:Image Not Available.jpg|center|75px]]
-|-
-|JNX48
-|
-|[[Cosmic Shifter]]
-|TBD<br>{{NM|2027}}
-|
-|[[File: Image Not Available.jpg|center|75px]]
 |-
 |JNX50
 |
@@ -1165,6 +1249,13 @@ These are numbered releases that are confirmed but information is unclear. <!-- 
 |
 |[[File:Image Not Available.jpg|center|75px]]
 |-
+|JPD14
+|
+|[[Hiway Hauler 3.0]]
+|bgcolor="#FFF979" |[[HW Heavyweights Mini Collection (2027)|<font color="black">HW Heavyweights</font>]]<br>{{NIM}}<br>{{TH|2027}}
+|4/5
+|[[File:Image Not Available.jpg|center|75px]]
+|-
 |
 |
 |[[Gazella R]]
@@ -1195,6 +1286,48 @@ These are numbered releases that are confirmed but information is unclear. <!-- 
 |-
 |
 |
+|[['16 Mercedes-AMG GT3]]
+|bgcolor="#E60026" |[[Nightspeed Mini Collection (2027)|<font color="black">Nightspeed</font>]]
+|10/10
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|
+|
+|[[2018 Honda Civic Type R]]
+|bgcolor="#EB1D25" |[[Then and Now Mini Collection (2027)|<font color="black">Then and Now</font>]]
+|8/10
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|
+|
+|[[Armored Batmobile]]
+|bgcolor="black" |[[Batman Mini Collection (2027)|<font color="white">Batman</font>]]
+|3/5
+|[[File:ArmoredBatmobile.jpg|center|75px]]
+|-
+|
+|
+|[[Audi 90 quattro]]
+|bgcolor="#002E63" |[[HW Sketch Mode Mini Collection (2027)|<font color="white">HW Sketch Mode</font>]]
+|3/5
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|
+|
+|[[Gotta Go]]
+|bgcolor="#696969" |[[Rod Squad Mini Collection (2027)|<font color="white">Rod Squad</font>]]
+|7/10
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|
+|
+|[[Mitsubishi Pajero Evolution]]
+|bgcolor="#BA6E11" |[[HW Dirt Mini Collection (2027)|<font color="white">HW Dirt</font>]]
+|9/10
+|[[File:Image Not Available.jpg|center|75px]]
+|-
+|
+|
 |[['65 Pontiac GTO]]
 |TBD
 |
@@ -1210,13 +1343,6 @@ These are numbered releases that are confirmed but information is unclear. <!-- 
 |
 |
 |[[2018 Bentley Continental GT3]]
-|TBD
-|
-|[[File:Image Not Available.jpg|center|75px]]
-|-
-|
-|
-|[[2018 Honda Civic Type R]]
 |TBD
 |
 |[[File:Image Not Available.jpg|center|75px]]
@@ -1252,20 +1378,6 @@ These are numbered releases that are confirmed but information is unclear. <!-- 
 |
 |
 |[[Pass 'n Go]]
-|TBD
-|
-|[[File:Image Not Available.jpg|center|75px]]
-|-
-|
-|
-|[[Porsche 908-3]]
-|TBD
-|
-|[[File:Image Not Available.jpg|center|75px]]
-|-
-|
-|
-|[[Porsche 908-3]] (2nd Color)
 |TBD
 |
 |[[File:Image Not Available.jpg|center|75px]]

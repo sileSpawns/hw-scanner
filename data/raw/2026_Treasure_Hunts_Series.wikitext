@@ -214,7 +214,7 @@ Treasure Hunts are distinguished by the 'circle flame' symbol. [[File:RTH.png|30
 |Black
 |Black [[10SP]]
 |Malaysia
-|[[File:Image Not Available.jpg|75px]]
+|[[File:Nissan Skyline HT 2000GT-X 2026 Regular TH JJM13.jpg|75px]]
 |P
 |-
 |JJM14
@@ -390,7 +390,7 @@ A new feature that was added in 2015 was a flame within a circle behind the vehi
 |Black
 |Bronze rim, black [[C4SPRR]]
 |Malaysia
-|[[File:INA.jpg|75px]]
+|[[File:1994 Toyota Supra Tooned 2026 $TH K Case JJM25.jpg|75px]]
 |K
 |-
 |JJM26
@@ -404,7 +404,7 @@ A new feature that was added in 2015 was a flame within a circle behind the vehi
 |Chrome
 |Bronze [[RR5SPM]]
 |Malaysia
-|[[File:Image Not Available.jpg|75px]]
+|[[File:NissanMaximaDriftWagonKNSTH.jpg|75px]]
 |L
 |-
 |JJM24
@@ -463,6 +463,7 @@ A new feature that was added in 2015 was a flame within a circle behind the vehi
 |[[File:Firebird th 2026.jpg|75px]]
 |Q
 |}
+
 
 =='''Treasure Hunts by year'''==
 {{TreasureHunts}}

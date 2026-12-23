@@ -25,7 +25,7 @@
 |[[TRR]]
 |Base code(s): 
 |[[File:ATeamGMCPanel.jpeg|100px]]
-|[[File:Image Not Available.jpg|100px]]
+|[[File:Custom_GMC_Panel_Van_JRP33_Carded.jpg|100px]]
 |-
 |HVJ37
 |[[F/A-18E Super Hornet]]
@@ -34,16 +34,16 @@
 |None
 |''Identical to 2024 release''<br>Base code(s): 
 |[[File:FA-18ESuperHornet.jpg|100px]]
-|[[File:Image Not Available.jpg|100px]]
+|[[File:FA-18E_Super_Hornet_HVJ37_Carded.jpg|100px]]
 |-
 |JHW89
 |[['64 Lincoln Continental (2007)|'64 Lincoln Continental]]
 |''The Matrix''
 |Glossy black
 |[[D7RR]]
-|''Identical to HCP06''<br>Base code(s): 
-|[[File:Image Not Available.jpg|100px]]
-|[[File:20261201 113939.jpg|100px]]
+|''Identical to HCP06''<br>Base code(s): V31I 
+|[[File:Matrix Continental.jpg|100x100px]]
+|[[File:1964_Lincoln_Continental_JHW89_Carded.jpg|100px]]
 |-
 |JRP34
 |[[K.I.T.T.]]
@@ -52,7 +52,7 @@
 |[[DDRR]]
 |''Identical to JBL71''<br>Base code(s): 
 |[[File:KITT25.jpg|100px]]
-|[[File:Image Not Available.jpg|100px]]
+|[[File:KITT JRP34 Carded.jpg|100px]]
 |-
 |}
 
@@ -114,7 +114,7 @@
 |-
 |}
 
-==Mix 2==
+==Mix 3==
 {| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
 ! style="border-style: none none solid solid" |'''Toy #'''
 ! style="border-style: none none solid solid" |'''Casting Name'''
@@ -143,6 +143,15 @@
 |[[File:Image Not Available.jpg|100px]]
 |[[File:Image Not Available.jpg|100px]]
 |-
+|JRP43
+|[[Citroën H Van]]
+|''Frankenstein''
+|Gray
+|[[RR8SP]]
+|Base code(s): 
+|[[File:Image Not Available.jpg|100px]]
+|[[File:Image Not Available.jpg|100px]]
+|-
 |HVJ36
 |[[Aston Martin V8]]
 |''No Time To Die''
@@ -159,15 +168,6 @@
 |[[RR5SPM]]
 |''Similar to HCK08''<br>Base code(s): 
 |[[File:'94McLarenF1.jpg|100px]]
-|[[File:Image Not Available.jpg|100px]]
-|-
-|JRP43
-|[[Citroën H Van]]
-|''Frankenstein''
-|Gray
-|[[RR8SP]]
-|Base code(s): 
-|[[File:Image Not Available.jpg|100px]]
 |[[File:Image Not Available.jpg|100px]]
 |-
 |}

@@ -3947,10 +3947,6 @@
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/8/89/MaxSteelBlue2025.jpg/revision/latest/scale-to-width-down/300?cb=20241214053018",
   "full": "https://static.wikia.nocookie.net/hotwheels/images/8/89/MaxSteelBlue2025.jpg/revision/latest?cb=20241214053018"
  },
- "HYW96.jpg": {
-  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/b/bb/HYW96.jpg/revision/latest/scale-to-width-down/300?cb=20250819123325",
-  "full": "https://static.wikia.nocookie.net/hotwheels/images/b/bb/HYW96.jpg/revision/latest?cb=20250819123325"
- },
  "GraySteel.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/1/13/GraySteel.jpg/revision/latest/scale-to-width-down/300?cb=20250111110211",
   "full": "https://static.wikia.nocookie.net/hotwheels/images/1/13/GraySteel.jpg/revision/latest?cb=20250111110211"
@@ -4066,6 +4062,10 @@
  "Sterrato yellow (front).png": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/d/d2/Sterrato_yellow_%28front%29.png/revision/latest/scale-to-width-down/300?cb=20260106202528",
   "full": "https://static.wikia.nocookie.net/hotwheels/images/d/d2/Sterrato_yellow_%28front%29.png/revision/latest?cb=20260106202528"
+ },
+ "HYW96-LOOSE.webp": {
+  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/3/3f/HYW96-LOOSE.webp/revision/latest/scale-to-width-down/300?cb=20261221162040",
+  "full": "https://static.wikia.nocookie.net/hotwheels/images/3/3f/HYW96-LOOSE.webp/revision/latest?cb=20261221162040"
  },
  "Hi-Roller II STH 2025.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/6/6f/Hi-Roller_II_STH_2025.jpg/revision/latest/scale-to-width-down/300?cb=20241012135408",
@@ -7035,14 +7035,6 @@
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/4/47/HWRTFish.jpg/revision/latest/scale-to-width-down/300?cb=20260802144238",
   "full": "https://static.wikia.nocookie.net/hotwheels/images/4/47/HWRTFish.jpg/revision/latest?cb=20260802144238"
  },
- "Go-Realla-Fast.jpg": {
-  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/d/d1/Go-Realla-Fast.jpg/revision/latest/scale-to-width-down/300?cb=20260802144430",
-  "full": "https://static.wikia.nocookie.net/hotwheels/images/d/d1/Go-Realla-Fast.jpg/revision/latest?cb=20260802144430"
- },
- "RaceSurf.jpg": {
-  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/3/3e/RaceSurf.jpg/revision/latest/scale-to-width-down/300?cb=20260802144516",
-  "full": "https://static.wikia.nocookie.net/hotwheels/images/3/3e/RaceSurf.jpg/revision/latest?cb=20260802144516"
- },
  "2026BlackR34FrontDetail.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/1/18/2026BlackR34FrontDetail.jpg/revision/latest/scale-to-width-down/300?cb=20260811175118",
   "full": "https://static.wikia.nocookie.net/hotwheels/images/1/18/2026BlackR34FrontDetail.jpg/revision/latest?cb=20260811175118"
@@ -7054,6 +7046,10 @@
  "2026 Target Firebird Loose.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/f/f5/2026_Target_Firebird_Loose.jpg/revision/latest/scale-to-width-down/300?cb=20260919022101",
   "full": "https://static.wikia.nocookie.net/hotwheels/images/f/f5/2026_Target_Firebird_Loose.jpg/revision/latest?cb=20260919022101"
+ },
+ "NissanMaximaDriftWagonKNSTH.jpg": {
+  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/0/09/NissanMaximaDriftWagonKNSTH.jpg/revision/latest/scale-to-width-down/300?cb=20261025055849",
+  "full": "https://static.wikia.nocookie.net/hotwheels/images/0/09/NissanMaximaDriftWagonKNSTH.jpg/revision/latest?cb=20261025055849"
  },
  "Mini JCW Electric BRG.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/d/d5/Mini_JCW_Electric_BRG.jpg/revision/latest/scale-to-width-down/300?cb=20261119231646",
@@ -7071,9 +7067,13 @@
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/1/1d/2026_Jaguar_XJC_B.jpg/revision/latest/scale-to-width-down/300?cb=20261219124726",
   "full": "https://static.wikia.nocookie.net/hotwheels/images/1/1d/2026_Jaguar_XJC_B.jpg/revision/latest?cb=20261219124726"
  },
- "INA.jpg": {
-  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/0/01/INA.jpg/revision/latest?cb=20250129021727",
-  "full": "https://static.wikia.nocookie.net/hotwheels/images/0/01/INA.jpg/revision/latest?cb=20250129021727"
+ "1994_Toyota_Supra_Tooned_2026_$TH_K_Case_JJM25.jpg": {
+  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/a/a7/1994_Toyota_Supra_Tooned_2026_%24TH_K_Case_JJM25.jpg/revision/latest/scale-to-width-down/300?cb=20261223045010",
+  "full": "https://static.wikia.nocookie.net/hotwheels/images/a/a7/1994_Toyota_Supra_Tooned_2026_%24TH_K_Case_JJM25.jpg/revision/latest?cb=20261223045010"
+ },
+ "1994 Toyota Supra Tooned 2026 $TH K Case JJM25.jpg": {
+  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/a/a7/1994_Toyota_Supra_Tooned_2026_%24TH_K_Case_JJM25.jpg/revision/latest/scale-to-width-down/300?cb=20261223045010",
+  "full": "https://static.wikia.nocookie.net/hotwheels/images/a/a7/1994_Toyota_Supra_Tooned_2026_%24TH_K_Case_JJM25.jpg/revision/latest?cb=20261223045010"
  },
  "STH_Drift-Ender.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/e/e2/STH_Drift-Ender.jpg/revision/latest/scale-to-width-down/300?cb=20250831114526",
@@ -7086,6 +7086,14 @@
  "STH OTTO o4.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/2/23/STH_OTTO_o4.jpg/revision/latest/scale-to-width-down/300?cb=20260207140514",
   "full": "https://static.wikia.nocookie.net/hotwheels/images/2/23/STH_OTTO_o4.jpg/revision/latest?cb=20260207140514"
+ },
+ "Go-Realla-Fast.jpg": {
+  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/d/d1/Go-Realla-Fast.jpg/revision/latest/scale-to-width-down/300?cb=20260802144430",
+  "full": "https://static.wikia.nocookie.net/hotwheels/images/d/d1/Go-Realla-Fast.jpg/revision/latest?cb=20260802144430"
+ },
+ "RaceSurf.jpg": {
+  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/3/3e/RaceSurf.jpg/revision/latest/scale-to-width-down/300?cb=20260802144516",
+  "full": "https://static.wikia.nocookie.net/hotwheels/images/3/3e/RaceSurf.jpg/revision/latest?cb=20260802144516"
  },
  "1963FordGalaxie.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/3/39/1963FordGalaxie.jpg/revision/latest/scale-to-width-down/300?cb=20260802144539",
@@ -7123,10 +7131,6 @@
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/5/55/%27ToonedBoneShaker.jpg/revision/latest/scale-to-width-down/300?cb=20260926122304",
   "full": "https://static.wikia.nocookie.net/hotwheels/images/5/55/%27ToonedBoneShaker.jpg/revision/latest?cb=20260926122304"
  },
- "Ferrari308GTS.jpg": {
-  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/9/94/Ferrari308GTS.jpg/revision/latest/scale-to-width-down/300?cb=20260926122327",
-  "full": "https://static.wikia.nocookie.net/hotwheels/images/9/94/Ferrari308GTS.jpg/revision/latest?cb=20260926122327"
- },
  "HondaRA272.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/3/3a/HondaRA272.jpg/revision/latest/scale-to-width-down/300?cb=20261019124501",
   "full": "https://static.wikia.nocookie.net/hotwheels/images/3/3a/HondaRA272.jpg/revision/latest?cb=20261019124501"
@@ -7138,10 +7142,6 @@
  "HoFCoupe.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/c/c0/HoFCoupe.jpg/revision/latest/scale-to-width-down/300?cb=20261019124549",
   "full": "https://static.wikia.nocookie.net/hotwheels/images/c/c0/HoFCoupe.jpg/revision/latest?cb=20261019124549"
- },
- "BarrichelloF2004.jpg": {
-  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/2/20/BarrichelloF2004.jpg/revision/latest/scale-to-width-down/300?cb=20261019124611",
-  "full": "https://static.wikia.nocookie.net/hotwheels/images/2/20/BarrichelloF2004.jpg/revision/latest?cb=20261019124611"
  },
  "GazellaGTTH.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/3/33/GazellaGTTH.jpg/revision/latest/scale-to-width-down/300?cb=20261104151819",
@@ -7182,10 +7182,6 @@
  "CadillacCTS.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/0/03/CadillacCTS.jpg/revision/latest/scale-to-width-down/300?cb=20261104152941",
   "full": "https://static.wikia.nocookie.net/hotwheels/images/0/03/CadillacCTS.jpg/revision/latest?cb=20261104152941"
- },
- "CrocRod.jpg": {
-  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/0/03/CrocRod.jpg/revision/latest/scale-to-width-down/300?cb=20261104153059",
-  "full": "https://static.wikia.nocookie.net/hotwheels/images/0/03/CrocRod.jpg/revision/latest?cb=20261104153059"
  },
  "AARCuda2026.png": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/f/f6/AARCuda2026.png/revision/latest/scale-to-width-down/300?cb=20261107170001",
@@ -7271,9 +7267,9 @@
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/a/a4/HoFCelero.jpg/revision/latest/scale-to-width-down/300?cb=20261217120146",
   "full": "https://static.wikia.nocookie.net/hotwheels/images/a/a4/HoFCelero.jpg/revision/latest?cb=20261217120146"
  },
- "KITTSPM.jpg": {
-  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/5/5a/KITTSPM.jpg/revision/latest/scale-to-width-down/300?cb=20220311075259",
-  "full": "https://static.wikia.nocookie.net/hotwheels/images/5/5a/KITTSPM.jpg/revision/latest?cb=20220311075259"
+ "Nissan Skyline HT 2000GT-X 2026 Regular TH JJM13.jpg": {
+  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/b/b5/Nissan_Skyline_HT_2000GT-X_2026_Regular_TH_JJM13.jpg/revision/latest/scale-to-width-down/300?cb=20261223044132",
+  "full": "https://static.wikia.nocookie.net/hotwheels/images/b/b5/Nissan_Skyline_HT_2000GT-X_2026_Regular_TH_JJM13.jpg/revision/latest?cb=20261223044132"
  },
  "Lincoln TH 2027.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/c/c3/Lincoln_TH_2027.jpg/revision/latest/scale-to-width-down/300?cb=20260901154740",
@@ -7282,6 +7278,14 @@
  "JPD27 $TH BEAMER c.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/c/cc/JPD27_%24TH_BEAMER_c.jpg/revision/latest/scale-to-width-down/300?cb=20260922094135",
   "full": "https://static.wikia.nocookie.net/hotwheels/images/c/cc/JPD27_%24TH_BEAMER_c.jpg/revision/latest?cb=20260922094135"
+ },
+ "Ferrari308GTS.jpg": {
+  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/9/94/Ferrari308GTS.jpg/revision/latest/scale-to-width-down/300?cb=20260926122327",
+  "full": "https://static.wikia.nocookie.net/hotwheels/images/9/94/Ferrari308GTS.jpg/revision/latest?cb=20260926122327"
+ },
+ "BarrichelloF2004.jpg": {
+  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/2/20/BarrichelloF2004.jpg/revision/latest/scale-to-width-down/300?cb=20261019124611",
+  "full": "https://static.wikia.nocookie.net/hotwheels/images/2/20/BarrichelloF2004.jpg/revision/latest?cb=20261019124611"
  },
  "DeltaXS.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/e/e3/DeltaXS.jpg/revision/latest/scale-to-width-down/300?cb=20261019124644",
@@ -7298,6 +7302,10 @@
  "1976VolkswagenGolf.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/2/29/1976VolkswagenGolf.jpg/revision/latest/scale-to-width-down/300?cb=20261019124931",
   "full": "https://static.wikia.nocookie.net/hotwheels/images/2/29/1976VolkswagenGolf.jpg/revision/latest?cb=20261019124931"
+ },
+ "CrocRod.jpg": {
+  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/0/03/CrocRod.jpg/revision/latest/scale-to-width-down/300?cb=20261104153059",
+  "full": "https://static.wikia.nocookie.net/hotwheels/images/0/03/CrocRod.jpg/revision/latest?cb=20261104153059"
  },
  "2027BuzzBomb.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/6/6f/2027BuzzBomb.jpg/revision/latest/scale-to-width-down/300?cb=20261104153144",
@@ -7439,10 +7447,6 @@
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/1/19/TycoTurboHopper.jpg/revision/latest/scale-to-width-down/300?cb=20261214120514",
   "full": "https://static.wikia.nocookie.net/hotwheels/images/1/19/TycoTurboHopper.jpg/revision/latest?cb=20261214120514"
  },
- "1999MazdaRX-7Drift.jpg": {
-  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/9/9f/1999MazdaRX-7Drift.jpg/revision/latest/scale-to-width-down/300?cb=20261214120533",
-  "full": "https://static.wikia.nocookie.net/hotwheels/images/9/9f/1999MazdaRX-7Drift.jpg/revision/latest?cb=20261214120533"
- },
  "LimeCinque.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/7/73/LimeCinque.jpg/revision/latest/scale-to-width-down/300?cb=20261216152340",
   "full": "https://static.wikia.nocookie.net/hotwheels/images/7/73/LimeCinque.jpg/revision/latest?cb=20261216152340"
@@ -7467,9 +7471,9 @@
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/0/04/2015Silverado.jpg/revision/latest/scale-to-width-down/300?cb=20261216152609",
   "full": "https://static.wikia.nocookie.net/hotwheels/images/0/04/2015Silverado.jpg/revision/latest?cb=20261216152609"
  },
- "1972ChevroletLUV.jpg": {
-  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/d/d1/1972ChevroletLUV.jpg/revision/latest/scale-to-width-down/300?cb=20261216152631",
-  "full": "https://static.wikia.nocookie.net/hotwheels/images/d/d1/1972ChevroletLUV.jpg/revision/latest?cb=20261216152631"
+ "KITTSPM.jpg": {
+  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/5/5a/KITTSPM.jpg/revision/latest/scale-to-width-down/300?cb=20220311075259",
+  "full": "https://static.wikia.nocookie.net/hotwheels/images/5/5a/KITTSPM.jpg/revision/latest?cb=20220311075259"
  },
  "JPD27 $TH ShortCard LC-us r1.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/c/cd/JPD27_%24TH_ShortCard_LC-us_r1.jpg/revision/latest/scale-to-width-down/300?cb=20260922091958",
@@ -7483,6 +7487,10 @@
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/8/8e/2027_STH_Aston_Martin_DB5_Safari_Edition.jpg/revision/latest/scale-to-width-down/300?cb=20261210040712",
   "full": "https://static.wikia.nocookie.net/hotwheels/images/8/8e/2027_STH_Aston_Martin_DB5_Safari_Edition.jpg/revision/latest?cb=20261210040712"
  },
+ "1999MazdaRX-7Drift.jpg": {
+  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/9/9f/1999MazdaRX-7Drift.jpg/revision/latest/scale-to-width-down/300?cb=20261214120533",
+  "full": "https://static.wikia.nocookie.net/hotwheels/images/9/9f/1999MazdaRX-7Drift.jpg/revision/latest?cb=20261214120533"
+ },
  "StartingBloc.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/b/b8/StartingBloc.jpg/revision/latest/scale-to-width-down/300?cb=20261214120644",
   "full": "https://static.wikia.nocookie.net/hotwheels/images/b/b8/StartingBloc.jpg/revision/latest?cb=20261214120644"
@@ -7494,6 +7502,10 @@
  "2009Corvette.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/2/2c/2009Corvette.jpg/revision/latest/scale-to-width-down/300?cb=20261214120814",
   "full": "https://static.wikia.nocookie.net/hotwheels/images/2/2c/2009Corvette.jpg/revision/latest?cb=20261214120814"
+ },
+ "1972ChevroletLUV.jpg": {
+  "thumb": "https://static.wikia.nocookie.net/hotwheels/images/d/d1/1972ChevroletLUV.jpg/revision/latest/scale-to-width-down/300?cb=20261216152631",
+  "full": "https://static.wikia.nocookie.net/hotwheels/images/d/d1/1972ChevroletLUV.jpg/revision/latest?cb=20261216152631"
  },
  "KrangOne.jpg": {
   "thumb": "https://static.wikia.nocookie.net/hotwheels/images/6/6d/KrangOne.jpg/revision/latest/scale-to-width-down/300?cb=20261216152739",

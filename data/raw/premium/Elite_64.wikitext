@@ -325,7 +325,7 @@
 |Mod Shop
 |[['24 Jeep Gladiator]]
 |''Granite Crystal Metallic''
-|Production code(s): 1705EAA, 1765EAA, 1785EAA, 1975EAA, 2125EAA
+|Production code(s): 1705EAA, 1765EAA, 1775EAA, 1785EAA, 1975EAA, 2125EAA
 |[[File:2024JeepGladiator.jpg|100px]]
 |[[File:Elite 64 Mod Shop 2026 24 Jeep Gladiator China HWR96 Box Angled.jpg|100px]]
 |-
