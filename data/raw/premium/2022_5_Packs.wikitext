@@ -1,0 +1,140 @@
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid;  " |'''Package #'''
+! style="border-style: none none solid solid;  " | '''Year'''
+! style="border-style: none none solid solid;  " |'''Name''' 
+! style="border-style: none none solid solid;  " |'''Vehicles''' 
+! style="border-style: none none solid solid;  " |'''Notes'''
+! style="border-style: none none solid solid;  " |'''Photo'''
+|-
+|HFV78
+|2022
+|[[HW Sports 5-Pack (2022)|HW Sports]]
+|[[Skate Grom]] / [[Subaru BRAT]] / [[Tour de Fast]] / [[Rockster]] / [[Quad Rod (2017)|Quad Rod]]
+|
+|[[File:HW Sports 5-Pack 2022 24.jpg|75px]]
+|-
+|HFV79 
+|2022
+|[[Hot Wheels Unleashed 5-Pack|Hot Wheels Unleashed]]
+|[[Bye Focal II]] / [[Night Shifter]] / [[Night Burner]] / [[2-Tuff]] / [[Rip Rod]]
+|
+|[[File:Trackbuilder5pack2021.png|75px]]
+|-
+|HFV80 
+|2022
+|[[Motor Show 5-Pack (2022)|Motor Show]]
+|[[Renault Sport R.S. 01]] / [[2013 SRT Viper]] / [[Aston Martin Vulcan]] / [[Jaguar XE SV Project 8]] / [[Lamborghini Sesto Elemento]] 
+|
+|[[File:2022 Motor Show 5-Pack.jpg|75px]]
+|-
+|HFV81
+|2022
+|[[X-Raycers 5-Pack (2022)|X-Raycers]]
+|[[Power Pistons]] / [[Monteracer]] / [[Cloak and Dagger]] / [[Hi-Roller]] / [[Aero Pod]]
+|
+|[[File:520.png|75px]]
+|-
+|HFV82
+|2022 
+|[[HW Legends 5-Pack (2022)|HW Legends]] 
+|[[Deora II]] / [[Loop Coupe]] / [[2 Jet Z|2JetZ]] / [[Custom '71 El Camino]] / [[2013 Hot Wheels Chevy Camaro Special Edition|Chevy Camaro Special Edition]]
+|
+|[[File:2022 Hot Wheels Legends 5-Pack.png|75px]] 
+|-
+|HFV83
+|2022
+|[[HW City 5-Pack (2022-1)|HW City]]
+|[[Island Hopper]] / [[Rally Cat]] / [[Runway Res-Q]] / [[Bread Box]] / [[Solid Muscle]] 
+|
+|[[File:2022HWCITY5PACK.jpg|75px]]
+|-
+|HFV84
+|2022
+|[[Speed Blur 5-Pack (2022)|Speed Blur]]
+|[[Twin Mill Gen-E]] / [['70 Dodge Power Wagon]] / [['15 Ford F-150]] / [[Custom '77 Dodge Van]] / [[HW50 Concept]] 
+|
+|[[File:2022HWSPEEDBLUR5PACK.jpg|75px]]
+|-
+|HFV85
+|2022
+|[[Action 5-Pack (2022)|Action]]
+|[[Hi Beam]] / [[Chill Mill]] / [[GT Hunter]] / [[Grand Cross]] / [[RRRoadster]]
+|
+|[[File:2022 Action HFV85.jpg|75px]]
+|-
+|HFV86
+|2022 
+|[[Demo Destruction 5-Pack (2022)|Demo Destruction]] 
+|[['96 Chevrolet Impala SS|1996 Chevy Impala SS]] / [[Speed Bump]] / [['69 Dodge Coronet Superbee]] / [[Heavy Hitcher]] / [[Enforcer]]
+|
+|[[File:Demo Destruction 5-Pack (2022).jpg|75px]]
+|-
+|HFV87
+|2022
+|[[HW Race Team 5-Pack|HW Race Team]]
+|[['67 Camaro]] / [['99 Ford F-150 SVT Lightning|'99 F-150 SVT Lightning]] / [['70 Plymouth Superbird]] / [[Dirty Outlaw]] / [[Hi-Tech Missile]]
+|
+|[[File:2022 HW Race Team.jpg|75px]]
+|-
+|HFV88<br>HGN22<br>HNB58
+|2022
+|[[The Batman 5-Pack|The Batman]]
+|[['64 Corvette Sting Ray]] / [[Batmobile (2021)|Batmobile]] / [[Burl-Esque]] / [[Classic Nomad]] / [[The Gov'ner]] 
+|
+|[[File:2022 The Batman.jpg|75px]]
+|-
+|HFV89
+|2022
+|[[HW City 5-Pack (2022-2)|HW City]] 
+|[[Backdrafter]] / [[The Haulinator]] / [[Surf 'N Turf]] / [[Total Disposal]] / [[Deora III]]
+|
+|[[File:HW City 5pk 2022-2.jpg|75px]] 
+|-
+|HFV90
+|2022
+|[[HW Exposed Engines 5-Pack (2022)|HW Exposed Engines]]
+|[['64 Nova Wagon Gasser]] / [[Fiat 500C]] / [['68 Corvette - Gas Monkey Garage]] / [[Bone Shaker]] / [[Rigor Motor]]
+|
+|[[File:2022 HW Exposed Engines HFV90.jpg|75px]]
+|-
+|HFV91 
+|2022 
+|[[Street Beasts 5-Pack (2022)|Street Beasts]]
+|[[Hotweiler]] / [[Swamp Buggy]] / [[Knight Draggin']] / [[Croc Rod]] / [[Turbo Rooster]]
+|
+|[[File:Street Beasts 5-Pack.jpg|75px]]
+|-
+|HFV92 
+|2022
+|[[Ford Mustang 5-Pack|Ford Mustang]] 
+|[['62 Ford Mustang Concept]] / [['92 Ford Mustang]] / [[2015 Ford Mustang GT Convertible]] / [['69 Ford Mustang Boss 302]] / [['71 Mustang Mach 1]]
+|
+|[[File:2022 Ford Mustang 5-Pack.jpg|75px]]
+|-
+|HFV93
+|2022
+|[[Nightburnerz 5-Pack (2022)|Nightburnerz]]
+|[[Alpha Pursuit]] / [['89 Mazda Savanna RX-7 FC3S]] / [['98 Honda Prelude]] / [[Datsun 620]] / [[McLaren Speedtail]]
+|
+|[[File:2022 Nightburnerz HFV93.jpg|75px]]
+|-
+|HFV94
+|2022
+|[[HW Horsepower 5-Pack (2022)|HW Horsepower]]
+|[['19 Corvette ZR1 Convertible]] / [[Rodger Dodger 2.0]] / [['17 Ford F-150 Raptor]] / [['70 Dodge Charger R/T]] / [[Nitro Doorslammer]]
+|
+|[[File:2022 - HW Horsepower 5-Pack-sn.jpg|75px]]
+|-
+|DAP03
+|2022
+|[[PTMI 30th 5-Pack|PTMI 30th]]
+|[[Bye Focal II]] / [[Night Shifter]] / [[Night Burner]] / [[2-Tuff]] / [[Rip Rod]]
+|
+|[[File:PTMI 30th 5pk.png|75px]]
+|-
+|}
+
+{{5-Packs}}
+{{DEFAULTSORT:2020s}}
+[[Category:5-Packs]]
+[[Category:2022 Hot Wheels]]

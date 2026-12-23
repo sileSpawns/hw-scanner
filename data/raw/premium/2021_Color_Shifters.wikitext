@@ -1,0 +1,78 @@
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid;" |'''Toy #'''
+! style="border-style: none none solid solid;" |'''Model Name'''
+! style="border-style: none none solid solid;" |'''Cold'''
+! style="border-style: none none solid solid;" |'''Moderate'''
+! style="border-style: none none solid solid;" |'''Warm (Light)'''
+!'''Notes'''
+! style="border-style: none none solid solid;" |'''Cold'''
+! style="border-style: none none solid solid;" |'''Moderate'''
+! style="border-style: none none solid solid;" |'''Warm'''
+|-
+|BHR52
+|[[Purple Passion]]
+|Metallic Purple
+|N/A
+|Metallic Sky Blue 
+|Date Code(s):
+|[[File:140216_0005.jpg|100px]]
+| N/A
+|[[File:140216_0002.jpg|100px]]
+|-
+|BHR37
+|[[2006 Dodge Viper Coupe|Dodge Viper]]
+|Green
+|Teal (Cold Moderate)/Yellow (Warm Moderate)
+|White
+|Date Code(s):
+|[[File:Viper Cold.jpg|100px|center]]
+|[[File:Viper Moderate .jpg|100px|center]]
+|[[File:Viper Warm.jpg|100px|center]]
+|-
+|BHR51
+|[[Scion xB]]
+|
+|
+|
+|Date Code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|CFM40
+|[[2008 Lancer Evolution|Mitsubishi Lancer Evolution]] 
+|Brown 
+|Green
+|Yellow
+|Date Code(s):
+|[[File:LancerEvolutionCold.jpg|center|100px]]
+|[[File:LancerEvolutionModerate.jpg|center|100px]]
+|[[File:6A1F1BCC-A5F8-4413-9D8D-BA261A63F878.jpg|center|100px]]
+|-
+|BHR40
+|[[Volkswagen Drag Bus]]
+|Green
+|N/A
+|White
+|Date Code(s):
+|[[File:Volkswagen Drag Bus-2014 Color Shifters (Cold).jpg|center|100px]]
+|N/A
+|[[File:Hot Wheels 2021 Drag Bus Color Shifters white.jpg|center|100px]]
+|-
+|BHR59
+|[[Volkswagen Beetle ('Tooned)|Volkswagen Beetle]]
+|Blue
+|N/A
+|White
+|Date Code(s):
+|[[File:Tooned VW Bug-2014 Color Shifters(Warm).jpg|center|100px]]
+|N/A
+|[[File:Tooned VW Bug-2014 Color Shifters(Cold).jpg|center|100px]]
+|}
+
+{{ColorShifters}}
+{{DEFAULTSORT:2020s}}
+[[Category:Color Shifters]]
+[[Category:Color Shifters by Year]]
+[[Category:2021 Hot Wheels]]
+[[Category:Hot Wheels by Series]]

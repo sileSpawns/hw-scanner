@@ -1,0 +1,173 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Driver'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JBM09
+|[[Alpine A524|BWT Alpine F1 Team - A524 (#31)]]
+|[[wikipedia:Esteban Ocon|Esteban Ocon]]
+|[[RRPPZ]]
+|Stand code(s): U13A
+|[[File:A524OCO.jpg|center|100px]]
+|[[File:Formula One Collection 2025 BWT Alpine F1 Team - A524 (31) Thailand JBM09.jpg|center|100px]]
+|-
+|JBM10
+|[[Haas VF-24|MoneyGram Haas F1 Team - VF-24 (#20)]]
+|[[wikipedia:Kevin Magnussen|Kevin Magnussen]]
+|[[RRPPZ]]
+|Stand code(s): U14A, U22A
+|[[File:VF-24MAG.jpg|center|100px]]
+|[[File:Formula One Collection 2025 MoneyGram Haas F1 Team - VF-24 (20) Thailand JBM10.jpg|center|100px]]
+|-
+|JBM12
+|[[Red Bull RB20|Oracle Red Bull Racing - RB20 (#1)]]
+|[[wikipedia:Max Verstappen|Max Verstappen]]
+|[[RRPPZ]]
+|Stand code(s): U13A, U31A
+|[[File:RB20VER.jpg|center|100px]]
+|[[File:Formula One Collection 2025 Oracle Red Bull Racing - RB20 (1) Thailand JBM12.jpg|center|100px]]
+|-
+|JBM19
+|[[Red Bull RB20|Oracle Red Bull Racing - RB20 (#11)]]
+|[[Guest Designers#Sergio Pérez|Sergio Pérez]]
+|[[RRPPZ]]
+|Stand code(s): U15A, U22A
+|[[File:RB20PER.jpg|center|100px]]
+|[[File:Formula One Collection 2025 Oracle Red Bull Racing - RB20 (11) Thailand JBM19.jpg|center|100px]]
+|-
+|JBM21
+|[[Alpine A524|BWT Alpine F1 Team - A524 (#10)]]
+|[[wikipedia:Pierre Gasly|Pierre Gasly]]
+|[[RRPPZ]]
+|[[Base codes|Stand code(s):]] U13A
+|[[File:A524GAS.jpg|center|100px]]
+|[[File:Formula One Collection 2025 BWT Alpine F1 Team - A524 (10) Thailand JBM21.jpg|center|100px]]
+|-
+|JBM22
+|[[Haas VF-24|MoneyGram Haas F1 Team - VF-24 (#27)]]
+|[[wikipedia:Nico Hülkenberg|Nico Hülkenberg]]
+|[[RRPPZ]]
+|Stand code(s): U14A, U22A
+|[[File:VF-24HUL.jpg|center|100px]]
+|[[File:Formula One Collection 2025 MoneyGram Haas F1 Team - VF-24 (27) Thailand JBM22.jpg|center|100px]]
+|-
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Driver'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JBM11
+|[[McLaren MCL38|McLaren Formula 1 Team (#4)]]
+|[[wikipedia:Lando Norris|Lando Norris]]
+|[[RRPPZ]]
+|Stand code(s): U21A, U24A, U27A
+|[[File:MCL38NOR.jpg|center|100px]]
+|[[File:Formula One Collection 2025 McLaren Formula 1 Team (4) Thailand JBM11.jpg|center|100px]]
+|-
+|JBM13
+|[[Sauber C44|KICK Sauber F1 Team (#77)]]
+|[[wikipedia:Valtteri Bottas|Valtteri Bottas]]
+|[[RRPPZ]]
+|Stand code(s): U23A, U24A
+|[[File:C44BOT.jpg|center|100px]]
+|[[File:Formula One Collection 2025 KICK Sauber F1 Team (77) Thailand JBM13.jpg|center|100px]]
+|-
+|JBM15
+|[[Williams FW46|Williams Racing - FW46 (#23)]]
+|[[wikipedia:Alex Albon|Alex Albon]]
+|[[RRPPZ]]
+|Stand code(s): U24A
+|[[File:FW46ALB.jpg|center|100px]]
+|[[File:Formula One Collection 2025 Williams Racing - FW46 (23) Thailand JBM15.jpg|center|100px]]
+|-
+|JBM20
+|[[Williams FW46|Williams Racing - FW46 (#43)]]
+|[[wikipedia:Franco Colapinto|Franco Colapinto]]
+|[[RRPPZ]]
+|Stand code(s): U23A, U25A
+|[[File:FW46COL.jpg|center|100px]]
+|[[File:Formula One Collection 2025 Williams Racing - FW46 (43) Thailand JBM20.jpg|center|100px]]
+|-
+|JBM23
+|[[Sauber C44|KICK Sauber F1 Team (#24)]]
+|[[wikipedia:Zhou Guanyu|Zhou Guanyu]]
+|[[RRPPZ]]
+|Stand code(s): U21A, U25A
+|[[File:C44ZHO.jpg|center|100px]]
+|[[File:Formula One Collection 2025 KICK Sauber F1 Team (24) Thailand JBM23.jpg|center|100px]]
+|-
+|JBM25
+|[[McLaren MCL38|McLaren Formula 1 Team (#81)]]
+|[[wikipedia:Oscar Piastri|Oscar Piastri]]
+|[[RRPPZ]]
+|Stand code(s): U24A
+|[[File:MCL38PIA.jpg|center|100px]]
+|[[File:Formula One Collection 2025 McLaren Formula 1 Team (81) Thailand JBM25.jpg|center|100px]]
+|-
+|}
+
+==Mix 3==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Driver'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JBM14
+|[[VCARB 01|Visa Cash App RB Formula One Team (#22)]]
+|[[wikipedia:Yuki Tsunoda|Yuki Tsunoda]]
+|[[RRPPZ]]
+|Stand code(s): U30A, U32A
+|[[File:VCARB01TSU.jpg|center|100px]]
+|[[File:Formula One Collection 2025 Mix 3 Visa Cash App RB Formula One Team (22) Thailand JBM14.jpg|center|100px]]
+|-
+|JBM16
+|[[Mercedes-AMG W15|Mercedes-AMG PETRONAS Formula One Team (#44)]]
+|[[wikipedia:Lewis Hamilton|Lewis Hamilton]]
+|[[RRPPZ]]
+|Stand code(s): U29A, U32A
+|[[File:W15HAM.jpg|center|100px]]
+|[[File:JBM16 Mercedes-AMG PETRONAS 44 r1.jpg|center|100px]]
+|-
+|JBM18
+|[[Mercedes-AMG W15|Mercedes-AMG PETRONAS Formula One Team (#63)]]
+|[[wikipedia:George Russell (racing driver)|George Russell]]
+|[[RRPPZ]]
+|Stand code(s): U29A, U31A
+|[[File:W15RUS.jpg|center|100px]]
+|[[File:Formula One Collection 2025 Mix 3 Mercedes-AMG Petronas Formula One Team (63) Thailand JBM18.jpg|center|100px]]
+|-
+|JBM24
+|[[VCARB 01|Visa Cash App RB Formula One Team (#30)]]
+|[[wikipedia:Liam Lawson|Liam Lawson]]
+|[[RRPPZ]]
+|Stand code(s): U29A, U30A
+|[[File:VCARB01LAW.jpg|center|100px]]
+|[[File:Formula One Collection 2025 Mix 3 Visa Cash App RB Formula One Team (30) Thailand JBM24.jpg|center|100px]]
+|-
+|}
+
+{{F1}}
+{{DEFAULTSORT:2020s}}
+[[Category:Formula One Collection]]
+[[Category:Formula One Collection by Year]]
+[[Category:2025 Hot Wheels]]
+[[Category:Hot Wheels by Series]]

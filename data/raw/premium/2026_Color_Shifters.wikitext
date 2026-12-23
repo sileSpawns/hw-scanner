@@ -1,0 +1,259 @@
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid;" |'''Toy #'''
+! style="border-style: none none solid solid;" |'''Model Name'''
+! style="border-style: none none solid solid;" |'''Cold'''
+! style="border-style: none none solid solid;" |'''Moderate'''
+! style="border-style: none none solid solid;" |'''Warm'''
+! style="border-style: none none solid solid;" |'''Wheel type'''
+! style="border-style: none none solid solid;" |'''Cold'''
+! style="border-style: none none solid solid;" |'''Moderate'''
+! style="border-style: none none solid solid;" |'''Warm'''
+|-
+|JKP15
+|[[1989 Batmobile|Batmobile]]
+|Black
+|N/A
+|Purple
+|[[AeroDisc]]
+|[[File:2026 Color Shifters Batmobile Black.JPG|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:PurpleKeatonBatmobile.jpg|center|100px]]
+|-
+|JKP16
+|[[Fangula]]
+|Black
+|N/A
+|Violet
+|[[5SP]]/[[SK5SP]]
+|[[File:2026 Color Shifters Monster High Fangula.jpg|center|100px]]
+|[[File:2026 Color Shifters Monster High Fangula.jpg|center|100px]]
+|[[File:MHFangula.jpg|center|100px]]
+|-
+|JKP17
+|[[Baja Truck]]
+|Blue
+|N/A
+|Yellow
+|[[BLOR]]
+|[[File:Color Shifters 2026 Baja Truck Thailand JKP17.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:ESMSBajaTruck.jpg|center|100px]]
+|-
+|JKP18
+|[[Lolux]]
+|Red
+|N/A
+|Yellow
+|[[10SP]]/[[DD8]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:ToyotaLolux.jpg|center|100px]]
+|-
+|JKP19
+|[[Donut Drifter]]
+|Pink
+|N/A
+|Off-white
+|[[5SP]]
+|[[File:JKP19 Donut Drifter Co1.jpg|center|100px]]
+|[[File:JKP19 Donut Drifter r1.jpg|center|100px]]
+|[[File:JKP19 Donut Drifter Wo1.jpg|center|100px]]
+|-
+|JKP20
+|[[GT-Scorcher]]
+|Black
+|N/A
+|Blue
+|[[AeroDisc]]/[[10SP]]
+|[[File:JKP20 kalt.jpg|center|100x100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:CSGT-Scorcher.jpg|center|100px]]
+|-
+|JKP21
+|[[Layin' Lowrider]]
+|Green
+|N/A
+|Yellow
+|[[5SP]]
+|[[File:Image Not Available.jpg|center|100px]]
+|N/A
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JKP22
+|[[Tooned Twin Mill]]
+|Black
+|N/A
+|Blue
+|[[5SP]]/[[Micro5SP]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:8BallTwinMill.jpg|center|100px]]
+|-
+|JKP23
+|[[Street Wiener]]
+|Green
+|N/A
+|Gray
+|[[5SP]]
+|[[File:Image Not Available.jpg|center|100px]]
+|N/A
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JKP24
+|[[Track Dwagon]]
+|Green
+|N/A
+|White
+|[[AeroDisc]]/[[DD8]]
+|[[File:Image Not Available.jpg|center|100px]]
+|N/A
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JKP25
+|[[VW Bug|Volkswagen Beetle - Bumblebee]]
+|Blue
+|Green
+|Yellow
+|[[DD8]]
+|[[File:Hot-Wheels-x-Transformers-Color-Shifters-Bumblebee-Cold.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Hot-Wheels-x-Transformers-Color-Shifters-Bumblebee-Hot.jpg|center|100px]]
+|-
+|JKP26
+|[[Track Manga]]
+|Indigo
+|N/A
+|Lavender
+|[[LW]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:ColorManga.jpg|center|100px]]
+|-
+|JKP27
+|[[Mighty K]]
+|Purple
+|Dark Blue
+|Gray
+|[[Micro5SP]]
+|[[File:Mighty K JKP27 Cold.png|center|100px]]
+|[[File:Mighty K JKP27 Mid.png|center|100px]]
+|[[File:Mighty K JKP27 Warm.png|center|100px]]
+|-
+|JKP28 
+|[[Zombot]]
+|Red
+|N/A
+|Yellow
+|[[5SP]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:CSZombot.jpg|center|100px]]
+|-
+|JKP29
+|[[Group C Fantasy]]
+|Green
+|N/A
+|Orange
+|[[AeroDisc]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:CastrotechGroupC.jpg|center|100px]]
+|-
+|JMK07
+|[[4ward Speed]]
+|Green
+|N/A
+|Yellow
+|[[TRAP5]]
+|[[File:4ward-Speed-Color-Reveal-2025-Cold.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:HWFanCar.jpg|center|100px]]
+|-
+|JMK08
+|[[Blade Raider]]
+|Black
+|N/A
+|Red
+|[[OR6SP]]
+|[[File:Blade Raider JMK08 Cold.png|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:ColorRaider.jpg|center|100px]]
+|-
+|JMK09
+|[[Shark Hammer 2.0]]
+|Black
+|N/A
+|Lavender
+|[[PR5]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:SharkHammer.jpg|center|100px]]
+|-
+|JMK10
+|[[Jester]]
+|Black
+|N/A
+|Green
+|[[5SP]]
+|[[File:Image Not Available.jpg|center|100px]]
+|N/A
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JMK11
+|[[Futurismo]]
+|Purple
+|N/A
+|Pink
+|[[RA6]]
+|[[File:2023ColorRevealFuturismoCold.jpg|center|100px]]
+|N/A
+|[[File:2023ColorRevealFuturismoWarm.jpg|center|100px]]
+|-
+|JCM33
+|[['07 Ford Mustang|Ford Mustang]]
+|Black
+|Dark Mahogany
+|Yellow
+|[[OH5]]
+|[[File:20241228173628.jpg|center|100px]]
+|[[File:20241228172730.jpg|center|100px]]
+|[[File:20241228172721.jpg|center|100px]]
+|-
+|JCM34
+|[[GT Hunter]]
+|Black
+|N/A
+|Light blue
+|[[PR5]]
+|[[File:Image Not Available.jpg|center|100px]]
+|N/A
+|[[File:2026 Color Shifters GT Hunter.png|center|100px]]
+|-
+|JCM36
+|[[Porsche 911 GT3 Cup]]
+|Black
+|Plum
+|Red
+|[[LW]]
+|[[File:2025 CS GT3 Cup o1aM.jpg|center|100px]]
+|[[File:20250522015335.jpg|center|100px]]
+|[[File:CS 911.jpg|center|100px]]
+|-
+|JCM38
+|[[Nissan Skyline GT-R (R32)]]
+|Black
+|N/A
+|Red
+|[[PR5]]
+|[[File:Plumskyline.jpg|center|100px]]
+|N/A
+|[[File:1751127876709.jpg|center|100px]]
+|-
+|}
+
+{{ColorShifters}}
+{{DEFAULTSORT:2020s}}
+[[Category:Color Shifters]]
+[[Category:Color Shifters by Year]]
+[[Category:2026 Hot Wheels]]
+[[Category:Hot Wheels by Series]]

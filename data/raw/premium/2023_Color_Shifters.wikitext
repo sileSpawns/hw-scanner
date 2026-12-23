@@ -1,0 +1,169 @@
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid;" |'''Toy #'''
+! style="border-style: none none solid solid;" |'''Model Name'''
+! style="border-style: none none solid solid;" |'''Cold'''
+! style="border-style: none none solid solid;" |'''Warm (Light)'''
+!'''Notes'''
+! style="border-style: none none solid solid;" |'''Cold'''
+! style="border-style: none none solid solid;" |'''Warm'''
+|-
+|BHR19
+|[[Super Stinger]]
+|Black
+|Green
+|Base code(s):
+|[[File:HW_CS_Super_Stinger_by_SPOCHANNEL.png|107x107px]]
+|[[File:SuperStinger2018ColorShifters.jpg|center|100px]]
+|-
+|BHR20
+|[['11 Dodge Charger R/T]]
+|Red
+|Yellow
+|Base code(s):
+|[[File:40119204146.jpg|center|100px]]
+|[[File:0240119204151.jpg|center|100px]]
+|-
+|BHR31
+|[[Fish'd & Chip'd]]
+|Dark Blue
+|Yellow
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|BHR41
+|[['57 Chevy]]
+|Black
+|White
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|BHR52
+|[[Purple Passion]]
+|Metallic Purple
+|Metallic Sky Blue
+|Base code(s):
+|[[File:140216_0005.jpg|center|100px]]
+|[[File:140216_0002.jpg|center|100px]]
+|-
+|BHR53
+|[['64 Pontiac GTO]]
+|Black
+|Green
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|CFM28
+|[[Baja Bone Shaker]]
+|Frost Blue
+|Gray
+|Base code(s):
+|[[File:Baja_Bone_Shaker2._Color_Shifters_2020.jpg|center|100px]]
+|[[File:19205350.jpg|center|100px]]
+|-
+|CFM39
+|[[Blvd. Bruiser]]
+|Black
+|Aqua
+|Base code(s):
+|[[File:10143.png|center|100px]]
+|[[File:40119205355.jpg|center|100px]]
+|-
+|CFM51
+|[[Mega-Duty]]
+|Purple
+|Yellow
+|Base code(s):
+|[[File:Image_Not_Available.jpg|center|100px]]
+|[[File:0240119205413.jpg|center|100px]]
+|-
+|DNN10
+|[[Nitro Doorslammer]]
+|Dark Green
+|Yellow
+|Base code(s):
+|[[File:2020NitroDoorslammerColorshiftersCold.jpg|center|100px]]
+|[[File:2020NitroDoorslammerColorshiftersWarm.jpg|center|100px]]
+|-
+|GBF22
+|[[16 Angels]]
+|Black
+|Green
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|GBF23
+|[[Bedlam]]
+|Red
+|Yellow
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|GBF24
+|[[Power Rocket]]
+|Brown
+|Gray
+|Base code(s):
+|[[File:Image_Not_Available.jpg|center|100px]]
+|[[File:20240119205359.jpg|center|100px]]
+|-
+|GBF30
+|[[1989 Batmobile|Batmobile]]
+|Black (Red flames on hood)
+|Black (Flames faded)
+|Base code(s):
+|[[File:Color_Changer_(Wet)_2.jpg|center|100px]]
+|[[File:240119205403.jpg|center|100px]]
+|-
+|GKC16
+|[[Cockney Cab II]]
+|Black
+|Yellow
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|GKC17
+|[[Chicane]]
+|Purple
+|Blue
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|GKC20
+|[[Scorpedo]]
+|Red
+|Orange
+|Base code(s):
+|[[File:Color_Shifters_GKC20_Scorpedo_Red_Orange_open-4.jpg|center|100px]]
+|[[File:Color_Shifters_GKC20_Scorpedo_Red_Orange_ref-1.jpg|center|100px]]
+|-
+|GKC21
+|[[Mig Rig]]
+|Dark Green
+|White
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|GVL70
+|[[Mini Cooper]]
+|Dark Green
+|Yellow
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+{{ColorShifters}}
+{{DEFAULTSORT:2020s}}
+[[Category:Color Shifters]]
+[[Category:Color Shifters by Year]]
+[[Category:2023 Hot Wheels]]
+[[Category:Hot Wheels by Series]]

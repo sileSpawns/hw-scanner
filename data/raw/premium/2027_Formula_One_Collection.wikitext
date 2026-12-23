@@ -1,0 +1,242 @@
+==Singles==
+===Mix 1===
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Driver'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JTK00
+|[[Alpine A526|BWT Alpine Formula One Team A526, Pierre Gasly, #10]]
+|[[wikipedia:Pierre Gasly|Pierre Gasly]]
+|[[RRF1]]
+|Stand code(s): V42A
+|[[File:A526GAS.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTK01
+|[[Mercedes-AMG F1 W17|Mercedes-AMG PETRONAS Formula 1 Team W17, George Russell, #63]]
+|[[wikipedia:George Russell (racing driver)|George Russell]]
+|[[RRF1]]
+|Stand code(s): V42A
+|[[File:W17RUS.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTK02
+|[[ORBR RB22|Oracle Red Bull Racing RB22, Max Verstappen, #3]]
+|[[wikipedia:Max Verstappen|Max Verstappen]]
+|[[RRF1]]
+|Stand code(s): V42A
+|[[File:RB22VER.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTK03
+|[[Haas VF-26|TGR Haas F1 Team VF26, Esteban Ocon, #31]]
+|[[wikipedia:Esteban Ocon|Esteban Ocon]]
+|[[RRF1]]
+|Stand code(s): V42A
+|[[File:VF-26OCO.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+===Mix 2===
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Driver'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JTK04
+|[[Audi R26|Audi Revolut F1 Team R26, Gabriel Bortoleto, #5]]
+|[[wikipedia:Gabriel Bortoleto|Gabriel Bortoleto]]
+|[[RRF1]]
+|Stand code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTK06
+|[[McLaren MCL40|McLaren Mastercard Formula 1 Team MCL40, Lando Norris, #1]]
+|[[wikipedia:Lando Norris|Lando Norris]]
+|[[RRF1]]
+|Stand code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTK07
+|[[VCARB 03|Visa Cash App Racing Bulls Formula One Team VCARB03, Liam Lawson, #30]]
+|[[wikipedia:Liam Lawson|Liam Lawson]]
+|[[RRF1]]
+|Stand code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTK10
+|[[Cadillac MAC-26|Cadillac Formula 1 Team MAC-26, Sergio Pérez, #11]]
+|[[Guest Designers#Sergio Pérez|Sergio Pérez]]
+|[[RRF1]]
+|Stand code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+===Future===
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Driver'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JTK08
+|[[Williams FW48|Atlassian Williams F1 Team FW48, Alex Albon, #23]]
+|[[wikipedia:Alex Albon|Alex Albon]]
+|[[RRF1]]
+|Stand code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTK09
+|[[Aston Martin AMR26|Aston Martin Aramco Formula One Team AMR26, Fernando Alonso, #14]]
+|[[wikipedia:Fernando Alonso|Fernando Alonso]]
+|[[RRF1]]
+|Stand code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTK11
+|[[Ferrari SF-26|Scuderia Ferrari HP SF-26, Lewis Hamilton, #44]]
+|[[wikipedia:Lewis Hamilton|Lewis Hamilton]]
+|[[RRF1]]
+|Stand code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTK13
+|[[Ferrari SF-26|Scuderia Ferrari HP SF-26, Charles Leclerc, #16]]
+|[[wikipedia:Charles Leclerc|Charles Leclerc]]
+|[[RRF1]]
+|Stand code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTK14
+|[[Mercedes-AMG F1 W17|Mercedes-AMG PETRONAS Formula 1 Team W17, Kimi Antonelli, #12]]
+|[[wikipedia:Kimi Antonelli (racing driver)|Kimi Antonelli]]
+|[[RRF1]]
+|Stand code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTK15
+|[[Alpine A526|BWT Alpine Formula One Team A526, Franco Colapinto, #43]]
+|[[wikipedia:Franco Colapinto|Franco Colapinto]]
+|[[RRF1]]
+|Stand code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTK16
+|[[Cadillac MAC-26|Cadillac Formula 1 Team MAC-26, Valtteri Bottas, #77]]
+|[[wikipedia:Valtteri Bottas|Valtteri Bottas]]
+|[[RRF1]]
+|Stand code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTK17
+|[[Audi R26|Audi Revolut F1 Team R26, Nico Hülkenberg, #27]]
+|[[wikipedia:Nico Hülkenberg|Nico Hülkenberg]]
+|[[RRF1]]
+|Stand code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTK19
+|[[McLaren MCL40|McLaren Mastercard Formula 1 Team MCL40, Oscar Piastri, #81]]
+|[[wikipedia:Oscar Piastri|Oscar Piastri]]
+|[[RRF1]]
+|Stand code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTK20
+|[[ORBR RB22|Oracle Red Bull Racing RB22, Isack Hadjar, #6]]
+|[[wikipedia:Isack Hadjar|Isack Hadjar]]
+|[[RRF1]]
+|Stand code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTK21
+|[[VCARB 03|Visa Cash App Racing Bulls Formula One Team VCARB03, Arvid Lindblad, #41]]
+|[[wikipedia:Arvid Lindblad|Arvid Lindblad]]
+|[[RRF1]]
+|Stand code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTK22
+|[[Haas VF-26|TGR Haas F1 Team VF26, Oliver Bearman, #87]]
+|[[wikipedia:Oliver Bearman|Ollie Bearman]]
+|[[RRF1]]
+|Stand code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTK23
+|[[Aston Martin AMR26|Aston Martin Aramco Formula One Team AMR26, Lance Stroll, #18]]
+|[[wikipedia:Lance Stroll|Lance Stroll]]
+|[[RRF1]]
+|Stand code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTK24
+|[[Williams FW48|Atlassian Williams F1 Team FW48, Carlos Sainz, #55]]
+|[[wikipedia:Carlos Sainz Jr.|Carlos Sainz Jr.]]
+|[[RRF1]]
+|Stand code(s): 
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+==F1 Season Display Set==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Cover'''
+! style="border-style: none none solid solid" |'''Inside Cover'''
+! style="border-style: none none solid solid" |'''Display'''
+! style="border-style: none none solid solid" |'''Back'''
+|-
+|JRB41
+|
+|[[File:Image Not Available.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|}
+==Gallery==
+<gallery>
+2027 Formula One Collection MC.gif
+</gallery>
+{{F1}}
+{{DEFAULTSORT:2020s}}
+[[Category:Formula One Collection]]
+[[Category:Formula One Collection by Year]]
+[[Category:2026 Hot Wheels]]
+[[Category:Hot Wheels by Series]]

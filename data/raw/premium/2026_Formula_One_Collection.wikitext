@@ -1,0 +1,331 @@
+==Singles==
+===Mix 1===
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Driver'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JKD78
+|[[Haas VF-25|MoneyGram Haas F1 Team (#31)]]
+|[[wikipedia:Esteban Ocon|Esteban Ocon]]
+|[[RRPPZ]]
+|[[Base codes|Stand code(s):]] U43A
+|[[File:VF-25OCO.jpg|center|100px]]
+|[[File:JKD78.jpg|center|100px]]
+|-
+|JKD79
+|[[VCARB 02|Visa Cash App Racing Bulls Formula One Team (#30)]]
+|[[wikipedia:Liam Lawson|Liam Lawson]]
+|[[RRPPZ]]
+|Stand code(s): U43A
+|[[File:VCARB02LAW.jpg|center|100px]]
+|[[File:JKD79.jpg|center|100px]]
+|-
+|JKD80
+|[[Mercedes-AMG F1 W16|Mercedes-AMG PETRONAS Formula One Team (#63)]]
+|[[wikipedia:George Russell (racing driver)|George Russell]]
+|[[RRPPZ]]
+|Stand code(s): U42A
+|[[File:W16RUS.jpg|center|100px]]
+|[[File:JKD80.jpg|center|100px]]
+|-
+|JKD81
+|[[McLaren MCL39|McLaren Formula 1 Team (#81)]]
+|[[wikipedia:Oscar Piastri|Oscar Piastri]]
+|[[RRPPZ]]
+|Stand code(s): U43A
+|[[File:MCL39PIA.jpg|center|100px]]
+|[[File:JKD81.jpg|center|100px]]
+|-
+|JKD88
+|[[McLaren MCL39|McLaren Formula 1 Team (#4)]]
+|[[wikipedia:Lando Norris|Lando Norris]]
+|[[RRPPZ]]
+|Stand code(s): U43A
+|[[File:MCL39NOR.jpg|center|100px]]
+|[[File:JKD88.jpg|center|100px]]
+|-
+|}
+
+===Mix 2===
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Driver'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JKD82
+|[[Alpine A525|BWT Alpine Formula One Team (#10)]]
+|[[wikipedia:Pierre Gasly|Pierre Gasly]]
+|[[RRPPZ]]
+|Stand code(s): V05A
+|[[File:A525GAS.jpg|center|100px]]
+|[[File:風火輪 BWT Alpine Formula One Team (-10) 阿爾卑 金標 F1-1.jpg|center|100px]]
+|-
+|JKD83
+|[[ORBR RB21|Oracle Red Bull Racing (#1)]]
+|[[wikipedia:Max Verstappen|Max Verstappen]]
+|[[RRPPZ]]
+|Stand code(s): V05A
+|[[File:RB21VER.jpg|center|100px]]
+|[[File:風火輪 Oracle Red Bull Racing (-1) 紅牛 金標 F1-1.jpg|center|100px]]
+|-
+|JKD84
+|[[Kick Sauber C45|KICK Sauber F1 Team (#27)]]
+|[[wikipedia:Nico Hülkenberg|Nico Hülkenberg]]
+|[[RRPPZ]]
+|Stand code(s): V05A
+|[[File:C45HUL.jpg|center|100px]]
+|[[File:風火輪 KICK Sauber F1 Team (-27) 索伯 金標 F1-1.jpg|center|100px]]
+|-
+|JKD85
+|[[Williams FW47|Atlassian Williams Racing (#55)]]
+|[[wikipedia:Carlos Sainz Jr.|Carlos Sainz Jr.]]
+|[[RRPPZ]]
+|Stand code(s): V05A
+|[[File:FW47SAI.jpg|center|100px]]
+|[[File:風火輪 Atlassian Williams Racing (-55) 威廉斯 金標 F1-1.jpg|center|100px]]
+|-
+|JKD89
+|[[Kick Sauber C45|KICK Sauber F1 Team (#5)]]
+|[[wikipedia:Gabriel Bortoleto|Gabriel Bortoleto]]
+|[[RRPPZ]]
+|Stand code(s): V05A
+|[[File:C45BOR.jpg|center|100px]]
+|[[File:風火輪 KICK Sauber F1 Team (-5) 索伯 金標 F1-1.jpg|center|100px]]
+|-
+|}
+
+===Mix 3===
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Driver'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JKD86
+|[[Ferrari SF-25|Scuderia Ferrari HP (#44)]]
+|[[wikipedia:Lewis Hamilton|Lewis Hamilton]]
+|[[RRPPZ]]
+|Stand code(s): V08A
+|[[File:SF-25HAM.jpg|center|100px]]
+|[[File:風火輪 Scuderia Ferrari HP (44) 法拉利 金標 F1-1.jpg|center|100px]]
+|-
+|JKD87
+|[[Aston Martin AMR25|Aston Martin Aramco Formula One Team (#18)]]
+|[[wikipedia:Lance Stroll|Lance Stroll]]
+|[[RRPPZ]]
+|Stand code(s): V14A
+|[[File:AMR25STR.jpg|center|100px]]
+|[[File:風火輪 Aston Martin Aramco (18) 奧斯頓馬丁 金標 F1-1.jpg|center|100px]]
+|-
+|JKD90
+|[[Haas VF-25|MoneyGram Haas F1 Team (#87)]]
+|[[wikipedia:Oliver Bearman|Ollie Bearman]]
+|[[RRPPZ]]
+|Stand code(s): V14A
+|[[File:VF-25BEA.jpg|center|100px]]
+|[[File:風火輪 MoneyGram Haas F1 Team (87) 哈斯 金標 F1-1.jpg|center|100px]]
+|-
+|JKD91
+|[[VCARB 02|Visa Cash App Racing Bulls Formula One Team (#6)]]
+|[[wikipedia:Isack Hadjar|Isack Hadjar]]
+|[[RRPPZ]]
+|Stand code(s): V14A
+|[[File:VCARB02HAD.jpg|center|100px]]
+|[[File:風火輪 Visa Cash App Racing Bulls (6) 紅牛二隊 金標 F1-1.jpg|center|100px]]
+|-
+|JKD92
+|[[Mercedes-AMG F1 W16|Mercedes-AMG PETRONAS Formula One Team (#12)]]
+|[[wikipedia:Kimi Antonelli|Kimi Antonelli]]
+|[[RRPPZ]]
+|Stand code(s): V14A
+|[[File:W16ANT.jpg|center|100px]]
+|[[File:風火輪 Mercedes-AMG PETRONAS (12) 賓士 金標 F1-1.jpg|center|100px]]
+|-
+|}
+
+===Mix 4===
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Driver'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JKD93
+|[[Ferrari SF-25|Scuderia Ferrari HP (#16)]]
+|[[wikipedia:Charles Leclerc|Charles Leclerc]]
+|[[RRPPZ]]
+|Stand code(s): V26A, V30A
+|[[File:SF-25LEC.jpg|center|100px]]
+|[[File:Ferrari No16 LeClerk 2025Season.jpeg|center|100px]]
+|-
+|JKD94
+|[[Alpine A525|BWT Alpine Formula One Team (#43)]]
+|[[wikipedia:Franco Colapinto|Franco Colapinto]]
+|[[RRPPZ]]
+|Stand code(s): V30A
+|[[File:A525COL.jpg|center|100px]]
+|[[File:風火輪 BWT Alpine 阿爾派車隊 43 Franco Colapinto 科拉平托 2025 金標 F1-1.jpg|center|100px]]
+|-
+|JKD95
+|[[ORBR RB21|Oracle Red Bull Racing (#22)]]
+|[[wikipedia:Yuki Tsunoda|Yuki Tsunoda]]
+|[[RRPPZ]]
+|Stand code(s): V30A
+|[[File:RB21TSU.jpg|center|100px]]
+|[[File:風火輪 Red Bull 紅牛車隊 22 Yuki Tsunoda 角田裕毅 2025 金標 F1-1.jpg|center|100px]]
+|-
+|JKD96
+|[[Williams FW47|Atlassian Williams Racing (#23)]]
+|[[wikipedia:Alex Albon|Alex Albon]]
+|[[RRPPZ]]
+|Stand code(s): V30A
+|[[File:FW47ALB.jpg|center|100px]]
+|[[File:風火輪 Williams 威廉斯車隊 23 Alex Albon 艾爾本 2025 金標 F1-1.jpg|center|100px]]
+|-
+|JKD97
+|[[Aston Martin AMR25|Aston Martin Aramco Formula One Team (#14)]]
+|[[wikipedia:Fernando Alonso|Fernando Alonso]]
+|[[RRPPZ]]
+|Stand code(s): V30A
+|[[File:AMR25ALO.jpg|center|100px]]
+|[[File:風火輪 Aston Martin 阿斯頓馬丁車隊 14 Fernando Alonso 阿隆索 2025 金標 F1-1.jpg|center|100px]]
+|-
+|}
+
+==2-Packs==
+===Mix 1===
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Name'''
+! style="border-style: none none solid solid" |'''Photo'''
+|-
+|JMM91
+|[[McLaren MCL39|McLaren Formula 1 Team]]
+|[[File:FORMULA_1_2025_McLAREN_Team_F1_Lando_Norris_and_Oscar_Piastri_HW_Premium_JMM91.jpg|center|100px]] 
+|-
+|JMM93
+|[[Mercedes-AMG F1 W16|Mercedes-AMG PETRONAS Formula One Team]]
+|[[File:JMM93 Mercedes-AMG PETRONAS 63-12 r1-2.jpg|center|100px]] 
+|-
+|JMM94
+|[[VCARB 02|Visa Cash App Racing Bulls Formula One Team]]
+|[[File:FORMULA_1_2025_Visa_Cash_App_Racing_Bulls_Team_F1_Isack_Hadjar_and_Liam_Lawson_HW_Premium_JMM94.jpg|center|100px]] 
+|-
+|JMM97
+|[[Haas VF-25|MoneyGram Haas F1 Team]]
+|[[File:Image Not Available.jpg|center|100px]] 
+|-
+|}
+
+===Mix 2===
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Name'''
+! style="border-style: none none solid solid" |'''Photo'''
+|-
+|JMM92
+|[[Kick Sauber C45|KICK Sauber F1 Team]]
+|[[File:Image Not Available.jpg|center|100px]] 
+|-
+|JMM95
+|[[Red Bull RB21|Oracle Red Bull Racing]]
+|[[File:Image Not Available.jpg|center|100px]] 
+|-
+|JMM98
+|[[Williams FW47|Atlassian Williams Racing]]
+|[[File:Image Not Available.jpg|center|100px]] 
+|-
+|}
+
+===Mix 3===
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Name'''
+! style="border-style: none none solid solid" |'''Photo'''
+|-
+|JMM96
+|[[Alpine A525|BWT Alpine Formula One Team]]
+|[[File:Image Not Available.jpg|center|100px]] 
+|-
+|JMM99
+|[[Ferrari SF-25|Scuderia Ferrari HP]]
+|[[File:Image Not Available.jpg|center|100px]] 
+|-
+|JMN00
+|[[Aston Martin AMR25|Aston Martin Aramco Formula One Team]]
+|[[File:Image Not Available.jpg|center|100px]] 
+|-
+|}
+
+==Factory Set==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Cover'''
+! style="border-style: none none solid solid" |'''Inside Cover'''
+! style="border-style: none none solid solid" |'''Display'''
+! style="border-style: none none solid solid" |'''Back'''
+|-
+|JRB39
+|
+|[[File:Image Not Available.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|}
+
+==Other==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Casting(s) Included'''
+! style="border-style: none none solid solid" |'''Box'''
+! style="border-style: none none solid solid" |'''Display'''
+|-
+|JRB40
+|Formula One Podium Set
+|[[McLaren MCL39|McLaren Formula 1 Team (#4)]], [[Red Bull RB21|Oracle Red Bull Racing (#1)]], [[McLaren MCL39|McLaren Formula 1 Team (#81)]]
+|[[File:JRB40.jpg|center|100px]] 
+|[[File:Image Not Available.jpg|center|100px]] 
+|}
+
+==Gallery==
+<gallery>
+2026 Formula One Collection.gif
+2026 Formula One Collection 2.gif
+JMM93 Mercedes-AMG PETRONAS 63-12 r1.jpg|JMM93
+JMM93 Mercedes-AMG PETRONAS 63-12 r1L.jpg|JMM93
+JMM93 Mercedes-AMG PETRONAS 63-12 r1Bot.jpg|JMM93
+JMM93 Mercedes-AMG PETRONAS 63-12 rBot.jpg|JMM93
+JMM93 Mercedes-AMG PETRONAS 63-12 r2.jpg|JMM93
+JMM93 Mercedes-AMG PETRONAS 63-12 oDisplayBack.jpg
+JMM93 Mercedes-AMG PETRONAS 63-12 oOnTop.jpg
+JMM93 Mercedes-AMG PETRONAS 63-12 12 o4.jpg|JMM93 '''12 Kimi Antonelli'''<br>[[Mercedes-AMG F1 W16|Mercedes-AMG PETRONAS Formula One Team]]
+JMM93 Mercedes-AMG PETRONAS 63-12 63 o1.jpg|JMM93 '''63 George Russell'''<br>[[Mercedes-AMG F1 W16|Mercedes-AMG PETRONAS Formula One Team]]
+</gallery>
+
+{{F1}}
+{{DEFAULTSORT:2020s}}
+[[Category:Formula One Collection]]
+[[Category:Formula One Collection by Year]]
+[[Category:2026 Hot Wheels]]
+[[Category:Hot Wheels by Series]]

@@ -1,0 +1,70 @@
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid;  " |'''Package #'''
+! style="border-style: none none solid solid;  " |'''Year'''
+! style="border-style: none none solid solid;  " |'''Name'''
+! style="border-style: none none solid solid;  " |'''Vehicles'''
+! style="border-style: none none solid solid;  " |'''Notes'''
+! style="border-style: none none solid solid;  " |'''Photo'''
+|-
+|JTH58
+|2027
+|[[Trophy Case 5-Pack|Trophy Case]]
+|[[Later Crater]] / [[Rally Cat]] / [[Hollowback]] / [[Lightnin' Bug]] / [[Project Speeder]]
+|
+|[[File:Trophy Case 2026.jpg|100px]]
+|-
+|JTH59<br>JVT34
+|2027
+|[[Batman 5-Pack (2027)|Batman]]
+|[[Batman & Robin Batmobile|Batman and Robin Batmobile]] / [[Power Panel]] / [[Muscle Tone]] / [[Batman: Arkham Knight Batmobile]] / [[Boom Box]]
+|
+|[[File:Batman 2027 5-Pack Front.jpg|100px]]
+|-
+|JTH60
+|2027
+|[[Electrorush 5-Pack|Electrorush]]
+|[[Count Muscula]] / [[Sand Burner]] / [[La Fasta]] / [[El Viento]] / [[Baja Bison T5]]
+|
+|[[File:2027 Electrorush 5-Pack.jpg|center|100px]]
+|-
+|JTH61
+|2027
+|[[Quarter Mile Heroes 5-Pack|Quarter Mile Heroes]]
+|[[Supercharged]] / [['86 Ford Thunderbird Pro Stock]] / [[Rockin' Railer]] / [[Custom '42 Jeep CJ-2A|'42 Willys MB Jeep]] / [['64 Dodge 330]]
+|
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTH62
+|2027
+|[[Retro Reboot 5-Pack|Retro Reboot]]
+|[[Formula Flashback]] / [[HW50 Concept]] / [[Max Steel]] / [[2 Jet Z]] / [[Time Tracker]]
+|
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTH63
+|2027
+|[[Camaro 5-Pack (2027)|Camaro]]
+|[[Camaro Z-28|Camaro Z28]] / [['67 Camaro]] / [[2013 Hot Wheels Chevy Camaro Special Edition]] / [['18 Camaro SS]] / [['70 Chevy Camaro RS]]
+|
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTH64
+|2027
+|[[Formula One 5-Pack (2027)|Formula One]]
+|[[Formula 1 (2027)|McLaren Mastercard F1 Team]] / [[Formula 1 (2027)|Mercedes-AMG Petronas Formula One Team]] / [[Formula 1 (2027)|Visa Cash App Racing Bulls Formula One Team]] / [[Formula 1 (2027)|Aston Martin Aramco Formula One Team]] / [[Formula 1 (2027)|TGR Haas F1 Team]]
+|
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JTH65
+|2027
+|[[Mud Studs 5-Pack (2027)|Mud Studs]]
+|[[Sandblaster]] / [[Bull Whip]] / [[Rally Speciale]] / [[Dune Crusher]] / [['20 Jeep Gladiator]]
+|
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+{{5-Packs}}
+{{DEFAULTSORT:2020s}}
+[[Category:5-Packs]]
+[[Category:2027 Hot Wheels]]

@@ -1,0 +1,312 @@
+==Single packs==
+===Mix 1===
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Property'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKB87
+|[[Mickey Mouse (RacerVerse)|Mickey Mouse]]
+|Disney
+|Base code(s): S19
+|[[File:2023-RacerVerse Mickey Mouse HKB87 open-1.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 1 Mickey Mouse Thailand HKB87.jpg|center|100px]]
+|-
+|HKB93
+|[[Mike Wazowski (RacerVerse)|Mike Wazowski]]
+|Pixar
+|Base code(s):
+|[[File:RVMike.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 1 Mike Wazowski Thailand HKB93.jpg|center|100px]]
+|-
+|HKB96
+|[[Spider-Man (RacerVerse)|Spider-Man]]
+|Marvel
+|Base code(s):
+|[[File:RacerVerse HKB96 Spider-Buggy o-1.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 1 Spider-Man Thailand HKB96.jpg|center|100px]]
+|-
+|HKB97
+|[[Black Panther (RacerVerse)|Black Panther]]
+|Marvel
+|Base code(s):
+|[[File:Black Panther Racer Verse.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 1 Black Panther Thailand HKB97.jpg|center|100px]]
+|-
+|HKB99
+|[[Grogu (RacerVerse, 2023)|Grogu]]
+|''Star Wars''
+|Base code(s):
+|[[File:Grogu_Racerverse.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 1 Grogu Thailand HKB99.jpg|center|100px]]
+|-
+|HKC00
+|[[Darth Vader (RacerVerse)|Darth Vader]]
+|''Star Wars''
+|Base code(s):
+|[[File:RVDarth.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 1 Darth Vader Thailand HKC00.jpg|center|100px]]
+|-
+|}
+
+===Mix 2===
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Property'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKB89
+|[[Captain Hook (RacerVerse)|Captain Hook]]
+|Disney
+|Base code(s): S28
+|[[File:2023-RacerVerse HKB89 Captain Hook ref-1.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 2 Captain Hook Thailand HKB89.jpg|center|100px]]
+|-
+|HKB91
+|[[Buzz Lightyear (RacerVerse)|Buzz Lightyear]] 
+|Pixar
+|Base code(s):
+|[[File:Buzz_Lightyear_Racerverse.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 2 Buzz Lightyear Thailand HKB91.jpg|center|100px]]
+|-
+|HKB96
+|[[Spider-Man (RacerVerse)|Spider-Man]]
+|Marvel
+|Base code(s):
+|[[File:RacerVerse HKB96 Spider-Buggy o-1.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 1 Spider-Man Thailand HKB96.jpg|center|100px]]
+|-
+|HKB97
+|[[Black Panther (RacerVerse)|Black Panther]]
+|Marvel
+|Base code(s):
+|[[File:Black Panther Racer Verse.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 1 Black Panther Thailand HKB97.jpg|center|100px]]
+|-
+|HKB99
+|[[Grogu (RacerVerse, 2023)|Grogu]]
+|''Star Wars''
+|Base code(s):
+|[[File:Grogu_Racerverse.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 1 Grogu Thailand HKB99.jpg|center|100px]]
+|-
+|HKB98
+|[[Captain Marvel (RacerVerse)|Captain Marvel]]
+|Marvel
+|Base code(s):
+|[[File:Captain Marvel Racer Verse.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 2 Captain Marvel Thailand HKB98.jpg|center|100px]]
+|-
+|HKC01
+|[[Chewbacca (RacerVerse)|Chewbacca]]
+|''Star Wars''
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 2 Chewbacca Thailand HKC01.jpg|center|100px]]
+|-
+|}
+
+===Mix 3===
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Property'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKB88
+|[[Vanellope]]
+|Disney
+|Base code(s):
+|[[File:2024 Vanellope.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 3 Vanellope Thailand HKB88.jpg|center|100px]]
+|-
+|HKB89
+|[[Captain Hook (RacerVerse)|Captain Hook]]
+|Disney
+|Base code(s): S28
+|[[File:2023-RacerVerse HKB89 Captain Hook ref-1.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 2 Captain Hook Thailand HKB89.jpg|center|100px]]
+|-
+|HKB93
+|[[Mike Wazowski (RacerVerse)|Mike Wazowski]]
+|Pixar
+|Base code(s):
+|[[File:RVMike.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 1 Mike Wazowski Thailand HKB93.jpg|center|100px]]
+|-
+|HKB95
+|[[Iron Man (RacerVerse)|Iron Man]]
+|Marvel
+|Base code(s):
+|[[File:Iron Man Racer Verse.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 3 Iron Man Thailand HKB95.jpg|center|100px]] 
+|-
+|HKC00
+|[[Darth Vader (RacerVerse)|Darth Vader]]
+|''Star Wars''
+|Base code(s):
+|[[File:RVDarth.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 1 Darth Vader Thailand HKC00.jpg|center|100px]]
+|-
+|HKC01
+|[[Chewbacca (RacerVerse)|Chewbacca]]
+|''Star Wars''
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 2 Chewbacca Thailand HKC01.jpg|center|100px]]
+|-
+|HKC06
+|[[Rocket (RacerVerse)|Rocket]]
+|Marvel
+|Base code(s): S30
+|[[File:RVRocket.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 3 Rocket Thailand HKC06.jpg|center|100px]]
+|-
+|}
+
+===Mix 4===
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Property'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKB90 
+|[[Stitch (RacerVerse)|Stitch]]
+|Disney
+|Base code(s):
+|[[File:Stitch RacerVerse.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 4 Stitch Thailand HKB90.jpg|center|100px]]
+|-
+|HKB94
+|[[Mei with Red Panda Ming]]
+|Pixar
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 4 Mei with Red Pand Ming Thailand HKB94.jpg|center|100px]]
+|-
+|HKB95
+|[[Iron Man (RacerVerse)|Iron Man]]
+|Marvel
+|Base code(s):
+|[[File:Iron Man Racer Verse.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 3 Iron Man Thailand HKB95.jpg|center|100px]] 
+|-
+|HKC02
+|[[Ahsoka (RacerVerse)|Ahsoka]]
+|''Star Wars''
+|Base code(s):
+|[[File:Ahsoka_RacerVerse.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 4 Ahsoka Thailand HKC02.jpg|center|100px]]
+|-
+|HKC03
+|[[Jack Skellington (RacerVerse)|Jack Skellington]]
+|Disney
+|Base code(s):
+|[[File:Jack_Skellington_RacerVerse.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 4 Jack Skellington Thailand HKC03.jpg|center|100px]]
+|-
+|HKC05
+|[[Mr. Incredible (RacerVerse)|Mr. Incredible]]
+|Pixar
+|Base code(s):
+|[[File:Mr._Incredible_RacerVerse.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 4 Mr. Incredible Thailand HKC05.jpg|center|100px]]
+|-
+|HKC07
+|[[Luke Skywalker (RacerVerse)|Luke Skywalker]]
+|''Star Wars''
+|Base code(s):
+|[[File:Luke Skywalker RacerVerse car.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 4 Luke Skywalker Thailand HKC07.jpg|center|100px]]
+|-
+|HKC08
+|[[Princess Leia (RacerVerse)|Princess Leia]]
+|''Star Wars''
+|Base code(s):
+|[[File:Princess Leia RacerVerse.jpg|center|100px]]
+|[[File:RacerVerse 2023 Mix 4 Princess Leia Thailand HKC08.jpg|center|100px]]
+|-
+|}
+
+==Multipacks==
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theming'''
+! style="border-style: none none solid solid" |'''Contents'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Set'''
+|-
+|HKD31
+|Disney
+|[[Mickey Mouse (RacerVerse)|Mickey Mouse]], [[Vanellope]], [[Stitch (RacerVerse)|Stitch]], [[Hiro with Baymax]]
+|''First Appearance: Hiro with Baymax''
+|[[File:RacerVerse Disney 4-Pack 2023 Thailand HKD30.jpg|center|100px]]
+|-
+|HPN40
+|Marvel 
+|[[Black Panther (RacerVerse)|Black Panther]], [[Rocket (RacerVerse)|Rocket Raccoon]], [[Captain Marvel (RacerVerse)|Captain Marvel]], [[Captain America (RacerVerse, 2023)|Captain America]], [[Thanos (RacerVerse)|Thanos]]
+|''First Appearance: Captain America & Thanos''
+|[[File:RacerVerse Marvel 5-Pack 2023 Thailand HPN40.jpg|center|100px]]
+|-
+|}
+
+==Track sets==
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Name'''
+! style="border-style: none none solid solid" |'''Contents'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo'''
+|-
+|HPL32
+|[[Grogu's Great Race]]
+|[[Grogu (RacerVerse, 2023)|Grogu]], [[The Mandalorian (RacerVerse)|The Mandalorian]]
+|''First Appearance: The Mandalorian''
+|[[File:HPL32 RacerVerse Grogu's Great Race rC-Both.jpg|center|100px]]<br>[[File:HPL32 RacerVerse Grogu's Great Race r1.jpg|center|100px]]
+|-
+|HPL34
+|[[Spider-Man's Web-Slinging Speedway]]
+|[[Spider-Man (RacerVerse)|Spider-Man]], [[Black Panther (RacerVerse)|Black Panther]]
+|
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+==San Diego Comic-Con==
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Contents'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo'''
+|-
+|HRN24
+|[[Iron Man (RacerVerse)|Iron Man with Blaster Beam]], [[Thanos (RacerVerse)|Thanos with Infinity Gauntlet]]
+|''Battery operated flashing lights''
+|[[File:SDCC 2023 RacerVerse Display Front China HRN24.jpg|center|100px]]
+|-
+|}
+
+<gallery>
+HPL32 RacerVerse Grogu's Great Race r1T.jpg|HPL32
+HPL32 RacerVerse Grogu's Great Race r1L.jpg|HPL32
+HPL32 RacerVerse Grogu's Great Race r1R.jpg|HPL32
+HPL32 RacerVerse Grogu's Great Race r2Bot.jpg|HPL32
+HPL32 RacerVerse Grogu's Great Race r2LR.jpg|HPL32
+HPL32 RacerVerse Grogu's Great Race r2.jpg|HPL32
+</gallery>
+
+{{RacerVerse}}
+{{DEFAULTSORT:2020s}}
+[[Category:Hot Wheels RacerVerse]]
+[[Category:Hot Wheels by Series]]

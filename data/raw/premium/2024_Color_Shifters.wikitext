@@ -1,0 +1,109 @@
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid;" |'''Toy #'''
+! style="border-style: none none solid solid;" |'''Model Name'''
+! style="border-style: none none solid solid;" |'''Cold'''
+! style="border-style: none none solid solid;" |'''Moderate'''
+! style="border-style: none none solid solid;" |'''Warm (Light)'''
+! style="border-style: none none solid solid;" |'''Wheel type'''
+! style="border-style: none none solid solid;" |'''Cold'''
+! style="border-style: none none solid solid;" |'''Moderate'''
+! style="border-style: none none solid solid;" |'''Warm'''
+|-
+|HXH07
+|[[Steer Clear]]
+|Indigo
+|N/A
+|Pink
+|[[DD8]]
+|[[File:Steer Clear - 2023 Color Reveal Mix 2 Cold.jpg|center|100px]]
+|N/A
+|[[File:Steer Clear - 2023 Color Reveal Mix 2 Warm.jpg|center|100px]]
+|-
+|HXH08 
+|[[Retro-Active]]
+|Purple
+|N/A
+|Sky blue
+|[[AeroDisc]]
+|[[File:RetroActive2024ColourShifter Cold.jpeg|center|100px]]
+|N/A
+|[[File:RetroActive2024ColourShifter Warm.jpeg|center|100px]]
+|-
+|HXH09
+|[[Mattel Dream Mobile]]
+|Dark Green
+|N/A
+|Seafoam
+|[[Micro5SP]]
+|[[File:Mattel Dream Mobile - 2023 Color Reveal Mix 2 Cold.jpg|center|100px]]
+|N/A
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|HXH10
+|[[Prototype H-24]]
+|Indigo
+|N/A
+|Hot pink
+|[[OH5]]
+|[[File:Image Not Available.jpg|center|100px]]
+|N/A 
+|[[File:Color Shifters 2024 Prototype H-24 Pink Thailand HXH10.jpg|center|100px]]
+|-
+|HXH11
+|[[Fast FeLion]]
+|Magenta
+|N/A
+|Sky blue
+|[[PR5]]
+|[[File:Image Not Available.jpg|center|100px]]
+|N/A
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|HXH12 
+|[[Futurismo]]
+|Purple
+|N/A
+|Pink
+|[[RA6]]
+|[[File:2023ColorRevealFuturismoCold.jpg|center|100px]]
+|N/A
+|[[File:2023ColorRevealFuturismoWarm.jpg|center|100px]]
+|-
+|HXH13
+|[[Jester]]
+|Green
+|N/A
+|Yellow
+|[[5SP]]
+|[[File:Image Not Available.jpg|center|100px]]
+|N/A
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|HXH14
+|[[Golden Arrow|HW Golden Arrow]]
+|Purple
+|N/A
+|Blue
+|[[RA6]]
+|[[File:Image Not Available.jpg|center|100px]]
+|N/A
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|HXH15
+|[[Urban Agent]]
+|Black
+|N/A
+|Seafoam
+|[[PR5]]
+|[[File:Image Not Available.jpg|center|100px]]
+|N/A
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+{{ColorShifters}}
+{{DEFAULTSORT:2020s}}
+[[Category:Color Shifters]]
+[[Category:Color Shifters by Year]]
+[[Category:2024 Hot Wheels]]
+[[Category:Hot Wheels by Series]]

@@ -1,0 +1,137 @@
+==Mix 1==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JRR34
+|1
+|[[1991 Mazda RX-7 GTO]]
+|White
+|[[RRBB]]
+|''New Casting''<br>Base code(s): V37A, V40A
+|[[File:MazdaRX-7IMSAGTO.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRR44
+|2
+|[[2008 Audi A4 Touring Car]]
+|Black
+|[[RR10SPM]]
+|''Modified casting''<br>Base code(s): V37A, V38A
+|[[File:OliverJarvisA4DTM.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRR48
+|3
+|[[Subaru Impreza WRX]]
+|''WR Blue Mica''
+|[[RR10SPM]]
+|''Modified casting''<br>Base code(s): V37A, V40A
+|[[File:RichardBurnsWRX.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRR45
+|4
+|[[2024 Ford Mustang RTR Spec 5-FD]]
+|Black
+|[[RR5SPM]]/[[MD]]
+|''Modified casting''<br>Base code(s): V40A
+|[[File:BenHobsonMustang.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+==Mix 2==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JRR46
+|5
+|[[Sauber-Mercedes C9]]
+|Silver
+|[[RR6SPM]]
+|''Modified casting''<br>Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JWP67
+|6
+|[[2008 Audi A4 Touring Car]]
+|Black
+|[[RRSPLIT6]]
+|''Modified casting''<br>Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JWP68
+|7
+|[[2024 Ford Mustang RTR Spec 5-FD|2026 Ford Mustang RTR Spec 5-FD]]
+|Black
+|[[RRY7]]/[[MD]]
+|''Modified casting''<br>Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+==Future==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%" "mw-collapsible"
+|-
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Series #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Body Color'''
+! style="border-style: none none solid solid" |'''Wheel Type'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JRR35
+|
+|[['15 Porsche 919 Hybrid]]
+|White
+|[[RRSPLIT6]]
+|''New Casting''<br>Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRR36
+|
+|[['84 Porsche 956]]
+|Yellow
+|[[RRAC]]/[[RRBB]]
+|''New Casting''<br>Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JRR52
+|
+|[[Ferrari 499P]]
+|''Giallo Modena''
+|[[RR10SPM]]
+|''Modified casting''<br>Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+{{RacingCulture}}
+{{DEFAULTSORT:2020s}}
+[[Category:Racing Culture]]
+[[Category:Racing Culture by Year]]
+[[Category:Hot Wheels by Series]]

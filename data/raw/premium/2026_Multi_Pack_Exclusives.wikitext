@@ -1,0 +1,433 @@
+The following vehicles could only be found in [[Multipacks|Multi-Packs]] (3, 8, 10, and 20 Packs) in the year [[2026]]. Toy # goes as the following: 3-packs: K5904, 8-packs: HPV78, 9/10-packs: X6999 & 20-packs: H7045.
+
+Some multi-pack exclusive vehicles use existing tampo designs but were released with different colors and wheels, these vehicles are mixed into the contents of the multi-pack.
+
+In addition to these, four different castings were used in a special section of the multi-pack with a red outline, labeled as 'Exclusive Decoration', and are a brand new tampo scheme. These are each released in two different colors throughout the year.
+
+==Vehicles==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid; background:" |'''Casting Name'''
+! style="border-style: none none solid solid; background:" |'''Color'''
+! style="border-style: none none solid solid; background:" |'''Tampo'''
+! style="border-style: none none solid solid; background:" |'''Wheels'''
+! style="border-style: none none solid solid; background:" |'''Photo'''
+|-
+|[['12 Acura NSX Concept]]
+|Satin Red
+|Detailed headlights & taillights, white Acura logo on front
+|Gray [[LW]]
+|[[File:X6999-nsx-2026.jpg|100px]]
+|-
+|[['14 Corvette Stingray Convertible]]
+|Beige
+|Detailed headlights, red stripes on hood, sides & trunk, white & black stripes, white circle "29", red Hot Wheels logo on sides
+|[[5SP]]
+|[[File:2026-mp Excl '14 Stingray o4.jpg|100px]]
+|-
+|[['15 Jaguar F-Type Project 7]]
+|Green
+|Detailed headlights, white stripe on hood, white roundel and Hot Wheels logo on sides 
+|Gray [[10SP]]
+|[[File:'15 Jaguar F-TYPE Project 7 2026 Multipack Exclusive.jpg|100px]]
+|-
+|[['32 Ford]]
+|Satin Black
+|Black "32 T" on yellow scallop, Ford logo, Hot Wheels logo on rear wings
+|Yellow [[DD8]]
+|[[File:X6999-32ford-2026.jpg|100px]]
+|-
+|[['52 Hudson Hornet]]
+|Orange
+|"817" on hood & sides, "Hudson Hornet", "Hot Wheels Rod Squad", Hot Wheels logo & white stripe on sides
+|[[5SP]]
+|[[File:X6999-hornet-2026.jpg|100px]]
+|-
+|[['64 Corvette Sting Ray]]
+|Red
+|"64" on hood & sides, white stripes on hood & roof, Hot Wheels logo, assorted sponsors & "H/W" on sides
+|[[10SP]]
+|[[File:2026-mp Excl 64 Sting Ray o4.jpg|100px]]
+|-
+|[['65 Pontiac GTO]]
+|Satin Black
+|Red stripes on hood, sides and trunk, white Hot Wheels logo, "CASTROTECH" and "OY" on sides
+|[[5SP]]
+|[[File:2026-mp Excl GTO o4.jpg|100px]]
+|-
+|[['68 Plymouth Barracuda Formula S]]
+|Metalflake Blue
+|White, black & red stripes on hood & sides, black Hot wheels logo & "Plymouth", white "Mopar" & Mopar logo and "Castrotech" on sides
+|Gold [[5SP]]
+|[[File:2026 blue front.jpg|100px]]
+|-
+|[['70 Toyota Celica]]
+|Cream
+|Detailed trim, orange and yellow stripes on hood and sides, black Hot Wheels logo on sides, "KOBASHI" on hood
+|Gold [[DD8]]
+|[[File:2026-mp Excl '70 Celica o4.jpg|100px]]
+|-
+|[['72 Stingray Convertible]]
+|Metalflake Green
+|Detailed taillights and side vent, black Stingray nameplate on sides, black Hot Wheels logo on rear & sides, black "CORVETTE" on rear, white "STINGRAY" on black license plate
+|[[RSW]]
+|[[File:2026-mp Excl '72 Stingray o4.jpg|100px]]
+|-
+|[['90 Acura NSX]]
+|Satin Blue
+|Detailed taillights and trim, gold stripe and Hot Wheels logo on sides, HW logo rear plate
+|Gold [[10SP]]
+|[[File:2026-mp Excl '90 NSX o4.jpg|100px]]
+|-
+|[[2012 Volkswagen Beetle]]
+|Metalflake Lavender
+|Detailed headlights and taillights, black roof and spoiler, Volkswagen logo on hood and trunk, "HTWLS" rear license plate
+|White [[AeroDisc]]
+|[[File:2026-mp Excl '12 Beetle Purple mf o4.jpg|100px]]
+|-
+|[[2013 SRT Viper]]
+|Green
+|Detailed headlights, black dashed stripe on hood and sides, white Hot Wheels, Mopar and Dodge logo on sides
+|Black [[10SP]]
+|[[File:2026-mp Excl SRT Viper GREEN o4.jpg|100px]]
+|-
+|[[Bedlam]]
+|Green
+|Black, white and yellow stripes and Hot Wheels logo on sides
+|White [[DD8]]
+|[[File:2026-mp Excl Bedlam o4.jpg|100px]]
+|-
+|[[Bone Shaker]]
+|Green
+|Purple & blue flames, black and white "28" & purple Hot Wheels logo on sides
+|White lip, Black [[5SP]]
+|[[File:2026-mp Excl Bone Shaker o4.jpg|100px]]
+|-
+|[[Carbonic]]
+|Metalflake Silver
+|Orange & white stripes on front, sides & rear, black Hot Wheels logo & dashed stripe on sides
+|[[TRAP5]]
+|[[File:2026 Multipack Carbonic.png|100px]]
+|-
+|[[Corvette C8.R]]
+|Metalflake Red
+|Black stripes on front & roof, detailed Corvette logo on front, black stripe & gold "Corvette" on windshield, black & gold "C8.R" & gold stripe on sides
+|Gold [[PR5]]
+|[[File:X6999-c8r-2026.jpg|100px]]
+|-
+|[[Cyber Speeder]]
+|Metalflake Navy Blue
+|Yellow stripes and number circle, yellow "Speeder" & Hot Wheels logo, blue "Cyber", "HWGRFX", "29" & "Castrotech"
+|[[LW]]
+|[[File:2026 Multipack Cyber Speeder.png|100px]]
+|-
+|[[Czinger 21C]]
+|Dark Green
+|Detailed headlights, tailights, trim and exhaust
+|Black [[Y5]]
+|[[File:21Cgreen.png|100px]]
+|-
+|[[Formul8r]]
+|White
+|Black stripes, dot pattern, & "3" on front and sides, black "FORMUL8R" on front, black Hot Wheels logo on sides 
+|White [[AeroDisc]]
+|[[File:2026-mp Excl Formul8r o4.jpg|100px]]
+|-
+|[[Gazella R]]
+|Gray
+|White, orange and black stripes, white / orange Hot Wheels logo and "Gazella R" on sides
+|Chrome Orange [[RA6]]
+|[[File:2026 Gazella R.jpg|100px]]
+|-
+|[[Growler]]
+|Yellow
+|Pink teeth on sides
+|Chrome Green [[5SP]]
+|[[File:Multipack growler 2026.jpg|100px]]
+|-
+|[[HW-4-TRAC]]
+|Light Blue
+|Black and lavender stripes, "CASTROTECH", "29", "LWC Racing"
+|White [[AeroDisc]]
+|[[File:2026-mp Excl HPV78 HW-4-TRAC Blue o4.jpg|100px]]
+|-
+|[[HW Formula Solar]]
+|Pink
+|Black, grey, red, and white tampos on top
+|Black [[HSRW]]
+|[[File:2026 HW Formula Solar.jpg|100px]]
+|-
+|[[HW Warp Speeder]]
+|Neon Yellow
+|Assorted black & pink stripes, black Hot Wheels logo, "248" on front & rear
+|White [[RA6]]
+|[[File:2026 HW Warp Speeder.jpg|100px]]
+|-
+|[[Lamborghini Aventador J]]
+|Metalflake Gold
+|Detailed headlights, black stripe & Lamborghini logo on front
+|Black [[PR5]]
+|[[File:X6999-aventador-2026.jpg|100px]]
+|-
+|[[Lamborghini Gallardo LP 560-4]]
+|Blue
+|Detailed headlights & taillights, Lamborghini logo on hood
+|[[LW]]
+|[[File:X6999 gallrado.png|100px]]
+|-
+|[[Lotus Emira]]
+|Yellow
+|Detailed headlights & tailights, Lotus logo on front, silver "LOTUS" on rear
+|[[TRAP5]]
+|[[File:X6999-emira-2026.jpg|100px]]
+|-
+|[[Lotus Esprit S1]]
+|Metalflake Bronze
+|Detailed taillights, white, gray & black stripes and Esprit wordmark on sides, black "LOTUS77" on white rear license plate
+|Grey [[5SP]]
+|[[File:2026-mp Excl Lotus Espirt S1 o1.jpg|100px]]
+|-
+|[[Mad Splash]]
+|Purple
+|Black and white stripes, "29", and Hot Wheels logo on bow
+|[[RA6]]
+|[[File:2026-mp Excl Mad Splash HWRpurple o4.jpg|100px]]
+|-
+|[[Maximum Leeway]]
+|Blue
+|Black stripe design with white edges, "Maximum Leeway", "5", various logos, Hot Wheels logo
+|Gray [[RA6]]
+|[[File:2026 Multipack Maximum Leeway Blue.JPG|100px]]
+|-
+|[[McLaren P1]]
+|Metalflake Dark Blue
+|Detailed headlights & taillights, McLaren logo and black stripe on hood
+|Gold [[10SP]]
+|[[File:X6999-p1-2026.jpg|100px]]
+|-
+|[[McLaren Speedtail]]
+|''Tokyo Cyan''
+|McLaren badge on nose, "McLaren" & "SPEEDTAIL" on rear, detailed taillights & third brake light on window 
+|[[AeroDisc]] and [[10SP]]
+|[[File:2026-mp Excl McLaren Speedtail o1.jpg|100px]]
+|-
+|[[Monteracer]]
+|Pink
+|White & purple graphics on top & sides, purple Hot Wheels logo on sides
+|White [[RA6]]
+|[[File:2026-mp Excl Monteracer o4.jpg|100px]]
+|-
+|[[MR11]]
+|Metalflake Pale Gold
+|White and black stripes, soccer ball and Hot Wheels logo shield on hood 
+|White [[Y5]]
+|[[File:MR112026.png|100px]]
+|-
+|[[Nissan Skyline RS (KDR30)]]
+|Satin Dark Green
+|Detailed taillights, red Hot Wheels logo rear license plate, orange "4 VALVE DOHC RS-TURBO" & "RS" badge on sides
+|Yellow rim, black [[OH5]]
+|[[File:KDR2026a.png|100px]]
+|-
+|[[Ollie Rocket]]
+|Orange
+|White stripes, Hot Wheels logo on sides
+|Chrome Orange [[TRAP5]]
+|[[File:2026 Ollie Rocket.jpg|100px]]
+|-
+|[[Pharodox]]
+|Teal
+|Black, silver, & pink stripes and accents on front & sides, black Hot Wheels logo on sides 
+|Purple tire [[5SP]]
+|[[File:2026-mp Excl Pharodox o4.jpg|100px]]
+|-
+|[[Porsche 356 Outlaw]]
+|Red
+|CDOWN CL #29 on sides, #29 on hood
+|Black [[DD8]]
+|[[File:Outlaw29a.png|100px]]
+|-
+|[[Porsche 904 Carrera GTS]]
+|Metalflake Blue
+|Red stripe on hood, Porsche logo on sides, "86" on hood, rear and sides, "Carrera GTS" badging on rear 
+|[[DD8]]
+|[[File:2026-mpExcl 904 GTS o4.jpg|100px]]
+|-
+|[[Porsche 911 Rallye]]
+|Satin Black
+|Porsche Crest on hood, white, black & red stripes and "29" on hood and sides, "KHOR" and Hot Wheels logo on sides
+|Chrome Red [[RA6]]
+|[[File:911Rallye2026.png|100px]]
+|-
+|[[Ratical Racer]]
+|Orange
+|Teal and black flames on front and roof
+|Teal tire, black [[MC5 (muscle)|MC5]] & [[OH5]]
+|[[File:Ratical2026.png|100px]]
+|-
+|[[Classic Cobra|Shelby Cobra 427 S/C]]
+|Metalflake Light Blue
+|Purple stripes on hood, white Hot Wheels logo on doors
+|[[5SP]]
+|[[File:2026-mp Excl Cobra o4.jpg|100px]]
+|-
+|[[Sling Shot]]
+|Metalflake Gunmetal Blue
+|Yellow and black stripes on sides and top, Hot Wheels Racing logo on sides and spoiler, "1" on sides and front 
+|Yellow [[TRAP5]]
+|[[File:2026-mp Excl Sling Shot Slate mf o1.jpg|100px]]
+|-
+|[[Speed Spider]]
+|Red
+|
+|White [[DD8]]
+|[[File:Spider2026.png|100px]]
+|-
+|[[Super Volt]]
+|Orange
+|Orange, white and black stripes, Volt wordmark, Hot Wheels logo and "HWGT 29" on sides
+|White [[RA6]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|[[The Nash]]
+|Orange
+|White Hot Wheels logo on trunk, black & white stripes on sides, white "The Nash" on hood & sides, white roof
+|White [[SK5SP]]
+|[[File:2026 Multipack The Nash.png|100px]]
+|-
+|[[Track Hammer]]
+|Metalflake Light Blue
+|White, black, & red stripes and Hot Wheels logo on sides
+|Chrome Red [[RA6]]
+|[[File:2026 Multipack Track Hammer.png|100px]]
+|}
+
+==Exclusive Decoration Vehicles==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid; background:" |'''Casting Name'''
+! style="border-style: none none solid solid; background:" |'''Color'''
+! style="border-style: none none solid solid; background:" |'''Tampo'''
+! style="border-style: none none solid solid; background:" |'''Wheel'''
+!'''Note'''
+! style="border-style: none none solid solid; background:" |'''Photo'''
+|-
+|[[1988 Ford T-Bird]]
+|Aqua
+|Thunderbird badge on nose, white stripes, Hot Wheels logo, and pink and purple thunderbolts on sides
+|[[5SP]] and [[RSW]]
+|8/10-packs Exclusive
+|[[File:2026-mp Excl 88 T-Bird o4.jpg|100px]]
+|-
+|[[1988 Ford T-Bird]]
+|Purple
+|Thunderbird badge on nose, teal stripes, Hot Wheels logo and teal and aqua thunderbolts on sides
+|[[5SP]] and [[RSW]]
+|8/10-packs Exclusive
+|[[File:INA.jpg|100px]]
+|-
+|[[Lamborghini Sián FKP 37]]
+|Metalflake ''Viola Aletheia''
+|Detailed headlights, taillights and trim
+|Black [[PR5]]
+|8/10-packs Exclusive
+|[[File:2026 Multipack Lamborghini Sian Purple.png|100px]]
+|-
+|[[Lamborghini Sián FKP 37]]
+|''Bianco Fu''
+|Detailed headlights, taillights and trim
+|Gold [[E10SP]]
+|8/10-packs Exclusive
+|[[File:Polish 20261007 063717537.jpg|100px]]
+|-
+|[[Pagani Zonda R]]
+|Metalflake Orange
+|Black stripes on front, sides, rear, & spoiler, white Pagani logo on spoiler, white "Horacio Pagani" signature on sides
+|Black [[10SP]]
+|8/10-packs Exclusive
+|[[File:2026 Multipack Pagani Zonda R Orange.JPG|100px]]
+|-
+|[[Pagani Zonda R]]
+|Metalflake Gunmetal Blue
+|Black stripes on front, sides, rear, & spoiler, white Pagani logo on spoiler, white "Horacio Pagani" signature on sides
+|Black [[10SP]]
+|8/10-packs Exclusive
+|[[File:Pagani zonda.jpg|100px]]
+|-
+|[[Pagani Huayra]]
+|Metalflake ''Viola Dragone''
+|Detailed headlights & trim, black roof, Huayra wordmark on sides
+|[[10SP]]
+|20-packs Exclusive
+|[[File:X6999-huayra-2026.jpg|100px]]
+|-
+|[[Pagani Huayra]]
+|Metalflake ''Grigio Rinascimento''
+|Detailed headlights & trim, black roof, Huayra wordmark on sides
+|[[10SP]]
+|20-packs Exclusive
+|[[File:INA.jpg|100px]]
+|-
+|[[Pagani Huayra]]
+|Satin ''Nero Oro''
+|Detailed headlights & trim, black roof, Huayra wordmark on sides
+|Black [[10SP]]
+|20-packs Exclusive
+|[[File:INA.jpg|100px]]
+|-
+|[[Nissan Silvia (S13)]]
+|Metalflake Blue
+|Detailed taillights and rear badging, red & yellow retro Hot Wheels logo, "1", white stripes, Yokohama & Sparco logos and "[[Andrés Andrieu|A<small>A</small>]]" on sides
+|White [[MC5]]
+|20-packs Exclusive
+|[[File:Nissan Silvia S13 Metalflake Blue.jpg|100px]]
+|-
+|[[Nissan Silvia (S13)]]
+|Metalflake Silver
+|Detailed taillights and rear badging, blue and green retro Hot Wheels logo, "1", blue stripes, Yokohama & Sparco logos and "[[Andrés Andrieu|A<small>A</small>]]" on sides
+|[[LW]]
+|20-packs Exclusive
+|[[File:INA.jpg|100px]]
+|-
+|[[Nissan Silvia (S13)]]
+|White
+|Detailed taillights and rear badging, black and pink retro Hot Wheels logo, "1", green stripes, Yokohama & Sparco logos and "[[Andrés Andrieu|A<small>A</small>]]" on sides
+|Black [[AeroDisc]]
+|20-packs Exclusive
+|[[File:Silvia s13whitemultipack.jpg|100px]]
+|-
+|[[Toyota GR86 Cup]]
+|White
+|Detailed headlights, orange, red, yellow stripes, Toyota, Toyota Gazoo Racing, Goodyear logo on hood & sides, Motul, Sparco, "AANDRIEU" logo on sides, red Hot WHeels logo on rear fender 
+|White [[PR5]]
+|8/10-packs Exclusive
+|[[File:2026 Multipack Toyota GR86 Cup White.JPG|100px]]
+|-
+|[[Toyota GR86 Cup]]
+|Black
+|Detailed headlights, gold stripes, Toyota, Toyota Gazoo Racing, Goodyear logo on hood & sides, Motul, Sparco, "AANDRIEU" logo on sides, red Hot WHeels logo on rear fender 
+|Gold rim, Black [[PR5]]
+|8/10-packs Exclusive
+|[[File:Multipack 2026 toyota supra.jpg|100px]]
+|}
+
+==Gallery==
+<gallery>
+Hot Wheels 3 3pk K5904 904 911 HW-4-Trac r1.jpg|[[Porsche 911 Rallye]] [[Porsche 904 Carrera GTS]] [[HW-4-TRAC]]
+Hot Wheels 3 3pk K5904 904 911 HW-4-Trac r1R.jpg|[[Porsche 911 Rallye]] [[Porsche 904 Carrera GTS]] [[HW-4-TRAC]]
+Hot Wheels 3 3pk K5904 904 911 HW-4-Trac r1L.jpg|[[Porsche 911 Rallye]] [[Porsche 904 Carrera GTS]] [[HW-4-TRAC]]
+Hot Wheels 3 3pk K5904 904 911 HW-4-Trac r1B.jpg|[[Porsche 911 Rallye]] [[Porsche 904 Carrera GTS]] [[HW-4-TRAC]]
+Hot Wheels 3 3pk K5904 904 911 HW-4-Trac r2.jpg|[[Porsche 911 Rallye]] [[Porsche 904 Carrera GTS]] [[HW-4-TRAC]]
+3-Pack 2024 Formul8r - Corvette sting ray 1964 - Bullet proof K5904.jpg|3-Pack 2024 Formul8r - Corvette sting ray 1964 - Bullet proof    K5904
+2026-8pk EXCL T-Bird 904 Celica.jpg|1988 Ford T-Bird x6 Excl cars, '72 Stingray, 904, Celica, '14 Stingray, Emira
+2026-8pk Excl SIAN 904 VW r1.jpg|Lamborghini SIÁN, x5 Excl cars, SRT Viper, NSX, 904, 2012 Beetle
+2026-mp Excl SIAN SRT 904 Beetle Stingray r1.jpg|Lamborghini SIÁN x5 Excl, SRT Viper, 904, 2012 Beetle, '14 Stingray Conv 
+2026-8pk Excl SIAN Bedlam 904 NSX McLaren r1.jpg|Lamborghini SIÁN x5 Excl cars, Bedlam, NSX, Speedtail, 904 
+2026-mp Excl 88Bird Beetle Celica Stingray GTO r1.jpg|1988 T-Bird x5 Excl cars, '12 Beetle, '70 Celica, '14 Stingray Convertible, '65 GTO  
+2026-mp 20pk Excl r1.jpg
+2026-mp 20pk Excl r1B.jpg
+</gallery>
+
+{{MultipackExclusives}}
+[[Category:2026 Hot Wheels]]
+[[Category:Multipack Exclusive]]
+[[Category:Hot Wheels by Series]]
+[[Category:8-Packs]]

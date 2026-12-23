@@ -1,0 +1,596 @@
+==Single packs==
+===Mix 1===
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Property'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKB87
+|[[Mickey Mouse (RacerVerse)|Mickey Mouse]]
+|Disney
+|Base code(s):
+|[[File:2023-RacerVerse Mickey Mouse HKB87 open-1.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 1 Mickey Mouse Thailand HKB87.jpg|center|100px]]
+|-
+|HKB92
+|[[Joy]]
+|Pixar
+|Base code(s):
+|[[File:Joy RacerVerse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 1 Joy Thailand HKB92.jpg|center|100px]]
+|-
+|HRT21
+|[[Batman (RacerVerse)|Batman]]
+|DC
+|Base code(s):
+|[[File:Batman_RacerVerse_2-Pack.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 1 Batman Thailand HRT21.jpg|center|100px]]
+|-
+|HRT28
+|[[Michelangelo (RacerVerse)|Michelangelo]]
+|''Teenage Mutant Ninja Turtles''
+|Base code(s):
+|[[File:Michelangelo Racer Verse from 2 pack.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 1 Michelangelo Thailand HRT28.jpg|center|100px]]
+|-
+|HRT35
+|[[Velociraptor 'Blue' (RacerVerse)|Velociraptor 'Blue']]
+|''Jurassic World''
+|Base code(s):
+|[[File:Velociraptor 'Blue' Racer Verse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 1 Velociraptor 'Blue' Thailand HRT35.jpg|center|100px]]
+|-
+|}
+
+===Mix 2===
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Property'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKC07
+|[[Luke Skywalker (RacerVerse)|Luke Skywalker]]
+|''Star Wars''
+|Base code(s):
+|[[File:Luke Skywalker RacerVerse car.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 2 Luke Skywalker Thailand HKC07.jpg|center|100px]]
+|-
+|HKC08
+|[[Princess Leia (RacerVerse)|Princess Leia]]
+|''Star Wars''
+|Base code(s):
+|[[File:Princess Leia RacerVerse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 2 Princess Leia Thailand HKC08.jpg|center|100px]]
+|-
+|HRT22
+|[[Wonder Woman (RacerVerse)|Wonder Woman]]
+|DC
+|Base code(s):
+|[[File:RacerVerse Wonder Woman Blue car.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 2 Wonder Woman Thailand HRT22.jpg|center|100px]]
+|-
+|HRT28
+|[[Michelangelo (RacerVerse)|Michelangelo]]
+|''Teenage Mutant Ninja Turtles''
+|Base code(s):
+|[[File:Michelangelo Racer Verse from 2 pack.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 1 Michelangelo Thailand HRT28.jpg|center|100px]]
+|-
+|HRT29
+|[[Donatello (RacerVerse)|Donatello]]
+|''Teenage Mutant Ninja Turtles''
+|Base code(s):
+|[[File:Donatello Racer Verse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 2 Donatello Thailand HRT29.jpg|center|100px]]
+|-
+|HRT46
+|[[Spider-Gwen (RacerVerse)|Spider-Gwen]]
+|Marvel
+|Base code(s):
+|[[File:SpiderGwenRV.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 2 Spider-Gwen Thailand HRT46.jpg|center|100px]]
+|-
+|HRT82
+|[[The Joker (RacerVerse)|The Joker]]
+|DC
+|Base code(s):
+|[[File:HRT82 RacerVerse Joker o1.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 2 The Joker Thailand HRT82.jpg|center|100px]]
+|-
+|}
+
+===Mix 3===
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Property'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKB91
+|[[Buzz Lightyear (RacerVerse)|Buzz Lightyear]]
+|Pixar
+|Base code(s):
+|[[File:Buzz_Lightyear_Racerverse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 3 Buzz Lightyear Thailand HKB91.jpg|center|100px]]
+|-
+|HKC04
+|[[Bo Peep (RacerVerse)|Bo Peep]]
+|Pixar
+|Base code(s):
+|[[File:Bo_Peep_RacerVerse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 3 Bo Peep Thailand HKC04.jpg|center|100px]]
+|-
+|HRT20
+|[[Rey (RacerVerse)|Rey]]
+|''Star Wars''
+|Base code(s):
+|[[File:Rey_Star_Wars_Racerverse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 3 Rey Thailand HRT20.jpg|center|100px]]
+|-
+|HRT21
+|[[Batman (RacerVerse)|Batman]]
+|DC
+|Base code(s):
+|[[File:Batman_RacerVerse_2-Pack.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 1 Batman Thailand HRT21.jpg|center|100px]]
+|-
+|HRT25
+|[[Scooby-Doo (RacerVerse)|Scooby-Doo]]
+|Warner Bros.
+|Base code(s):
+|[[File:ScoobyRV.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 3 Scooby-Doo Thailand HRT25.jpg|center|100px]]
+|-
+|HRT33
+|[[Poppy (RacerVerse)|Poppy]]
+|DreamWorks
+|Base code(s):
+|[[File:Poppy Racer Verse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 3 Poppy Thailand HRT33.jpg|center|100px]]
+|-
+|HRT34
+|[[Branch (RacerVerse)|Branch]]
+|DreamWorks
+|Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 3 Branch Thailand HRT34.jpg|center|100px]]
+|-
+|HRT43
+|[[Easter Bunny]]
+|Holiday Characters
+|Base code(s):
+|[[File:2024 Easter Bunny.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 3 Easter Bunny Thailand HRT43.jpg|center|100px]]
+|-
+|}
+
+===Mix 4===
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Property'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKB99
+|[[Grogu (RacerVerse, 2023)|Grogu]]
+|''Star Wars''
+|Base code(s):
+|[[File:Grogu_Racerverse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 4 Grogu Thailand HKB99.jpg|center|100px]]
+|-
+|HKC09
+|[[Captain America (RacerVerse, 2023)|Captain America]]
+|Marvel
+|Base code(s):
+|[[File:Captain America Racer Verse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 4 Captain America Thailand HKC09.jpg|center|100px]]
+|-
+|HRT10
+|[[Scrooge McDuck]]
+|Disney
+|Base code(s):
+|[[File:Scrooge McDuck (RacerVerse).jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 4 Scrooge McDuck Thailand HRT10.jpg|center|100px]]
+|-
+|HRT17
+|[[Jango Fett (RacerVerse)|Jango Fett]]
+|''Star Wars''
+|''Chase''<br>Base code(s):
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 4 Jango Fett (Chase) Thailand HRT17.jpg|center|100px]]
+|-
+|HRT18
+|[[Hera Syndulla (RacerVerse)|Hera Syndulla]]
+|''Star Wars''
+|Base code(s):
+|[[File:Hera_Syndulla_Racerverse.jpeg|center|100px]]
+|[[File:RacerVerse 2024 Mix 4 Hera Syndulla Thailand HRT18.jpg|center|100px]]
+|-
+|HRT19
+|[[Boba Fett (RacerVerse)|Boba Fett]]
+|''Star Wars''
+|Base code(s):
+|[[File:Boba Fett RacerVerse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 4 Boba Fett Thailand HRT19.jpg|center|100px]]
+|-
+|HRT24
+|[[Harley Quinn (RacerVerse)|Harley Quinn]]
+|DC
+|Base code(s):
+|[[File:Harley Quinn (RacerVerse).jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 4 Harley Quinn Thailand HRT24.jpg|center|100px]]
+|-
+|HRT26
+|[[Bugs Bunny (RacerVerse)|Bugs Bunny]]
+|''Looney Tunes''
+|Base code(s):
+|[[File:Bugs Bunny racerverse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 4 Bugs Bunny Thailand HRT26.jpg|center|100px]]
+|-
+|}
+
+===Mix 5===
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Property'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKB88
+|[[Vanellope]]
+|Disney
+|Base code(s):
+|[[File:2024 Vanellope.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 5 Vanellope Thailand HKB88.jpg|center|100px]]
+|-
+|HKB96
+|[[Spider-Man (RacerVerse)|Spider-Man]]
+|Marvel
+|Base code(s):
+|[[File:RacerVerse_HKB96_Spider-Buggy_o-1.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 1 Spider-Man Thailand HKB96.jpg|center|100px]]
+|-
+|HKC00
+|[[Darth Vader (RacerVerse)|Darth Vader]]
+|''Star Wars''
+|Base code(s):
+|[[File:RVDarth.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 5 Darth Vader Thailand HKC00.jpg|center|100px]]
+|-
+|HKC02
+|[[Ahsoka (RacerVerse)|Ahsoka Tano]]
+|''Star Wars''
+|Base code(s):
+|[[File:Ahsoka_RacerVerse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 5 Ahsoka Tano Thailand HKC02.jpg|center|100px]]
+|-
+|HRT27
+|[[Gizmo]]
+|''Gremlins''
+|Base code(s):
+|[[File:Gizmo.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 5 Gizmo Thailand HRT27.jpg|center|100px]]
+|-
+|HRT30
+|[[SpongeBob SquarePants (RacerVerse)|SpongeBob SquarePants]]
+|''SpongeBob SquarePants''
+|Base code(s):
+|[[File:SpongeBob_SquarePants_RacerVerse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 5 SpongeBob SquarePants Thailand HRT30.jpg|center|100px]]
+|-
+|HRT36
+|[[Marty McFly|Marty McFly (Radiation Suit)]]
+|Universal
+|''Chase''<br>Base code(s):
+|[[File:RacerVerse Marty McFly (Radiation Suit) car.jpg|center|100px]]
+|[[File:RacerVerse Marty McFly (Radiation Suit) card.jpg|center|100px]]
+|-
+|HRT37
+|[[Marty McFly]]
+|Universal
+|Base code(s): T10
+|[[File:MartyMcFly.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 5 Marty McFly Thailand HRT37.jpg|center|100px]]
+|-
+|HRT39
+|[[He-Man (RacerVerse)|He-Man]]
+|''Masters of the Universe''
+|Base code(s):
+|[[File:He-Man Racer Verse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 5 He-Man Thailand HRT39.jpg|center|100px]]
+|-
+|}
+
+===Mix 6===
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Property'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKB87
+|[[Mickey Mouse (RacerVerse)|Mickey Mouse]]
+|Disney
+|Base code(s):
+|[[File:2023-RacerVerse Mickey Mouse HKB87 open-1.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 1 Mickey Mouse Thailand HKB87.jpg|center|100px]]
+|-
+|HKB91
+|[[Buzz Lightyear (RacerVerse)|Buzz Lightyear]]
+|Pixar
+|Base code(s):
+|[[File:Buzz_Lightyear_Racerverse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 3 Buzz Lightyear Thailand HKB91.jpg|center|100px]]
+|-
+|HKB95
+|[[Iron Man (RacerVerse)|Iron Man]]
+|Marvel
+|Base code(s):
+|[[File:Iron Man Racer Verse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 6 Iron Man Thailand HKB95.jpg|center|100px]]
+|-
+|HKB97
+|[[Black Panther (RacerVerse)|Black Panther]]
+|Marvel
+|Base code(s):
+|[[File:Black Panther Racer Verse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 6 Black Panther Thailand HKB97.jpg|center|100px]]
+|-
+|HKC05
+|[[Mr. Incredible (RacerVerse)|Mr. Incredible]]
+|Pixar
+|Base code(s):
+|[[File:Mr._Incredible_RacerVerse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 6 Mr. Incredible Thailand HKC05.jpg|center|100px]]
+|-
+|HRT13
+|[[Judy Hopps]]
+|Disney
+|Base code(s):
+|[[File:Judy_Hopps_Racerverse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 6 Judy Hopps Thailand HRT13.jpg|center|100px]]
+|-
+|HRT15
+|[[Groot (RacerVerse)|Groot]]
+|Marvel
+|Base code(s): 
+|[[File:Groot Racerverse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 6 Groot Thailand HRT15.jpg|center|100px]]
+|-
+|HRT31
+|[[Captain Kirk]]
+|''Star Trek''
+|Base code(s):
+|[[File:Captain Kirk (RacerVerse).jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 6 Captain Kirk Thailand HRT31.jpg|center|100px]]
+|-
+|}
+
+===Mix 7===
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Property'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|HKB90
+|[[Stitch (RacerVerse)|Stitch]]
+|Disney
+|Base code(s): 
+|[[File:Stitch_RacerVerse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 7 Stitch Thailand HKB90.jpg|center|100px]]
+|-
+|HKB93
+|[[Mike Wazowski (RacerVerse)|Mike Wazowski]]
+|Pixar
+|Base code(s): 
+|[[File:RVMike.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 7 Mike Wazowski Thailand HKB93.jpg|center|100px]]
+|-
+|HKC03
+|[[Jack Skellington (RacerVerse)|Jack Skellington]]
+|Disney
+|Base code(s): 
+|[[File:Jack_Skellington_RacerVerse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 7 Jack Skellington Thailand HKC03.jpg|center|100px]]
+|-
+|HKC06
+|[[Rocket (RacerVerse)|Rocket]]
+|Marvel
+|Base code(s): 
+|[[File:RVRocket.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 7 Rocket Thailand HKC06.jpg|center|100px]]
+|-
+|HRT11
+|[[Moana (RacerVerse)|Moana]]
+|Disney
+|Base code(s): 
+|[[File:Moana_Racerverse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 7 Moana Thailand HRT11.jpg|center|100px]]
+|-
+|HRT12
+|[[Elsa (RacerVerse)|Elsa]]
+|Disney
+|Base code(s): 
+|[[File:Elsa Racer Verse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 7 Elsa Thailand HRT12.jpg|center|100px]]
+|-
+|HRT16
+|[[Wolverine (RacerVerse)|Wolverine]]
+|Marvel
+|Base code(s): 
+|[[File:Wolverine Racer Verse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 7 Wolverine Thailand HRT16.jpg|center|100px]]
+|-
+|HRT48
+|[[Thanos (RacerVerse)|Thanos]]
+|Marvel
+|Base code(s): 
+|[[File:Thanos Racer Verse.jpg|center|100px]]
+|[[File:RacerVerse 2024 Mix 7 Thanos Thailand HRT48.jpg|center|100px]]
+|-
+|}
+
+==2-Packs==
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theming'''
+! style="border-style: none none solid solid" |'''Contents'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Set'''
+|-
+|HRT23
+|DC
+|[[Wonder Woman (RacerVerse)|Wonder Woman (Amazonian Warrior)]], [[Batman (RacerVerse)|Batman]]
+|''Exclusive: Wonder Woman (Amazonian Warrior)''<br>Mix 1 & 2
+|[[File:Batman Wonder Woman 2024.jpg|center|100px]]
+|-
+|HRT83
+|''Looney Tunes''
+|[[Marvin the Martian (RacerVerse)|Marvin the Martian]], [[Bugs Bunny (RacerVerse)|Bugs Bunny]]
+|''Exclusive: Marvin the Martian''
+|[[File:Marvin the Martian and Bugs Bunny racerverse.jpg|center|100px]]
+|-
+|HRT84
+|''Teenage Mutant Ninja Turtles''
+|[[Shredder (RacerVerse)|Shredder]], [[Michelangelo (RacerVerse)|Michelangelo]]
+|''Exclusive: Shredder''<br>Mix 2 & 3 
+|[[File:RacerVerse 2-Pack 2024 Shredder & Michelangelo Thailand HRT84.jpg|center|100px]]
+|-
+|HRT85
+|''SpongeBob SquarePants''
+|[[Plankton (RacerVerse)|Plankton]], [[SpongeBob SquarePants (RacerVerse)|SpongeBob SquarePants]]
+|''Exclusive: Plankton''<br>Mix 2 
+|[[File:RacerVerse 2-Pack 2024 Plankton & SpongeBob SquarePants Thailand HRT85.jpg|center|100px]]
+|-
+|HRT87
+|''Masters of the Universe''
+|[[Skeletor (RacerVerse)|Skeletor]], [[He-Man (RacerVerse)|He-Man]]
+|''Exclusive: Skeletor''<br>Mix 2 
+|[[File:RacerVerse 2-Pack 2024 Skeletor & He-Man Thailand HRT87.jpg|center|100px]]
+|-
+|HRT88
+|''Star Wars''
+|[[Kylo Ren (RacerVerse)|Kylo Ren]], [[Rey (RacerVerse)|Rey]]
+|''Exclusive: Kylo Ren''<br>Mix 3 
+|[[File:RacerVerse 2-Pack 2024 Mix 3 Kylo Ren & Rey Thailand HRT88.jpg|center|100px]]
+|-
+|HRT89
+|Marvel
+|[[Hulk (RacerVerse)|Hulk]], [[Iron Man (RacerVerse)|Iron Man]]
+|''First Appearance: Hulk''<br>Mix 1 & 2
+|[[File:Rcrvrse Hulk Spiderman.jpg|center|100px]]
+|-
+|HRT90
+|Marvel
+|[[Green Goblin (RacerVerse)|Green Goblin]], [[Spider-Man (RacerVerse)|Spider-Man]]
+|''First Appearance: Green Goblin''<br>Mix 1 & 3 
+|[[File:RacerVerse 2-Pack 2024 Green Goblin & Spider-Man Thailand HRT90.jpg|center|100px]]
+|-
+|HRT91
+|Disney
+|[[Sally (RacerVerse)|Sally]], [[Jack Skellington (RacerVerse)|Jack Skellington]]
+|''Exclusive: Sally''
+|[[File:RacerVerse 2-Pack 2024 Sally & Jack Skellington Thailand HRT91.jpg|center|100px]]
+|-
+|HRT92
+|Disney
+|[[Olaf (RacerVerse)|Olaf]], [[Elsa (RacerVerse)|Elsa]]
+|''Exclusive: Olaf''
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|HRT93
+|Pixar
+|[[Sulley (RacerVerse)|Sulley]], [[Mike Wazowski (RacerVerse)|Mike Wazowski]]
+|''Exclusive: Sulley''<br>Mix 3 
+|[[File:RacerVerse 2-Pack 2024 Mix 3 Sulley & Mike Wazowski Thailand HRT93.jpg|center|100px]]
+|}
+
+==Multipacks==
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theming'''
+! style="border-style: none none solid solid" |'''Contents'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Set'''
+|-
+|HKD32
+|''Jurassic World''
+|[[Owen]], [[Velociraptor 'Charlie']], [[Allosaurus]], [[Dilophosaurus]]
+|''First Appearance: Velociraptor 'Charlie', Allosaurus, & Dilophosaurus''
+|[[File:RacerVerse Jurassic World 4-Pack 2024 Thailand HKD32.jpg|center|100px]]
+|-
+|HKD33
+|''Batman''
+|[[Batman (RacerVerse)|Batman]], [[Harley Quinn (RacerVerse)|Harley Quinn]], [[Robin (RacerVerse)|Robin]], [[Catwoman (RacerVerse)|Catwoman]]
+|''First Appearance: Robin & Catwoman''
+|[[File:RacerVerse Batman 4-Pack 2024 Thailand HKD33.jpg|center|100px]]
+|-
+|}
+
+==Track sets==
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Name'''
+! style="border-style: none none solid solid" |'''Contents'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo'''
+|-
+|HRY02
+|[[Hulkbuster Hauler]]
+|None
+|''Holds 10 Racers''
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|HTP12
+|[[Blue's Raptor Rush]]
+|[[Owen]], [[Velociraptor 'Blue' (RacerVerse)|Blue]]
+|
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|HXP21
+|[[Batman's Escape Chase]]
+|[[Batman (RacerVerse)|Batman]], [[The Joker (RacerVerse)|The Joker]]
+|
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+==San Diego Comic-Con==
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Contents'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo'''
+|-
+|JCF22
+|[[Spider-Man (RacerVerse)|Spider-Man and Spider-Buggy]]
+|''Secret Wars 40th Anniversary''<br>''Comes with Secret Shield''
+|[[File:SDCC 2024 RacerVerse Spider-Man & Spider Buggy China JCF22.jpg|center|100px]]
+|-
+|JCF23
+|[[Wolverine (RacerVerse)|Wolverine and X-Jet]]
+|''Chase''<br>''Secret Wars 40th Anniversary''<br>''Comes with Secret Shield''
+|[[File:Image Not Available.jpg|center|100px]]
+|}
+
+{{RacerVerse}}
+{{DEFAULTSORT:2020s}}
+[[Category:Hot Wheels RacerVerse]]
+[[Category:Hot Wheels by Series]]

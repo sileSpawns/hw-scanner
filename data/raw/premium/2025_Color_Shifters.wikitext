@@ -1,0 +1,288 @@
+==Color Shifters==
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid;" |'''Toy #'''
+! style="border-style: none none solid solid;" |'''Model Name'''
+! style="border-style: none none solid solid;" |'''Cold'''
+! style="border-style: none none solid solid;" |'''Moderate'''
+! style="border-style: none none solid solid;" |'''Warm'''
+! style="border-style: none none solid solid;" |'''Wheel type'''
+! style="border-style: none none solid solid;" |'''Cold'''
+! style="border-style: none none solid solid;" |'''Moderate'''
+! style="border-style: none none solid solid;" |'''Warm'''
+|-
+|JCM32
+|[[1980 Chevy Corvette]]
+|Black
+|N/A
+|Blue
+|[[10SP]]
+|[[File:Loudpedal.jpg|center|100px]]
+|N/A
+|[[File:1980Corvette.jpg|center|100px]]
+|-
+|JCM33
+|[['07 Ford Mustang|2007 Ford Mustang]]
+|Black
+|Dark Mahogany
+|Yellow
+|[[OH5]]
+|[[File:20241228173628.jpg|center|100px]]
+|[[File:20241228172730.jpg|center|100px]]
+|[[File:20241228172721.jpg|center|100px]]
+|-
+|JCM34
+|[[GT Hunter]]
+|Black
+|N/A
+|Light blue
+|[[PR5]]
+|[[File:Gthunter2025CScold.jpg|center|100px]]
+|N/A
+|[[File:Gthunter2025CSwarm.jpg|center|100px]]
+|-
+|JCM35
+|[[Batmobile (The Batman)|The Batman Batmobile]]
+|Black
+|N/A
+|Lime Green
+|[[RA6]]
+|[[File:Batmobile2025Black.png|center|100px]]
+|N/A
+|[[File:Batmobile2025Green.png|center|100px]]
+|-
+|JCM36
+|[[Porsche 911 GT3 Cup]]
+|Black
+|Plum
+|Red
+|[[LW]]
+|[[File:2025 CS GT3 Cup o1aM.jpg|center|100px]]
+|[[File:20250522015335.jpg|center|100px]]
+|[[File:CS 911.jpg|center|100px]]
+|-
+|JCM37
+|[[Buzzkill]]
+|Yellow
+|N/A
+|Black
+|[[OH5]]
+|[[File:CS-JCM37-C.jpg|center|100px]]
+|N/A
+|[[File:CS-JCM37-W.jpg|center|100px]]
+|-
+|JCM38
+|[[Nissan Skyline GT-R (R32)]]
+|Black
+|N/A
+|Red
+|[[PR5]]
+|[[File:Plumskyline.jpg|center|100px]]
+|N/A
+|[[File:1751127876709.jpg|center|100px]]
+|-
+|JCM39
+|[[Barbaric]]
+|Black
+|N/A
+|Green
+|[[PR5]]
+|[[File:Image Not Available.jpg|center|100px]]
+|N/A
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JCM40
+|[[Volkswagen Drag Bus]]
+|Black
+|Olive
+|Yellow
+|[[OH5]]
+|[[File:JCM40 Bus 2025 r1.jpg|center|132x132px]]
+|N/A
+|[[File:Color Shifters 2025 Volkswagen Drag Bus Thailand JCM40.jpg|center|100px]]
+|-
+|JDN22
+|[[Avant Garde]]
+|Yellow
+|N/A
+|Red
+|[[5SP]]
+|[[File:Image Not Available.jpg|center|100px]]
+|N/A
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JDN23
+|[[Mega-Duty]]
+|Red
+|N/A
+|Yellow
+|[[PR5]]
+|[[File:Image Not Available.jpg|center|100px]]
+|N/A
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JDN24
+|[[Baja Bone Shaker]]
+|Blue
+|N/A
+|White
+|[[OR6SP]]
+|[[File:Baja_Bone_Shaker2._Color_Shifters_2020.jpg|center|100px]]
+|N/A
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JDN25
+|[[Mini Cooper]]
+|Metalflake Yellow
+|N/A
+|Metalflake Green
+|[[PR5]]
+|[[File:Mini Cooper-2014 Color Shifters(Cold).jpg|center|100px]]
+|N/A
+|[[File:Mini Cooper-2014 Color Shifters(Warm).jpg|center|100px]]
+|-
+|JDN26
+|[[Fire Eater|Fire-Eater]]
+|Red
+|N/A
+|White
+|[[OH5]]
+|[[File:Image Not Available.jpg|center|100px]]
+|N/A
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JDN27
+|[[Cockney Cab II]]
+|Black
+|N/A
+|Yellow
+|[[5SP]]
+|[[File:06331A72-F907-434E-BAC5-F65E0DF3950C.jpg|center|100px]]
+|N/A
+|[[File:D146DF55-0B99-4BDF-AEDF-801FA7AB09F8.jpg|center|100px]]
+|-
+|JDN28
+|[[Monster Dairy Delivery|Dairy Delivery]]
+|Black
+|N/A
+|Blue
+|[[OR6SP]]
+|[[File:CS-JDN28-C.jpg|center|100px]]
+|N/A
+|[[File:CS-JDN28-W.jpg|center|100px]]
+|-
+|JDN29
+|[[Urban Agent]]
+|Black
+|N/A
+|Seafoam
+|[[PR5]]
+|[[File:CS-JDN29-C.jpg|center|100px]]
+|N/A
+|[[File:CS-JDN29-W.jpg|center|100px]]
+|-
+|JDN30
+|[[Chicane]]
+|Blue
+|N/A
+|Purple
+|[[OH5]]
+|[[File:2020ChicaneColorshiftersCold.jpg|center|100px]]
+|N/A
+|[[File:2020ChicaneColorshiftersWarm.jpg|center|100px]]
+|-
+|JDN31
+|[[Super Stinger]]
+|Black
+|N/A
+|Green
+|[[OH5]]
+|[[File:CS-JDN31-C.jpg|center|100px]]
+|N/A
+|[[File:SuperStinger2018ColorShifters.jpg|center|100px]]
+|-
+|JDN33
+|[[Mattel Dream Mobile]]
+|Pale green
+|N/A
+|Dark green
+|[[5SP]]
+|[[File:Image Not Available.jpg|center|100px]]
+|N/A
+|[[File:2025 JDN33 r1.jpg|center|100px]]
+|-
+|JDN34
+|[[El Segundo Coupe]]
+|Purple
+|N/A
+|White
+|[[PR5]]
+|[[File:ElSegundoCold.jpg|center|100px]]
+|N/A
+|[[File:ElSegundoHot.jpg|center|100px]]
+|-
+|JDN35
+|[[Fast FeLion]]
+|Magenta
+|N/A
+|Sky blue
+|[[PR5]]
+|[[File:Image Not Available.jpg|center|100px]]
+|N/A
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JDN36
+|[[Hypertruck]]
+|Dark Green
+|N/A
+|Seafoam Green
+|[[OH5]]
+|[[File:CS-JDN36-C.jpg|center|100px]]
+|N/A
+|[[File:CS-JDN36-W.jpg|center|100px]]
+|-
+|}
+
+==Bundle==
+{| class="wikitable sortable" style="font-size: 85%; text-align: center;" width="100%"
+! style="border-style: none none solid solid; " |'''Toy #'''
+! style="border-style: none none solid solid; " |'''Model Name'''
+! style="border-style: none none solid solid; " |'''Color'''
+! style="border-style: none none solid solid; " |'''Wheel Type'''
+! style="border-style: none none solid solid; " |'''Photo Loose'''
+! style="border-style: none none solid solid; " |'''Photo Boxed'''
+|-
+| rowspan="5" |GMY09
+|[[Prototype H-24]]
+|''Cold:'' Indigo<br>''Warm:'' Pink
+|[[OH5]]
+|[[File:Image Not Available.jpg|100px]]
+| rowspan="5" |[[File:Image Not Available.jpg|100px]]
+|-
+|[[Futurismo]]
+|''Cold:'' Purple<br>''Warm:'' Pink
+|[[RA6]]
+|[[File:2023ColorRevealFuturismoCold.jpg|100px]]
+|-
+|[[Nitro Doorslammer]]
+|''Cold:'' Green<br>''Warm:'' Yellow
+|[[OH5]]
+|[[File:57700DCA-A723-4CCE-8DA6-D9FB2F933506.jpg|100px]]
+|-
+|[[Scorpedo]]
+|''Cold:'' Orange<br>''Warm:'' Red
+|[[OH5]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|[[Fast FeLion]]
+|''Cold:'' Light blue<br>''Warm:'' Purple
+|[[PR5]]
+|[[File:Image Not Available.jpg|100px]]
+|-
+|}
+
+{{ColorShifters}}
+{{DEFAULTSORT:2020s}}
+[[Category:Color Shifters]]
+[[Category:Color Shifters by Year]]
+[[Category:2025 Hot Wheels]]
+[[Category:Hot Wheels by Series]]

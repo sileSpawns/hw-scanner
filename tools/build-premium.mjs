@@ -112,7 +112,27 @@ function parseLine(line, text, pageYear) {
     if (!y) continue;
     for (const { head, rows } of tables(sec.text)) {
       const iToy = col(head, /^toy( #| number|#)?$/);
-      const iName = col(head, /casting/);
+      let iName = col(head, /casting|^model name$/);
+      // pachetele de 5: un rând = un pachet („Name” = tema, „Vehicles” = cele 5 mașini despărțite prin „/”)
+      const iVeh = col(head, /^vehicles?$/), iPack = col(head, /^name$/);
+      if (iName < 0 && iVeh >= 0) {
+        const photosP = head.map((h, i) => (/photo/.test(h) ? i : -1)).filter((i) => i >= 0);
+        for (const c of rows) {
+          const pack = iPack >= 0 ? clean(c[iPack]) : line.name;
+          const toy = clean(c[col(head, /package|toy/)] ?? "").split(/\s|\//)[0] || null;
+          const img = photosP.map((i) => imageFor(c[i])).find(Boolean) ?? null;
+          const names = clean(c[iVeh] ?? "").split(/\s+\/\s+/).map((x) => x.trim()).filter((x) => x.length > 1);
+          names.forEach((name, k) => cars.push({
+            id: `${line.id}-${y}-${toy || normName(pack).replace(/ /g, "")}-${cars.length}`,
+            line: line.id, line_name: line.name, tier: line.tier, year: y,
+            set: pack ? pack + " 5-Pack" : null, theme: null, series_num: k + 1, series_total: names.length,
+            name, name_key: normName(name), body_color: null, wheels: null, notes: null, series_info: null, quantity: null, sale_date: null,
+            toy_number: toy && /^[A-Z0-9]{4,6}$/.test(toy) ? toy : null, label: null,
+            image: img?.thumb ?? null, image_full: img?.full ?? null,
+          }));
+        }
+        continue;
+      }
       if (iName < 0) continue;
       const iNum = col(head, /^(series|set|col) ?#|^series #$/);
       const iSeries = col(head, /^series$/);
@@ -168,7 +188,7 @@ function parseLine(line, text, pageYear) {
 const all = [];
 const stats = [];
 for (const line of LINES) {
-  const pages = line.page ? [[line.page, null]] : [2021, 2022, 2023, 2024, 2025, 2026, 2027].map((y) => [line.pageFor(y), y]);
+  const pages = line.page ? [[line.page, null]] : [2021, 2022, 2023, 2024, 2025, 2026, 2027].filter((y) => y >= (line.from || 0)).map((y) => [line.pageFor(y), y]);
   for (const [page, y] of pages) {
     const f = pageFile(page);
     if (!have.has(f)) continue;

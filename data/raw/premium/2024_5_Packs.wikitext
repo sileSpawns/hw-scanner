@@ -1,0 +1,134 @@
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid;  " |'''Package #'''
+! style="border-style: none none solid solid;  " |'''Year'''
+! style="border-style: none none solid solid;  " |'''Name'''
+! style="border-style: none none solid solid;  " |'''Vehicles'''
+! style="border-style: none none solid solid;  " |'''Notes'''
+! style="border-style: none none solid solid;  " |'''Photo'''
+|-
+|HTV39
+|2024
+|[[HW City 5-Pack (2024)|HW City]]
+|[[Rescue Duty]] / [[Rogue Hog]] / [[Fangster]] / [[Alpha Pursuit]] / [[Bread Box]]
+|
+|[[File:HW City 5-Pack 2024.PNG|100px]]
+|-
+|HTV40
+|2024
+|[[Mud Studs 5-Pack (2024)|Mud Studs]]
+|[[Baja Bone Shaker]] / [[Terrain Storm]] / [[Chevy Silverado Off Road]] / [[Sandblaster]] / [[Blade Raider]]
+|
+|[[File:Mud Studs 2024.jpg|100px]]
+|-
+|HTV41
+|2024
+|[[X-Raycers 5-Pack (2024)|X-Raycers]]
+|[[Draftnator]] / [[Cosmic Coupe]] / [[Loco Motorin']] / [[Electrack]] / [[Nerve Hammer]]
+|
+|[[File:2024 5-pack X Raycers.png|100px]]
+|-
+|HTV42<br>HXM17
+|2024
+|[[Hot Wheels Let's Race 5-Pack (2024)|Hot Wheels Let's Race]]
+|[[2-Tuff]] / [[Twin Mill]] / [[Rip Rod]] / [[RocketFire]] / [[Skull Crusher]]
+|
+|[[File:2024-5pk HTV42 Hot Wheels Let's Race r-1.jpg|100px]]
+|-
+|HTV43
+|2024
+|[[Nightburnerz 5-Pack (2024)|Nightburnerz]]
+|[['67 Shelby GT500 (2010)|'67 Shelby GT500]] / [[Nissan 300ZX Twin Turbo]] / [[Mégane Trophy]] / [['18 COPO Camaro SS|2018 COPO Camaro SS]] / [[Gazella R]]
+|
+|[[File:2024 NIGHTBURNERZ.jpg|100px]]
+|-
+|HTV44
+|2024
+|[[Batman 5-Pack (2024)|Batman]]
+|[[Batman: Arkham Asylum Batmobile|Arkham Asylum Batmobile]] / [[Boom Box]] / [[Power Pistons]] / [[Hi-Roller]] / [[Batcopter]]
+|
+|[[File:Batman 5 pack.jpg|100px]]
+|-
+|HTV45
+|2024
+|[[Action 5-Pack (2024)|Action]]
+|[[24 Ours]] / [[Twinduction]] / [[Slide Kick]] / [[Nitro Tailgater]] / [[Electro Silhouette]]
+|
+|[[File:2024 5Pack Action.png|100px]]
+|-
+|HTV46
+|2024
+|[[HW Getaways 5-Pack (2024)|HW Getaways]]
+|[[The Vanster]] / [[Surf Crate]] / [[RV There Yet]] / [[Surf 'N Turf]] / [[Time Attaxi]]
+|
+|[[File:2024 Hot Wheels Getaways.jpg|100px]]
+|-
+|HTV47
+|2024
+|[[HW Flames 5-Pack (2024)|HW Flames]]
+|[[Muscle Speeder]] / [['64 Impala]] / [['56 Ford Truck|'56 Ford F-100]] / [['83 Chevy Silverado]] / [[Blvd. Bruiser]]
+|
+|[[File:2024 5Pack HW Flames.png|100px]]
+|-
+|HTV48
+|2024
+|[[Mopar 5-Pack|Mopar]]
+|[['69 Dodge Charger Daytona|1969 Dodge Charger Daytona]] / [['08 Dodge Challenger SRT8|2008 Dodge Challenger SRT8]] / [[1978 Dodge Li'l Red Express Truck]] / [['70 Dodge Hemi Challenger|1970 Dodge Hemi Challenger]] / [[Dodge Viper GTS-R]]
+|
+|[[File:2024 5-pack Mopar.png|100px]]
+|-
+|HTV49
+HXP41
+|2024
+|[[HW Motor Show 5-Pack (2024)|HW Motor Show]]
+|[['17 Acura NSX]] / [[Corvette C8.R]] / [[Aston Martin Vantage GTE]] / [[McLaren Senna]] / [[2020 Jaguar F-Type|'20 Jaguar F-Type]]
+|
+|[[File:2024 5-Pack HW Motor Show.jpg|100px]]
+|-
+|HTV50
+|2024
+|[[Retro Racers 5-Pack|Retro Racers]]
+|[[Lamborghini Countach Pace Car]] / [['70 Mustang Mach 1|'70 Ford Mustang Mach 1]] / [[Head Starter]] / [[Erikenstein Rod]] / [[Porsche 917 LH]]
+|
+|[[File:2024-5pk HTV50 Retro Racers r-1.jpg|100px]]
+|-
+|HTV51
+|2024
+|[[HW Drift 5-Pack (2024)|HW Drift]]
+|[[Nissan Silvia (S15)]] / [['17 Camaro ZL1]] / [[Bullet Proof]] / [['13 Ford Mustang GT]] / [[Custom '18 Ford Mustang GT]]
+|
+|[[File:20240617235058.jpg|100px]]
+|-
+|HTV52
+|2024
+|[[Track Builder 5-Pack (2024)|Track Builder]]
+|[[Gruppo x24]] / [[Lightnin' Bug]] / [[Roadster Bite]] / [[Mach It Go]] / [[Drone Duty]]
+|
+|[[File:2024 Track Builder 5-Pack.jpg|250x250px]]
+|-
+|HTV53
+|2024
+|[[HW Remote Adventures 5-Pack (2024)|HW Remote Adventures]]
+|[['10 Toyota Tundra]] / [[Dune-A-Soar]] / [[2020 Ram 1500 Rebel]] / [[Custom Ford Bronco]] / [['20 Toyota Tacoma]]
+|
+|[[File:HW-Remote-Adventures-5pk(2024).jpg|100px]]
+|-
+|HTV54
+|2024
+|[[HW Drag Strip 5-Pack (2024)|HW Drag Strip]]
+|[[1988 Ford T-Bird]] / [['62 Corvette Gasser|1962 Corvette Gasser]] / [[Hot Wired]] / [[Nitro Doorslammer]] / [[Mustang Funny Car]]
+|
+|[[File:HW Drag Strip 5 pack.jpg|100px]]
+|-
+|HTV55
+|2024
+|[[Street Beasts 5-Pack (2024)|Street Beasts]]
+|[[Howlin' Heat]] / [[Steer Clear]] / [[Tomb Up]] / [[Double Demon]] / [[Purrfect Speed]]
+|
+|[[File:2024 Street Beasts 5-Pack.jpg|252x252px]]
+|-
+|}
+
+{{5-Packs}}
+{{DEFAULTSORT:2020s}}
+[[Category:5-Packs]]
+[[Category:2024 Hot Wheels]]

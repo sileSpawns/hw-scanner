@@ -1,0 +1,107 @@
+==Single packs==
+===Mix 1===
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Casting Name'''
+! style="border-style: none none solid solid" |'''Property'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Loose'''
+! style="border-style: none none solid solid" |'''Photo Carded'''
+|-
+|JMK01
+|[[Scooby-Doo (RacerVerse)|Scooby-Doo]]
+|Warner Bros.
+|Base code(s): U51A
+|[[File:RacerVerse Scooby-Doo Car.jpg|center|100px]]
+|[[File:JMK01 SCOOBY-DOO r1.jpg|center|100px]]
+|-
+|JMK02
+|[[Batman (RacerVerse)|Batman]]
+|DC
+|Base code(s): U42A
+|[[File:Batman RacerVerse 2026 Car.jpg|center|100px]]
+|[[File:Batman RacerVerse 2026 Card.jpg|center|100px]]
+|-
+|JCV85
+|[[Steve]]
+|''Minecraft''
+|Base code(s): U43A
+|[[File:RacerVerse Steve Minecraft Car.jpg|center|100px]]
+|[[File:RacerVerse Steve Minecraft 2026 card.jpg|center|100px]]
+|-
+|JBK19
+|[[Woody (RacerVerse)|Woody]] 
+|''Toy Story''
+|Base code(s): 
+|[[File:WoodyRV.jpg|center|100px]]
+|[[File:RacerVerse Woody Toy Story Card.jpg|center|100px]]
+|-
+|HKB90
+|[[Stitch (RacerVerse)|Stitch]] 
+|Disney
+|Base code(s): 
+|[[File:Stitch RacerVerse.jpg|center|100px]]
+|[[File:RacerVerse 2025 Mix 4 Stitch Thailand HKB90.jpg|center|100px]]
+|-
+|HRT35
+|[[Velociraptor 'Blue' (RacerVerse)|Velociraptor 'Blue']] 
+|''Jurassic World''
+|Base code(s): 
+|[[File:Velociraptor 'Blue' Racer Verse.jpg|center|100px]]
+|[[File:RacerVerse 2025 Mix 3 Velociraptor Blue Thailand HRT35.jpg|center|100px]]
+|-
+|HKB87
+|[[Mickey Mouse (RacerVerse)|Mickey Mouse]]
+|Disney
+|Base code(s): 
+|[[File:2023-RacerVerse Mickey Mouse HKB87 open-1.jpg|center|100px]]
+|[[File:RacerVerse 2025 Mix 4 Mickey Mouse Thailand HKB87.jpg|center|100px]]
+|-
+|HKB96
+|[[Spider-Man (RacerVerse)|Spider-Man]]
+|Marvel
+|Base code(s): 
+|[[File:RacerVerse HKB96 Spider-Buggy o-1.jpg|center|100px]]
+|[[File:RacerVerse 2025 Mix 3 Spider-Man Thailand HKB96.jpg|center|100px]]
+|-
+|}
+
+==2-Packs==
+===Mix 1===
+{| class="wikitable sortable" style="font-size: 100%; text-align: left" width="100%"
+! style="border-style: none none solid solid" |'''Toy #'''
+! style="border-style: none none solid solid" |'''Theming'''
+! style="border-style: none none solid solid" |'''Contents'''
+! style="border-style: none none solid solid" |'''Notes'''
+! style="border-style: none none solid solid" |'''Photo Set'''
+|-
+|JDJ19
+|Disney
+|[[Maui (RacerVerse)|Maui]], [[Moana (RacerVerse)|Moana]]
+|''Exclusive: Maui''
+|[[File:RacerVerse 2-Pack 2026 Mix 1 Maui & Moana Thailand JDJ19.jpg|center|100px]]
+|-
+|JMK03
+|DC
+|[[Batman (RacerVerse)|Batman]], [[Robin (RacerVerse)|Robin]]
+|''Includes Batman and Robin''
+|[[File:RacerVerse 2-Pack 2026 Mix 1 Batman & Robin Thailand JMK03.jpg|center|100px]]
+|-
+|HRT85
+|SpongeBob SquarePants
+|[[Plankton (RacerVerse)|Plankton]], [[SpongeBob SquarePants (RacerVerse)|SpongeBob SquarePants]]
+|''Exclusive: Plankton''
+|[[File:RacerVerse 2-Pack 2025 Plankton & SpongeBob SquarePants Thailand HRT85.jpg|center|100px]]
+|-
+|HRT93
+|Pixar
+|[[Sulley (RacerVerse)|Sulley]], [[Mike Wazowski (RacerVerse)|Mike Wazowski]]
+|''Exclusive: Sulley''
+|[[File:RacerVerse 2-Pack 2025 Sulley & Mike Wazowski Thailand HRT93.jpg|center|100px]]
+|-
+|}
+
+{{RacerVerse}}
+{{DEFAULTSORT:2020s}}
+[[Category:Hot Wheels RacerVerse]]
+[[Category:Hot Wheels by Series]]

@@ -1,0 +1,229 @@
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid;" |'''Toy #'''
+! style="border-style: none none solid solid;" |'''Model Name'''
+! style="border-style: none none solid solid;" |'''Cold'''
+! style="border-style: none none solid solid;" |'''Moderate'''
+! style="border-style: none none solid solid;" |'''Warm (Light)'''
+!'''Notes'''
+! style="border-style: none none solid solid;" |'''Cold'''
+! style="border-style: none none solid solid;" |'''Moderate'''
+! style="border-style: none none solid solid;" |'''Warm'''
+|-
+|BHR63
+|[['67 Camaro]]
+|Black
+|N/A
+|Red
+|Base code(s):
+|[[File:Image Not Available.jpg|100px|center]]
+|N/A
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|BHR26
+|[[Custom '77 Dodge Van|'77 Dodge Custom Van]]
+|Blue
+|N/A
+|White
+|Base code(s):
+|[[File:Image Not Available.jpg|100px|center]]
+|N/A
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|FPC51
+|[[Audacious]]
+|Blue
+|N/A
+|White
+|Base code(s):
+|[[File:Image Not Available.jpg|100px|center]]
+|N/A
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|BHR29
+|[[Bully Goat]]
+|Purple
+|N/A
+|Light Blue
+|Base code(s):
+|[[File:Image Not Available.jpg|100px|center]]
+|N/A
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|GBF28
+|[[Deora II]]
+|
+|
+|
+|Base code(s):
+|[[File:Color Shifters Deora II Thailand 2022 GBF28.jpg|100px|center]]
+|N/A
+|[[File:2022 Color Shiters Deora Blue.JPG|100px|center]]
+|-
+|CFM32
+|[[Dragon Blaster]]
+|Black
+|
+|Orange
+|Base code(s):
+|[[File:DragonBlasterCold.jpg|100px|center]]
+|
+|[[File:9E642EB2-A83C-4B3E-AEF1-575FC86A895F.jpg|100px|center]]
+|-
+|BHR42
+|[[Fandango]]
+|
+|
+|
+|Base code(s):
+|[[File:Image Not Available.jpg|100px|center]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|BHR21
+|[[Fire Eater|Fire-Eater]]
+|
+|
+|
+|Base code(s):
+|[[File:Image Not Available.jpg|100px|center]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|DNN11
+|[['15 Ford F-150|Ford F-150]]
+|
+|
+|
+|Base code(s):
+|[[File:Image Not Available.jpg|100px|center]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|DKF92
+|[[Armored Truck|HW Armored Truck]]
+|
+|
+|
+|Base code(s):
+|[[File:Image Not Available.jpg|100px|center]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|CFM29
+|[[Jester]]
+|
+|
+|
+|Base code(s):
+|[[File:Image Not Available.jpg|100px|center]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|CFM40
+|[[2008 Lancer Evolution|Mitsubishi Lancer Evolution]]
+|Brown
+|Green
+|Yellow
+|Base code(s):
+|[[File:LancerEvolutionCold.jpg|100px|center]]
+|[[File:LancerEvolutionModerate.jpg|100px|center]]
+|[[File:6A1F1BCC-A5F8-4413-9D8D-BA261A63F878.jpg|100px|center]]
+|-
+|GBF24
+|[[Power Rocket]]
+|
+|
+|
+|Base code(s):
+|[[File:Image Not Available.jpg|100px|center]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|BHR52
+|[[Purple Passion]]
+|
+|
+|
+|Base code(s):
+|[[File:Image Not Available.jpg|100px|center]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|BHR16
+|[[Torque Twister]]
+|
+|
+|
+|Base code(s):
+|[[File:Image Not Available.jpg|100px|center]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|BHR17
+|[['55 Chevy Panel]]
+|matt red
+|
+|matt yellow
+|Base code(s):
+|[[File:2022 Color Shifter BHR17 55 Chevy Panal matt.jpg|100px|center]]
+|N/A
+|[[File:2022 Color Shifter BHR17 55 Chevy Panal matt yellow warm.jpg|100px|center]]
+|-
+|FPC60
+|[[What-4-2]]
+|
+|
+|
+|Base code(s):
+|[[File:Image Not Available.jpg|100px|center]]
+|
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|BHR54
+|[[Carbide]]
+|Purple
+|N/A
+|Light Blue
+|Base code(s):
+|[[File:CarbideBHR54-Cold.jpg|100px|center]]
+|N/A
+|[[File:CarbideBHR54-Warm.jpg|100px|center]]
+|-
+|BHR24
+|[[24/Seven]]
+|Black
+|N/A
+|Green
+|Base code(s):
+|[[File:Hot Wheels 2019 24 Seven Black.jpg|100px|center]]
+|N/A
+|[[File:Hot Wheels 2019 24 Seven Light Green Black.png|100px|center]]
+|-
+|BHR57
+|[[Monster Dairy Delivery]]
+|Black
+|N/A
+|Blue
+|Base code(s):
+|[[File:Image Not Available.jpg|100px|center]]
+|N/A
+|[[File:Image Not Available.jpg|100px|center]]
+|-
+|HJV83
+|[[Deora II]]
+|Blue
+|N/A
+|White
+|Base code(s):<br>''Special Release''
+|[[File:2022-HJV83 Sean Wotherspoon Deora II open-4.jpg|center|100px]]
+|N/A
+|[[File:Sean Wotherspoon Color Shifter Deora II Thailand 2022 HJV83.jpg|center|100px]]
+|-
+|}
+
+{{ColorShifters}}
+{{DEFAULTSORT:2020s}}
+[[Category:Color Shifters]]
+[[Category:Color Shifters by Year]]
+[[Category:2022 Hot Wheels]]
+[[Category:Hot Wheels by Series]]

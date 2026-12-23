@@ -1,0 +1,89 @@
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid;" |'''Toy #'''
+! style="border-style: none none solid solid;" |'''Model Name'''
+! style="border-style: none none solid solid;" |'''Cold'''
+! style="border-style: none none solid solid;" |'''Moderate'''
+! style="border-style: none none solid solid;" |'''Warm'''
+! style="border-style: none none solid solid;" |'''Wheel type'''
+! style="border-style: none none solid solid;" |'''Cold'''
+! style="border-style: none none solid solid;" |'''Moderate'''
+! style="border-style: none none solid solid;" |'''Warm'''
+|-
+|JKP18
+|[[Lolux]]
+|Red
+|N/A
+|Yellow
+|[[10SP]]/[[DD8]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:ToyotaLolux.jpg|center|100px]]
+|-
+|JKP19
+|[[Donut Drifter]]
+|Pink
+|N/A
+|Off-white
+|[[5SP]]
+|[[File:JKP19 Donut Drifter Co1.jpg|center|100px]]
+|[[File:JKP19 Donut Drifter r1.jpg|center|100px]]
+|[[File:JKP19 Donut Drifter Wo1.jpg|center|100px]]
+|-
+|JPH60
+|[[Bone Speeder]]
+|Black
+|N/A
+|Green
+|[[OH5]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JPH61
+|[[Time Attaxi]]
+|Black
+|N/A
+|Yellow
+|[[OH5]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JPH62
+|[[Nissan Skyline GT-R (R32)]]
+|Blue
+|N/A
+|White
+|[[PR5]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JPH63
+|[[Justice League Batmobile]]
+|Purple
+|N/A
+|White
+|[[PR5]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|JVJ38
+|[[Quick n' Sik]]
+|Red
+|N/A
+|White
+|[[DD8]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|[[File:Image Not Available.jpg|center|100px]]
+|-
+|}
+
+{{ColorShifters}}
+{{DEFAULTSORT:2020s}}
+[[Category:Color Shifters]]
+[[Category:Color Shifters by Year]]
+[[Category:2027 Hot Wheels]]
+[[Category:Hot Wheels by Series]]

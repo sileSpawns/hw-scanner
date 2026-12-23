@@ -1,0 +1,139 @@
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid;  " |'''Package #'''
+! style="border-style: none none solid solid;  " | '''Year'''
+! style="border-style: none none solid solid;  " |'''Name''' 
+! style="border-style: none none solid solid;  " |'''Vehicles'''
+! style="border-style: none none solid solid;  " |'''Notes'''
+! style="border-style: none none solid solid;  " |'''Photo''' 
+|-
+|HLY63
+|2023
+|[[Motor Show 5-Pack (2023)|Motor Show]]
+|[[2016 Ford GT Race]] / [[Crescendo]] / [[Lamborghini Countach Pace Car]] / [['67 Ford GT40 Mk.IV|1967 Ford GT40 Mk.IV]] / [[Aston Martin One-77]]
+|
+|[[File:HLY63.jpg|75px]]
+|-
+|HLY64 
+|2023 
+|[[X-Raycers 5-Pack (2023)|X-Raycers]]
+|[[Beat All]] / [[Power Rocket]] / [[Lindster Prototype]] / [[Slide Kick]] / [[HW Formula Solar]]
+|
+|[[File:Hot Wheels 5-Pack X-Raycers 2023.jpeg|75px]]
+|-
+|HLY65
+|2023
+|[[HW Circle Track 5-Pack|HW Circle Track]]
+|[[Camaro Z-28|Camaro Z28]] / [[Fast Gassin]] / [[Buick Grand National]] / [['70 Mustang Mach 1|'70 Ford Mustang Mach 1]] / [[Maximum Leeway]]
+|
+|[[File:Hot Wheels 5-Pack HW Circle Track 2023.jpeg|75px]]
+|-
+|HLY66<br>HPK29
+|2023
+|[[Action 5-Pack (2023)|Action]]
+|[[16 Angels]] / [[Cyber Speeder]] / [[Electrack]] / [[Rodger Dodger 2.0]] / [[Rivited]]
+|
+| [[File:HW Action 5pk 2023.jpg|75px]]
+|-
+|HLY67
+|2023 
+|[[HW City 5-Pack (2023-1)|HW City]]
+|[[Hover Storm]] / [[Gazella GT]] / [[Loco Motorin']] / [[Circle Trucker]] / [[Shark Bite]]
+|
+|[[File:hot_wheels_5_car_pack_1672665466_e1860d1c_progressive.jpg|75px]]
+|-
+|HLY68
+|2023
+|[[Batman 5-Pack (2023)|Batman]]
+|[[Muscle Bound]] / [['11 Dodge Charger R/T]] / [['49 Merc]] / [[TV Series Batmobile]] / [[The Bat]]
+|
+|[[File:5paackUntitled.png|75px]]
+|-
+|HLY69
+|2023
+|[[Track Builder 5-Pack (2023)|Track Builder]]
+|[[Torque Twister]] / [[Draftnator]] / [[Nerve Hammer]] / [[Hi-Tech Missile]] / [[Exotique]]
+|
+|[[File:2023 TrackBuilder.jpg|75px]]
+|-
+|HLY70
+|2023
+|[[Fast & Furious 5-Pack (2023)|Fast & Furious]]
+|[['70 Dodge Charger R/T]] / [[Toyota Supra]] / [['67 Mustang|'67 Custom Mustang]] / [['70 Chevelle SS]] / [[Aston Martin 1963 DB5]]
+|
+|[[File:FastFurious23.jpg|75px]]
+|-
+|HLY71
+|2023
+|[[Demo Destruction 5-Pack (2023)|Demo Destruction]]
+|[[Flat Iron]] / [[Repo Duty]] / [[Cruise Bruiser]] / [[Blind-Sided]] / [[Project Speeder]]
+|
+|[[File:20230330 163945 HDR.jpg|75px]]
+|-
+|HLY72
+|2023
+|[[HW Design Lab 5-Pack (2023)|HW Design Lab]]
+|[[Amazoom]] / [[VW Bug|Volkswagen Beetle]] / [[Forward Force]] / [[Custom '77 Dodge Van]] / [[Cool-One]]
+|
+|[[File:2023-5pk HW Design Lab ooref-1.jpg|75px]]
+|-
+|HLY73
+|2023
+|[[Nissan 5-Pack|Nissan]]
+|[[Datsun 620]] / [[Nissan Skyline GT-R (BNR32)]] / [[Nissan Skyline H/T 2000GT-X|Nissan Skyline HT 2000GT-X]] / [[Nissan Silvia (S13)]] / [[Nissan Fairlady Z]]
+|
+|[[File:Nissan 5-Pack 2023.png|75px]]
+|-
+|HLY74
+|2023
+|[[HW Remote Adventures 5-Pack (2023)|HW Remote Adventures]]
+|[['19 Chevy Silverado Trail Boss LT]] / [['21 Ford Bronco]] / [['15 Ford F-150]] / [[Hyper Rocker]] / [[Off-Duty]]
+|
+|[[File:HW Remote Adventure.jpg|75px]]
+|-
+|HLY75
+|2023
+|[[HW Drift 5-Pack (2023)|HW Drift]]
+|[[Dodge Viper SRT10 ACR]] / [[Toyota AE-86 Corolla]] / [[Drift Rod]] / [[Dodge Charger Drift Car|Dodge Charger Drift]] / [[Custom '12 Ford Mustang]]
+|
+|[[File:2023 HW Drift 5-Pack.jpg|75px]]
+|-
+|HLY76
+|2023
+|[[HW City 5-Pack (2023-2)|HW City]]
+|[[Rockster]] / [[Ain't Fare]] / [[Veloci-Racer]] / [[Fast Fish]] / [[Sky Fi]]
+|
+|[[File:HW CITY 2023 5-Pack.jpg|75px]]
+|-
+|HLY77
+|2023
+|[[Street Beasts 5-Pack (2023)|Street Beasts]]
+|[[Scorpedo]] / [[Motosaurus]] / [[Tricera-Truck|HW Tricera-Truck]] / [[TURTOshell]] / [[Sharkruiser]]
+|
+|[[File:2023-5pk HLY77 Street Beasts ref-1.jpg|75px]]
+|-
+|HLY78
+|2023
+|[[Car Meet 5-Pack (2023)|Car Meet]]
+|[[Custom '18 Ford Mustang GT]] / [[Big-Air Bel-Air]] / [[Aristo Rat]] / [['13 COPO Camaro]] / [[Muscle and Blown]]
+|
+|[[File:5-pack Car Meet 2023.jpg|75px]]
+|-
+|HLY79
+|2023
+|[[HW Exposed Engines 5-Pack (2023)|HW Exposed Engines]]
+|[[Crate Racer]] / [[Lethal Diesel]] / [[Twin Mill III]] / [[Custom '72 Chevy LUV]] / [[Custom '42 Jeep CJ-2A|'42 Willys MB Jeep]]
+|
+|[[File:HW Exposed Engines 5 Pack 2023.PNG|75px]]
+|-
+|HTH34
+|2023
+|[[HW 55th Race Team 5-Pack|HW 55th Race Team]]
+|[[HW-4-TRAC]] / [[Turbine Sublime]] / [[Mod Rod]] / [[Erikenstein Rod]] / [[Dodge Van]]
+|
+|[[File:2023-5pk HTH34 HW 55th Race Team ref-1b.jpg|75px]]
+|}
+
+{{5-Packs}}
+{{DEFAULTSORT:2020s}}
+[[Category:5-Packs]]
+[[Category:2023 Hot Wheels]]

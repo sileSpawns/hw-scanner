@@ -1,0 +1,132 @@
+{| class="wikitable sortable" style="font-size: 85%; text-align: left;" width="100%"
+! style="border-style: none none solid solid;  " |'''Package #'''
+! style="border-style: none none solid solid;  " |'''Year''' 
+! style="border-style: none none solid solid;  " |'''Name'''
+! style="border-style: none none solid solid;  " |'''Vehicles'''
+! style="border-style: none none solid solid;  " |'''Notes'''
+! style="border-style: none none solid solid;  " |'''Photo'''
+|-
+|GTN33
+|2021
+|[[HW Exotics 5-Pack (2021)|HW Exotics]]
+|[['16 Bugatti Chiron]] / [[Aston Martin V8 Vantage]] / [[Lamborghini Veneno]] / [[Lotus Esprit]] / [['15 Jaguar F-Type Project 7]]
+|
+|[[File:2021HWExotics5Pack.jpg|75px]]
+|-
+|GTN34
+|2021
+|[[HW Design Lab 5-Pack (2021)|HW Design Lab]]
+|[[Chevroletor]] / [[Hot Wheels High]] / [[Synkro]] / [[Off Track]] / [[Time Tracker]]
+|
+| [[File:Hwdesignlab5pack.png|75px]]
+|-
+|GTN35
+|2021
+|[[Corvette 5-Pack (2021)|Corvette]]
+|[['11 Corvette Grand Sport]] / [['69 COPO Corvette]] / [[Corvette Stingray (2003)|Corvette Stingray]] / [[Corvette Grand Sport Roadster]] / [[Corvette C6R]]
+|
+|[[File:Corvette5pack2021.jpg|75px]] 
+|-
+|GTN36
+|2021
+|[[Track Builder Unlimited 5-Pack (2021)|Track Builder Unlimited]]
+|[[The Gov'ner]] / [[HW40]] / [[HW50 Concept]] / [[Speedbox]] / [[Twinduction]]
+|
+|[[File:2021 Track Builder Unlimited 5-Pack.jpg|75px]]
+|-
+|GTN37 
+|2021
+|[[HW Sports 5-Pack (2021)|HW Sports]]
+|[['71 Mustang Funny Car]] / [['68 El Camino|'68 Chevy El Camino]] / [[MR11]] / [[Night Shifter]] / [[Rise 'N Climb]]
+|
+|[[File:GTN37.png.af920ba0ced30d641c00508d03cfd76b.png|75px]]
+|-
+|GTN38
+|2021
+|[[HW Legends 5-Pack (2021)|HW Legends]]
+|[[2005 Ford Mustang]] / [[Baja Truck]] / [[Bone Shaker]] / [[Rip Rod]] / [[Twin Mill]]
+|
+|[[File:GTN38.png.e02f7f09b4aa716e4bc02d68d1057ad8.png|75px]]
+|-
+|GTN39
+|2021
+|[[X-Raycers 5-Pack (2021)|X-Raycers]]
+|[[Flash Drive]] / [[El Viento]] / [[Rig Storm]] / [[Pedal de Metal]] / [[Tur-Bone Charged]]
+|
+| [[File:Xraycers5pack2021.jpg|75px]]
+|-
+|GTN40
+|2021
+|[[Fast & Furious 5-Pack (2021)|Fast & Furious]] 
+|[['61 Impala]] / [[Ford GT-40]] / [['72 Ford Gran Torino Sport]] / [[Lancer Evolution VII|Lancer Evolution]] / [[Nissan 350Z]]
+|
+|[[File:2021 F&F 5 Pack.jpg|75px]]
+|-
+|GTN41 
+|2021
+|[[HW City 5-Pack (2021)|HW City]]
+|[[Armored Truck|HW Armored Truck]] / [[Hi Beam]] / [[HW Pursuit]] / [[Runway Res-Q]] / [[Time Attaxi]]
+|
+|[[File:2021 City 5Pack GTN41.jpg|76px]]
+|-
+|GTN42
+|2021
+|[[HW Zombies 5-Pack|HW Zombies]]
+|[[Blazer 4×4|Chevy Blazer 4x4]] / [[Cruise Bruiser]] / [['15 Ford F-150]] / [[Sting Rod II]] / [[Tomb Up]]
+|
+|[[File:HWZombies.png|78px]]
+|-
+|GTN43
+|2021
+|[[Batman 5-Pack (2021)|Batman]]
+|[['11 Dodge Charger R/T]] / [[Batcopter]] /  [[The Dark Knight Batmobile]] / [[Bedlam]] / [[Velocita]]
+|
+|[[File:2021batman5pack.jpg|75px]]
+|-
+|GTN44
+|2021
+|[[Action 5-Pack (2021)|Action]]
+|[[Gazella GT]] / [[Hi-Tech Missile]] / [[Nitro Tailgater]] / [[Street Shaker]] / [[Trak-Tune]]
+|
+|[[File:Action 5-Pack 2021 24.jpg|75px]] 
+|-
+|GTN45
+|2021
+|[[Speed Blur 5-Pack (2021)|Speed Blur]] 
+|[['13 Ford Mustang GT]] / [['67 Jeepster Commando]] / [['12 Ford Fiesta]] / [[Dune Crusher]] / [[Maximum Leeway]]
+|
+|[[File:2021 Speed Blur GTN45.jpg|75px]]
+|-
+|GTN46
+|2021
+|[[HW City vs. Toxic Creatures 5-Pack|HW City vs. Toxic Creatures]]
+|[[Dune Daddy]] / [[Fangster]] / [[Hollowback]] / [[Off-Duty]] / [[Rapid Response]]
+|
+|[[File:187208D5-74AE-461B-BEEB-A0A49444098C.jpeg|75px]]
+|-
+|GTN47
+|2021
+|[[Nightburnerz 5-Pack (2021)|Nightburnerz]]
+|[['68 Corvette - Gas Monkey Garage]] / [['70 Ford Escort RS1600]] / [['71 Datsun Bluebird 510 Wagon|Datsun 510 Wagon]] / [[Dodge Viper SRT10 ACR]] / [[Porsche 934 Turbo RSR]] 
+|
+|[[File:2021NB5 (Large).JPG|75px]]
+|-
+|GTN48
+|2021 
+|[[HW Flames 5-Pack (2021)|HW Flames]]
+|[[Custom '41 Willys Coupe|'41 Willys]] / [[Hemi Cuda|'68 HEMI Barracuda]] / [['69 Camaro]] / [['69 Dodge Charger 500]] / [['73 Ford Falcon XB]]
+|
+|[[File:2021 HW Flames GTN48.jpg|75px]] 
+|-
+|GTN49
+|2021
+|[[Street Beasts 5-Pack (2021)|Street Beasts]]
+|[[Beat All]] / [[Croc Rod]] / [[Draggin' Tail]] / [[Ratical Racer]] / [[Shark Bite]]
+|
+|[[File:2021 Street Beasts.jpg|75px]]
+|}
+
+{{5-Packs}}
+{{DEFAULTSORT:2020s}}
+[[Category:5-Packs]]
+[[Category:2021 Hot Wheels]]

@@ -280,3 +280,15 @@ Google Fonts: pornire mai rapidă, merge offline); bara de jos cu iconițe (Scan
 (poză, stop); fișa de jos cu mâner, X fix sus, Înapoi o închide; setările (ani) se închid la atingere în afară.
 Pe ecranul de start bara lotului e scurtă, jos (lista TH/STH pe cutii apare cu camera pornită). Verificat la 375×812:
 start, Caută, fișa mașinii, camera cu eticheta STH ('64 Impala ~$52) pe v2749.
+
+## Baza mai mare, prețuri TH 2025 (24 dec 2026, v20)
+
+- **Serii noi** (`tools/premium-lines.mjs`): Formula One Collection, Racing Culture (2027), 5-Packs (fiecare pachet desfăcut în
+  cele 5 mașini, `set` = tema), Multi-Pack Exclusives, Color Shifters, RacerVerse. Liniile de masă (5-Packs, Multi-Pack,
+  Color Shifters, RacerVerse) doar 2025-2027 (`from`), ca baza să rămână mică: 3211 mașini în alte serii (înainte 2650), 924 KB.
+- **Prețuri:** TH 2025 (15 mașini, 3-8 $) din vânzările eBay recente; `tools/price-stats.mjs` calculează statisticile din
+  fișierul brut (mediană, media între ½ și 2× mediana); refăcut pe sth-2027 dă exact fișierul existent. Car Culture 2027
+  „1990 Honda NSX” chase: încă nicio vânzare (neapărut), fără preț.
+- **Atenție la teste:** zona camerei cu 2 px mai mică (interfața v19, 875 în loc de 873 px) a dat pe v2749 5 cartonașe în loc
+  de 7 (decupajul diferit schimbă OCR-ul). Cu înălțimea veche: aceleași 7, și cu baza nouă (`premium=0` dă același rezultat).
+  Comparațiile pas cu pas sunt valabile doar la aceeași mărime a panoului.
