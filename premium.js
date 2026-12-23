@@ -19,7 +19,7 @@ const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<
 export const P_LABEL = { CHASE: "CHASE", "TREASURE HUNT": "TH", RLC: "RLC", "ELITE 64": "ELITE 64" };
 const P_CLASS = { CHASE: "chase", "TREASURE HUNT": "th", RLC: "rlc", "ELITE 64": "rlc" };
 
-const SHORT = { cc: "CC", tt: "TT", c2: "CC2", bv: "BLVD", pc: "POP", ff: "F&F", mm: "MM", mt: "MT", rlc: "RLC", e64: "E64", ce: "CE" };
+const SHORT = { cc: "CC", tt: "TT", c2: "CC2", bv: "BLVD", pc: "POP", ff: "F&F", mm: "MM", mt: "MT", rlc: "RLC", e64: "E64", ce: "CE", f1: "F1", rc: "RC", p5: "5P", mp: "MP", cs: "CS", rv: "RV" };
 function pRow(c) {
   const line = P.byLine.get(c.li);
   const num = c.sn != null && c.st ? ` ${c.sn}/${c.st}` : "";
