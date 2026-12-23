@@ -1,4 +1,4 @@
-import { createMatcher, analyze, castingOf, normName, similarity, lotYear, readCollectionNumber, readSeriesNumber, shelfCases } from "./match.js";
+import { createMatcher, analyze, castingOf, normName, similarity, lotYear, readCollectionNumber, readSeriesNumber, shelfCases, shelfCasesSplit } from "./match.js";
 import { estimateSkew, prepCanvas, colorSig, sigSimilarity } from "./vision.js";
 import { SessionRecorder, listRecs, getRec, deleteRec, storageInfo, recName, markUploaded } from "./rec.js";
 import { loadPremium, renderSeries, searchPremium, premiumRows, premiumSheetHtml, analyzePremium, setChase } from "./premium.js";
@@ -78,16 +78,30 @@ function ensureWorker() {
 //   „inv” (cifrele albe „N/250”, cel mai mic text) și o trecere „gray” (nume mici, raft văzut de departe/de jos).
 //   Timp real, rate 0.25, înainte → acum: v2691 54 → 84 cadre, aceleași 16 mașini, mai repede (Punk Rod 1,4 → 0,9 s);
 //   v2749 97 → 144 cadre, 7 → 10 mașini sigure; v2698 28 → 37 cadre, 6 → 8 mașini. Totul la 0,65 pierdea nume pe v2698.
+// - treceri rotite (23.12.2026): pe 3 clipuri, -90° n-a găsit nicio mașină în 57 de cadre, +90° una (o citire), deși luau
+//   3 din 8 cadre. Acum au un singur loc în ciclu (ROT_SLOT, pe rând -90° / +90°); dacă una găsește ceva (telefon sau
+//   cartonașe culcate), primesc mai multe locuri timp de ROT_BOOST_MS.
 const OCR_PASSES = [
   { side: 1040, mode: "red", tm: "0", turn: 0 },
   { side: 2000, mode: "inv", tm: "2", turn: 0 },
-  { side: 1300, mode: "red", tm: "0", turn: -90 },
   { side: 1300, mode: "gray", tm: "0", turn: 0 },
-  { side: 1040, mode: "red", tm: "0", turn: 0 },
+  { side: 1040, mode: "red", tm: "0", turn: 0 }, // în ROT_BOOST_MS: trecere rotită
   { side: 2000, mode: "gray", tm: "0", turn: 0 },
-  { side: 1300, mode: "red", tm: "0", turn: -90 },
-  { side: 1300, mode: "red", tm: "0", turn: 90 },
+  { side: 1040, mode: "red", tm: "0", turn: 0 },
+  { side: 1300, mode: "gray", tm: "0", turn: 0 }, // în ROT_BOOST_MS: trecere rotită
+  null, // ROT_SLOT
 ];
+const ROT_PASSES = [{ side: 1300, mode: "red", tm: "0", turn: -90 }, { side: 1300, mode: "red", tm: "0", turn: 90 }];
+const ROT_SLOT = 7, ROT_BOOST_SLOTS = [3, 6], ROT_BOOST_MS = 10000;
+function nextPass() {
+  state.pass = (state.pass + 1) % OCR_PASSES.length;
+  const boost = performance.now() < (state.rotBoost || 0);
+  if (state.pass === ROT_SLOT || (boost && ROT_BOOST_SLOTS.includes(state.pass))) {
+    state.rotI = ((state.rotI ?? -1) + 1) % ROT_PASSES.length;
+    return { ...ROT_PASSES[state.rotI], id: "r" + ROT_PASSES[state.rotI].turn };
+  }
+  return { ...OCR_PASSES[state.pass], id: state.pass };
+}
 
 async function ocr(canvas, tm = "0", ent = null) {
   ent ||= await ensureWorker();
@@ -166,7 +180,7 @@ function startRecording() {
   if (TEST_VIDEO && new URLSearchParams(location.search).get("rec") !== "1") return; // în teste doar la cerere
   try {
     const cam = (state.cams || []).find((d) => d.deviceId === state.camId);
-    state.rec = new SessionRecorder(state.stream, { cam: cam ? cam.label : null, years: [...years], screen: [innerWidth, innerHeight], passes: OCR_PASSES });
+    state.rec = new SessionRecorder(state.stream, { cam: cam ? cam.label : null, years: [...years], screen: [innerWidth, innerHeight], passes: [...OCR_PASSES.filter(Boolean), ...ROT_PASSES] });
     $("#recDot").hidden = false;
   } catch (e) { console.warn("înregistrare indisponibilă", e); state.rec = null; }
 }
@@ -234,8 +248,7 @@ async function grabFrame() {
   const scale = Math.max(sw / vw, sh / vh);
   const cw = sw / scale, ch = sh / scale;
   const cx = (vw - cw) / 2, cy = (vh - ch) / 2;
-  state.pass = (state.pass + 1) % OCR_PASSES.length;
-  const pass = OCR_PASSES[state.pass];
+  const pass = nextPass();
   let src = v;
   try { src = await createImageBitmap(v); } catch {}
   const skew = estimateSkew(src, cx, cy, cw, ch);
@@ -245,7 +258,7 @@ async function grabFrame() {
   const thumb = makeThumb(src, cx, cy, cw, ch, sw, sh);
   // imaginea color rămâne deschisă până la zoom-ul țintit (frameJob o închide)
   const toScreen = (b) => { const q = backBox(b); return { x0: (q.x0 + zx) * scale, x1: (q.x1 + zx) * scale, y0: (q.y0 + zy) * scale, y1: (q.y1 + zy) * scale }; };
-  return { canvas, toScreen, tm: pass.tm, thumb, pass: state.pass, paint, close: () => src.close?.() };
+  return { canvas, toScreen, tm: pass.tm, thumb, pass: pass.id, rot: !!pass.turn, paint, close: () => src.close?.() };
 }
 
 // Copie mică, color, a ce e pe ecran (coordonate ecran × k), pentru compararea culorilor cu pozele din bază.
@@ -426,8 +439,9 @@ async function frameJob(ent) {
     if (state.mode !== "live") return;
     let dets = analyze(res, M, years, yearBonus);
     if (ZOOM && (await zoomRead(f, res, dets, ent))) dets = analyze(res, M, years, yearBonus);
+    if (f.rot && dets.length) state.rotBoost = performance.now() + ROT_BOOST_MS; // text culcat în cadru: mai multe treceri rotite
     applyVisual(dets, f.toScreen, f.thumb);
-    if (window.__testLog) { window.__testFrames = (window.__testFrames || 0) + 1; (window.__testMs ||= []).push(Math.round(performance.now() - t0)); }
+    if (window.__testLog) { window.__testFrames = (window.__testFrames || 0) + 1; (window.__testMs ||= []).push(Math.round(performance.now() - t0)); (window.__testPass ||= []).push({ t: +(TEST_VIDEO?.currentTime ?? 0).toFixed(1), p: f.pass, ms: Math.round(performance.now() - t0), d: dets.map((d) => d.casting.y + "#" + d.casting.n + (d.sure ? "" : "?")) }); }
     dets = updatePremium(res, dets, f.toScreen, true);
     updateTracks(dets, f.toScreen, true, f.thumb);
     refineTracks();
@@ -479,7 +493,8 @@ async function scanPhoto(fileOrUrl) {
   let total = 0;
   const skew = estimateSkew(img, 0, 0, iw, ih);
   const thumb = makeThumb(img, 0, 0, iw, ih, sw, sh, ox, oy, iw * s, ih * s);
-  const passes = OCR_PASSES.filter((p, i) => OCR_PASSES.findIndex((q) => q.side === p.side && q.mode === p.mode && q.turn === p.turn) === i);
+  const all = [...OCR_PASSES.filter(Boolean), ...ROT_PASSES];
+  const passes = all.filter((p, i) => all.findIndex((q) => q.side === p.side && q.mode === p.mode && q.turn === p.turn) === i);
   for (const [i, pass] of passes.entries()) {
     setStatus(`Citesc poza… ${i + 1}/${passes.length}`);
     // poza e citită o singură dată: o citim la mărimea mare (viteza contează mai puțin decât la cameră)
@@ -993,7 +1008,7 @@ function announceLot(y) {
 function renderLotBar() {
   const bar = $("#lotBar");
   const { ranked, total } = lotState();
-  const cases = shelfCases(session.cards || [], M);
+  const cases = shelfCasesSplit(session.cards || [], M).main;
   if (!total && !cases.length) { bar.hidden = true; return; }
   bar.hidden = false;
   const dist = `${total} nume · ` + ranked.slice(0, 3).map((r) => `${r.y}: ${r.n}`).join(" · ");
@@ -1006,6 +1021,20 @@ function renderLotBar() {
   } else if (cases.length) {
     bar.innerHTML = `<span class="ly">Raft: ${esc(casesShort(cases))}</span><span class="ld">${casesCount(cases)} posibile pe raft · vezi lista ›</span>`;
   } else bar.innerHTML = `<span class="ly">Lot: aflu anul… (${total}/3)</span><span class="ld">${esc(dist)}</span>`;
+  if (cases.length) bar.insertAdjacentHTML("beforeend", shelfWatch(cases));
+}
+
+// Pe raft pot fi 2-3 cutii (case) diferite, chiar din ani diferiți: lista TUTUROR TH/STH-urilor posibile din ele,
+// direct pe ecranul camerei (cutia cea mai văzută prima). TH tăiat = deja văzut; STH „văzut” = numărul a apărut, verifică mașina.
+function shelfWatch(cases) {
+  const seen = new Set(session.seen);
+  const item = (c, sth) => {
+    const ok = seen.has(carKey(c));
+    const p = mainPriceOf(c, c.l);
+    // un TH văzut e chiar TH-ul (număr propriu); la STH s-a văzut doar numărul: trebuie verificată mașina
+    return `<span class="sw-i ${sth ? "sw-sth" : "sw-th"}${ok && !sth ? " sw-ok" : ""}">${sth ? "STH" : "TH"} #${c.n} ${esc(c.name)}${p && p.r != null ? " ~$" + p.r : ""}${ok ? (sth ? " · văzut, verifică!" : " ✓") : ""}</span>`;
+  };
+  return `<span class="sw">${cases.map((g) => `<span class="sw-g"><b>’${String(g.y).slice(2)} ${esc(g.cs)}</b>${g.sth.map((c) => item(c, true)).join("")}${g.th.map((c) => item(c, false)).join("")}${g.sth.length + g.th.length ? "" : '<span class="sw-i">fără TH/STH</span>'}</span>`).join("")}</span>`;
 }
 
 // „’26 A,C · ’25 E”
@@ -1021,7 +1050,7 @@ function casesCount(cases) {
 const carKey = (c) => `${c.y}-${c.n}-${c.k}`;
 
 function openLotSheet(y, fresh = false) {
-  const cases = shelfCases(session.cards || [], M);
+  const { main: cases, other } = shelfCasesSplit(session.cards || [], M);
   y = y || lotState().ranked[0]?.y || cases[0]?.y || Math.max(...years);
   const { sth, th } = lotLists(y);
   const seen = new Set(session.seen);
@@ -1034,12 +1063,15 @@ function openLotSheet(y, fresh = false) {
     ${isDud() ? `<div class="note"><b>Posibil DUD.</b> Am citit ${session.names.length} mașini din lot și niciuna nu e TH sau STH. Lotul poate fi fără mașini rare (sau au fost deja luate).</div>` : ""}
     <div class="acts"><button class="btn ghost" id="lotReset">Începe un lot nou</button></div>
     ${cases.length ? `<div class="list lot">
-      <h3>Pe acest raft: ${esc(casesShort(cases))}</h3>
-      <p class="sub">Loturile (case) estimate din numerele mașinilor recunoscute sigur. Pe un raft pot fi mai mulți ani și mai multe loturi: aici sunt TH/STH-urile tuturor. Lotul e estimat după număr, deci e „probabil”.</p>
+      <h3>Cutii pe acest raft: ${esc(casesShort(cases))}</h3>
+      <p class="sub">Loturile (case) estimate din numerele mașinilor recunoscute sigur. Pe un raft pot fi 2-3 cutii, chiar din ani diferiți: aici sunt TH/STH-urile tuturor. Cutia e estimată după numere (cel puțin 2 mașini văzute), deci e „probabil”.</p>
       ${cases.map((g) => `<h3>${g.y} · lot ${esc(g.cs)}</h3>
         <p class="sub">probabil; mașini văzute: #${[...g.nums].sort((a, b) => a - b).join(", #")}</p>
         ${g.sth.map((c) => row({ ...c, key: carKey(c) }, c.l, (c.col ? " · " + esc(c.col) : "") + mark(c))).join("")}
         ${g.th.map((c) => row({ ...c, key: carKey(c) }, c.l, mark(c))).join("")}`).join("")}
+      ${other.length ? `<h3>Mai puțin sigure: ${esc(casesShort(other))}</h3>
+      <p class="sub">Câte o singură mașină le susține (poate fi o reeditare). TH/STH-urile lor:</p>
+      ${other.map((g) => [...g.sth, ...g.th].map((c) => row({ ...c, key: carKey(c) }, c.l, " · lot " + esc(g.cs) + mark(c))).join("")).join("")}` : ""}
     </div>` : ""}
     <div class="list lot">
       ${cases.length ? `<h3>Tot anul ${y}</h3>` : ""}
@@ -1248,13 +1280,6 @@ if (fake && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
   // &step=0.5: clipul stă pe loc și avansează cu 0,5 s după fiecare cadru citit. Rezultatul nu mai depinde
   // de viteza calculatorului sau de panoul ascuns (testele în timp real dădeau 6-24 de cadre pe același clip).
   TEST_STEP = +(params.get("step") || 0);
-  // &passes=old: ciclul de treceri dinainte de trecerea inversată, pentru comparații A/B
-  if (params.get("passes") === "old") OCR_PASSES.splice(0, OCR_PASSES.length,
-    { side: 1600, mode: "red", tm: "0", turn: 0 }, { side: 2000, mode: "gray", tm: "0", turn: 0 }, { side: 2000, mode: "red", tm: "0", turn: -90 },
-    { side: 1600, mode: "red", tm: "0", turn: 0 }, { side: 2000, mode: "gray", tm: "0", turn: 0 }, { side: 2000, mode: "red", tm: "0", turn: -90 },
-    { side: 1600, mode: "red", tm: "0", turn: 0 }, { side: 2000, mode: "red", tm: "0", turn: 90 });
-  // experiment: cartonașe ținute oblic (IMG_2749) -> două treceri rotite ±25° în locul gray 0 / red +90
-  if (params.get("passes") === "tilt") { OCR_PASSES[5] = { side: 1600, mode: "red", tm: "0", turn: 25 }; OCR_PASSES[7] = { side: 1600, mode: "red", tm: "0", turn: -25 }; }
   navigator.mediaDevices.getUserMedia = async () => {
     await ensureWorker(); // clipul pornește abia când OCR-ul e gata, ca primele secunde să nu se piardă
     if (TEST_STEP) {
@@ -1268,7 +1293,7 @@ if (fake && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
       window.__testDone = true; stopCamera();
       // serverul local (tools/serve.mjs, HW_OUT_DIR) salvează jurnalul pentru comparații între versiuni
       const name = (params.get("save") || fake.split("/").pop().replace(/\.\w+$/, "")) + ".json";
-      fetch("/_save/live_" + name, { method: "POST", body: JSON.stringify({ clip: fake, frames: window.__testFrames, lot: session.year, names: session.names, rare: session.rare, cards: session.cards, cases: shelfCases(session.cards || [], M).map((g) => g.y + g.cs), log: window.__testLog, zoom: window.__zoomLog, ms: window.__testMs }, null, 1) }).catch(() => {});
+      fetch("/_save/live_" + name, { method: "POST", body: JSON.stringify({ clip: fake, frames: window.__testFrames, lot: session.year, names: session.names, rare: session.rare, cards: session.cards, cases: shelfCases(session.cards || [], M).map((g) => g.y + g.cs), log: window.__testLog, zoom: window.__zoomLog, ms: window.__testMs, passes: window.__testPass }, null, 1) }).catch(() => {});
     };
     return TEST_VIDEO.captureStream();
   };

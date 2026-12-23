@@ -139,6 +139,14 @@ main{position:fixed;inset:0;bottom:calc(64px + var(--safe-b))}
   text-align:left;background:#0b1020e6;color:var(--ink);border:1px solid var(--line);border-left:6px solid var(--hw);border-radius:12px;padding:8px 12px;cursor:pointer;min-height:44px}
 .lotbar .ly{font:italic 800 20px/1.1 "Saira Condensed",sans-serif}
 .lotbar .ld{font-size:13px;color:var(--mute)}
+/* TH/STH posibile din toate cutiile de pe raft */
+.lotbar .sw{display:flex;flex-direction:column;gap:4px;margin-top:6px;width:100%;max-height:30vh;overflow-y:auto}
+.lotbar .sw-g{display:flex;flex-wrap:wrap;gap:4px;align-items:center;font-size:12px}
+.lotbar .sw-g b{font:italic 800 14px/1 "Saira Condensed",sans-serif;margin-right:2px}
+.lotbar .sw-i{padding:2px 6px;border-radius:6px;background:#ffffff14;white-space:nowrap}
+.lotbar .sw-sth{background:#ffcc0033;color:#ffd84d}
+.lotbar .sw-th{background:#c0c8d633;color:#dfe6f0}
+.lotbar .sw-ok{opacity:.5;text-decoration:line-through}
 
 /* strat AR: cartonașul se colorează după ce a fost citit */
 .hl{position:absolute;border-radius:8px;border:3px solid;transition:all .25s;pointer-events:none}
