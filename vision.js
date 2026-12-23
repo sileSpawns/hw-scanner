@@ -76,7 +76,9 @@ export function prepCanvas(src, sx, sy, sw, sh, side, rot = 0, mode = "red") {
     const pts = [back(b.x0, b.y0), back(b.x1, b.y0), back(b.x0, b.y1), back(b.x1, b.y1)];
     return { x0: Math.min(...pts.map((q) => q.x)), x1: Math.max(...pts.map((q) => q.x)), y0: Math.min(...pts.map((q) => q.y)), y1: Math.max(...pts.map((q) => q.y)) };
   };
-  return { canvas: c, backBox };
+  // desenează imaginea COLOR, cu aceeași rotire și scară ca acest canvas (pentru decupajele mărite din app.js)
+  const paint = (ctx) => { ctx.translate(cw / 2, ch / 2); ctx.rotate(r); ctx.drawImage(src, sx, sy, sw, sh, -w / 2, -h / 2, w, h); };
+  return { canvas: c, backBox, paint };
 }
 
 // Semnătura de culoare a unei zone: histogramă de nuanțe (12 × 30°) ponderată cu saturația, plus „negru”.
