@@ -388,3 +388,15 @@ export function shelfCases(cards, matcher) {
   }
   return [...acc.values()].sort((a, b) => b.count - a.count || b.y - a.y || a.lo - b.lo);
 }
+
+// Cutiile de pe raft care chiar par să fie acolo. Fiecare mașină văzută „votează” cutia după număr, iar o singură mașină
+// poate fi o reeditare sau o estimare greșită: pe v2691, 15 mașini dădeau 8 cutii (D 5 voturi, K 3, J 2, restul câte 1).
+// Rămân cutiile cu cel puțin 2 voturi (1,5 când s-au citit sub 8 mașini), maxim 4; restul sunt „mai puțin sigure”.
+// Dacă nicio cutie nu trece pragul, rămâne cea mai votată.
+export function shelfCasesSplit(cards, matcher, { max = 4 } = {}) {
+  const all = shelfCases(cards, matcher);
+  const min = cards.length >= 8 ? 2 : 1.5;
+  let main = all.filter((g) => g.count >= min).slice(0, max);
+  if (!main.length) main = all.slice(0, 1);
+  return { main, other: all.filter((g) => !main.includes(g)) };
+}

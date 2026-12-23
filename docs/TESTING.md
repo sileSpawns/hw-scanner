@@ -225,3 +225,23 @@ Pe clipurile de test s-a declanșat rar (cartonașul era des tăiat de marginea 
 
 **Fals pozitiv evitat:** pe v2749, „VOLVO” a fost citit „BOLIDE” => Bugatti Bolide. Un cuvânt scurt (< 8 litere) potrivit doar
 într-o parte a unui nume e crezut acum abia când apare în 2 cadre (`short` în `analyze`).
+
+## Ciclu de treceri adaptiv + toate cutiile de pe raft pe cameră (23 dec 2026, v16)
+
+**Ce aduce fiecare trecere** (statistică pe cadru în modul de test: `passes` în jurnal, `node passes.mjs` din scratchpad):
+pe v2691 + v2749 + v2698, trecerile rotite −90° n-au găsit nicio mașină în 57 de cadre, +90° o singură citire, deși ocupau
+3 din 8 cadre. Acum au un singur loc în ciclu (pe rând −90°/+90°); dacă una găsește ceva, primesc încă 2 locuri timp de 10 s.
+„inv” (cifrele albe N/250) e cea mai lentă (3-4 s), dar a găsit mașini pe care nicio altă trecere nu le-a găsit: rămâne.
+Încercat și respins: `tessedit_do_invert = 0` în Tesseract (n-a fost mai rapid).
+
+| timp real, rate 0.25 | mașini sigure înainte (v15) → acum |
+|---|---|
+| v2691 | 16 → 16 (aceleași, aceleași secunde) |
+| v2749 | 9 → 10 (+Quick Chat, El Segundo Coupe, McLaren W1; Corvette Grand Sport apare cu „?”, prima dată) |
+| v2698 | 6 → 8 (+Drift-Ender, Deora II) |
+
+**Mai multe cutii (case) pe raft.** Fiecare mașină identificată votează cutia după număr; o singură mașină poate fi o reeditare,
+așa că pe v2691 15 mașini dădeau 8 cutii. Acum (`shelfCasesSplit`) rămân cutiile cu ≥ 2 voturi (≥ 1,5 sub 8 mașini), maxim 4:
+v2691 → ’26 D,K,J; v2749 → D,B,C; v2698 → F,J. Bara de sus a camerei arată, pentru fiecare cutie, toate STH/TH-urile posibile
+cu număr, nume și preț eBay; TH-urile deja văzute sunt tăiate, STH-urile al căror număr a apărut au „văzut, verifică!”.
+Cutiile cu un singur vot apar în fișa lotului, la „Mai puțin sigure”.

@@ -2,7 +2,7 @@
 // Textele de mai jos sunt citiri REALE ale OCR-ului din filmările de la raft (decembrie 2026),
 // cu greșelile lor tipice (litere lipsă, „3+” lipit de nume, cifre pierdute).
 import { readFileSync } from "node:fs";
-import { createMatcher, analyze, lotYear, readCollectionNumber, readSeriesNumber, caseOf, shelfCases } from "../app/match.js";
+import { createMatcher, analyze, lotYear, readCollectionNumber, readSeriesNumber, caseOf, shelfCases, shelfCasesSplit } from "../app/match.js";
 
 const db = JSON.parse(readFileSync(new URL("../app/db.json", import.meta.url), "utf8"));
 const M = createMatcher(db.cars);
@@ -163,6 +163,15 @@ check("„1/2500” nu e număr de colecție", readCollectionNumber("1/2500") ==
   // Car Culture: „0/5” lângă nume = chase sigur
   const z = analyzePremium({ words: [w("0/5", 380, 60)], lines: [{ text: "DATSUN 510 WAGON", bbox: box(100, 600, 400, 620) }, { text: "JAPAN HISTORICS 5", bbox: box(100, 40, 350, 60) }] }, Y5, mainHas);
   check("premium: Datsun 510 Wagon + „0/5” + set -> CHASE", z[0]?.car.l === "CHASE" && !z[0].chaseAlt, z.map((p) => p.car.set + " " + p.car.sn + " " + p.car.l).join("; "));
+}
+
+// cutiile de pe raft: doar cele susținute de mai multe mașini (v2691: 15 mașini, 8 cutii estimate, 3 reale)
+{
+  const cards = [200, 228, 78, 201, 65, 138, 197, 248, 87, 168, 187, 76, 182, 83, 85].map((n) => ({ y: 2026, n }));
+  const { main, other } = shelfCasesSplit(cards, M);
+  check("raft v2691 -> cutiile ’26 D,K,J", main.map((g) => g.cs).join(",") === "D,K,J" && other.length === 5, main.map((g) => g.cs + g.count).join(" "));
+  const mixed = shelfCasesSplit([{ y: 2026, n: 87 }, { y: 2026, n: 83 }, { y: 2025, n: 114 }, { y: 2025, n: 118 }], M);
+  check("raft cu 2 ani -> câte o cutie din fiecare an", new Set(mixed.main.map((g) => g.y)).size === 2, mixed.main.map((g) => g.y + g.cs + " " + g.count).join(" "));
 }
 
 console.log(`\n${n - fail}/${n} teste trecute`);
