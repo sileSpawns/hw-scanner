@@ -196,3 +196,32 @@ Acum: 2 cititori (Web Workers) lucrează pe cadre diferite, pornite la ≥250 ms
 
 Pas cu pas (`&step=0.5`) rămâne un cadru odată, deci comparațiile între versiuni sunt la fel ca înainte
 (v2691: aceleași 12 mașini, lot 2026).
+
+## Detectare mai rapidă: imagini OCR mai mici + zoom pe insignă și nume (23 dec 2026)
+
+Din jurnale: aproape toate mașinile sunt recunoscute după **numele de jos** (sub blister), nu după „N/250”.
+Ce încetinea: fiecare cadru era dat OCR-ului la 1600–2000 px (imaginea camerei era chiar mărită), ~2,7 s pe cadru pe calculator.
+
+**Imagini mai mici.** Trecerile obișnuite merg la 1040/1300 px; rămân mari doar „inv” (cifrele albe „N/250”) și o trecere „gray”
+(nume mici, raft văzut de jos). `&side=1.54` în URL = mărimile vechi (comparații).
+
+| timp real, rate 0.25 | cadre înainte → acum | mașini sigure înainte → acum |
+|---|---|---|
+| v2691 (raft plin) | 54 → 84 | 16 → 16, apar mai repede (Punk Rod 1,4 → 0,9 s; Pontiac 4,5 → 3 s) |
+| v2749 (cutie, mașini în mână) | 97 → 144 | 7 → 10 (+Lotus Cortina, Rapid Pulse, Quick Chat, Prius, Volvo 240 Drift Wagon; −McLaren W1) |
+| v2698 (raft văzut de jos) | 28 → 37 | 6 → 8 (+El Segundo Rallye, Super Twin Mill) |
+
+Încercat și respins: toate trecerile la 0,65 (v2698 pierdea Drift-Ender și Chop 'n Bloc) și la 0,5 (v2691 pierdea PT Fast și Eggshelleracer).
+
+**Insigna seriei („2/5” + logo, marginea din dreapta) și numele seriei (vertical, „TEAM WHEELS”).** Aleg anul când același nume
+există în mai mulți ani. Insigna stă la ~16h la dreapta și ~28h deasupra numelui (h = înălțimea numelui); fereastra în care
+`match.js` caută seria lângă nume a fost lărgită în sus (40h) și tăiată în jos (5h, acolo e insigna cartonașului de dedesubt).
+Pe v2698, Deora Too'nd e acum „2026 sigur” din primul cadru (înainte: întâi 2027 „?”). Drift-Ender e „1/5” și în 2026, și în 2027:
+o deosebește doar numele seriei (Truckin' Along / Circuit Breakers), care e acum potrivit și el.
+
+**Zoom țintit** (`zoomRead` în `app/app.js`, `&zoom=0` = fără): pentru un număr citit fără nume se decupează zona numelui; pentru un
+nume cu an nesigur, colțul cu insigna (sau fâșia cu numele seriei, rotită). Decupajul e luat din cadrul COLOR original, mărit.
+Pe clipurile de test s-a declanșat rar (cartonașul era des tăiat de marginea cadrului) și a citit corect de ex. „McLAREN Wi”.
+
+**Fals pozitiv evitat:** pe v2749, „VOLVO” a fost citit „BOLIDE” => Bugatti Bolide. Un cuvânt scurt (< 8 litere) potrivit doar
+într-o parte a unui nume e crezut acum abia când apare în 2 cadre (`short` în `analyze`).

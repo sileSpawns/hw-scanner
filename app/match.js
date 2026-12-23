@@ -290,8 +290,14 @@ export function analyze({ words = [], lines = [] }, matcher, years, yearBonus = 
     let bySeries = false;
     if (castings.length > 1) {
       const h = Math.max(t.bbox.y1 - t.bbox.y0, 6), c0 = center(t.bbox);
-      const near = series.filter((sr) => { const c = center(sr.bbox); return Math.abs(c.x - c0.x) < 25 * h && Math.abs(c.y - c0.y) < 25 * h; });
-      const hit = castings.filter((c) => near.some((sr) => sr.num === c.sn && sr.total === c.st));
+      // insigna seriei e pe marginea din dreapta, sus: ~16h la dreapta și ~28h deasupra numelui (h = înălțimea numelui);
+      // dedesubt (+5h) nu căutăm, acolo e insigna cartonașului de sub el
+      const near = series.filter((sr) => { const c = center(sr.bbox); return Math.abs(c.x - c0.x) < 28 * h && c.y - c0.y < 5 * h && c0.y - c.y < 40 * h; });
+      // numele seriei („TEAM WHEELS”, vertical sub insignă) citit în aceeași zonă
+      const nearT = texts.filter((x) => x !== t && squash(x.k).length >= 5 && (() => { const c = center(x.bbox); return Math.abs(c.x - c0.x) < 28 * h && c.y - c0.y < 5 * h && c0.y - c.y < 40 * h; })());
+      const serName = (c) => { const s = normName(c.s || ""); return [s, s.replace(/^HW /, "")].filter((q) => squash(q).length >= 5); };
+      const nameHit = (c) => nearT.some((x) => serName(c).some((q) => similarity(x.k, q) >= 0.82 || (squash(x.k).length >= 8 && partialScore(squash(x.k), squash(q)) >= 0.9)));
+      const hit = castings.filter((c) => near.some((sr) => sr.num === c.sn && sr.total === c.st) || nameHit(c));
       if (hit.length === 1) { castings.splice(castings.indexOf(hit[0]), 1); castings.unshift(hit[0]); bySeries = true; }
     }
     const sureByYear = castings.length > 1 && closeKeys.length === 1 && yb(castings[0].y) - yb(castings[1].y) >= 0.2;
@@ -307,6 +313,9 @@ export function analyze({ words = [], lines = [] }, matcher, years, yearBonus = 
       sure: single || sureByYear,
       confirmed: single && bestS >= 0.9,
       nameClear: closeKeys.length === 1 && bestS >= 0.88, // numele e sigur, chiar dacă anul nu e
+      // o bucată scurtă de nume (un singur cuvânt, ex. „BOLIDE”): OCR-ul o poate „găsi” într-un alt cuvânt
+      // (v2749: „VOLVO” citit „BOLIDE” => Bugatti Bolide fals); e crezută abia când apare în 2 cadre
+      short: partial && squash(t.k).length < 8,
     });
   }
   return detections;

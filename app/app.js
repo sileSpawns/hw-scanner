@@ -73,15 +73,20 @@ function ensureWorker() {
 // - din când în când încercăm și textul vertical (cartonașe întoarse cu 90°; în teste -90° a adus nume noi);
 // - numărul „N/250” e ALB pe albastru: îl citește doar trecerea inversată („inv”) cu binarizare locală (Sauvola, tm 2);
 //   pe IMG_2698 a citit 13/250, 105/250, 84/250, unde celelalte treceri nu citeau nimic.
+// - viteză (23.12.2026): cele mai multe treceri primesc imagini la 0,65 din mărimea de înainte (1040/1300 în loc de
+//   1600/2000), deci un cadru durează ~35% mai puțin; numele (~28 px înălțime) se citesc la fel. Două treceri rămân mari:
+//   „inv” (cifrele albe „N/250”, cel mai mic text) și o trecere „gray” (nume mici, raft văzut de departe/de jos).
+//   Timp real, rate 0.25, înainte → acum: v2691 54 → 84 cadre, aceleași 16 mașini, mai repede (Punk Rod 1,4 → 0,9 s);
+//   v2749 97 → 144 cadre, 7 → 10 mașini sigure; v2698 28 → 37 cadre, 6 → 8 mașini. Totul la 0,65 pierdea nume pe v2698.
 const OCR_PASSES = [
-  { side: 1600, mode: "red", tm: "0", turn: 0 },
+  { side: 1040, mode: "red", tm: "0", turn: 0 },
   { side: 2000, mode: "inv", tm: "2", turn: 0 },
-  { side: 2000, mode: "red", tm: "0", turn: -90 },
+  { side: 1300, mode: "red", tm: "0", turn: -90 },
+  { side: 1300, mode: "gray", tm: "0", turn: 0 },
+  { side: 1040, mode: "red", tm: "0", turn: 0 },
   { side: 2000, mode: "gray", tm: "0", turn: 0 },
-  { side: 1600, mode: "red", tm: "0", turn: 0 },
-  { side: 2000, mode: "gray", tm: "0", turn: 0 },
-  { side: 2000, mode: "red", tm: "0", turn: -90 },
-  { side: 2000, mode: "red", tm: "0", turn: 90 },
+  { side: 1300, mode: "red", tm: "0", turn: -90 },
+  { side: 1300, mode: "red", tm: "0", turn: 90 },
 ];
 
 async function ocr(canvas, tm = "0", ent = null) {
@@ -219,6 +224,8 @@ function stopCamera() {
 // Decupează exact ce vede utilizatorul (video e „cover”) și îl micșorează pentru OCR.
 // Întâi „înghețăm” cadrul (createImageBitmap): desenatul direct din <video> pe o pânză citită de procesor
 // a durat ~3,5 s pe cadru în teste, din bitmap ~0,15 s. Și unghiul, și OCR-ul folosesc astfel același cadru.
+// &side=1.54 în URL: mărimile de dinainte de 23.12.2026 (comparații de viteză); trecerea „inv” rămâne la fel
+const SIDE_K = +new URLSearchParams(location.search).get("side") || 1;
 async function grabFrame() {
   const v = TEST_STEP ? TEST_VIDEO : $("#video"), st = $("#stage");
   const vw = v.videoWidth, vh = v.videoHeight;
@@ -234,11 +241,11 @@ async function grabFrame() {
   const skew = estimateSkew(src, cx, cy, cw, ch);
   // opțional: o trecere cu „zoom” citește doar centrul mărit (încercat pe IMG_2693, n-a adus citiri noi; nefolosit)
   const z = pass.zoom || 1, zx = cw * (1 - z) / 2, zy = ch * (1 - z) / 2;
-  const { canvas, backBox } = prepCanvas(src, cx + zx, cy + zy, cw * z, ch * z, pass.side, -skew + pass.turn, pass.mode);
+  const { canvas, backBox, paint } = prepCanvas(src, cx + zx, cy + zy, cw * z, ch * z, pass.mode === "inv" ? pass.side : Math.round(pass.side * SIDE_K), -skew + pass.turn, pass.mode);
   const thumb = makeThumb(src, cx, cy, cw, ch, sw, sh);
-  src.close?.();
+  // imaginea color rămâne deschisă până la zoom-ul țintit (frameJob o închide)
   const toScreen = (b) => { const q = backBox(b); return { x0: (q.x0 + zx) * scale, x1: (q.x1 + zx) * scale, y0: (q.y0 + zy) * scale, y1: (q.y1 + zy) * scale }; };
-  return { canvas, toScreen, tm: pass.tm, thumb, pass: state.pass };
+  return { canvas, toScreen, tm: pass.tm, thumb, pass: state.pass, paint, close: () => src.close?.() };
 }
 
 // Copie mică, color, a ce e pe ecran (coordonate ecran × k), pentru compararea culorilor cu pozele din bază.
@@ -347,16 +354,80 @@ async function loop() {
   frameJob(free);
   setTimeout(loop, 40);
 }
+// Zoom țintit, pe cele două lucruri care deosebesc o mașină pe cartonaș (vezi poza „PUNK ROD”, 2/5 TEAM WHEELS):
+// - NUMELE de jos, sub blister: când e citit doar numărul „N/250” (colțul dreapta-sus), decupăm zona numelui
+//   (~5w la stânga, ~9w mai jos, w = lățimea numărului) și o citim mărită => numărul e confirmat din primul cadru;
+// - INSIGNA SERIEI („2/5” lângă logo, pe marginea din dreapta): când numele e citit, dar există în mai mulți ani
+//   (Drift-Ender, Hako Type D…), decupăm colțul cu insigna (~16h la dreapta, ~28h mai sus, h = înălțimea numelui)
+//   => seria aleasă alege anul din primul cadru, fără să aștepte anul lotului.
+// Decupajele sunt mici, deci citirea lor durează puțin față de cadrul întreg. &zoom=0 în URL: fără zoom (comparații).
+const ZOOM = new URLSearchParams(location.search).get("zoom") !== "0";
+function zoomJobs(dets, C) {
+  const jobs = [];
+  const clip = (r) => ({ x0: Math.max(0, r.x0), x1: Math.min(C.width, r.x1), y0: Math.max(0, r.y0), y1: Math.min(C.height, r.y1) });
+  for (const d of dets) {
+    const b = d.box;
+    if (d.how === "număr") {
+      const w = Math.max(b.x1 - b.x0, 10);
+      // textul numelui ≈ cât înălțimea numărului (~w/4): îl aducem la ~36 px; albastru pe alb => canalul roșu
+      jobs.push({ kind: "nume", n: d.casting.n, r: clip({ x0: b.x1 - 11 * w, x1: b.x1 + 0.5 * w, y0: b.y0 + 5 * w, y1: b.y0 + 13 * w }), min: [4 * w, 3 * w], k: 144 / w, mode: "red" });
+    } else if (d.how === "nume" && !d.sure) {
+      const h = Math.max(b.y1 - b.y0, 6), cx = (b.x0 + b.x1) / 2, cy = (b.y0 + b.y1) / 2;
+      // insigna: cifre albe pe fond închis => gri inversat
+      if (d.alternatives.some((a) => a.sn !== d.casting.sn || a.st !== d.casting.st))
+        jobs.push({ kind: "serie", n: d.casting.n, r: clip({ x0: cx + 6 * h, x1: cx + 26 * h, y0: cy - 38 * h, y1: cy - 16 * h }), min: [6 * h, 6 * h], k: 36 / h, mode: "inv" });
+      // numele seriei, vertical sub insignă, citit de jos în sus („TEAM WHEELS”): îl rotim orizontal
+      else if (d.alternatives.some((a) => a.s !== d.casting.s))
+        jobs.push({ kind: "nume serie", n: d.casting.n, r: clip({ x0: cx + 10 * h, x1: cx + 26 * h, y0: cy - 28 * h, y1: cy - 3 * h }), min: [6 * h, 10 * h], k: 30 / h, mode: "gray", turn: true });
+    }
+  }
+  return jobs.slice(0, 2);
+}
+async function zoomRead(f, res, dets, ent) {
+  const C = f.canvas, log = [];
+  for (const j of zoomJobs(dets, C)) {
+    const { r } = j, rw = r.x1 - r.x0, rh = r.y1 - r.y0;
+    if (rw < j.min[0] || rh < j.min[1]) { log.push({ kind: j.kind, n: j.n, skip: [Math.round(rw), Math.round(rh), C.width, C.height], read: [] }); continue; } // zona e în afara cadrului
+    const k = Math.max(1, Math.min(4, j.k, 1400 / Math.max(rw, rh)));
+    const W = Math.round(rw * k), H = Math.round(rh * k);
+    const c = document.createElement("canvas");
+    if (j.turn) { c.width = H; c.height = W; } else { c.width = W; c.height = H; }
+    const x = c.getContext("2d", { willReadFrequently: true });
+    x.imageSmoothingQuality = "high";
+    x.fillStyle = "#fff"; x.fillRect(0, 0, c.width, c.height);
+    // textul de jos în sus devine de la stânga la dreapta: rotire cu +90°
+    if (j.turn) { x.translate(H, 0); x.rotate(Math.PI / 2); }
+    x.scale(k, k); x.translate(-r.x0, -r.y0);
+    f.paint(x); // din cadrul color original, cu aceeași îndreptare ca trecerea OCR
+    x.setTransform(1, 0, 0, 1, 0, 0);
+    const im = x.getImageData(0, 0, c.width, c.height), p = im.data;
+    for (let i = 0; i < p.length; i += 4) {
+      const g = 0.299 * p[i] + 0.587 * p[i + 1] + 0.114 * p[i + 2];
+      p[i] = p[i + 1] = p[i + 2] = j.mode === "red" ? p[i] : j.mode === "inv" ? 255 - g : g;
+    }
+    x.putImageData(im, 0, 0);
+    const z = await ocr(c, "0", ent);
+    // la decupajul rotit pozițiile nu mai contează: tot textul primește zona decupajului
+    const map = (q) => ({ text: q.text, bbox: j.turn ? { ...r } : { x0: r.x0 + q.bbox.x0 / k, x1: r.x0 + q.bbox.x1 / k, y0: r.y0 + q.bbox.y0 / k, y1: r.y0 + q.bbox.y1 / k } });
+    res.words.push(...z.words.map(map)); res.lines.push(...z.lines.map(map));
+    log.push({ kind: j.kind, n: j.n, read: z.lines.map((q) => q.text.trim()) });
+    if (window.__zoomShots) window.__zoomShots.push({ kind: j.kind, n: j.n, url: c.toDataURL("image/jpeg", 0.7) });
+  }
+  if (window.__testLog && log.length) (window.__zoomLog ||= []).push({ t: +(TEST_VIDEO?.currentTime ?? 0).toFixed(1), log });
+  return log.some((l) => l.read.length);
+}
 async function frameJob(ent) {
   const t0 = performance.now();
+  let f = null;
   try {
-    const f = await grabFrame();
+    f = await grabFrame();
     if (!f) return;
     const res = await ocr(f.canvas, f.tm, ent);
     if (state.mode !== "live") return;
     let dets = analyze(res, M, years, yearBonus);
+    if (ZOOM && (await zoomRead(f, res, dets, ent))) dets = analyze(res, M, years, yearBonus);
     applyVisual(dets, f.toScreen, f.thumb);
-    if (window.__testLog) window.__testFrames = (window.__testFrames || 0) + 1;
+    if (window.__testLog) { window.__testFrames = (window.__testFrames || 0) + 1; (window.__testMs ||= []).push(Math.round(performance.now() - t0)); }
     dets = updatePremium(res, dets, f.toScreen, true);
     updateTracks(dets, f.toScreen, true, f.thumb);
     refineTracks();
@@ -372,6 +443,7 @@ async function frameJob(ent) {
     console.error(e);
     setStatus("Eroare OCR: " + e.message);
   } finally {
+    f?.close();
     ent.busy = false;
   }
 }
@@ -410,7 +482,8 @@ async function scanPhoto(fileOrUrl) {
   const passes = OCR_PASSES.filter((p, i) => OCR_PASSES.findIndex((q) => q.side === p.side && q.mode === p.mode && q.turn === p.turn) === i);
   for (const [i, pass] of passes.entries()) {
     setStatus(`Citesc poza… ${i + 1}/${passes.length}`);
-    const { canvas: c, backBox } = prepCanvas(img, 0, 0, iw, ih, pass.side, -skew + pass.turn, pass.mode);
+    // poza e citită o singură dată: o citim la mărimea mare (viteza contează mai puțin decât la cameră)
+    const { canvas: c, backBox } = prepCanvas(img, 0, 0, iw, ih, pass.mode === "inv" ? pass.side : Math.round(pass.side * 1.54), -skew + pass.turn, pass.mode);
     const toScreen = (b) => { const q = backBox(b); return { x0: ox + q.x0 * s, x1: ox + q.x1 * s, y0: oy + q.y0 * s, y1: oy + q.y1 * s }; };
     const res = await ocr(c, pass.tm);
     window.__lastOCR.push(res); // pentru depanare
@@ -430,7 +503,7 @@ function displayLabel(det) {
   return alt ? { label: alt.label, maybe: true, alt } : { label: null };
 }
 
-const weakRead = (t) => t.det.how === "număr" && !t.det.evidence && t.hits < 2;
+const weakRead = (t) => ((t.det.how === "număr" && !t.det.evidence) || t.det.short) && t.hits < 2;
 function logDet(d, weak = false) {
   state.rec?.det({ y: d.casting.y, n: d.casting.n, name: d.casting.name, how: d.how + (weak ? " (o citire)" : ""), text: d.text, sure: d.sure, label: displayLabel(d).label, vis: d.visual, alts: d.alternatives.map((a) => a.y + "#" + a.n), lot: session.year });
   if (window.__testLog) window.__testLog.push({ t: +(TEST_VIDEO?.currentTime ?? 0).toFixed(1), y: d.casting.y, n: d.casting.n, name: d.casting.name, how: d.how + (weak ? " (o citire)" : ""), text: d.text, sure: d.sure, label: displayLabel(d).label, maybe: displayLabel(d).maybe, vis: d.visual, alts: d.alternatives.map((a) => a.y + "#" + a.n), lot: session.year });
@@ -1195,7 +1268,7 @@ if (fake && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
       window.__testDone = true; stopCamera();
       // serverul local (tools/serve.mjs, HW_OUT_DIR) salvează jurnalul pentru comparații între versiuni
       const name = (params.get("save") || fake.split("/").pop().replace(/\.\w+$/, "")) + ".json";
-      fetch("/_save/live_" + name, { method: "POST", body: JSON.stringify({ clip: fake, frames: window.__testFrames, lot: session.year, names: session.names, rare: session.rare, cards: session.cards, cases: shelfCases(session.cards || [], M).map((g) => g.y + g.cs), log: window.__testLog }, null, 1) }).catch(() => {});
+      fetch("/_save/live_" + name, { method: "POST", body: JSON.stringify({ clip: fake, frames: window.__testFrames, lot: session.year, names: session.names, rare: session.rare, cards: session.cards, cases: shelfCases(session.cards || [], M).map((g) => g.y + g.cs), log: window.__testLog, zoom: window.__zoomLog, ms: window.__testMs }, null, 1) }).catch(() => {});
     };
     return TEST_VIDEO.captureStream();
   };

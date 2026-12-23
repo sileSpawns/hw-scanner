@@ -73,6 +73,25 @@ const datsun = [{ text: "1972", bbox: box(300, 400, 340, 420) }, { text: "DATSUN
   const r = analyze({ words: [{ text: "10/10", bbox: box(500, 100, 540, 120) }, ...datsun], lines: [] }, M, Y);
   check("Datsun + seria 10/10 -> 2026 #211", r[0]?.casting.n === 211 && r[0].sure, first(r));
 }
+// insigna seriei din colț (cum e „2/5” la Punk Rod): ~16h la dreapta și ~28h deasupra numelui (h = 12)
+{
+  const hako = { text: "HAKO TYPE D", bbox: box(150, 400, 260, 412) };
+  const r = analyze({ words: [{ text: "1/10", bbox: box(390, 64, 410, 76) }], lines: [hako] }, M, Y);
+  check("Hako Type D + insigna 1/10 sus-dreapta -> 2026 #78", r[0]?.casting.n === 78 && r[0].sure, first(r));
+  const r2 = analyze({ words: [{ text: "3/5", bbox: box(390, 64, 410, 76) }], lines: [hako] }, M, Y);
+  check("Hako Type D + insigna 3/5 -> 2027 #98", r2[0]?.casting.n === 98 && r2[0].sure, first(r2));
+  // insigna cartonașului de DEDESUBT (sub nume) nu alege anul
+  const r3 = analyze({ words: [{ text: "3/5", bbox: box(390, 520, 410, 532) }], lines: [hako] }, M, Y);
+  check("insigna de sub nume (alt cartonaș) e ignorată", r3[0] && !r3[0].sure, first(r3));
+}
+// numele seriei, vertical sub insignă (Drift-Ender e 1/5 în ambii ani: doar seria îi deosebește)
+{
+  const de = { text: "DRIFT-ENDER", bbox: box(150, 400, 260, 412) };
+  const r = analyze({ words: [], lines: [de, { text: "CIRCUIT BREAKERS", bbox: box(330, 160, 430, 380) }] }, M, Y);
+  check("Drift-Ender + seria „CIRCUIT BREAKERS” -> 2027 #7", r[0]?.casting.n === 7 && r[0].casting.y === 2027 && r[0].sure, first(r));
+  const r2 = analyze({ words: [], lines: [de, { text: "TRUCKIN ALONG", bbox: box(330, 160, 430, 380) }] }, M, Y);
+  check("Drift-Ender + seria „TRUCKIN ALONG” -> 2026 #13", r2[0]?.casting.n === 13 && r2[0].casting.y === 2026 && r2[0].sure, first(r2));
+}
 {
   const r = analyze({ words: [{ text: "2026", bbox: box(500, 50, 540, 70) }, ...datsun], lines: [] }, M, Y);
   check("Datsun + ecusonul „2026” -> 2026 #211", r[0]?.casting.n === 211, first(r));
