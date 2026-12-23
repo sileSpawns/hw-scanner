@@ -272,3 +272,11 @@ Eticheta „Căutat” (modele cerute de colecționari, `data/watchlist.json`) a
   2-4 ms/cadru); stratul cu dreptunghiuri se mută cu ea, iar citirile OCR (care vin cu 0,5-1 s întârziere) sunt puse unde e
   cartonașul acum. Test pe imagini deplasate: (12,0)→(16,0), (-20,8)→(-23,8), (35,-15)→(39,-16), (60,30)→(63,31).
   `&motion=0` = fără. În modul pas cu pas e oprit: v2749 dă aceleași 7 cartonașe ca v17 în aceleași condiții.
+
+## Interfață nouă, minimalistă (24 dec 2026, v19)
+
+Fundal neutru, un singur accent (portocaliu), culori puternice doar pentru STH/TH/chase/nesigur; fontul sistemului (fără
+Google Fonts: pornire mai rapidă, merge offline); bara de jos cu iconițe (Scanare / Caută / Găsite); butoane rotunde pe cameră
+(poză, stop); fișa de jos cu mâner, X fix sus, Înapoi o închide; setările (ani) se închid la atingere în afară.
+Pe ecranul de start bara lotului e scurtă, jos (lista TH/STH pe cutii apare cu camera pornită). Verificat la 375×812:
+start, Caută, fișa mașinii, camera cu eticheta STH ('64 Impala ~$52) pe v2749.

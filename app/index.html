@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>HW Scanner</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0b1020">
+<meta name="theme-color" content="#0e0f12">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -12,24 +12,32 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:ital,wght@0,600;0,800;1,800&family=Saira:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M7 12h10"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 4 2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 16.4l-4.8 2.5.9-5.4-3.9-3.8 5.4-.8z"/></symbol>
+  <symbol id="i-photo" viewBox="0 0 24 24"><path d="M4 8.5A2.5 2.5 0 0 1 6.5 6H8l1.5-2h5L16 6h1.5A2.5 2.5 0 0 1 20 8.5v8a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5z"/><circle cx="12" cy="12.5" r="3.2"/></symbol>
+  <symbol id="i-flip" viewBox="0 0 24 24"><path d="M4 9a8 8 0 0 1 14-3l2 2M20 15a8 8 0 0 1-14 3l-2-2M20 4v4h-4M4 20v-4h4"/></symbol>
+  <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="2"/></symbol>
+</svg>
+
 <header class="top">
-  <div class="brand"><span class="flame" aria-hidden="true"></span>HW Scanner</div>
-  <button id="yearsBtn" class="chip" aria-haspopup="true">Ani: …</button>
+  <div class="brand"><span class="dot" aria-hidden="true"></span>HW Scanner</div>
+  <button id="yearsBtn" class="pill" aria-haspopup="dialog">Ani: …</button>
 </header>
 
-<div id="yearsPop" class="pop" hidden>
+<div id="yearsPop" class="pop" role="dialog" aria-label="Setări" hidden>
   <p class="pop-title">Ce ani sunt acum pe raft?</p>
   <div id="yearsList" class="years"></div>
-  <label class="toggle"><input type="checkbox" id="recOn" checked> Înregistrează fiecare sesiune de cameră (rămâne pe telefon)</label>
-  <button class="btn ghost" id="recsBtn">Înregistrări</button>
   <p class="hint">Mai puțini ani = mai puține confuzii între mașini cu același număr.</p>
-  <button class="btn ghost" id="yearsClose">Gata</button>
+  <label class="toggle"><input type="checkbox" id="recOn" checked> Înregistrează sesiunile de cameră și urcă-le în Drive</label>
+  <div class="pop-acts">
+    <button class="btn ghost" id="recsBtn">Înregistrări</button>
+    <button class="btn primary" id="yearsClose">Gata</button>
+  </div>
 </div>
 
 <main>
@@ -43,31 +51,26 @@
       <button id="lotBar" class="lotbar" hidden></button>
 
       <div id="intro" class="intro">
-        <div class="card-art" aria-hidden="true">
-          <div class="ca-num">6/250</div>
-          <div class="ca-car"></div>
-          <div class="ca-name">RD-06</div>
-          <div class="ca-ring r1"></div><div class="ca-ring r2"></div>
-        </div>
-        <h1>Ține camera pe cartonașe</h1>
-        <p>Citesc numărul din colț (ex. <b>6/250</b>) și numele de sub mașină, apoi îți arăt pe ecran ce e rar.</p>
+        <div class="viewfinder" aria-hidden="true"><span></span><span></span><span></span><span></span><i></i></div>
+        <h1>Scanează raftul</h1>
+        <p>Ține camera pe cartonașe. Citesc numele și numărul și îți arăt pe loc ce e rar.</p>
         <button id="startBtn" class="btn primary">Pornește camera</button>
-        <label class="btn ghost" for="photoInput">Fă o poză raftului</label>
+        <label class="btn ghost" for="photoInput">Fă o poză</label>
         <input id="photoInput" type="file" accept="image/*" capture="environment" hidden>
         <p class="legend">
-          <span class="b b-sth">SUPER TH</span>
-          <span class="b b-th">TREASURE HUNT</span>
+          <span class="b b-sth">Super TH</span>
+          <span class="b b-th">Treasure Hunt</span>
           <span class="b b-want">Chase</span>
         </p>
       </div>
     </div>
     <div class="scanbar">
-      <span id="recDot" class="recdot" hidden title="Sesiunea se înregistrează">● REC</span>
+      <span id="recDot" class="recdot" hidden title="Sesiunea se înregistrează">REC</span>
       <span id="status" class="status">Pregătit</span>
-      <label class="mini" for="photoInput2">Poză</label>
+      <label class="icon-btn" for="photoInput2" title="Poză" aria-label="Fă o poză"><svg><use href="#i-photo"/></svg></label>
       <input id="photoInput2" type="file" accept="image/*" capture="environment" hidden>
-      <button id="camBtn" class="mini" hidden title="Schimbă camera">Cam</button>
-      <button id="stopBtn" class="mini" hidden>Stop</button>
+      <button id="camBtn" class="icon-btn txt" hidden title="Schimbă camera">Cam</button>
+      <button id="stopBtn" class="icon-btn stop" hidden aria-label="Oprește camera"><svg><use href="#i-stop"/></svg></button>
     </div>
     <div id="recent" class="recent"></div>
   </section>
@@ -75,11 +78,12 @@
   <!-- VÂNĂTOARE -->
   <section id="tab-hunt" class="tab">
     <div class="pad">
+      <h2 class="page-title">Caută</h2>
       <div id="huntSeg" class="seg" role="group" aria-label="Ce cauți">
-        <button data-mode="main" aria-pressed="true">Mainline (TH / STH)</button>
-        <button data-mode="series" aria-pressed="false">Alte serii (chase)</button>
+        <button data-mode="main" aria-pressed="true">Mainline</button>
+        <button data-mode="series" aria-pressed="false">Premium și chase</button>
       </div>
-      <input id="q" class="search" type="search" placeholder="Caută: număr (ex. 6) sau nume (ex. Skyline, Car Culture)" autocomplete="off">
+      <input id="q" class="search" type="search" placeholder="Număr (ex. 6) sau nume (ex. Skyline)" autocomplete="off">
       <div id="huntList" class="list"></div>
     </div>
   </section>
@@ -88,8 +92,8 @@
   <section id="tab-found" class="tab">
     <div class="pad">
       <div class="found-head">
-        <h2>Găsite</h2>
-        <button id="clearFound" class="mini">Șterge lista</button>
+        <h2 class="page-title">Găsite</h2>
+        <button id="clearFound" class="link-btn">Șterge lista</button>
       </div>
       <div id="foundList" class="list"></div>
     </div>
@@ -97,14 +101,17 @@
 </main>
 
 <nav class="tabs">
-  <button data-tab="scan" class="on">Scanare</button>
-  <button data-tab="hunt">Vânătoare</button>
-  <button data-tab="found">Găsite <span id="foundCount" class="count"></span></button>
+  <button data-tab="scan" class="on"><svg><use href="#i-scan"/></svg>Scanare</button>
+  <button data-tab="hunt"><svg><use href="#i-search"/></svg>Caută</button>
+  <button data-tab="found"><svg><use href="#i-star"/></svg>Găsite <span id="foundCount" class="count"></span></button>
 </nav>
 
 <div id="sheet" class="sheet" hidden>
   <div class="sheet-body" role="dialog" aria-modal="true">
-    <button class="sheet-x" id="sheetClose" aria-label="Închide">×</button>
+    <div class="grab" aria-hidden="true"></div>
+    <button class="sheet-x" id="sheetClose" aria-label="Închide">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
     <div id="sheetContent"></div>
   </div>
 </div>
